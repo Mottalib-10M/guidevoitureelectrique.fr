@@ -82,14 +82,14 @@ export default function GlossairePage() {
             Glossaire de la voiture électrique
           </h1>
           <p style={{ fontSize: 16, color: "var(--muted)", maxWidth: 640, lineHeight: 1.5 }}>
-            {glossaire.length} termes essentiels pour comprendre la voiture électrique,
+            {glossaire.length}{" "}termes essentiels pour comprendre la voiture électrique,
             les aides à l&apos;achat, la recharge et les technologies de batterie.
           </p>
           {/* Signature sous le titre : au-dessus, elle laissait 170 px de blanc (RECETTE §10.3). */}
           <div style={{ marginTop: 16 }}><AuthorByline /></div>
         </header>
 
-        <div className="prose" style={{ maxWidth: 780, marginBottom: 40 }}>
+        <div className="prose" style={{ marginBottom: 40 }}>
           <p>
             Le vocabulaire de la voiture électrique mélange trois registres qui ne se recouvrent
             pas : la physique de la batterie (kWh, kW, C-rate), le commerce (WLTP, prime CEE, score
@@ -126,7 +126,7 @@ export default function GlossairePage() {
           </p>
         </div>
 
-        <div style={{ maxWidth: 780 }}>
+        <div>
           {glossaire.map((item) => (
             <div
               key={item.term}

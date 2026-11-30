@@ -477,7 +477,7 @@ export default function SimulateurCoutRecharge() {
           </div>
         </div>
 
-        <div style={{ maxWidth: 720 }}>
+        <div>
           {/* Coût concret d'un "plein" */}
           <div
             style={{

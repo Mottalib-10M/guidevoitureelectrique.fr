@@ -212,7 +212,7 @@ export default async function PageVille({ params }: Props) {
 
           <h3>Où trouver des bornes de recharge à {ville.nom} ?</h3>
           <p>
-            Les bornes de recharge à {ville.nom} se répartissent principalement dans les
+            Les bornes de recharge à {ville.nom}{" "}se répartissent principalement dans les
             parkings publics (centres-villes, gares), les centres commerciaux, les hôtels
             et les stations-service reconverties. Les opérateurs nationaux comme
             TotalEnergies, Izivia (groupe EDF), Ionity et Electra couvrent progressivement
@@ -230,7 +230,7 @@ export default async function PageVille({ params }: Props) {
 
           <h3>Tarifs de recharge à {ville.nom} et dans le {ville.departement}</h3>
           <p>
-            Les tarifs de recharge publique à {ville.nom} varient selon l&apos;opérateur et
+            Les tarifs de recharge publique à {ville.nom}{" "}varient selon l&apos;opérateur et
             la puissance de la borne. En moyenne, comptez entre 0,25 et 0,35 €/kWh sur les
             bornes accélérées (22 kW), et entre 0,45 et 0,70 €/kWh sur les bornes rapides
             DC (50 kW et plus). Certains réseaux proposent des abonnements mensuels
@@ -253,7 +253,7 @@ export default async function PageVille({ params }: Props) {
               : `À ${ville.nom}, l'installation d'une borne à domicile est souvent plus simple qu'en grande métropole : les maisons individuelles avec garage ou place de parking privative permettent une installation directe. Pour les copropriétés, le « droit à la prise » garantit la possibilité d'installer une borne individuelle.`}
           </p>
           <p>
-            Le coût d&apos;installation d&apos;une wallbox à {ville.nom} varie entre 1 200
+            Le coût d&apos;installation d&apos;une wallbox à {ville.nom}{" "}varie entre 1 200
             et 2 500 € (fourniture + pose), selon la puissance (7,4 ou 11 kW) et la
             complexité du raccordement. Ce montant est allégé par un crédit d&apos;impôt de
             300 € (75 % du coût, plafonné) et par l&apos;aide ADVENIR en copropriété
@@ -264,7 +264,7 @@ export default async function PageVille({ params }: Props) {
 
           <h3>Préparer un long trajet depuis {ville.nom}</h3>
           <p>
-            Partir en long trajet depuis {ville.nom} est devenu simple grâce à la
+            Partir en long trajet depuis {ville.nom}{" "}est devenu simple grâce à la
             densification du réseau autoroutier. La France compte plus de 150 000 points de
             charge publics, dont plus de 12 000 bornes rapides le long des grands axes.
             Avant le départ, programmez votre itinéraire sur A Better Route Planner (ABRP)
@@ -284,13 +284,13 @@ export default async function PageVille({ params }: Props) {
 
           <h3>L&apos;avenir de la recharge à {ville.nom}</h3>
           <p>
-            La dynamique de déploiement des bornes de recharge dans le {ville.departement}
+            La dynamique de déploiement des bornes de recharge dans le {ville.departement}{" "}
             s&apos;inscrit dans l&apos;objectif national de 400 000 points de charge publics
             d&apos;ici 2030. Les prochaines années verront l&apos;arrivée de bornes
             ultra-rapides (350 kW) sur les axes principaux, le développement de la recharge
             bidirectionnelle (V2G) permettant de réinjecter l&apos;énergie de la voiture
             dans le réseau électrique, et l&apos;installation progressive de la recharge par
-            induction sur certains parkings. La région {ville.region} accompagne cette
+            induction sur certains parkings. La région {ville.region}{" "}accompagne cette
             transition avec des aides spécifiques pour les particuliers et les entreprises
             souhaitant s&apos;équiper.
           </p>

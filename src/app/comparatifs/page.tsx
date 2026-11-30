@@ -40,7 +40,7 @@ export default function ComparatifsIndexPage() {
             taille de la batterie. Le coût d&apos;usage se déduit de la consommation : à 0,25 € le
             kWh au tarif réglementé, quinze kWh aux 100 km reviennent à moins de quatre euros, soit
             trois à quatre fois moins qu&apos;un plein d&apos;essence sur la même distance. Chacun
-            des {comparatifs.length} duels ci-dessous donne ces chiffres côte à côte, avec le
+            des {comparatifs.length}{" "}duels ci-dessous donne ces chiffres côte à côte, avec le
             coffre, le poids, l&apos;éligibilité à la prime coup de pouce CEE et le prix d&apos;occasion
             quand le modèle est assez ancien pour qu&apos;un marché se soit formé.
           </p>

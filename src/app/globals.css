@@ -3,7 +3,7 @@
 :root {
   --ink: #0b1d2a;
   --muted: #5a6b78;
-  --faint: #93a2ad;
+  --faint: #6b7c88; /* était #93a2ad : contraste 2,5 sur blanc (libellés, dates, fil d'Ariane), 4,4 désormais */
   --line: #e3e9ed;
   --field: #fbfcfd;
   --paper: #ffffff;
@@ -311,7 +311,7 @@ body {
 
 .breadcrumb-sep {
   margin: 0 8px;
-  color: var(--line);
+  color: var(--faint);
 }
 
 .breadcrumb [aria-current="page"] {
@@ -330,14 +330,14 @@ body {
    occupe au moins 75 % du conteneur de l'en-tête (MASTERFACTORY §10.2, check-layout point 3) ;
    à 828 px elle laissait 780 px de texte dans 1 200. Même largeur que .section-medium. */
 .section-narrow {
-  max-width: 1008px;
+  max-width: 1200px;
 }
 .section-narrow .prose {
   max-width: none;
 }
 
 .section-medium {
-  max-width: 1008px;
+  max-width: 1200px;
 }
 
 .section-title {
@@ -609,7 +609,8 @@ body {
 
 /* ─── CONTENU RÉDACTIONNEL ────────────────────────────────────────── */
 .prose {
-  max-width: 780px;
+  /* largeur du conteneur de l'en-tête (1 200 px) : à 780 px le texte laissait 420 px de vide à droite des cartes (check-rendu, 2026-11-30) */
+  max-width: none;
   line-height: 1.75;
   font-size: 16px;
   color: var(--ink);
@@ -665,6 +666,13 @@ body {
 /* ─── FAQ ─────────────────────────────────────────────────────────── */
 .faq-section {
   margin-top: 48px;
+}
+/* FAQ posée hors d'un conteneur (pages d'entrée de rubrique, simulateurs) : même grille que l'en-tête, pas pleine largeur. */
+.faq-section:not(:is(.section, article, .prose) .faq-section) {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 24px;
 }
 
 .faq-item {
@@ -732,7 +740,7 @@ body {
   padding: 14px 28px;
   border-radius: 14px;
   background: var(--accent);
-  color: #fff;
+  color: var(--ink); /* blanc sur ce vert : contraste 2,2 */
   font-weight: 700;
   font-size: 15px;
   text-decoration: none;
@@ -741,6 +749,7 @@ body {
 
 .btn-primary:hover {
   background: var(--accent-deep);
+  color: #fff;
 }
 
 .btn-secondary {

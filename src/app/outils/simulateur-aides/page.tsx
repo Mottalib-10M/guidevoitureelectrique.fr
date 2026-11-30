@@ -199,7 +199,7 @@ export default function SimulateurAides() {
               Le montant de la prime coup de pouce n&apos;est pas fixé par la réglementation : il
               dépend de l&apos;entreprise signataire qui la verse et de votre catégorie de ménage.
               Comparez les offres avant de signer. Le leasing social exige aussi une voiture de moins
-              de {LEASING_SOCIAL.masseMaxKg.toLocaleString("fr-FR")} kg et un contrat d&apos;au moins {LEASING_SOCIAL.dureeMinAns} ans ;
+              de {LEASING_SOCIAL.masseMaxKg.toLocaleString("fr-FR")} kg et un contrat d&apos;au moins {LEASING_SOCIAL.dureeMinAns}{" "}ans ;
               l&apos;aide de l&apos;État est déduite du premier loyer. Sources :{" "}
               <a href={COUP_DE_POUCE.source} target="_blank" rel="noopener noreferrer" style={{ color: "var(--accent-deep)" }}>
                 service-public.gouv.fr (prime coup de pouce)
@@ -230,7 +230,7 @@ export default function SimulateurAides() {
 
           <h2>Étape 1 : la prime coup de pouce CEE, qui remplace le bonus</h2>
           <p>
-            La prime s&apos;adresse aux particuliers domiciliés en France qui achètent ou louent une voiture particulière neuve 100 % électrique. Le véhicule doit coûter au plus <strong>{eur(COUP_DE_POUCE.prixMaxTTC)} TTC</strong> (batterie comprise), peser moins de {COUP_DE_POUCE.masseMaxKg.toLocaleString("fr-FR")} kg en ordre de marche et obtenir un <strong>score environnemental d&apos;au moins {COUP_DE_POUCE.scoreEnvironnementalMin} points</strong>. En cas d&apos;achat, il faut le garder au moins {COUP_DE_POUCE.dureeConservationAns} ans ; en location, le contrat doit durer au moins {COUP_DE_POUCE.dureeConservationAns} ans.
+            La prime s&apos;adresse aux particuliers domiciliés en France qui achètent ou louent une voiture particulière neuve 100 % électrique. Le véhicule doit coûter au plus <strong>{eur(COUP_DE_POUCE.prixMaxTTC)} TTC</strong> (batterie comprise), peser moins de {COUP_DE_POUCE.masseMaxKg.toLocaleString("fr-FR")} kg en ordre de marche et obtenir un <strong>score environnemental d&apos;au moins {COUP_DE_POUCE.scoreEnvironnementalMin} points</strong>. En cas d&apos;achat, il faut le garder au moins {COUP_DE_POUCE.dureeConservationAns}{" "}ans ; en location, le contrat doit durer au moins {COUP_DE_POUCE.dureeConservationAns} ans.
           </p>
           <h3>Un montant qui n&apos;est pas fixé par l&apos;État</h3>
           <p>
@@ -257,7 +257,7 @@ export default function SimulateurAides() {
           </ul>
           <h3>L&apos;aide de l&apos;État</h3>
           <p>
-            L&apos;aide vaut {Math.round(LEASING_SOCIAL.aideTaux * 100)} % du coût d&apos;achat hors options, dans la limite de {eur(LEASING_SOCIAL.aidePlafond)}, ou de {eur(LEASING_SOCIAL.aidePlafondEurope)} si la voiture et sa batterie sont produites en Europe ; {eur(LEASING_SOCIAL.primeMoteurEurope)} s&apos;ajoutent si le moteur l&apos;est aussi. Le professionnel l&apos;avance et la déduit du premier loyer, qui tombe à 0 €. On n&apos;en bénéficie qu&apos;une fois.
+            L&apos;aide vaut {Math.round(LEASING_SOCIAL.aideTaux * 100)} % du coût d&apos;achat hors options, dans la limite de {eur(LEASING_SOCIAL.aidePlafond)}, ou de {eur(LEASING_SOCIAL.aidePlafondEurope)} si la voiture et sa batterie sont produites en Europe ; {eur(LEASING_SOCIAL.primeMoteurEurope)}{" "}s&apos;ajoutent si le moteur l&apos;est aussi. Le professionnel l&apos;avance et la déduit du premier loyer, qui tombe à 0 €. On n&apos;en bénéficie qu&apos;une fois.
           </p>
 
           <h2>Étape 3 : les aides qui n&apos;existent plus</h2>

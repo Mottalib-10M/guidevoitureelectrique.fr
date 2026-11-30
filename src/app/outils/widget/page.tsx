@@ -51,7 +51,7 @@ export default function WidgetPage() {
           Widget léger, responsive et sans publicité.
         </p>
 
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 32, maxWidth: 960, alignItems: "start" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 32, alignItems: "start" }}>
           {/* Preview */}
           <div>
             <h2

@@ -86,7 +86,7 @@ export default function ComparateurModeles() {
         </header>
 
         {/* Sélecteurs */}
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 16, marginBottom: 24, maxWidth: 920 }}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 16, marginBottom: 24 }}>
           {slugs.map((slug, i) => (
             <div key={i}>
               <label style={{ display: "block", fontSize: 12, fontWeight: 700, color: "var(--faint)", marginBottom: 6, textTransform: "uppercase", letterSpacing: "0.08em" }}>
@@ -249,10 +249,10 @@ export default function ComparateurModeles() {
 
           <h2>L&apos;éligibilité à la prime coup de pouce CEE : un critère financier</h2>
           <p>
-            Le <strong>bonus écologique</strong> n&apos;existe plus : depuis le {COUP_DE_POUCE.depuis}, il est remplacé par la <strong>prime « coup de pouce » CEE</strong>, financée par les certificats d&apos;économies d&apos;énergie. Elle concerne les voitures électriques neuves d&apos;au plus {eur(COUP_DE_POUCE.prixMaxTTC)} TTC et de moins de {COUP_DE_POUCE.masseMaxKg.toLocaleString("fr-FR")} kg. Son montant n&apos;est pas fixé par la réglementation : il dépend de l&apos;entreprise qui la verse et d&apos;une bonification selon les revenus du ménage. Le comparateur indique donc l&apos;éligibilité, pas un montant.
+            Le <strong>bonus écologique</strong> n&apos;existe plus : depuis le {COUP_DE_POUCE.depuis}, il est remplacé par la <strong>prime « coup de pouce » CEE</strong>, financée par les certificats d&apos;économies d&apos;énergie. Elle concerne les voitures électriques neuves d&apos;au plus {eur(COUP_DE_POUCE.prixMaxTTC)} TTC et de moins de {COUP_DE_POUCE.masseMaxKg.toLocaleString("fr-FR")}{" "}kg. Son montant n&apos;est pas fixé par la réglementation : il dépend de l&apos;entreprise qui la verse et d&apos;une bonification selon les revenus du ménage. Le comparateur indique donc l&apos;éligibilité, pas un montant.
           </p>
           <p>
-            Comme l&apos;ancien bonus, la prime est conditionnée à un <strong>score environnemental</strong> d&apos;au moins {COUP_DE_POUCE.scoreEnvironnementalMin} points, qui prend en compte l&apos;empreinte carbone de fabrication du véhicule. Ce score penalise les véhicules fabriques dans des pays au mix énergétique fortement carbone (comme la Chine). En conséquence, de nombreux modèles chinois importes (BYD Atto 3, MG4 version standard, Xpeng G6) ne sont pas éligibles à la prime, ce qui renchérit leur prix réel par rapport aux véhicules éligibles.
+            Comme l&apos;ancien bonus, la prime est conditionnée à un <strong>score environnemental</strong> d&apos;au moins {COUP_DE_POUCE.scoreEnvironnementalMin}{" "}points, qui prend en compte l&apos;empreinte carbone de fabrication du véhicule. Ce score penalise les véhicules fabriques dans des pays au mix énergétique fortement carbone (comme la Chine). En conséquence, de nombreux modèles chinois importes (BYD Atto 3, MG4 version standard, Xpeng G6) ne sont pas éligibles à la prime, ce qui renchérit leur prix réel par rapport aux véhicules éligibles.
           </p>
           <p>
             Certains constructeurs chinois ont réagi en assemblant leurs véhicules en Europe. Le Leapmotor T03, assemblé en Pologne par Stellantis, figure parmi les modèles éligibles. BYD a ouvert des usines en Hongrie et en Turquie. MG envisage une production en Europe. Cette stratégie devrait progressivement élargir le nombre de modèles chinois éligibles à la prime.

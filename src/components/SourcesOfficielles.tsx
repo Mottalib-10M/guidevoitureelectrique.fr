@@ -24,7 +24,7 @@ const PAR_DEFAUT: Lien[] = [
 
 export default function SourcesOfficielles({ liens = PAR_DEFAUT }: { liens?: Lien[] }) {
   return (
-    <section className="mx-auto max-w-3xl px-4 py-10">
+    <section className="section py-10">
       <h2 className="mb-3 text-xl font-semibold">Sources officielles</h2>
       <p className="mb-3 text-sm text-gray-600 dark:text-gray-400">
         Les aides, prix et règles cités sur cette page proviennent des textes et services

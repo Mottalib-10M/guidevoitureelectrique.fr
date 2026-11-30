@@ -224,7 +224,7 @@ export default function ComparateurElecThermique() {
 
           <h2>Mythe n°1 : &quot;L&apos;électrique coute beaucoup plus cher a l&apos;achat&quot;</h2>
           <p>
-            <strong>Verdict : De moins en moins vrai.</strong> En 2020, l&apos;écart de prix entre un VE et son équivalent thermique était en moyenne de 10 000 a 15 000 euros. En 2026, cet écart s&apos;est considérablement réduit grâce à la baisse du coût des batteries (qui est passé de 150 euros/kWh en 2020 a environ 100 euros/kWh en 2026), et à l&apos;arrivée de modèles d&apos;entrée de gamme abordables. Le bonus écologique a laissé place le {COUP_DE_POUCE.depuis} à la prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue : les écarts ci-dessous sont donc donnés au prix catalogue, avant toute prime.
+            <strong>Verdict : De moins en moins vrai.</strong> En 2020, l&apos;écart de prix entre un VE et son équivalent thermique était en moyenne de 10 000 a 15 000 euros. En 2026, cet écart s&apos;est considérablement réduit grâce à la baisse du coût des batteries (qui est passé de 150 euros/kWh en 2020 a environ 100 euros/kWh en 2026), et à l&apos;arrivée de modèles d&apos;entrée de gamme abordables. Le bonus écologique a laissé place le {COUP_DE_POUCE.depuis}{" "}à la prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue : les écarts ci-dessous sont donc donnés au prix catalogue, avant toute prime.
           </p>
           <p>
             Prenons des exemples concrets de paires comparables en 2026 :

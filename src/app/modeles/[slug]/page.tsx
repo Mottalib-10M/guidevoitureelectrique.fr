@@ -307,11 +307,11 @@ export default async function PageModele({ params }: Props) {
             La {m.modele} est disponible à partir de <strong>{euro(m.prixBase)}</strong> en
             neuf (tarif constructeur, hors options).
             {m.aidesEligible && (
-              <> La prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue,
+              <>{" "}La prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue,
                 vient en déduction.</>
             )}
             {m.prixOccasion && (
-              <> Sur le marché de l&apos;occasion, les premiers exemplaires se trouvent à
+              <>{" "}Sur le marché de l&apos;occasion, les premiers exemplaires se trouvent à
                 partir de <strong>{euro(m.prixOccasion)}</strong> (prix constaté en juin 2026,
                 variable selon kilométrage et état).</>
             )}
@@ -476,7 +476,7 @@ export default async function PageModele({ params }: Props) {
               : " ce véhicule offre un espace intérieur confortable pour les longs trajets familiaux"}.
           </p>
           <p>
-            Sur le plan de l&apos;entretien, la {m.modele} bénéficie de la simplicité mécanique
+            Sur le plan de l&apos;entretien, la {m.modele}{" "}bénéficie de la simplicité mécanique
             des véhicules électriques : pas de vidange, pas de courroie de distribution, pas
             d&apos;embrayage. Les principaux postes d&apos;entretien se limitent aux pneumatiques
             (à vérifier tous les 15 000 km), au liquide de frein (tous les 2 ans) et aux
@@ -548,7 +548,7 @@ export default async function PageModele({ params }: Props) {
               </>
             ) : (
               <>
-                En tant que modèle récent, la {m.modele} n&apos;a pas encore de cote d&apos;occasion
+                En tant que modèle récent, la {m.modele}{" "}n&apos;a pas encore de cote d&apos;occasion
                 établie. Les véhicules électriques récents conservent généralement bien leur valeur
                 grâce à la forte demande et à la durabilité des batteries modernes, garanties 8 ans
                 ou 160 000 km par la plupart des constructeurs.
