@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { villes, getVilleBySlug, homonyme } from "@/data/villes";
+import { ADVENIR, CREDIT_IMPOT_BORNE, eur } from "@/data/aides-2026";
 import { faqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -255,9 +256,11 @@ export default async function PageVille({ params }: Props) {
           <p>
             Le coût d&apos;installation d&apos;une wallbox à {ville.nom}{" "}varie entre 1 200
             et 2 500 € (fourniture + pose), selon la puissance (7,4 ou 11 kW) et la
-            complexité du raccordement. Ce montant est allégé par un crédit d&apos;impôt de
-            300 € (75 % du coût, plafonné) et par l&apos;aide ADVENIR en copropriété
-            (jusqu&apos;à 960 € par point de charge). En résidence individuelle, le retour
+            complexité du raccordement. Le crédit d&apos;impôt borne
+            ({Math.round(CREDIT_IMPOT_BORNE.taux * 100)} %, au plus {eur(CREDIT_IMPOT_BORNE.plafond)}) ne concerne plus que les dépenses payées
+            jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses} ; pour des travaux payés en 2026, restent la TVA à
+            5,5 % (logement de plus de 2 ans) et la prime ADVENIR en copropriété (jusqu&apos;à{" "}
+            {eur(ADVENIR.plafondIndividuel)} HT par point de recharge). En résidence individuelle, le retour
             sur investissement est généralement atteint en 2 à 3 ans grâce aux économies de
             carburant.
           </p>

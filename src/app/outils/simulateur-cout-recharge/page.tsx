@@ -10,6 +10,7 @@ import AuteurBio from "@/components/AuteurBio";
 import { safeParseNumber } from "@/lib/parseNumericInput";
 import BarreResultat from "@/components/BarreResultat";
 import { dec } from "@/lib/format";
+import { ADVENIR, CREDIT_IMPOT_BORNE, eur } from "@/data/aides-2026";
 
 const euro = (n: number) =>
   new Intl.NumberFormat("fr-FR", {
@@ -47,8 +48,8 @@ export default function SimulateurCoutRecharge() {
   const batterieKwh = vehicule ? vehicule.batterieKwh : 52;
   const autonomieReelle = vehicule ? vehicule.autonomieReelle : 300;
 
-  // Prix moyens 2025
-  const prixDomicile = 0.21; // heures creuses EDF
+  // Heures creuses : Tarif Bleu EDF 6 kVA, grille applicable au 1er août 2026 (relue le 10/12/2026).
+  const prixDomicile = 0.1589;
   const prixPublicAC = 0.35;
   const prixRapideDC = 0.45;
   const prixEssence = 1.75; // €/L
@@ -519,7 +520,7 @@ export default function SimulateurCoutRecharge() {
                 pour {autonomieReelle} km d&apos;autonomie
               </p>
               <p style={{ fontSize: 12, color: "var(--faint)", marginTop: 4 }}>
-                Tarif heures creuses {prixDomicile.toFixed(2).replace('.', ',')} €/kWh
+                Tarif heures creuses {prixDomicile.toFixed(4).replace('.', ',')} €/kWh
               </p>
             </div>
             <div
@@ -709,7 +710,7 @@ export default function SimulateurCoutRecharge() {
               Hypothèses de calcul
             </summary>
             <ul style={{ marginTop: 8, paddingLeft: 20, lineHeight: 1.8 }}>
-              <li>Électricité domicile (heures creuses) : {prixDomicile.toFixed(2).replace('.', ',')} €/kWh</li>
+              <li>Électricité domicile (heures creuses, Tarif Bleu au 1er août 2026) : {prixDomicile.toFixed(4).replace('.', ',')} €/kWh</li>
               <li>Borne publique AC : {prixPublicAC.toFixed(2).replace('.', ',')} €/kWh</li>
               <li>Borne rapide DC (autoroute) : {prixRapideDC.toFixed(2).replace('.', ',')} €/kWh</li>
               <li>
@@ -744,22 +745,22 @@ export default function SimulateurCoutRecharge() {
 
             <h3>Option Base : le tarif unique</h3>
             <p>
-              Avec l&apos;option Base, vous payez le même prix du kWh quelle que soit l&apos;heure de la journée. En 2026, le tarif est d&apos;environ <strong>0,25 euro/kWh TTC</strong> pour un compteur de 6 kVA (le plus courant). Ce tarif est simple mais pas le plus avantageux pour la recharge d&apos;un VE, car vous ne pouvez pas bénéficier de tarifs réduits la nuit.
+              Avec l&apos;option Base, vous payez le même prix du kWh quelle que soit l&apos;heure de la journée. Depuis le 1er août 2026, le Tarif Bleu d&apos;EDF est de <strong>0,2001 euro/kWh TTC</strong> pour un compteur de 6 kVA (le plus courant). Ce tarif est simple mais pas le plus avantageux pour la recharge d&apos;un VE, car vous ne pouvez pas bénéficier de tarifs réduits la nuit.
             </p>
             <p>
-              Pour un véhicule consommant 15 kWh/100 km et parcourant 15 000 km/an, le coût annuel en tarif Base serait de : (15 000 / 100) x 15 x 0,25 = <strong>562 euros par an</strong>, soit environ 47 euros par mois. A comparer aux 1 838 euros de carburant pour un véhicule essence équivalent (7 L/100 km a 1,75 euro/L).
+              Pour un véhicule consommant 15 kWh/100 km et parcourant 15 000 km/an, le coût annuel en tarif Base serait de : (15 000 / 100) x 15 x 0,2001 = <strong>450 euros par an</strong>, soit environ 38 euros par mois. A comparer aux 1 838 euros de carburant pour un véhicule essence équivalent (7 L/100 km a 1,75 euro/L).
             </p>
 
             <h3>Option Heures Pleines / Heures Creuses : le choix optimal</h3>
             <p>
-              L&apos;option HP/HC offre un tarif réduit pendant 8 heures par jour (généralement la nuit, entre 22h et 6h, et parfois en milieu de journée). En 2026, les tarifs sont approximativement :
+              L&apos;option HP/HC offre un tarif réduit pendant 8 heures par jour (généralement la nuit, entre 22h et 6h, et parfois en milieu de journée). Au Tarif Bleu d&apos;EDF applicable depuis le 1er août 2026 (6 kVA), les prix sont :
             </p>
             <ul>
-              <li><strong>Heures Pleines :</strong> environ 0,27 euro/kWh TTC</li>
-              <li><strong>Heures Creuses :</strong> environ 0,21 euro/kWh TTC</li>
+              <li><strong>Heures Pleines :</strong> 0,2142 euro/kWh TTC</li>
+              <li><strong>Heures Creuses :</strong> 0,1589 euro/kWh TTC</li>
             </ul>
             <p>
-              En programmant votre recharge exclusivement en heures creuses (facile avec la programmation intégrée de la plupart des VE ou via une wallbox connectée), vous économisez environ 16 % par rapport au tarif Base. Sur notre exemple : (15 000 / 100) x 15 x 0,21 = <strong>472 euros par an</strong>, soit 39 euros par mois. C&apos;est une économie de 90 euros par an par rapport au tarif Base, et de <strong>1 366 euros par rapport à l&apos;essence</strong>.
+              En programmant votre recharge exclusivement en heures creuses (facile avec la programmation intégrée de la plupart des VE ou via une wallbox connectée), vous économisez environ 21 % par rapport au tarif Base. Sur notre exemple : (15 000 / 100) x 15 x 0,1589 = <strong>358 euros par an</strong>, soit 30 euros par mois. C&apos;est une économie de 92 euros par an par rapport au tarif Base, et de <strong>1 480 euros par rapport à l&apos;essence</strong>.
             </p>
 
             <h3>Option Tempo : pour les optimiseurs avertis</h3>
@@ -790,10 +791,10 @@ export default function SimulateurCoutRecharge() {
               Pour recharger a domicile dans les meilleures conditions, l&apos;installation d&apos;une wallbox (borne de recharge domestique) est fortement recommandée. Contrairement à la prise domestique standard (qui limite la charge a 2,3 kW et peut présenter des risques de surchauffe), la wallbox délivre entre 7 et 22 kW en toute sécurité.
             </p>
             <p>
-              Le coût d&apos;une wallbox installée varie entre <strong>1 200 et 2 500 euros</strong> selon le modèle, la puissance et la complexité de l&apos;installation. En 2026, un crédit d&apos;impôt de <strong>300 euros</strong> est toujours disponible pour l&apos;installation d&apos;une borne à domicile, et un taux de TVA réduit a 5,5 % s&apos;applique si votre logement a plus de 2 ans.
+              Le coût d&apos;une wallbox installée varie entre <strong>1 200 et 2 500 euros</strong> selon le modèle, la puissance et la complexité de l&apos;installation. Le crédit d&apos;impôt borne ({Math.round(CREDIT_IMPOT_BORNE.taux * 100)} %, au plus {eur(CREDIT_IMPOT_BORNE.plafond)}) ne concerne plus que les dépenses payées jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses} ; pour des travaux payés en 2026, reste le taux de TVA réduit à 5,5 % si votre logement a plus de 2 ans.
             </p>
             <p>
-              L&apos;investissement dans une wallbox est généralement amorti en 1 a 2 ans grâce aux économies réalisées par rapport à la recharge exclusivement sur bornes publiques. En effet, la différence de prix entre une recharge à domicile (0,21 euro/kWh) et une borne publique (0,35 a 0,45 euro/kWh) représente une économie de 200 a 500 euros par an pour un conducteur moyen.
+              L&apos;investissement dans une wallbox est généralement amorti en 1 a 2 ans grâce aux économies réalisées par rapport à la recharge exclusivement sur bornes publiques. En effet, la différence de prix entre une recharge à domicile en heures creuses (0,1589 euro/kWh) et une borne publique (0,35 a 0,45 euro/kWh) représente une économie de 200 a 500 euros par an pour un conducteur moyen.
             </p>
 
             <h2>Les réseaux de recharge publique : comprendre les tarifs</h2>
@@ -845,10 +846,10 @@ export default function SimulateurCoutRecharge() {
             </p>
             <ul>
               <li>Consommation annuelle : (8 000 / 100) x 15 = 1 200 kWh</li>
-              <li>90 % à domicile (HC) : 1 080 kWh x 0,21 euro = 227 euros</li>
+              <li>90 % à domicile (HC) : 1 080 kWh x 0,1589 euro = 172 euros</li>
               <li>10 % borne publique AC : 120 kWh x 0,35 euro = 42 euros</li>
-              <li><strong>Total annuel : 269 euros, soit 22 euros par mois</strong></li>
-              <li>Équivalent essence (6 L/100 km, urbain) : 840 euros/an, <strong>économie de 571 euros/an</strong></li>
+              <li><strong>Total annuel : 214 euros, soit 18 euros par mois</strong></li>
+              <li>Équivalent essence (6 L/100 km, urbain) : 840 euros/an, <strong>économie de 626 euros/an</strong></li>
             </ul>
 
             <h3>Profil 2 : Le pendulaire (15 000 km/an)</h3>
@@ -857,11 +858,11 @@ export default function SimulateurCoutRecharge() {
             </p>
             <ul>
               <li>Consommation annuelle : (15 000 / 100) x 15 = 2 250 kWh</li>
-              <li>80 % à domicile (HC) : 1 800 kWh x 0,21 euro = 378 euros</li>
+              <li>80 % à domicile (HC) : 1 800 kWh x 0,1589 euro = 286 euros</li>
               <li>15 % borne publique AC : 337 kWh x 0,35 euro = 118 euros</li>
               <li>5 % borne rapide DC : 113 kWh x 0,45 euro = 51 euros</li>
-              <li><strong>Total annuel : 547 euros, soit 46 euros par mois</strong></li>
-              <li>Équivalent essence (7 L/100 km) : 1 838 euros/an, <strong>économie de 1 291 euros/an</strong></li>
+              <li><strong>Total annuel : 455 euros, soit 38 euros par mois</strong></li>
+              <li>Équivalent essence (7 L/100 km) : 1 838 euros/an, <strong>économie de 1 383 euros/an</strong></li>
             </ul>
 
             <h3>Profil 3 : Le grand rouleur (30 000 km/an)</h3>
@@ -870,11 +871,11 @@ export default function SimulateurCoutRecharge() {
             </p>
             <ul>
               <li>Consommation annuelle : (30 000 / 100) x 16 = 4 800 kWh (consommation légèrement supérieure sur autoroute)</li>
-              <li>60 % à domicile (HC) : 2 880 kWh x 0,21 euro = 605 euros</li>
+              <li>60 % à domicile (HC) : 2 880 kWh x 0,1589 euro = 458 euros</li>
               <li>20 % borne publique AC : 960 kWh x 0,35 euro = 336 euros</li>
               <li>20 % borne rapide DC : 960 kWh x 0,45 euro = 432 euros</li>
-              <li><strong>Total annuel : 1 373 euros, soit 114 euros par mois</strong></li>
-              <li>Équivalent essence (7,5 L/100 km, autoroute) : 3 938 euros/an, <strong>économie de 2 565 euros/an</strong></li>
+              <li><strong>Total annuel : 1 226 euros, soit 102 euros par mois</strong></li>
+              <li>Équivalent essence (7,5 L/100 km, autoroute) : 3 938 euros/an, <strong>économie de 2 712 euros/an</strong></li>
             </ul>
 
             <h2>L&apos;impact de la saison sur la consommation et le coût</h2>
@@ -906,7 +907,7 @@ export default function SimulateurCoutRecharge() {
               Si vous habitez en appartement avec un parking en copropriété, la situation est différente mais pas insurmontable. Le <strong>droit à la prise</strong>, inscrit dans la loi depuis 2014, vous permet d&apos;installer une borne de recharge individuelle dans votre place de parking, a vos frais, même si la copropriété s&apos;y oppose. La procédure est simplifiée : vous notifiez le syndic par lettre recommandée, et il dispose de 6 mois pour s&apos;opposer (uniquement pour des motifs techniques légitimes).
             </p>
             <p>
-              Le coût d&apos;installation en copropriété est généralement plus élevé qu&apos;en maison individuelle (2 000 a 4 000 euros) en raison du tirage de câble et de la mise en place d&apos;un compteur dédié. Mais les aides sont cumulables : crédit d&apos;impôt de 300 euros, programme Advenir (prime de 50 % du coût, plafonnée a 960 euros pour une solution individuelle), et parfois des aides locales.
+              Le coût d&apos;installation en copropriété est généralement plus élevé qu&apos;en maison individuelle (2 000 a 4 000 euros) en raison du tirage de câble et de la mise en place d&apos;un compteur dédié. Pour des travaux payés en 2026, les aides sont la prime Advenir (50 % du coût, plafonnée à {eur(ADVENIR.plafondIndividuel)} HT pour une solution individuelle), la TVA à 5,5 % dans un logement de plus de 2 ans, et parfois des aides locales ; le crédit d&apos;impôt borne a pris fin pour les dépenses payées après le {CREDIT_IMPOT_BORNE.finDepenses}.
             </p>
             <p>
               L&apos;alternative pour les copropriétés est la mise en place d&apos;une <strong>infrastructure collective</strong>, ou chaque résident peut brancher une borne individuelle sur un réseau électrique partagé. Les opérateurs comme Zeplug ou Waat proposent des solutions clé en main avec un modèle d&apos;abonnement mensuel, sans investissement initial pour la copropriété.
@@ -931,7 +932,7 @@ export default function SimulateurCoutRecharge() {
         <div style={{ marginTop: 48, padding: "24px 28px", border: "1.5px solid var(--line)", borderRadius: 16, background: "var(--paper)" }}>
           <h3 style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 16, marginBottom: 12, color: "var(--ink)" }}>Sources et références</h3>
           <ul style={{ fontSize: 13, color: "var(--muted)", lineHeight: 1.8, margin: 0, paddingLeft: 18 }}>
-            <li>EDF : Grille tarifaire réglementée (tarif bleu, Tempo, heures creuses), mai 2026</li>
+            <li>EDF : grille du Tarif Bleu (options Base et Heures creuses) applicable au 1er août 2026, relue le 10 décembre 2026</li>
             <li>CRE (Commission de Régulation de l&apos;Énergie) : Évolution des tarifs réglementés de l&apos;électricité</li>
             <li>ADEME : Consommation réelle des véhicules électriques par modèle et conditions d&apos;usage</li>
             <li>GIREVE : Tarifs moyens de recharge publique par puissance et par opérateur, 2026</li>

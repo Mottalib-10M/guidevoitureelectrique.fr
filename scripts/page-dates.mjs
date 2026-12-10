@@ -18,11 +18,16 @@ const git = (...a) => execFileSync("git", a, { cwd: root, encoding: "utf8", maxB
 if (git("rev-parse", "--is-shallow-repository").trim() === "true") {
   try { git("fetch", "--unshallow", "--quiet"); } catch { console.warn("page-dates: historique git incomplet"); }
 }
+// Commits de pur habillage (CSS, mise en page) : ils ne changent pas le contenu d'une page,
+// ils ne doivent donc pas avancer sa date (MASTERFACTORY IV.8.2). En ajouter un ici au besoin.
+const HABILLAGE = ["74bd7da", "e4fe27b"];
 const last = new Map();
 let date = "";
-for (const line of git("log", "--format=@%cs", "--name-only").split("\n")) {
-  if (line.startsWith("@")) date = line.slice(1);
-  else if (line && !last.has(line)) last.set(line, date);
+for (const line of git("log", "--format=@%H %cs", "--name-only").split("\n")) {
+  if (line.startsWith("@")) {
+    const [hash, d] = line.slice(1).split(" ");
+    date = HABILLAGE.some((h) => hash.startsWith(h)) ? "" : d;
+  } else if (line && date && !last.has(line)) last.set(line, date);
 }
 const newest = git("log", "-1", "--format=%cs").trim();
 const today = new Date().toISOString().slice(0, 10);

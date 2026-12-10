@@ -65,6 +65,18 @@ export const CREDIT_IMPOT_BORNE = {
   source: "https://www.service-public.gouv.fr/particuliers/vosdroits/F35578",
 } as const;
 
+/** Prime ADVENIR en immeuble collectif (plafonds HT par point de recharge) : 50 % du coût,
+ *  au plus 1 000 € pour une solution individuelle, 1 660 € pour une solution partagée ;
+ *  infrastructure collective : environ 50 % des coûts, et jusqu'à 8 000 € pour les travaux de
+ *  voirie en extérieur. Source : advenir.mobi « Primes et montants d'aides », lue le 10 décembre 2026. */
+export const ADVENIR = {
+  taux: 0.5,
+  plafondIndividuel: 1000,
+  plafondPartage: 1660,
+  plafondVoirie: 8000,
+  source: "https://advenir.mobi/primes-et-montants-daides/",
+} as const;
+
 /** « 47 000 € », « 16 880 € » : montant entier, espace insécable avant le symbole. */
 export const eur = (n: number) => `${n.toLocaleString("fr-FR").replace(/ /g, " ")} €`;
 

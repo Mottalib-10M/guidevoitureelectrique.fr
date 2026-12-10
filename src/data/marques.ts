@@ -157,7 +157,7 @@ export const marques: Marque[] = [
 <p>Peugeot propose un écosystème de recharge via les services Stellantis :</p>
 <ul>
 <li><strong>Free2Move Charge</strong> : service de recharge qui donne accès à plus de 800 000 points de recharge en Europe via un badge unique et une application mobile. Tarifs préférentiels sur les réseaux partenaires dont IONITY.</li>
-<li><strong>Installation de borne à domicile</strong> : service clé en main pour l'installation d'une wallbox à domicile, avec accompagnement dans les démarches administratives et le bénéfice du crédit d'impôt.</li>
+<li><strong>Installation de borne à domicile</strong> : service clé en main pour l'installation d'une wallbox à domicile, avec accompagnement dans les démarches administratives (aide ADVENIR en copropriété).</li>
 <li><strong>Application MyPeugeot</strong> : suivi de la charge en temps réel, programmation du pré-conditionnement, localisation des bornes et planification d'itinéraire avec arrêts de recharge.</li>
 <li><strong>Peugeot Allure Care</strong> : programme de garantie étendue et de maintenance qui inclut la garantie batterie de 8 ans ou 160 000 km.</li>
 </ul>

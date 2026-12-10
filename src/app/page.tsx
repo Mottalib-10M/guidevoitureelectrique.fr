@@ -294,7 +294,7 @@ export default function HomePage() {
 
           <h3>La recharge : votre situation personnelle d&apos;abord</h3>
           <p>
-            La question de la recharge est étroitement liée à votre lieu de vie et à vos habitudes. Si vous disposez d&apos;un garage ou d&apos;une place de parking privative, l&apos;installation d&apos;une borne de recharge murale (wallbox) de 7 kW ou 11 kW constitue la solution la plus pratique et la plus économique. Le coût d&apos;installation, après crédit d&apos;impôt (300 euros) et aides locales éventuelles, se situe généralement entre 800 et 1 500 euros. La recharge nocturne en heures creuses vous garantit un coût d&apos;énergie minimal.
+            La question de la recharge est étroitement liée à votre lieu de vie et à vos habitudes. Si vous disposez d&apos;un garage ou d&apos;une place de parking privative, l&apos;installation d&apos;une borne de recharge murale (wallbox) de 7 kW ou 11 kW constitue la solution la plus pratique et la plus économique. Le coût d&apos;installation, aides locales éventuelles déduites, se situe généralement entre 1 200 et 2 500 euros ; le crédit d&apos;impôt borne ne concerne plus que les dépenses payées jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses}. La recharge nocturne en heures creuses vous garantit un coût d&apos;énergie minimal.
           </p>
           <p>
             Si vous vivez en appartement sans place de parking, la situation est certes plus complexe mais loin d&apos;être bloquante. Le droit à la prise permet à tout copropriétaire ou locataire de faire installer une borne sur sa place de stationnement en copropriété. De plus, le réseau de bornes publiques français a connu une croissance spectaculaire : plus de 180 000 points de charge accessibles au public en 2026, soit un quadruplement en trois ans. Les opérateurs comme Ionity, TotalEnergies, Engie ou Electra déploient massivement des stations de recharge rapide le long des axes routiers.
@@ -347,7 +347,7 @@ export default function HomePage() {
 
           <h3>La recharge a domicile : la solution la plus pratique</h3>
           <p>
-            Malgré le développement du réseau public, la recharge à domicile reste le mode de charge principal pour 80 % des propriétaires de voitures électriques en France. L&apos;installation d&apos;une wallbox bénéficie d&apos;un crédit d&apos;impôt de 300 euros et de la TVA réduite a 5,5 % pour les logements de plus de 2 ans. Le programme Advenir subventionne également l&apos;installation de bornes en copropriété et sur les parkings d&apos;entreprises.
+            Malgré le développement du réseau public, la recharge à domicile reste le mode de charge principal pour 80 % des propriétaires de voitures électriques en France. L&apos;installation d&apos;une wallbox bénéficie de la TVA réduite à 5,5 % pour les logements de plus de 2 ans ; le crédit d&apos;impôt borne a pris fin pour les dépenses payées après le {CREDIT_IMPOT_BORNE.finDepenses}. Le programme Advenir subventionne également l&apos;installation de bornes en copropriété et sur les parkings d&apos;entreprises.
           </p>
 
           <h2>Les aides a l&apos;achat d&apos;une voiture électrique en 2026</h2>

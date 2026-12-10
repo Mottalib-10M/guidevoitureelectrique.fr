@@ -50,7 +50,7 @@ export const pagesAcheter: PageAcheter[] = [
 
 <h3>Les gammes de prix par segment en 2026</h3>
 <ul>
-<li><strong>Micro-citadines et quadricycles</strong> (moins de 20 000 euros) : Citroën Ami (7 990 euros), Dacia Spring (18 900 euros), Leapmotor T03 (18 900 euros).</li>
+<li><strong>Micro-citadines et quadricycles</strong> (moins de 20 000 euros) : Citroën Ami (7 990 euros), Dacia Spring (17 900 euros avant prime), Leapmotor T03 (18 900 euros).</li>
 <li><strong>Citadines</strong> (20 000 à 30 000 euros) : Citroën e-C3 (23 300 euros), Renault 5 E-Tech (25 000 euros), Fiat Grande Panda (25 000 euros), Peugeot e-208 (33 470 euros).</li>
 <li><strong>Compactes et SUV compacts</strong> (28 000 à 45 000 euros) : MG4 (27 990 euros), Skoda Elroq (33 900 euros), Kia EV3 (35 990 euros), Tesla Model 3 (39 990 euros), Tesla Model Y (44 990 euros).</li>
 <li><strong>Familiales et SUV familiaux</strong> (40 000 à 55 000 euros) : Renault Scenic E-Tech (41 700 euros), Volkswagen ID.4 (41 990 euros), Kia EV6 (47 990 euros).</li>
@@ -149,7 +149,7 @@ export const pagesAcheter: PageAcheter[] = [
     faqTitre: "Questions fréquentes sur l'achat d'une voiture électrique",
     faq: [
       { question: "Que faut-il savoir sur définir ses besoins ?", answer: "Avant de comparer les fiches techniques et les prix, prenez le temps de répondre honnêtement à cinq questions fondamentales qui détermineront le véhicule idéal pour votre situation. Si vous parcourez moins de 15 000 km par an (la moyenne française est de 12 200 km selon le ministère de la Transition écologique), la quasi-totalité des modèles électriques actuels conviendront parfaitement." },
-      { question: "Que faut-il savoir sur raisonner en coût total de possession ?", answer: "Le prix catalogue d'une voiture électrique reste supérieur à celui d'un modèle thermique équivalent, mais l'écart se réduit chaque année et les aides le compensent souvent intégralement pour les ménages modestes. Micro-citadines et quadricycles (moins de 20 000 euros) : Citroën Ami (7 990 euros), Dacia Spring (18 900 euros), Leapmotor T03 (18 900 euros)." },
+      { question: "Que faut-il savoir sur raisonner en coût total de possession ?", answer: "Le prix catalogue d'une voiture électrique reste supérieur à celui d'un modèle thermique équivalent, mais l'écart se réduit chaque année et les aides le compensent souvent intégralement pour les ménages modestes. Micro-citadines et quadricycles (moins de 20 000 euros) : Citroën Ami (7 990 euros), Dacia Spring (17 900 euros avant prime), Leapmotor T03 (18 900 euros)." },
       { question: "Que faut-il savoir sur comprendre les chiffres et anticiper la réalité ?", answer: "L'autonomie est la première préoccupation des acheteurs potentiels de VE, et pourtant c'est souvent la moins bien comprise. Voici comment décrypter les chiffres et anticiper votre usage réel. L'autonomie annoncée par les constructeurs est mesurée selon le cycle WLTP (Worldwide Harmonized Light vehicles Test Procédure), un protocole normalisé qui combine trajets urbains, routiers et autoroutiers dans des conditions standardisées." },
       { question: "Que faut-il savoir sur comprendre l'écosystème complet ?", answer: "Prise domestique classique (2,3 kW) : la solution la plus lente, comptez 20 à 35 heures pour une charge complète d'une batterie de 50 kWh. Elle dépanne mais ne convient pas comme solution principale. Utilisez-la uniquement en dernier recours et avec un câble de recharge renforcé (Green'Up ou équivalent)." },
       { question: "comptant, crédit, LOA ou LLD ?", answer: "Quatre formules de financement coexistent, chacune avec ses avantages selon votre situation : Achat comptant : liberté totale, pas d'intérêts à payer, mais immobilisation d'un capital important (20 000 à 50 000 euros). Pertinent si vous avez l'épargne et prévoyez de garder le véhicule plus de 5 ans." },
@@ -173,7 +173,7 @@ export const pagesAcheter: PageAcheter[] = [
 
 <h3>Le segment des citadines (moins de 30 000 euros)</h3>
 
-<p>Ce segment a connu la plus forte croissance en 2024-2025 grâce à l'arrivée de modèles enfin abordables. La Dacia Spring reste l'entrée de gamme la plus accessible à 18 900 euros, offrant 225 km d'autonomie WLTP dans un gabarit ultra-compact. La Leapmotor T03, au même prix, propose un habitacle plus spacieux et 265 km WLTP. La Citroën e-C3 (23 300 euros) a bouleversé le segment avec 320 km d'autonomie et un confort surprenant pour ce prix. La Renault 5 E-Tech (25 000 euros en version de base) est devenue la référence du segment grâce à son design iconique, sa plateforme moderne et jusqu'à 400 km d'autonomie en version 52 kWh. La Peugeot e-208 (33 470 euros) reste compétitive grâce à sa finition supérieure et sa puissance de 156 ch.</p>
+<p>Ce segment a connu la plus forte croissance en 2024-2025 grâce à l'arrivée de modèles enfin abordables. La Dacia Spring reste l'entrée de gamme la plus accessible à 17 900 euros avant prime (Nouvelle Spring), offrant 250 km d'autonomie WLTP dans un gabarit ultra-compact. La Leapmotor T03, à un prix proche, propose un habitacle plus spacieux et 265 km WLTP. La Citroën e-C3 (23 300 euros) a bouleversé le segment avec 320 km d'autonomie et un confort surprenant pour ce prix. La Renault 5 E-Tech (25 000 euros en version de base) est devenue la référence du segment grâce à son design iconique, sa plateforme moderne et jusqu'à 400 km d'autonomie en version 52 kWh. La Peugeot e-208 (33 470 euros) reste compétitive grâce à sa finition supérieure et sa puissance de 156 ch.</p>
 
 <h3>Le segment des compactes et SUV compacts (28 000 à 45 000 euros)</h3>
 
@@ -1484,7 +1484,7 @@ export const pagesAcheter: PageAcheter[] = [
 
 <p><strong>Premières générations chinoises (MG ZS EV 2021, Aiways U5, Seres 3)</strong> : 58-68 %. Obsolescence technologique rapide, incertitudes sur le SAV et les pièces détachées, absence de valeur de marque en Europe. La MG4 (sortie en 2022), nettement supérieure techniquement, devrait mieux résister (50-55 %).</p>
 
-<p><strong>Dacia Spring</strong> : 55-60 %. Le positionnement ultra-low-cost se retourne contre la valeur résiduelle : si le véhicule coûte 18 900 euros neuf, sa valeur d'occasion ne peut pas descendre beaucoup plus bas sans devenir dérisoire. En valeur absolue, la perte est modérée (8 000 à 10 000 euros sur 4 ans), mais en pourcentage, elle est significative.</p>
+<p><strong>Dacia Spring</strong> : 55-60 %. Le positionnement ultra-low-cost se retourne contre la valeur résiduelle : si le véhicule coûte 17 900 euros neuf (Nouvelle Spring, avant prime), sa valeur d'occasion ne peut pas descendre beaucoup plus bas sans devenir dérisoire. En valeur absolue, la perte est modérée (8 000 à 10 000 euros sur 4 ans), mais en pourcentage, elle est significative.</p>
 
 <h2>Comment maximiser la valeur de revente de votre VE : 10 conseils pratiques</h2>
 

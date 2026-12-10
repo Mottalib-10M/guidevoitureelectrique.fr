@@ -37,7 +37,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/mentions-legales/`, lastModified: lastUpdate, changeFrequency: "monthly", priority: 0.3 },
     { url: `${BASE}/politique-confidentialite/`, lastModified: lastUpdate, changeFrequency: "yearly", priority: 0.2 },
     { url: `${BASE}/methodologie/`, lastModified: lastUpdate, changeFrequency: "monthly", priority: 0.4 },
-    { url: `${BASE}/outils/widget/`, lastModified: lastUpdate, changeFrequency: "monthly", priority: 0.5 },
   ];
 
   const modelePages: MetadataRoute.Sitemap = modeles.map((m) => ({

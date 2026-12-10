@@ -3,12 +3,17 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { buildMetadata } from "@/lib/seo";
 import { webApplicationJsonLd } from "@/lib/jsonld";
 
-export const metadata: Metadata = buildMetadata({
-  title: "Widget calculateur VE gratuit | Intégrez sur votre site",
-  description:
-    "Intégrez gratuitement notre calculateur de coût de voiture électrique sur votre site : widget adapté au mobile, léger, sans publicité ni collecte de données.",
-  path: "/outils/widget/",
-});
+// Page de service (code à copier pour les sites qui intègrent le widget), pas une réponse à une
+// recherche : hors index et hors sitemap.
+export const metadata: Metadata = {
+  ...buildMetadata({
+    title: "Widget calculateur VE gratuit | Intégrez sur votre site",
+    description:
+      "Intégrez gratuitement notre calculateur de coût de voiture électrique sur votre site : widget adapté au mobile, léger, sans publicité ni collecte de données.",
+    path: "/outils/widget/",
+  }),
+  robots: { index: false, follow: true },
+};
 
 const jsonLd = webApplicationJsonLd({
   name: "Calculateur coût voiture électrique",
