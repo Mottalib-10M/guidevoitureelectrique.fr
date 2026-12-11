@@ -160,6 +160,15 @@ export default async function PageMarque({ params }: Props) {
           </p>
         </header>
 
+        {/* ─── CARTES MODÈLES ───────────────────────────────────── */}
+        <section style={{ marginBottom: 40 }}>
+          <div className="grid-modeles">
+            {modelesMarque.map((m) => (
+              <CarteModele key={m.slug} modele={m} />
+            ))}
+          </div>
+        </section>
+
         {/* ─── PRÉSENTATION ─────────────────────────────────────── */}
         {/* §21 : bloc citable, construit sur la gamme référencée. */}
         <div className="prose">
@@ -213,15 +222,6 @@ export default async function PageMarque({ params }: Props) {
                   ))}
               </tbody>
             </table>
-          </div>
-        </section>
-
-        {/* ─── CARTES MODÈLES ───────────────────────────────────── */}
-        <section style={{ marginTop: 40 }}>
-          <div className="grid-modeles">
-            {modelesMarque.map((m) => (
-              <CarteModele key={m.slug} modele={m} />
-            ))}
           </div>
         </section>
 

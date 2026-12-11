@@ -69,6 +69,17 @@ export default function PageMarquesChinoises() {
           </p>
         </header>
 
+        {/* Cartes modèles */}
+        <section style={{ marginBottom: 40 }}>
+          <div className="grid-modeles">
+            {[...modelesChinois]
+              .sort((a, b) => a.prixBase - b.prixBase)
+              .map((m) => (
+                <CarteModele key={m.slug} modele={m} />
+              ))}
+          </div>
+        </section>
+
         {/* Contenu rédactionnel */}
         <div className="prose">
           <h2>L&apos;offensive chinoise sur le marché électrique européen</h2>
@@ -207,17 +218,6 @@ export default function PageMarquesChinoises() {
                   ))}
               </tbody>
             </table>
-          </div>
-        </section>
-
-        {/* Cartes modèles */}
-        <section style={{ marginTop: 40 }}>
-          <div className="grid-modeles">
-            {modelesChinois
-              .sort((a, b) => a.prixBase - b.prixBase)
-              .map((m) => (
-                <CarteModele key={m.slug} modele={m} />
-              ))}
           </div>
         </section>
 

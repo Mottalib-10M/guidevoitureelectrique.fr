@@ -650,17 +650,25 @@ body {
   margin-bottom: 16px;
 }
 
-/* Photo de fiche modèle (Commons) : 780 px max, crédit lisible dessous. */
+/* Photo de fiche modèle (Commons) : grande, centrée sous le titre (choix B du 2026-12-11), crédit dessous. */
 .photo-modele {
-  margin: 0 0 24px;
-  max-width: 780px;
+  margin: 28px auto 0;
+  max-width: 960px;
+  text-align: center;
 }
 .photo-modele img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 8px;
+  border-radius: 12px;
   background: #eef0f2;
+}
+.entete-fiche {
+  text-align: center;
+}
+.entete-fiche p {
+  margin-left: auto;
+  margin-right: auto;
 }
 .photo-modele figcaption {
   font-size: 13px;

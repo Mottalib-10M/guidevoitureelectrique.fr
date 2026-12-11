@@ -197,7 +197,8 @@ export default async function PageModele({ params }: Props) {
 
       <article className="section" style={{ paddingTop: 24, paddingBottom: 64 }}>
         {/* ─── EN-TÊTE + VERDICT ────────────────────────────────── */}
-        <header style={{ marginBottom: 32 }}>
+        <header className={m.photo ? "entete-fiche avec-photo" : "entete-fiche"} style={{ marginBottom: 32 }}>
+          <div>
           <p
             style={{
               fontSize: 12,
@@ -233,6 +234,26 @@ export default async function PageModele({ params }: Props) {
             d&apos;autonomie réelle, batterie {dec(m.batterieKwh)} kWh, note{" "}
             <strong>{m.note}/10</strong>
           </p>
+          </div>
+          {m.photo && (
+            <figure className="photo-modele">
+              <img
+                src={m.photo.fichier}
+                width={m.photo.largeur}
+                height={m.photo.hauteur}
+                alt={m.photo.alt}
+                fetchPriority="high"
+                decoding="async"
+              />
+              <figcaption>
+                {m.modele}{m.photo.annee ? ` (photo de ${m.photo.annee})` : ""}. Photo :{" "}
+                {m.photo.auteur}, licence{" "}
+                <a href={m.photo.licenceUrl} rel="license noopener">{m.photo.licence}</a>
+                {m.photo.recadree ? ", recadrée" : ""}, via{" "}
+                <a href={m.photo.source} rel="noopener">{m.photo.source.includes("flickr.com") ? "Flickr" : "Wikimedia Commons"}</a>.
+              </figcaption>
+            </figure>
+          )}
         </header>
 
         {/* ─── BANDEAU "À VENIR" ─────────────────────────────────── */}
@@ -340,26 +361,6 @@ export default async function PageModele({ params }: Props) {
           <p>{resumeModele(m)}</p>
 
           <h2>Présentation de la {m.modele}</h2>
-          {/* Sous le simulateur : la photo ne repousse ni le premier écran ni l'outil. */}
-          {m.photo && (
-            <figure className="photo-modele">
-              <img
-                src={m.photo.fichier}
-                width={m.photo.largeur}
-                height={m.photo.hauteur}
-                alt={m.photo.alt}
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>
-                {m.modele}{m.photo.annee ? ` (photo de ${m.photo.annee})` : ""}. Photo :{" "}
-                {m.photo.auteur}, licence{" "}
-                <a href={m.photo.licenceUrl} rel="license noopener">{m.photo.licence}</a>
-                {m.photo.recadree ? ", recadrée" : ""}, via{" "}
-                <a href={m.photo.source} rel="noopener">Wikimedia Commons</a>.
-              </figcaption>
-            </figure>
-          )}
           {m.description.split("\n\n").map((p, i) => (
             <p key={i}>{p}</p>
           ))}
