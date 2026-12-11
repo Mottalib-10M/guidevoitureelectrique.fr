@@ -3584,7 +3584,7 @@ Le comportement routier de la i5 est le point fort incontestable du véhicule. B
 
 L'équipement de série est complet : la conduite semi-autonome Highway Assistant (niveau 2+), le stationnement automatique à distance, le système audio Harman Kardon et la sellerie cuir. La version Touring (break) est également disponible, une rareté dans le monde des berlines électriques.
 
-À 78 300 €, la BMW i5 n'est pas éligible à la prime coup de pouce CEE. Elle rivalise directement avec la Mercedes EQE et la Tesla Model S, offrant un dynamisme de conduite supérieur et une finition premium typiquement bavaroise qui la distinguent dans ce segment très concurrentiel.`,
+À 76 250 €, la BMW i5 n'est pas éligible à la prime coup de pouce CEE. Elle rivalise directement avec la Mercedes EQE et la Tesla Model S, offrant un dynamisme de conduite supérieur et une finition premium typiquement bavaroise qui la distinguent dans ce segment très concurrentiel.`,
     pointsForts: [
       "Comportement routier de référence, plaisir de conduite BMW intact",
       "Charge rapide DC jusqu'à 205 kW avec courbe stable",
@@ -3594,7 +3594,7 @@ L'équipement de série est complet : la conduite semi-autonome Highway Assista
       "Conduite semi-autonome Highway Assistant de série",
     ],
     pointsFaibles: [
-      "Prix élevé (à partir de 78 300 €), non éligible à la prime coup de pouce CEE",
+      "Prix élevé (à partir de 76 250 €), non éligible à la prime coup de pouce CEE",
       "Plateforme partagée avec les versions thermiques (pas native EV)",
       "Poids conséquent de 2 195 kg",
       "Options très onéreuses (facture peut dépasser 100 000 €)",
@@ -7112,7 +7112,7 @@ Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare 
     note: 6,
     tags: ["SUV", "luxe", "premium"],
     annee: 2024,
-    description: `Le G 580 avec technologie EQ est la version 100 % électrique du Classe G, le tout-terrain historique de Mercedes. Il conserve la silhouette carrée de 4,62 m de long et 1,99 m de haut et développe 587 ch (432 kW) et 1 164 Nm. Mercedes.fr l'affiche à 186 651 € TTC conseillés en AMG Line. La batterie de 117 kWh utiles donne 467 km WLTP pour une consommation de 28,7 kWh/100 km, la plus élevée de ce guide : le Classe G pèse 3 085 kg et sa carrosserie verticale fend mal l'air. La recharge rapide plafonne à 210 kW et la fenêtre 10 à 80 % demande 29 minutes ; sur 11 kW, il faut 12 heures pour un plein. La fonction G-STEERING réduit le diamètre de braquage en tout-terrain jusqu'à 25 km/h, une capacité qu'aucun rival électrique ne reproduit. Face au BMW iX ou au Mercedes EQS SUV, il joue la carte de l'icône et du franchissement plutôt que celle de l'efficience. Il s'adresse à une clientèle aisée qui achète un Classe G pour ce qu'il représente et l'utilise surtout en ville ou pour des trajets courts, avec une borne à domicile.`,
+    description: `Le G 580 avec technologie EQ est la version 100 % électrique du Classe G, le tout-terrain historique de Mercedes. Il conserve la silhouette carrée de 4,62 m de long et 1,99 m de haut et développe 587 ch (432 kW) et 1 164 Nm. Mercedes-benz.fr l'affiche à partir de 177 851 € TTC (tarif lu le 11 décembre 2026). La batterie de 117 kWh utiles donne 467 km WLTP pour une consommation de 28,7 kWh/100 km, la plus élevée de ce guide : le Classe G pèse 3 085 kg et sa carrosserie verticale fend mal l'air. La recharge rapide plafonne à 210 kW et la fenêtre 10 à 80 % demande 29 minutes ; sur 11 kW, il faut 12 heures pour un plein. La fonction G-STEERING réduit le diamètre de braquage en tout-terrain jusqu'à 25 km/h, une capacité qu'aucun rival électrique ne reproduit. Face au BMW iX ou au Mercedes EQS SUV, il joue la carte de l'icône et du franchissement plutôt que celle de l'efficience. Il s'adresse à une clientèle aisée qui achète un Classe G pour ce qu'il représente et l'utilise surtout en ville ou pour des trajets courts, avec une borne à domicile.`,
     pointsForts: [
       "587 ch et 1 164 Nm",
       "0 à 100 km/h en 4,7 s malgré 3 085 kg",
@@ -7121,7 +7121,7 @@ Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare 
       "Coffre de 555 litres",
     ],
     pointsFaibles: [
-      "Prix de 186 651 €",
+      "Prix de 177 851 €",
       "Consommation de 28,7 kWh/100 km",
       "Autonomie de 467 km WLTP malgré 117 kWh",
       "Masse de 3 085 kg",
