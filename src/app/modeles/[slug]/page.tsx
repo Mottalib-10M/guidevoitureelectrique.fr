@@ -229,7 +229,7 @@ export default async function PageModele({ params }: Props) {
               lineHeight: 1.5,
             }}
           >
-            {m.modele} : à partir de <strong>{euro(m.prixBase)}</strong>, {m.autonomieReelle} km
+            {m.modele} : {m.statut === "arrete" ? "dernier prix neuf" : "à partir de"} <strong>{euro(m.prixBase)}</strong>, {m.autonomieReelle} km
             d&apos;autonomie réelle, batterie {dec(m.batterieKwh)} kWh, note{" "}
             <strong>{m.note}/10</strong>
           </p>
