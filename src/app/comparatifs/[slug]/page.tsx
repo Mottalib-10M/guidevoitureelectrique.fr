@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { fit, TITLE_RANGE, DESC_RANGE } from "@/lib/snippet";
 import { resumeComparatif } from "@/lib/resume-citable";
 import { notFound } from "next/navigation";
@@ -180,7 +181,7 @@ export default async function PageComparatif({ params }: Props) {
 
       <article className="section" style={{ paddingTop: 24, paddingBottom: 64 }}>
         {/* ─── EN-TÊTE ─────────────────────────────────────────── */}
-        <header style={{ marginBottom: 32 }}>
+        <header className="entete-duel" style={{ marginBottom: 32 }}>
           <p
             style={{
               fontSize: 12,
@@ -216,6 +217,42 @@ export default async function PageComparatif({ params }: Props) {
             {m2.modele} ({euro(m2.prixBase)}, {m2.autonomieReelle} km réels),
             Comparaison complète des prix, autonomie, recharge et coût de possession.
           </p>
+          <div className="duel">
+            {[m1, m2].map((m, i) => (
+              <Fragment key={m.slug}>
+                {i === 1 && <div className="duel-vs" aria-hidden="true">VS</div>}
+                <figure className="duel-voiture">
+                  {m.photo ? (
+                    <img
+                      src={m.photo.fichier}
+                      width={m.photo.largeur}
+                      height={m.photo.hauteur}
+                      alt={m.photo.alt}
+                      fetchPriority={i === 0 ? "high" : undefined}
+                      decoding="async"
+                    />
+                  ) : (
+                    <div className="duel-sans-photo" aria-hidden="true" />
+                  )}
+                  <figcaption>
+                    <Link href={`/modeles/${m.slug}/`} className="duel-nom">{m.modele}</Link>
+                    <span className="duel-chiffres">
+                      <span><b>{euro(m.prixBase)}</b>prix</span>
+                      <span><b>{m.autonomieReelle} km</b>autonomie réelle</span>
+                      <span><b>{dec(m.chargeRapideKw)} kW</b>charge rapide</span>
+                    </span>
+                    {m.photo && (
+                      <span className="duel-credit">
+                        Photo : {m.photo.auteur},{" "}
+                        <a href={m.photo.licenceUrl} rel="license noopener">{m.photo.licence}</a>, via{" "}
+                        <a href={m.photo.source} rel="noopener">{m.photo.source.includes("flickr.com") ? "Flickr" : "Wikimedia Commons"}</a>
+                      </span>
+                    )}
+                  </figcaption>
+                </figure>
+              </Fragment>
+            ))}
+          </div>
         </header>
 
         {/* ─── TABLEAU COMPARATIF ──────────────────────────────── */}

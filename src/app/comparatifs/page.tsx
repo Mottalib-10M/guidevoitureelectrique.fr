@@ -4,6 +4,7 @@ import { faqParPage } from "@/data/faq-pages";
 import SourcesOfficielles from '@/components/SourcesOfficielles';
 import Link from "next/link";
 import { comparatifs } from "@/data/comparatifs";
+import { getModeleBySlug } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import ComparateurRapide from "@/components/ComparateurRapide";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -31,20 +32,6 @@ export default function ComparatifsIndexPage() {
         {/* Comparateur interactif */}
         <ComparateurRapide />
 
-        <div className="prose" style={{ marginBottom: 32 }}>
-          <p>
-            Trois chiffres tranchent entre deux voitures électriques : le prix d&apos;entrée hors
-            options, l&apos;autonomie réelle, qui tombe de dix à vingt-cinq pour cent sous
-            l&apos;homologation WLTP selon le modèle et la saison, et la puissance de charge
-            acceptée, qui décide du temps passé sur l&apos;autoroute bien plus sûrement que la
-            taille de la batterie. Le coût d&apos;usage se déduit de la consommation : à 0,25 € le
-            kWh au tarif réglementé, quinze kWh aux 100 km reviennent à moins de quatre euros, soit
-            trois à quatre fois moins qu&apos;un plein d&apos;essence sur la même distance. Chacun
-            des {comparatifs.length}{" "}duels ci-dessous donne ces chiffres côte à côte, avec le
-            coffre, le poids, l&apos;éligibilité à la prime coup de pouce CEE et le prix d&apos;occasion
-            quand le modèle est assez ancien pour qu&apos;un marché se soit formé.
-          </p>
-        </div>
 
         {/* Liste des comparatifs pré-rédigés */}
         <h2
@@ -71,6 +58,16 @@ export default function ComparatifsIndexPage() {
               className="carte-modele"
               style={{ padding: 20 }}
             >
+              <div className="carte-duo">
+                {[c.modele1Slug, c.modele2Slug].map((slug) => {
+                  const ph = getModeleBySlug(slug)?.photo;
+                  return ph ? (
+                    <img key={slug} src={ph.fichier} alt={ph.alt} width={ph.largeur} height={ph.hauteur} loading="lazy" decoding="async" />
+                  ) : (
+                    <span key={slug} aria-hidden="true" />
+                  );
+                })}
+              </div>
               <h3
                 className="carte-modele-nom"
                 style={{ marginBottom: 6, fontSize: 17 }}
@@ -89,6 +86,21 @@ export default function ComparatifsIndexPage() {
               </p>
             </Link>
           ))}
+        </div>
+
+        <div className="prose" style={{ marginTop: 32 }}>
+          <p>
+            Trois chiffres tranchent entre deux voitures électriques : le prix d&apos;entrée hors
+            options, l&apos;autonomie réelle, qui tombe de dix à vingt-cinq pour cent sous
+            l&apos;homologation WLTP selon le modèle et la saison, et la puissance de charge
+            acceptée, qui décide du temps passé sur l&apos;autoroute bien plus sûrement que la
+            taille de la batterie. Le coût d&apos;usage se déduit de la consommation : à 0,25 € le
+            kWh au tarif réglementé, quinze kWh aux 100 km reviennent à moins de quatre euros, soit
+            trois à quatre fois moins qu&apos;un plein d&apos;essence sur la même distance. Chacun
+            des {comparatifs.length}{" "}duels ci-dessus donne ces chiffres côte à côte, avec le
+            coffre, le poids, l&apos;éligibilité à la prime coup de pouce CEE et le prix d&apos;occasion
+            quand le modèle est assez ancien pour qu&apos;un marché se soit formé.
+          </p>
         </div>
       </section>
 
