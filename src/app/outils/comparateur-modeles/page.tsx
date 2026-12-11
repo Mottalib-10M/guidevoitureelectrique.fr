@@ -4,7 +4,7 @@ import { useState } from "react";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
-import { modeles, type Modele } from "@/data/modeles";
+import { modeles, ORIGINE_LIBELLE, type Modele } from "@/data/modeles";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuteurBio from "@/components/AuteurBio";
 import { dec } from "@/lib/format";
@@ -59,7 +59,7 @@ export default function ComparateurModeles() {
     { label: "Poids", render: (m) => `${m.poids} kg` },
     { label: "Longueur", render: (m) => `${(m.longueur / 1000).toFixed(2).replace('.', ',')} m` },
     { label: "Segment", render: (m) => m.segment },
-    { label: "Origine", render: (m) => m.origine },
+    { label: "Origine", render: (m) => ORIGINE_LIBELLE[m.origine] },
     { label: "Prime coup de pouce CEE", render: (m) => m.aidesEligible ? "Éligible" : "Non éligible" },
     { label: "Recharge / an (12 000 km)", render: (m) => euro(Math.round((12000 / 100) * m.conso * 0.2)) },
     { label: "Note", render: (m) => `${m.note}/10` },

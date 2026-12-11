@@ -317,13 +317,13 @@ export const marques: Marque[] = [
 </ul>
 
 <h3>Le problème de la fabrication chinoise</h3>
-<p>La Spring est fabriquée en Chine par Dongfeng (partenaire historique de Renault en Chine) sur la base de la Dongfeng Nano Box. Cette fabrication chinoise pose un problème majeur sur le marché français :</p>
+<p>Jusqu'à la nouvelle génération de 2026, la Spring était fabriquée en Chine par Dongfeng (partenaire historique de Renault en Chine) sur la base de la Dongfeng Nano Box. Cette fabrication chinoise posait un problème majeur sur le marché français :</p>
 <ul>
 <li><strong>Non-éligibilité à la prime coup de pouce CEE</strong> : depuis l'instauration du score environnemental en 2024, les véhicules électriques fabriqués en Chine ne sont pas éligibles à la prime coup de pouce CEE, qui a remplacé le bonus écologique. La Spring est donc privée de cette aide, ce qui réduit son avantage prix par rapport aux concurrents produits en Europe.</li>
 <li><strong>Non-éligibilité au leasing social</strong> : le leasing social 2026 exige le même score environnemental et exclut donc également la Spring.</li>
 <li><strong>Droits de douane européens</strong> : les droits de douane additionnels imposés par l'UE sur les véhicules électriques importés de Chine (jusqu'à 35,3 %) augmentent le coût d'import de la Spring, limitant la marge de Dacia sur ce modèle.</li>
 </ul>
-<p>Ce handicap est significatif car il réduit l'écart de prix entre la Spring et des concurrentes produites en Europe (Citroën ë-C3, Renault 5 E-Tech) qui bénéficient, elles, de la prime coup de pouce CEE et du leasing social.</p>
+<p>La Nouvelle Spring, commandable depuis septembre 2026, lève ce handicap : elle est produite en Europe, à l'usine de Novo Mesto en Slovénie, et Dacia l'affiche prime coup de pouce de 3 620 € déduite.</p>
 
 <h3>Gamme électrique et hybride actuelle (2025-2026)</h3>
 <ul>
@@ -1747,11 +1747,11 @@ export const marques: Marque[] = [
 <li><strong>Engagement environnemental crédible</strong> : les objectifs de neutralité carbone, les matériaux recyclés et la transparence font de Volvo la marque la plus crédible sur les questions de durabilité.</li>
 <li><strong>EX30 compétitif</strong> : avec un prix à partir de 36 500 € et un transfert de production en Belgique, l'EX30 est l'une des propositions les plus attractives du segment des SUV compacts premium.</li>
 <li><strong>Google intégré</strong> : le système d'infodivertissement Android Automotive avec Google natif est l'un des meilleurs du marché.</li>
-<li><strong>Production européenne</strong> : l'usine de Gand produit l'EX40, l'EC40 et bientôt l'EX30, ce qui améliore leur score environnemental ; la prime coup de pouce CEE suppose en outre un prix d'au plus ${eur(COUP_DE_POUCE.prixMaxTTC)}.</li>
+<li><strong>Production européenne</strong> : l'usine de Gand produit l'EX40, l'EC40 et, depuis avril 2025, l'EX30, ce qui améliore leur score environnemental ; la prime coup de pouce CEE suppose en outre un prix d'au plus ${eur(COUP_DE_POUCE.prixMaxTTC)}.</li>
 </ul>
 <p><strong>Faiblesses de Volvo dans l'électrique :</strong></p>
 <ul>
-<li><strong>EX30 initialement produit en Chine</strong> : la production chinoise initiale a privé l'EX30 de la prime coup de pouce CEE, un handicap qui sera corrigé par le transfert à Gand.</li>
+<li><strong>EX30 initialement produit en Chine</strong> : la production chinoise initiale a privé l'EX30 de la prime coup de pouce CEE, un handicap corrigé par le transfert à Gand en 2025.</li>
 <li><strong>Interface ultra-minimaliste de l'EX30</strong> : l'absence de combiné d'instruments derrière le volant et la concentration de toutes les fonctions sur un seul écran central ont divisé les utilisateurs.</li>
 <li><strong>EX90 cher et américain</strong> : produit aux États-Unis, l'EX90 à plus de 83 000 € est réservé à une clientèle fortunée et sa production hors UE peut compliquer l'éligibilité aux aides.</li>
 <li><strong>Vitesse limitée à 180 km/h</strong> : Volvo bride électroniquement tous ses véhicules à 180 km/h, une décision de sécurité qui peut déplaire à certains acheteurs premium.</li>

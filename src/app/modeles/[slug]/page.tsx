@@ -3,7 +3,7 @@ import { resumeModele } from "@/lib/resume-citable";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { modeles, getModeleBySlug, getAlternatives } from "@/data/modeles";
+import { modeles, getModeleBySlug, getAlternatives, ORIGINE_LIBELLE } from "@/data/modeles";
 import { getMarqueBySlug } from "@/data/marques";
 import { vehicleJsonLd, faqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
@@ -686,7 +686,7 @@ export default async function PageModele({ params }: Props) {
                 <tr><td>Marque</td><td>{getMarqueBySlug(m.marqueSlug) ? <Link href={`/marques/${m.marqueSlug}/`}>{m.marque}</Link> : m.marque}</td></tr>
                 <tr><td>Année</td><td>{m.annee}</td></tr>
                 <tr><td>Segment</td><td>{m.segment}</td></tr>
-                <tr><td>Origine</td><td>{m.origine}</td></tr>
+                <tr><td>Origine</td><td>{ORIGINE_LIBELLE[m.origine]}</td></tr>
                 <tr><td>Prix neuf</td><td><strong>{euro(m.prixBase)}</strong></td></tr>
                 {m.prixOccasion && <tr><td>Prix occasion (dès)</td><td>{euro(m.prixOccasion)}</td></tr>}
                 <tr><td>Autonomie WLTP</td><td>{m.autonomieWLTP} km</td></tr>

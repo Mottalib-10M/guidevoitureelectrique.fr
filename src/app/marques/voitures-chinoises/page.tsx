@@ -2,7 +2,7 @@ import Link from "next/link";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import type { Metadata } from "next";
-import { marquesChinoises } from "@/data/marques";
+import { marquesChinoises, getMarqueBySlug } from "@/data/marques";
 import { modeles } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -108,7 +108,7 @@ export default function PageMarquesChinoises() {
             maritime. En conséquence, la quasi-totalité des véhicules chinois importés ne sont
             pas éligibles à cette prime (ni au leasing social), ce qui renchérit leur prix effectif par rapport
             aux alternatives européennes éligibles. Certains constructeurs contournent cet obstacle en assemblant leurs véhicules en
-            Europe. Leapmotor, via sa joint-venture avec Stellantis, assemble le T03 en Pologne.
+            Europe. Leapmotor, via sa joint-venture avec Stellantis, a assemblé le T03 en Pologne jusqu&apos;en mars 2025 et assemble le B10 à Saragosse, en Espagne.
             BYD a annoncé une usine en Hongrie et une en Turquie. MG (SAIC) envisage une
             production en Europe. Ces stratégies pourraient changer la donne dans les prochaines
             années.</p>
@@ -208,7 +208,7 @@ export default function PageMarquesChinoises() {
                   .map((m) => (
                     <tr key={m.slug}>
                       <td><Link href={`/modeles/${m.slug}/`}>{m.modele}</Link></td>
-                      <td><Link href={`/marques/${m.marqueSlug}/`}>{m.marque}</Link></td>
+                      <td>{getMarqueBySlug(m.marqueSlug) ? <Link href={`/marques/${m.marqueSlug}/`}>{m.marque}</Link> : m.marque}</td>
                       <td>{euro(m.prixBase)}</td>
                       <td>{m.autonomieReelle} km</td>
                       <td>{dec(m.chargeRapideKw)} kW</td>
@@ -267,7 +267,7 @@ export default function PageMarquesChinoises() {
             Leapmotor est un constructeur fondé en 2015 a Hangzhou, dans la province du Zhejiang. Ce qui distingue Leapmotor de ses concurrents chinois en Europe, c&apos;est sa <strong>joint-venture avec Stellantis</strong> (maison mère de Peugeot, Citroen, Fiat, Opel). Stellantis a pris une participation de 21 % dans Leapmotor et a créé la coentreprise <strong>Leapmotor International</strong>, détenue a 51 % par Stellantis, pour distribuer les véhicules Leapmotor en dehors de la Chine.
           </p>
           <p>
-            Cette alliance stratégique offre a Leapmotor des avantages considérables : l&apos;accès au réseau de distribution de Stellantis (le plus vaste d&apos;Europe), l&apos;utilisation des usines Stellantis en Europe pour l&apos;assemblage local, et la crédibilité d&apos;un partenaire européen établi. Le <strong>Leapmotor T03</strong>, une micro-citadine électrique à partir de 18 900 euros, est déjà assemblé dans l&apos;usine Stellantis de Tychy, en Pologne, ce qui devait lui permettre d&apos;obtenir le score environnemental exigé ; vérifiez sa présence sur la liste officielle avant de compter sur la <strong>prime coup de pouce CEE</strong>.
+            Cette alliance stratégique offre a Leapmotor des avantages considérables : l&apos;accès au réseau de distribution de Stellantis (le plus vaste d&apos;Europe), l&apos;utilisation des usines Stellantis en Europe pour l&apos;assemblage local, et la crédibilité d&apos;un partenaire européen établi. Le <strong>Leapmotor T03</strong>, une micro-citadine électrique à partir de 18 900 euros, a été assemblé dans l&apos;usine Stellantis de Tychy, en Pologne, jusqu&apos;au 30 mars 2025 ; il est depuis importé de Chine et ne figure pas sur la liste officielle de la <strong>prime coup de pouce CEE</strong>.
           </p>
           <p>
             Le <strong>Leapmotor C10</strong>, un SUV familial à partir de 36 400 euros, est l&apos;autre modèle phare de la marque. Plus spacieux qu&apos;un Peugeot e-2008 et moins cher, il propose une batterie de 69 kWh et une autonomie réelle d&apos;environ 340 km. L&apos;assemblage européen du C10 est prévu pour 2026, ce qui pourrait le rendre éligible à la prime coup de pouce CEE.
@@ -353,7 +353,7 @@ export default function PageMarquesChinoises() {
           <ul>
             <li><strong>Achetez chinois si :</strong> vous cherchez le meilleur rapport équipement/prix, vous êtes prêt à supporter une décote potentiellement plus forte, vous pouvez vous passer de la prime coup de pouce CEE (ou le modèle y est éligible), et vous êtes a l&apos;aise avec un réseau SAV en construction.</li>
             <li><strong>Privilégiez les marques avec le meilleur réseau en France :</strong> MG (plus de 130 points de vente), Leapmotor (via Stellantis), puis BYD (réseau en expansion rapide).</li>
-            <li><strong>Privilégiez les modèles assemblés en Europe :</strong> Leapmotor T03 (Pologne), et bientôt les BYD d&apos;usines hongroise et turque. Un assemblage européen échappe aux surtaxes douanières et peut ouvrir droit à la prime coup de pouce CEE, à vérifier sur la liste officielle.</li>
+            <li><strong>Privilégiez les modèles assemblés en Europe :</strong> Leapmotor B10 (Espagne), Xpeng G6 et G9 (Autriche), et bientôt les BYD de l&apos;usine hongroise. Un assemblage européen échappe aux surtaxes douanières et peut ouvrir droit à la prime coup de pouce CEE, à vérifier sur la liste officielle.</li>
             <li><strong>En premium, comparez soigneusement :</strong> le Zeekr 001 et le Xpeng G6 offrent des prestations remarquables, mais face à un Tesla Model Y (assemblé à Berlin) ou un Hyundai Ioniq 5 (excellent réseau SAV), l&apos;avantage financier est moins évident une fois la prime CEE prise en compte.</li>
           </ul>
           <p>

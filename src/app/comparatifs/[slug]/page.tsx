@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { comparatifs, getComparatifBySlug } from "@/data/comparatifs";
-import { getModeleBySlug } from "@/data/modeles";
+import { getModeleBySlug, ORIGINE_LIBELLE } from "@/data/modeles";
 import { faqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -154,7 +154,7 @@ export default async function PageComparatif({ params }: Props) {
       v2: `${(m2.longueur / 1000).toFixed(2).replace('.', ',')} m`,
     },
     { label: "Segment", v1: m1.segment, v2: m2.segment },
-    { label: "Origine", v1: m1.origine, v2: m2.origine },
+    { label: "Origine", v1: ORIGINE_LIBELLE[m1.origine], v2: ORIGINE_LIBELLE[m2.origine] },
     {      label: "Prime coup de pouce CEE",
       v1: m1.aidesEligible ? "Éligible (montant selon l'offre)" : "Non éligible",
       v2: m2.aidesEligible ? "Éligible (montant selon l'offre)" : "Non éligible",

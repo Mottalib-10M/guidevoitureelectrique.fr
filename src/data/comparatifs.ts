@@ -321,7 +321,7 @@ La Dacia Spring est équipée d'un modeste moteur de 65 chevaux et 113 Nm de cou
 
 La Citroën ë-C3 est assemblée dans l'usine Stellantis de Trnava, en Slovaquie, en utilisant la plateforme Smart Car développée en collaboration avec la coentreprise sino-européenne Leapmotor International. Cette fabrication européenne permet de prétendre à la prime coup de pouce CEE, avec un score environnemental conforme aux exigences gouvernementales. Le montant de la prime dépend de l'offre retenue et des revenus du foyer : le prix catalogue de 23 300 euros en est diminué d'autant.
 
-La Dacia Spring est fabriquée en Chine, dans l'usine Dongfeng de Shiyan. Cette origine chinoise a posé des problèmes d'éligibilité à la prime coup de pouce CEE en 2024, et la situation reste incertaine pour 2026. Sans prime, la Spring reste le véhicule électrique le plus abordable du marché, mais l'écart de prix avec la ë-C3 se réduit lorsque cette dernière bénéficie de la prime coup de pouce CEE. La garantie est de 3 ans chez Dacia contre 2 ans chez Citroën pour le véhicule, mais la batterie est garantie 8 ans ou 120 000 kilomètres chez les deux constructeurs, conformément à la réglementation européenne.
+La Nouvelle Dacia Spring, commandable depuis septembre 2026, est fabriquée en Europe, à l'usine de Novo Mesto en Slovénie ; l'ancienne génération venait de Chine, ce qui la privait de la prime coup de pouce CEE. Dacia affiche désormais la Spring prime coup de pouce déduite : les deux modèles peuvent donc y prétendre, et la Spring reste le véhicule électrique neuf le moins cher du marché. La garantie est de 3 ans chez Dacia contre 2 ans chez Citroën pour le véhicule, mais la batterie est garantie 8 ans ou 120 000 kilomètres chez les deux constructeurs, conformément à la réglementation européenne.
 
 ## Verdict : pour qui ?
 
@@ -382,7 +382,7 @@ La Leapmotor T03 dispose d'un moteur de 95 chevaux et 158 Nm de couple, des vale
 
 La Citroën ë-C3 est fabriquée à Trnava en Slovaquie, au cœur de l'Union européenne, ce qui lui permet d'ouvrir droit à la prime coup de pouce CEE. Le score environnemental du véhicule, prenant en compte l'empreinte carbone de fabrication et le mix énergétique slovaque, est compatible avec les critères gouvernementaux. Son montant dépend de l'entreprise qui la verse et des revenus du ménage, avec une bonification plus forte pour une voiture produite en Europe.
 
-La Leapmotor T03 est assemblée en Pologne dans l'usine Stellantis de Tychy, où elle côtoie la Fiat 500e sur les lignes de production. Cette fabrication européenne, rendue possible par le partenariat Stellantis-Leapmotor, est un atout stratégique car elle devrait prétendre à la prime coup de pouce CEE, contrairement aux véhicules importés directement de Chine. Le service après-vente est assuré par le réseau Citroën-DS, ce qui rassure les acheteurs potentiels sur la disponibilité des pièces détachées et la compétence des techniciens. La garantie constructeur est de 3 ans pour le véhicule et 8 ans pour la batterie sur les deux modèles.
+La Leapmotor T03 a été assemblée en Pologne, à l'usine Stellantis de Tychy, jusqu'au 30 mars 2025 ; elle est depuis importée de Chine et ne figure pas sur la liste du score environnemental exigé pour la prime coup de pouce CEE. Le service après-vente est assuré par le réseau Citroën-DS, ce qui rassure les acheteurs potentiels sur la disponibilité des pièces détachées et la compétence des techniciens. La garantie constructeur est de 3 ans pour le véhicule et 8 ans pour la batterie sur les deux modèles.
 
 ## Verdict : pour qui ?
 
@@ -687,7 +687,7 @@ La Renault Twingo E-Tech devrait embarquer un moteur d'environ 100 chevaux, soit
 
 La Renault Twingo E-Tech sera assemblée en Europe, probablement dans une usine du groupe Renault en Slovénie ou dans les Hauts-de-France. Cette fabrication européenne est un pilier de la stratégie de Renault pour garantir l'éligibilité aux aides publiques et se différencier des importations chinoises à bas coût. La prime coup de pouce CEE devrait lui être accessible, et le leasing social pourrait inclure la Twingo dans son périmètre (${eur(LEASING_SOCIAL.loyerMaxMois)} par mois au plus).
 
-La Dacia Spring, fabriquée en Chine par Dongfeng, n'ouvre pas droit à la prime coup de pouce CEE en raison de son score environnemental défavorable. Face à une Twingo E-Tech éligible à la prime, l'écart de prix se réduira donc, voire s'inversera en faveur de la Renault. Dacia explore des solutions pour maintenir la compétitivité de la Spring, mais l'absence de production européenne reste un handicap structurel. La garantie est de 3 ans chez Dacia contre 5 ans attendus chez Renault pour la Twingo, un argument supplémentaire en faveur de la marque au losange.
+La Nouvelle Dacia Spring, commandable depuis septembre 2026, est fabriquée à Novo Mesto, en Slovénie, dans la même usine que la Twingo E-Tech. Dacia l'affiche prime coup de pouce déduite : les deux citadines peuvent donc prétendre à la même aide, alors que l'ancienne Spring, produite en Chine, n'y avait pas droit. La garantie est de 3 ans chez Dacia contre 5 ans attendus chez Renault pour la Twingo, un argument supplémentaire en faveur de la marque au losange.
 
 ## Verdict : pour qui ?
 
@@ -748,7 +748,7 @@ La Leapmotor T03 propose un moteur de 95 chevaux avec 158 Nm de couple, des vale
 
 La Renault Twingo E-Tech sera fabriquée en Europe, probablement en Slovénie, ce qui devrait lui assurer le score environnemental exigé pour la prime coup de pouce CEE. La prime coup de pouce CEE, ou le leasing social pour les foyers éligibles (${eur(LEASING_SOCIAL.loyerMaxMois)} par mois au plus), pourrait ramener le coût de la Twingo à des niveaux très bas. La marque Renault, leader historique du marché français, inspire en outre une confiance durable en matière de revente et de service après-vente.
 
-La Leapmotor T03, assemblée en Pologne dans l'usine Stellantis de Tychy, bénéficie également d'une fabrication européenne qui devrait garantir son éligibilité à la prime coup de pouce CEE. Le réseau de distribution et de service après-vente Citroën-DS assure un maillage raisonnable sur le territoire français. La garantie constructeur Leapmotor est de 3 ans, contre 5 ans attendus chez Renault, un écart en faveur de la marque française. La valeur résiduelle à la revente sera un facteur déterminant à moyen terme : la notoriété de Renault et la cote de la Twingo sur le marché de l'occasion devraient largement surpasser celles de la méconnue Leapmotor T03.
+La Leapmotor T03 n'est plus assemblée en Pologne depuis le 30 mars 2025 : de nouveau importée de Chine, elle ne figure pas sur la liste du score environnemental et ne peut pas compter sur la prime coup de pouce CEE. Le réseau de distribution et de service après-vente Citroën-DS assure un maillage raisonnable sur le territoire français. La garantie constructeur Leapmotor est de 3 ans, contre 5 ans attendus chez Renault, un écart en faveur de la marque française. La valeur résiduelle à la revente sera un facteur déterminant à moyen terme : la notoriété de Renault et la cote de la Twingo sur le marché de l'occasion devraient largement surpasser celles de la méconnue Leapmotor T03.
 
 ## Verdict : pour qui ?
 
@@ -2660,7 +2660,7 @@ En termes de dynamisme pur, l'EX30 surpasse le Countryman SE grâce à sa puissa
 
 Le Mini Countryman SE est assemblé à Leipzig en Allemagne, dans l'usine BMW. Cette production européenne lui permet de prétendre à la prime coup de pouce CEE et un bon score environnemental. La qualité de fabrication est au rendez-vous, avec des matériaux soigneusement choisis et des assemblages précis qui justifient le positionnement premium.
 
-Le Volvo EX30 est produit en Chine dans l'usine de Taizhou par Geely, propriétaire de Volvo. Cette origine peut poser question pour l'éligibilité à la prime coup de pouce CEE, selon les critères environnementaux en vigueur. Volvo a toutefois annoncé le transfert partiel de la production vers son usine belge de Gand pour contourner cette problématique et les éventuels droits de douane européens.
+Le Volvo EX30 vendu en Europe est assemblé depuis avril 2025 dans l'usine Volvo de Gand, en Belgique ; les premiers exemplaires venaient de Chine. Cette production européenne lui permet de figurer sur la liste du score environnemental exigé pour la prime coup de pouce CEE.
 
 Pour les acheteurs français, la situation est claire : le Countryman SE ouvre droit à la prime coup de pouce CEE, tandis que l'EX30 dépend de son lieu de production. Il est conseillé de vérifier la situation au moment de l'achat.
 
@@ -3359,7 +3359,7 @@ L'EX30 est légèrement plus dynamique que le Smart #1 grâce à son poids infé
 
 ## Fabrication et aides à l'achat
 
-Le Volvo EX30 est fabriqué en Chine, à l'usine de Geely à Taizhou. Malgré la marque suédoise, cette origine de production a des conséquences sur le score environnemental et l'éligibilité aux aides françaises. Volvo a annoncé le transfert progressif de la production en Belgique, à l'usine de Gand, ce qui pourrait améliorer la situation à terme. En attendant, l'éligibilité à la prime coup de pouce CEE est incertaine et dépend des évolutions réglementaires.
+Le Volvo EX30 vendu en Europe est assemblé depuis avril 2025 à l'usine Volvo de Gand, en Belgique, alors que les premiers exemplaires venaient de Chine. Ce transfert lui permet de figurer sur la liste du score environnemental, condition de la prime coup de pouce CEE.
 
 Le Smart #1 est également fabriqué en Chine, dans l'usine de la coentreprise Geely-Mercedes à Xian. Il rencontre les mêmes problématiques d'éligibilité aux aides que l'EX30. Les deux véhicules sont donc à égalité sur ce critère, ce qui signifie qu'aucun des deux n'ouvre droit à la prime coup de pouce CEE.
 
@@ -3436,7 +3436,7 @@ L'EX30 est nettement plus performant et plus dynamique que le Kona. Pour les con
 
 ## Fabrication et aides à l'achat
 
-Le Volvo EX30 est actuellement fabriqué en Chine chez Geely. Cette origine de production compromet son éligibilité à la prime coup de pouce CEE. Volvo a annoncé le transfert de la production vers l'usine de Gand en Belgique, mais le calendrier exact reste à confirmer. En attendant, les acheteurs français ne peuvent pas compter sur la prime coup de pouce CEE.
+Le Volvo EX30 vendu en Europe est assemblé depuis avril 2025 à l'usine Volvo de Gand, en Belgique ; les premiers exemplaires venaient de Chine. Il figure sur la liste du score environnemental, condition de la prime coup de pouce CEE.
 
 Le Hyundai Kona Electric est assemblé en République tchèque, à l'usine de Nosovice. Cette fabrication européenne garantit un bon score environnemental et l'éligibilité à la prime coup de pouce CEE. Le Kona peut ainsi prétendre à la prime coup de pouce CEE. La garantie de 5 ans du véhicule et 8 ans sur la batterie est un filet de sécurité appréciable.
 
@@ -5402,7 +5402,7 @@ Le Tesla Model Y Juniper Grande Autonomie développe environ 350 ch avec un 0 à
 
 ## Fabrication et aides à l'achat
 
-Le Xpeng G6 est fabriqué en Chine, ce qui pose la question des droits de douane européens et de l'éligibilité à la prime coup de pouce CEE. Les surtaxes douanières imposées par l'Union européenne aux véhicules électriques chinois augmentent le prix final et réduisent les aides disponibles. Le score environnemental du G6 est pénalisé par le transport maritime et l'empreinte carbone de la production. Xpeng explore la possibilité d'une production européenne mais aucune usine n'est encore confirmée.
+Depuis septembre 2025, le Xpeng G6 destiné à l'Europe est assemblé par Magna à Graz, en Autriche, à partir d'éléments produits en Chine. Il ne figure pas pour autant sur la liste du score environnemental et n'ouvre donc pas droit à la prime coup de pouce CEE.
 
 Le Tesla Model Y vendu en Europe est fabriqué à la Gigafactory de Berlin-Brandebourg, en Allemagne, ce qui lui assure un excellent éco-score et l'éligibilité à la prime coup de pouce CEE. Cette fabrication locale est un avantage compétitif majeur face aux concurrents chinois. Le réseau de service après-vente Tesla, bien que principalement basé sur un modèle mobile et en ligne, s'est densifié en France ces dernières années. La prime coup de pouce CEE peut réduire le prix du Model Y dans sa version d'entrée, sous le plafond de ${eur(COUP_DE_POUCE.prixMaxTTC)}.
 
@@ -5908,7 +5908,7 @@ La Dacia Spring développe 65 ch, un chiffre modeste qui la destine clairement �
 
 Le Seres 3 est fabriqué en Chine et souffre des problèmes habituels d'éco-score et de droits de douane pour le marché français. Son éligibilité à la prime coup de pouce CEE est limitée ou nulle, ce qui réduit son avantage prix apparent. Le réseau de distribution Seres en France est encore restreint, ce qui soulève des questions légitimes sur le service après-vente et la disponibilité des pièces.
 
-La Dacia Spring est fabriquée en Chine également, mais Dacia travaille activement pour améliorer son éco-score. Le réseau Renault-Dacia en France est l'un des plus denses du pays, avec des milliers de points de service. La Spring, produite en Chine, n'est éligible ni au leasing social ni à la prime coup de pouce CEE, ce qui limite ses leviers face à la concurrence européenne. La garantie constructeur de 3 ans et la garantie batterie de 8 ans offrent une tranquillité d'esprit appréciable. L'écosystème Dacia est incomparablement plus solide que celui de Seres en France.
+La Nouvelle Dacia Spring, commandable depuis septembre 2026, est en revanche fabriquée en Europe, à Novo Mesto en Slovénie. Le réseau Renault-Dacia en France est l'un des plus denses du pays, avec des milliers de points de service. Dacia l'affiche prime coup de pouce déduite, un levier dont l'ancienne Spring, produite en Chine, était privée. La garantie constructeur de 3 ans et la garantie batterie de 8 ans offrent une tranquillité d'esprit appréciable. L'écosystème Dacia est incomparablement plus solide que celui de Seres en France.
 
 ## Verdict : Seres 3 ou Dacia Spring ?
 
