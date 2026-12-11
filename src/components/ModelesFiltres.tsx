@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, type CSSProperties } from "react";
+import { useState, useMemo, useEffect, type CSSProperties } from "react";
 import type { Modele } from "@/data/modeles";
 import CarteModele from "@/components/CarteModele";
 
@@ -246,6 +246,15 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
   const [tri, setTri] = useState<Tri>("note-desc");
   const [searchFocused, setSearchFocused] = useState(false);
 
+  // Recherche et budget venus de la page d'accueil : /modeles/?q=zoe ou ?prix=<25000
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search);
+    const q = p.get("q");
+    const prix = p.get("prix") as PrixRange | null;
+    if (q) setSearch(q);
+    if (prix && PRIX_OPTIONS.some((o) => o.value === prix)) setPrixRange(prix);
+  }, []);
+
   const marques = useMemo(
     () => [...new Set(modeles.map((m) => m.marque))].sort(),
     [modeles]
@@ -277,14 +286,12 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
   }
 
   const filtered = useMemo(() => {
-    const q = search.toLowerCase().trim();
+    const sansAccent = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const mots = sansAccent(search).split(/\s+/).filter(Boolean);
     let result = modeles.filter((m) => {
-      if (
-        q &&
-        !m.modele.toLowerCase().includes(q) &&
-        !m.marque.toLowerCase().includes(q)
-      )
-        return false;
+      // chaque mot doit se trouver dans la marque, le nom, le segment ou les étiquettes : « renault zoe », « 7 places »
+      const texte = sansAccent(`${m.marque} ${m.modele} ${m.segment.replace(/-/g, " ")} ${m.tags.join(" ").replace(/-/g, " ")}`);
+      if (mots.some((w) => !texte.includes(w))) return false;
       if (types.size > 0 && !types.has(getFamille(m.segment))) return false;
       if (marque && m.marque !== marque) return false;
       if (prixRange === "<25000" && m.prixBase >= 25000) return false;

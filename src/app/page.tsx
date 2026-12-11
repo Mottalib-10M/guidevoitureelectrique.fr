@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import SourcesOfficielles from '@/components/SourcesOfficielles';
 import Link from "next/link";
-import { modeles } from "@/data/modeles";
+import { modeles, getModeleBySlug } from "@/data/modeles";
 import { marques } from "@/data/marques";
 import { comparatifs } from "@/data/comparatifs";
 import { pagesGuides } from "@/data/guides";
@@ -17,220 +17,188 @@ export const metadata: Metadata = buildMetadata({
   path: "/",
 });
 
-export default function HomePage() {
-  const topModeles = modeles.filter((m) =>
-    [
-      "renault-5-e-tech",
-      "peugeot-e-208",
-      "citroen-e-c3",
-      "tesla-model-y",
-      "byd-dolphin-surf",
-      "mg4",
-      "kia-ev3",
-      "dacia-spring",
-    ].includes(m.slug)
-  );
+const BUDGETS = [
+  { href: "/modeles/?prix=%3C25000", label: "Moins de 25 000 €" },
+  { href: "/modeles/?prix=25000-35000", label: "25 à 35 000 €" },
+  { href: "/modeles/?prix=35000-50000", label: "35 à 50 000 €" },
+  { href: "/modeles/?prix=%3E50000", label: "Plus de 50 000 €" },
+  { href: "/categories/sans-permis/", label: "Sans permis" },
+  { href: "/categories/utilitaire-electrique/", label: "Utilitaire" },
+  { href: "/categories/occasion/", label: "Occasion" },
+];
 
-  const categoriesLinks = [
-    { href: "/categories/pas-cher/", label: "Pas cher", desc: "Moins de 25 000 €" },
-    { href: "/categories/chinoise/", label: "Chinoises", desc: "BYD, MG, Leapmotor, Xpeng" },
-    { href: "/categories/sans-permis/", label: "Sans permis", desc: "Accessibles dès 14 ans" },
-    { href: "/categories/grande-autonomie/", label: "Grande autonomie", desc: "Plus de 500 km WLTP" },
-    { href: "/categories/petite-voiture/", label: "Petites voitures", desc: "Citadines compactes" },
-    { href: "/categories/familiale/", label: "Familiales", desc: "SUV 5-7 places" },
-  ];
+const BESOINS = [
+  { href: "/categories/pas-cher/", label: "Pas chères", desc: "Moins de 25 000 €", photo: "dacia-spring" },
+  { href: "/categories/petite-voiture/", label: "Petites voitures", desc: "Citadines pour la ville", photo: "renault-5-e-tech" },
+  { href: "/categories/familiale/", label: "Familiales", desc: "SUV 5 à 7 places", photo: "skoda-elroq" },
+  { href: "/categories/grande-autonomie/", label: "Grande autonomie", desc: "Plus de 500 km WLTP", photo: "mercedes-cla-electrique" },
+  { href: "/categories/chinoise/", label: "Chinoises", desc: "BYD, MG, Leapmotor, Xpeng", photo: "byd-dolphin-surf" },
+  { href: "/categories/sans-permis/", label: "Sans permis", desc: "Accessibles dès 14 ans", photo: "citroen-ami" },
+  { href: "/categories/utilitaire-electrique/", label: "Utilitaires", desc: "Fourgons et vans", photo: "renault-kangoo-van-e-tech" },
+  { href: "/categories/occasion/", label: "Occasion", desc: "Zoe, Leaf, i3, e-Golf…", photo: "renault-zoe" },
+];
+
+const TOP_SLUGS = [
+  "renault-5-e-tech",
+  "peugeot-e-208",
+  "citroen-e-c3",
+  "tesla-model-y",
+  "byd-dolphin-surf",
+  "mg4",
+  "kia-ev3",
+  "dacia-spring",
+];
+
+export default function HomePage() {
+  const topModeles = TOP_SLUGS.map((s) => getModeleBySlug(s)).filter((m): m is NonNullable<typeof m> => !!m);
+  const moinsCheres = modeles
+    .filter((m) => m.statut !== "arrete" && m.statut !== "a-venir" && m.segment !== "sans-permis" && m.segment !== "utilitaire")
+    .sort((a, b) => a.prixBase - b.prixBase)
+    .slice(0, 8);
+  const nbModeles = modeles.length;
 
   return (
     <>
-      {/* ─── HERO ──────────────────────────────────────────────── */}
-      <section className="hero">
+      {/* ─── HERO : RECHERCHE ─────────────────────────────────── */}
+      <section className="hero accueil-hero">
         <h1 className="hero-title">
           Le guide de référence de la voiture électrique en France
         </h1>
         <p className="hero-sub">
-          Voiture électrique : comparez prix, autonomie réelle, recharge et coût de possession.
-          Calculez votre financement LOA/LLD. Trouvez le modèle qu&apos;il vous
-          faut.
+          {`${nbModeles} modèles neufs, d'occasion et utilitaires, avec le vrai prix, l'autonomie réelle et le temps de recharge.`}
         </p>
-        <div className="hero-ctas">
-          <Link href="/outils/financement/" className="btn-primary">
-            Calculer mon financement
-          </Link>
-          <Link href="/acheter/guide-achat/" className="btn-secondary">
-            Guide d&apos;achat complet
-          </Link>
-        </div>
+        <form action="/modeles/" method="get" className="accueil-recherche" role="search">
+          <label htmlFor="q" className="sr-only">Rechercher un modèle, une marque ou un besoin</label>
+          <input id="q" name="q" type="search" placeholder="Un modèle, une marque… ex. « Zoe », « 7 places »" autoComplete="off" />
+          <button type="submit">Chercher</button>
+        </form>
+        <nav className="accueil-budgets" aria-label="Par budget et par type">
+          {BUDGETS.map((b) => (
+            <Link key={b.href} href={b.href}>{b.label}</Link>
+          ))}
+        </nav>
       </section>
 
-      {/* ─── MODÈLES POPULAIRES ────────────────────────────────── */}
-      <section className="section" style={{ paddingTop: 64, paddingBottom: 32 }}>
-        <h2 className="section-title">Les modèles les plus recherchés</h2>
-        <p className="section-sub">
-          Fiches complètes avec prix, autonomie réelle, recharge et calculateur
-          de financement intégré.
-        </p>
-        <div className="grid-modeles">
+      {/* ─── LES PLUS RECHERCHÉES ─────────────────────────────── */}
+      <section className="section accueil-rang">
+        <div className="accueil-rang-tete">
+          <div>
+            <h2 className="section-title">Les plus recherchées</h2>
+            <p className="section-sub">Prix, autonomie réelle et recharge, fiche par fiche.</p>
+          </div>
+          <Link href="/modeles/">Tout voir →</Link>
+        </div>
+        <div className="accueil-defile">
           {topModeles.map((m) => (
             <CarteModele key={m.slug} modele={m} />
           ))}
         </div>
-        <div style={{ textAlign: "center", marginTop: 32 }}>
-          <Link href="/modeles/" className="btn-secondary">
-            Voir tous les modèles
-          </Link>
+      </section>
+
+      {/* ─── LES MOINS CHÈRES ─────────────────────────────────── */}
+      <section className="section accueil-rang">
+        <div className="accueil-rang-tete">
+          <div>
+            <h2 className="section-title">Les moins chères</h2>
+            <p className="section-sub">Prix catalogue de la version d&apos;entrée, avant prime.</p>
+          </div>
+          <Link href="/categories/pas-cher/">Tout voir →</Link>
+        </div>
+        <div className="accueil-defile">
+          {moinsCheres.map((m) => (
+            <CarteModele key={m.slug} modele={m} />
+          ))}
         </div>
       </section>
 
-      {/* ─── CATÉGORIES ────────────────────────────────────────── */}
+      {/* ─── PAR BESOIN ───────────────────────────────────────── */}
       <section className="section" style={{ paddingTop: 48, paddingBottom: 32 }}>
-        <h2 className="section-title">Explorer par besoin</h2>
-        <p className="section-sub">
-          Trouvez la voiture électrique adaptée à votre usage et votre budget.
-        </p>
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
-            gap: 16,
-          }}
-        >
-          {categoriesLinks.map((c) => (
-            <Link
-              key={c.href}
-              href={c.href}
-              className="carte-modele"
-              style={{ padding: 20 }}
-            >
-              <h3 className="carte-modele-nom" style={{ marginBottom: 4, fontSize: 18 }}>
-                {c.label}
-              </h3>
-              <p style={{ fontSize: 14, color: "var(--muted)", margin: 0 }}>
-                {c.desc}
-              </p>
-            </Link>
-          ))}
+        <h2 className="section-title">Quelle voiture électrique vous faut-il ?</h2>
+        <p className="section-sub">Choisissez votre besoin, on vous montre les modèles qui vont avec.</p>
+        <div className="accueil-besoins">
+          {BESOINS.map((c) => {
+            const ph = getModeleBySlug(c.photo)?.photo;
+            return (
+              <Link key={c.href} href={c.href} className="accueil-besoin">
+                {ph ? (
+                  <img src={ph.fichier} alt="" width={ph.largeur} height={ph.hauteur} loading="lazy" decoding="async" />
+                ) : (
+                  <span aria-hidden="true" />
+                )}
+                <strong>{c.label}</strong>
+                <small>{c.desc}</small>
+              </Link>
+            );
+          })}
         </div>
       </section>
 
-      {/* ─── MARQUES ───────────────────────────────────────────── */}
-      <section className="section" style={{ paddingTop: 48, paddingBottom: 48 }}>
-        <h2 className="section-title">Toutes les marques</h2>
-        <p className="section-sub">
-          {marques.length} constructeurs référencés avec leurs modèles électriques.
-        </p>
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: 10,
-          }}
-        >
-          {marques.map((m) => (
-            <Link
-              key={m.slug}
-              href={`/marques/${m.slug}/`}
-              className="btn-secondary"
-              style={{ padding: "10px 20px", fontSize: 14 }}
-            >
-              {m.nom}
-            </Link>
-          ))}
-          <Link
-            href="/marques/voitures-chinoises/"
-            className="btn-primary"
-            style={{ padding: "10px 20px", fontSize: 14 }}
-          >
-            Marques chinoises
-          </Link>
-        </div>
-      </section>
-
-      {/* ─── COMPARATIFS POPULAIRES ─────────────────────────────── */}
+      {/* ─── COMPARATIFS ──────────────────────────────────────── */}
       <section className="section" style={{ paddingTop: 48, paddingBottom: 32 }}>
         <h2 className="section-title">Comparatifs populaires</h2>
-        <p className="section-sub">
-          Duels détaillés entre modèles électriques pour vous aider à choisir.
-        </p>
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))",
-            gap: 16,
-          }}
-        >
+        <p className="section-sub">Deux modèles face à face : prix, autonomie, recharge.</p>
+        <div className="grid-comparatifs">
           {comparatifs.slice(0, 6).map((c) => (
-            <Link
-              key={c.slug}
-              href={`/comparatifs/${c.slug}/`}
-              className="carte-modele"
-              style={{ padding: 20 }}
-            >
-              <h3 className="carte-modele-nom" style={{ marginBottom: 4, fontSize: 16 }}>
-                {c.titre}
-              </h3>
-              <p style={{ fontSize: 13, color: "var(--muted)", margin: 0 }}>
-                {c.metaDescription}
-              </p>
+            <Link key={c.slug} href={`/comparatifs/${c.slug}/`} className="carte-modele" style={{ padding: 20 }}>
+              <div className="carte-duo">
+                {[c.modele1Slug, c.modele2Slug].map((slug) => {
+                  const ph = getModeleBySlug(slug)?.photo;
+                  return ph ? (
+                    <img key={slug} src={ph.fichier} alt={ph.alt} width={ph.largeur} height={ph.hauteur} loading="lazy" decoding="async" />
+                  ) : (
+                    <span key={slug} aria-hidden="true" />
+                  );
+                })}
+              </div>
+              <h3 className="carte-modele-nom" style={{ marginBottom: 0, fontSize: 16 }}>{c.titre}</h3>
             </Link>
           ))}
         </div>
         <div style={{ textAlign: "center", marginTop: 24 }}>
-          <Link href="/comparatifs/" className="btn-secondary">
-            Tous les comparatifs
-          </Link>
+          <Link href="/comparatifs/" className="btn-secondary">Tous les comparatifs</Link>
         </div>
       </section>
 
-      {/* ─── GUIDES POPULAIRES ────────────────────────────────── */}
+      {/* ─── OUTILS ───────────────────────────────────────────── */}
       <section className="section" style={{ paddingTop: 48, paddingBottom: 32 }}>
-        <h2 className="section-title">Guides populaires</h2>
-        <p className="section-sub">
-          Tout comprendre sur la voiture électrique, la recharge et les aides.
-        </p>
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))",
-            gap: 16,
-          }}
-        >
-          {pagesGuides.slice(0, 6).map((g) => (
-            <Link
-              key={g.slug}
-              href={`/guides/${g.slug}/`}
-              className="carte-modele"
-              style={{ padding: 20 }}
-            >
-              <h3 className="carte-modele-nom" style={{ marginBottom: 4, fontSize: 16 }}>
-                {g.titre}
-              </h3>
-              <p style={{ fontSize: 13, color: "var(--muted)", margin: 0 }}>
-                {g.metaDescription}
-              </p>
-            </Link>
+        <h2 className="section-title">Les outils pour décider</h2>
+        <p className="section-sub">Gratuits, sans inscription.</p>
+        <div className="accueil-outils">
+          <Link href="/outils/financement/">
+            <strong>Comptant, crédit, LOA ou LLD ?</strong>
+            <small>Comparez les 4 formules sur la même durée.</small>
+          </Link>
+          <Link href="/recharge/">
+            <strong>Recharger sa voiture</strong>
+            <small>À la maison, au travail, sur l&apos;autoroute : coûts et temps.</small>
+          </Link>
+          <Link href="/acheter/guide-achat/">
+            <strong>Guide d&apos;achat</strong>
+            <small>Les questions à se poser avant d&apos;acheter.</small>
+          </Link>
+        </div>
+      </section>
+
+      {/* ─── MARQUES ET GUIDES ────────────────────────────────── */}
+      <section className="section" style={{ paddingTop: 48, paddingBottom: 48 }}>
+        <h2 className="section-title">Par marque</h2>
+        <p className="section-sub">{marques.length} constructeurs et tous leurs modèles électriques.</p>
+        <nav className="accueil-marques" aria-label="Marques">
+          {marques.map((m) => (
+            <Link key={m.slug} href={`/marques/${m.slug}/`}>{m.nom}</Link>
           ))}
-        </div>
-        <div style={{ textAlign: "center", marginTop: 24 }}>
-          <Link href="/guides/" className="btn-secondary">
-            Voir tous les guides
-          </Link>
-        </div>
-      </section>
-
-      {/* ─── OUTILS ────────────────────────────────────────────── */}
-      <section className="section" style={{ paddingBottom: 64 }}>
-        <div className="cta-bloc">
-          <h3>Calculez le vrai coût de votre voiture électrique</h3>
-          <p>
-            Comptant, crédit, LOA ou LLD ? Notre calculateur compare les 4 formules
-            sur la même durée et vous recommande la plus économique.
-          </p>
-          <Link href="/outils/financement/" className="btn-primary">
-            Ouvrir le calculateur
-          </Link>
+          <Link href="/marques/voitures-chinoises/">Marques chinoises</Link>
+        </nav>
+        <h2 className="section-title" style={{ marginTop: 48 }}>Guides populaires</h2>
+        <ul className="accueil-guides">
+          {pagesGuides.slice(0, 6).map((g) => (
+            <li key={g.slug}><Link href={`/guides/${g.slug}/`}>{g.titre}</Link></li>
+          ))}
+        </ul>
+        <div style={{ marginTop: 16 }}>
+          <Link href="/guides/" className="btn-secondary">Voir tous les guides</Link>
         </div>
       </section>
-
       {/* ─── CONTENU ÉDITORIAL PILIER ────────────────────────────── */}
       <section className="section" style={{ paddingTop: 48, paddingBottom: 64 }}>
         <div className="prose">
