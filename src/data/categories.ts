@@ -248,6 +248,37 @@ export const categories: Categorie[] = [
     ],
   },
   {
+    slug: "utilitaire-electrique",
+    titreSeo: "Utilitaire électrique 2026 : fourgons, prix HT et autonomie",
+    titre: "Utilitaire électrique",
+    h1: "Utilitaires électriques : fourgonnettes et fourgons en 2026",
+    description: "Les fourgonnettes, fourgons et grands fourgons électriques vendus en France : prix HT et TTC, autonomie, volume utile.",
+    metaDescription: "Utilitaire électrique 2026 : prix HT et TTC, autonomie réelle, volume utile des fourgons Renault, Stellantis, Ford, Mercedes, Kia et Toyota. Comparatif complet.",
+    tag: "utilitaire",
+    contenu: `<h2>Prix HT ou TTC : comment lire ce comparatif</h2>
+<p>Les constructeurs publient le tarif de leurs utilitaires hors taxes, parce que la plupart des acheteurs sont des entreprises qui récupèrent la TVA. Pour comparer avec les voitures du site, chaque fiche affiche le prix TTC, soit le prix HT multiplié par 1,2 quand seul le HT est publié. Le texte de chaque fiche rappelle les deux montants. Le volume indiqué à la place du coffre est le volume utile de chargement, en litres : 3 300 litres correspondent à 3,3 m³.</p>
+
+<h2>Les fourgonnettes : Kangoo, Partner, Berlingo et leurs cousins</h2>
+<p>La fourgonnette électrique est l'utilitaire le plus vendu aux artisans et aux livreurs urbains. Le Renault Kangoo Van E-Tech, fabriqué à Maubeuge, démarre à 35 300 € HT (42 360 € TTC) avec 52 kWh et 354 km WLTP. Le Nissan Townstar Van, son jumeau construit dans la même usine, coûte 31 950 € HT. Chez Stellantis, le Peugeot e-Partner, l'Opel Combo Cargo Electric, le Fiat E-Doblò et le Toyota Proace City Electric partagent la même base : comptez de 31 500 à 34 000 € HT selon la marque et la batterie, pour 271 à 337 km WLTP et environ 3,3 m³ utiles. Le Ford E-Transit Courier, plus court, se place à 32 900 € HT, et le Kia PV5 Cargo, conçu dès le départ pour l'électrique, à 32 100 € HT.</p>
+
+<h2>Les fourgons moyens : Trafic, Expert, Jumpy, Vivaro, Transit Custom</h2>
+<p>Pour 5 à 6 m³, l'offre s'est renouvelée. Le nouveau Renault Trafic Van E-Tech, sur une plateforme 100 % électrique, annonce 470 km WLTP avec 81 kWh pour 47 000 € HT. Les Peugeot e-Expert, Citroën ë-Jumpy, Opel Vivaro Electric, Fiat E-Scudo et Toyota Proace Electric, assemblés à Hordain (Nord), démarrent entre 38 000 et 41 300 € HT avec une petite batterie et environ 225 km WLTP ; la batterie de 75 kWh allonge l'autonomie contre un supplément. Le Ford E-Transit Custom (41 545 € HT, 370 km) et le Mercedes eVito complètent l'offre, comme le Volkswagen ID. Buzz Cargo, plus court mais mieux fini.</p>
+
+<h2>Les grands fourgons : Master, Boxer, Jumper, Movano, Ducato, Sprinter</h2>
+<p>Au-delà de 10 m³, le prix monte vite. Le Renault Master Van E-Tech démarre à 50 000 € HT avec 40 kWh et 178 km WLTP, assez pour une tournée urbaine. Les Peugeot e-Boxer, Citroën ë-Jumper, Opel Movano Electric, Fiat E-Ducato et Toyota Proace Max reçoivent une batterie de 110 kWh et environ 378 à 420 km WLTP, pour 54 900 à 57 400 € HT. Le Mercedes eSprinter se situe à 50 240 € HT. Le chinois Farizon SV vise ce segment avec 83,7 kWh pour 43 000 € HT, prix relevé dans la presse.</p>
+
+<h2>Bien choisir son utilitaire électrique</h2>
+<p>Partez de la tournée réelle : un artisan qui parcourt 80 km par jour n'a pas besoin de la grande batterie, qui alourdit le véhicule et réduit la charge utile. Vérifiez la charge utile, donnée sur chaque fiche, car la batterie pèse plusieurs centaines de kilos. Regardez la puissance de charge en courant continu si le véhicule doit recharger en journée, et la présence d'un chargeur 11 ou 22 kW pour la recharge au dépôt. En hiver et à pleine charge, l'autonomie baisse nettement : prévoyez une marge de 30 % sur la distance quotidienne.</p>
+
+<h2>Les utilitaires électriques d'occasion</h2>
+<p>Le Renault Kangoo Z.E. de première génération et le Nissan e-NV200 sont les plus courants en occasion. Leur autonomie, de 200 à 230 km sur le dernier cycle publié, convient aux tournées courtes. Sur le Kangoo Z.E., vérifiez si la batterie était en location : le contrat se transfère avec le véhicule. Le Mercedes eCitan, retiré du catalogue en 2026, arrive aussi sur le marché.</p>`,
+    faq: [
+      { question: "Quel est l'utilitaire électrique le moins cher en 2026 ?", answer: "Parmi les fourgonnettes de ce comparatif, l'Opel Combo Cargo Electric démarre à 31 500 € HT, soit 37 800 € TTC, suivi du Nissan Townstar Van à 31 950 € HT et du Kia PV5 Cargo à 32 100 € HT. Les prix varient selon la batterie, la longueur et les remises professionnelles." },
+      { question: "Quelle autonomie pour un fourgon électrique ?", answer: "Les fourgonnettes annoncent de 270 à 350 km WLTP, les fourgons moyens de 225 à 470 km selon la batterie, et les grands fourgons de 110 kWh environ 380 à 420 km. En usage réel, comptez environ 20 % de moins, et davantage à pleine charge ou par temps froid." },
+      { question: "Les prix des utilitaires sont-ils HT ou TTC ?", answer: "Les constructeurs publient des prix HT pour les utilitaires. Ce site affiche le prix TTC dans les tableaux pour comparer avec les voitures, et chaque fiche rappelle le prix HT dans son texte." },
+    ],
+  },
+  {
     slug: "chinoise",
     titreSeo: "Voiture électrique chinoise 2026 : modèles, prix, fiabilité",
     titre: "Voiture électrique chinoise",
@@ -335,7 +366,8 @@ export const categories: Categorie[] = [
     description: "Guide d'achat voiture électrique d'occasion. Prix, état de la batterie, points de contrôle, meilleures affaires.",
     metaDescription: "Voiture électrique occasion : meilleurs modèles dès 12 000 euros, vérifier le SOH batterie, prix du marché et pièges à éviter. Guide d'achat occasion complet.",
     tag: "",
-    filtreCustom: (m) => m.prixOccasion !== null && m.prixOccasion > 0,
+    // modèles arrêtés : fiches utiles avant un achat d'occasion
+    filtreCustom: (m) => (m.prixOccasion !== null && m.prixOccasion > 0) || m.statut === "arrete",
     contenu: `<h2>Introduction : le marché de l'occasion électrique en plein essor</h2>
 <p>Le marché de la voiture électrique d'occasion connaît une croissance exponentielle en France. Après des années où l'offre en seconde main était limitée à quelques Renault ZOE et Nissan Leaf fatiguées, le parc de véhicules électriques récents arrivant sur le marché de l'occasion s'est considérablement enrichi. Les retours de contrats LOA et LLD de 36 à 48 mois, les premières reventes de Tesla Model 3, de Peugeot e-208 et de Hyundai Kona Electric, ainsi que l'afflux de véhicules de démonstration et d'ex-véhicules de flotte créent un marché secondaire dynamique avec des prix de plus en plus attractifs.</p>
 <p>Pour l'acheteur, le marché de l'occasion électrique représente une opportunité remarquable. La décote des véhicules électriques, historiquement plus rapide que celle des thermiques en raison de l'évolution rapide de la technologie et des baisses de prix du neuf, profite directement aux acheteurs de seconde main. Un véhicule électrique de 2 à 3 ans peut se négocier 30 à 40 % en dessous de son prix catalogue neuf, tout en conservant l'essentiel de ses performances et de sa capacité de batterie.</p>

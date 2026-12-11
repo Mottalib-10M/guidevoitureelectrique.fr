@@ -20,6 +20,7 @@ export const mainNav: NavSection[] = [
       { label: "Grande autonomie", href: "/categories/grande-autonomie/" },
       { label: "Familiales", href: "/categories/familiale/" },
       { label: "Sans permis", href: "/categories/sans-permis/" },
+      { label: "Utilitaires", href: "/categories/utilitaire-electrique/" },
       { label: "Occasion", href: "/categories/occasion/" },
     ],
   },
