@@ -1,8 +1,7 @@
 name: Deploy to OVH
 
+# 2026-12-11 : site passé sur GitHub Pages (hébergement OVH plein). Gardé pour mémoire, lancement à la main seulement.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
