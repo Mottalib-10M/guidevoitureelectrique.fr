@@ -372,6 +372,18 @@ body {
     box-shadow 0.15s;
 }
 
+.carte-modele-photo {
+  display: block;
+  width: calc(100% + 40px);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: -20px -20px 14px;
+  border-radius: 16px 16px 0 0;
+  background: var(--line);
+}
+
 .carte-modele:hover {
   border-color: var(--accent);
   box-shadow: 0 0 0 3px rgba(0, 192, 116, 0.1);

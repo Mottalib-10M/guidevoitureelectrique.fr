@@ -32,6 +32,19 @@ export default function CarteModele({ modele }: { modele: Modele }) {
           {modele.statut === "arrete" ? "Arrêté" : "À venir"}
         </div>
       )}
+      {modele.photo ? (
+        <img
+          className="carte-modele-photo"
+          src={modele.photo.fichier}
+          alt={modele.photo.alt}
+          width={modele.photo.largeur}
+          height={modele.photo.hauteur}
+          loading="lazy"
+          decoding="async"
+        />
+      ) : (
+        <div className="carte-modele-photo" aria-hidden="true" />
+      )}
       <div className="carte-modele-badge">{modele.note}/10</div>
       <div className="carte-modele-marque">{modele.marque}</div>
       <h3 className="carte-modele-nom">{modele.modele}</h3>
