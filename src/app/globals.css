@@ -638,6 +638,25 @@ body {
   margin-bottom: 16px;
 }
 
+/* Photo de fiche modèle (Commons) : 780 px max, crédit lisible dessous. */
+.photo-modele {
+  margin: 0 0 24px;
+  max-width: 780px;
+}
+.photo-modele img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #eef0f2;
+}
+.photo-modele figcaption {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
 .prose ul,
 .prose ol {
   padding-left: 24px;
@@ -962,4 +981,18 @@ select:not([multiple]):not([size]) {
   text-overflow: ellipsis;
   white-space: nowrap;
   overflow: hidden;
+}
+
+.table-credits {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.table-credits th,
+.table-credits td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line, #e5e7eb);
+  vertical-align: top;
 }

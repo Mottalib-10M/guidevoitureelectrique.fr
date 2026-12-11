@@ -1,4 +1,5 @@
 import { COUP_DE_POUCE, eur } from "./aides-2026";
+import PHOTOS from "./photos-modeles.json";
 
 export type Origine = "FR" | "EU" | "Chine" | "US";
 export type StatutModele = "dispo" | "a-venir" | "arrete"; // arrete : plus vendu neuf en France, page gardée
@@ -37,6 +38,21 @@ export interface Modele {
   dateMAJ: string; // ISO date
   statut?: StatutModele; // "dispo" par défaut si absent
   sortiePrevue?: string; // ex. "2026"
+  photo?: PhotoModele; // depuis photos-modeles.json ; absente si aucune photo à droits sûrs
+}
+
+/** Photo d'une fiche : Wikimedia Commons, licence libre permettant l'usage commercial (MASTERFACTORY §12.1). */
+export interface PhotoModele {
+  fichier: string; // /images/modeles/<slug>.webp
+  largeur: number;
+  hauteur: number;
+  alt: string;
+  auteur: string;
+  licence: string; // ex. "CC BY-SA 4.0"
+  licenceUrl: string;
+  source: string; // page du fichier sur Commons
+  annee?: string; // année de la prise de vue
+  recadree?: boolean;
 }
 
 // ─── DONNÉES MODÈLES ───────────────────────────────────────────────
@@ -8126,6 +8142,7 @@ Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare 
  *  d'entrée au plus égal au plafond TTC et masse sous le plafond (service-public F39188). */
 export const modeles: Modele[] = catalogue.map((m) => ({
   ...m,
+  photo: (PHOTOS as Record<string, PhotoModele>)[m.slug],
   aidesEligible:
     m.aidesEligible &&
     m.prixBase <= COUP_DE_POUCE.prixMaxTTC &&

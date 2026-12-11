@@ -34,7 +34,18 @@ export function vehicleJsonLd(modele: Modele) {
           : "https://schema.org/InStock",
       url: `https://guidevoitureelectrique.fr/modeles/${modele.slug}/`,
     },
-    image: "https://guidevoitureelectrique.fr/og-default.jpg",
+    image: modele.photo
+      ? {
+          "@type": "ImageObject",
+          contentUrl: `https://guidevoitureelectrique.fr${modele.photo.fichier}`,
+          width: modele.photo.largeur,
+          height: modele.photo.hauteur,
+          caption: modele.photo.alt,
+          creditText: modele.photo.auteur,
+          license: modele.photo.licenceUrl,
+          acquireLicensePage: modele.photo.source,
+        }
+      : "https://guidevoitureelectrique.fr/og-default.jpg",
     description: modele.description.slice(0, 300),
     url: `https://guidevoitureelectrique.fr/modeles/${modele.slug}/`,
   };

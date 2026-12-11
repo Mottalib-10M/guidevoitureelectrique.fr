@@ -37,6 +37,7 @@ export default function MethodologiePage() {
             <li><strong>Prix</strong> : tarifs publics des constructeurs en France, hors options et hors remises.</li>
             <li><strong>Autonomie WLTP, batterie, puissance de recharge</strong> : fiches techniques officielles des constructeurs.</li>
             <li><strong>Autonomie réelle</strong> : estimation à partir de l&apos;autonomie WLTP, corrigée selon l&apos;usage (ville, autoroute, hiver) ; elle varie avec la température, la vitesse et le style de conduite.</li>
+            <li><strong>Photos</strong> : uniquement des photos de Wikimedia Commons sous licence libre (CC BY, CC BY-SA, CC0, domaine public), avec l&apos;auteur et la licence sous chaque photo ; liste complète sur la page <Link href="/credits-photos/">crédits photos</Link>. Pas de photo libre pour la bonne génération : la fiche reste sans photo.</li>
           </ul>
 
           <h2>Aides à l&apos;achat</h2>

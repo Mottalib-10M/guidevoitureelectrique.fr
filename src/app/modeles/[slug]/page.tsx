@@ -340,6 +340,26 @@ export default async function PageModele({ params }: Props) {
           <p>{resumeModele(m)}</p>
 
           <h2>Présentation de la {m.modele}</h2>
+          {/* Sous le simulateur : la photo ne repousse ni le premier écran ni l'outil. */}
+          {m.photo && (
+            <figure className="photo-modele">
+              <img
+                src={m.photo.fichier}
+                width={m.photo.largeur}
+                height={m.photo.hauteur}
+                alt={m.photo.alt}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                {m.modele}{m.photo.annee ? ` (photo de ${m.photo.annee})` : ""}. Photo :{" "}
+                {m.photo.auteur}, licence{" "}
+                <a href={m.photo.licenceUrl} rel="license noopener">{m.photo.licence}</a>
+                {m.photo.recadree ? ", recadrée" : ""}, via{" "}
+                <a href={m.photo.source} rel="noopener">Wikimedia Commons</a>.
+              </figcaption>
+            </figure>
+          )}
           {m.description.split("\n\n").map((p, i) => (
             <p key={i}>{p}</p>
           ))}
