@@ -2183,7 +2183,7 @@ Le Hyundai Ioniq 5 privilégie le confort et la sérénité de conduite. La susp
 
 ## Fabrication et aides à l'achat
 
-Les deux véhicules sont principalement fabriqués en Corée du Sud, à l'usine de Hwaseong pour l'EV6 et d'Ulsan pour l'Ioniq 5. Une partie de la production européenne est désormais assurée par des usines en République tchèque et en Slovaquie. L'éligibilité à la prime coup de pouce CEE dépend du lieu de production exact du véhicule commandé, il est donc essentiel de vérifier ce point lors de la commande.
+Les deux véhicules vendus en France sont fabriqués en Corée du Sud, à l'usine de Hwaseong pour l'EV6 et d'Ulsan pour l'Ioniq 5 ; les usines européennes du groupe (République tchèque et Slovaquie) produisent d'autres modèles. L'éligibilité à la prime coup de pouce CEE dépend du lieu de production exact du véhicule commandé, il est donc essentiel de vérifier ce point lors de la commande.
 
 La différence majeure entre les deux constructeurs réside dans la garantie : 7 ans ou 150 000 km chez Kia contre 5 ans kilométrage illimité chez Hyundai. La batterie est couverte 8 ans ou 160 000 km dans les deux cas. La garantie Kia de 7 ans est l'une des plus longues du marché et représente un argument tangible pour les acheteurs qui conservent leur véhicule longtemps.
 
@@ -2372,7 +2372,7 @@ Le Hyundai Ioniq 5 est plus posé et plus confortable. La position de conduite p
 
 ## Fabrication et aides à l'achat
 
-L'Ioniq 5 est fabriqué principalement à l'usine d'Ulsan en Corée du Sud, avec une production européenne complémentaire en République tchèque. L'EV6 est produit à Hwaseong en Corée du Sud et partiellement en Slovaquie. Les conditions d'éligibilité à la prime coup de pouce CEE sont similaires pour les deux, dépendant du lieu exact de fabrication du véhicule commandé.
+L'Ioniq 5 vendu en France est fabriqué à l'usine d'Ulsan, en Corée du Sud, et l'EV6 à Hwaseong, également en Corée du Sud. Les conditions d'éligibilité à la prime coup de pouce CEE sont similaires pour les deux, dépendant du lieu exact de fabrication du véhicule commandé.
 
 La garantie différencie nettement les deux marques : 7 ans ou 150 000 km chez Kia contre 5 ans kilométrage illimité chez Hyundai. La batterie est garantie 8 ans ou 160 000 km chez les deux. Les deux marques disposent de réseaux de concessions bien implantés en France, avec un service après-vente de qualité reconnue. La valeur résiduelle est comparable entre les deux modèles sur le marché de l'occasion.
 
