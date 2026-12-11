@@ -549,6 +549,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Denza_Z_Auto_Zuerich_2026_IMG_8686.jpg",
   "annee": "2026"
  },
+ "denza-z9-gt": {
+  "fichier": "/images/modeles/denza-z9-gt.webp",
+  "largeur": 1000,
+  "hauteur": 751,
+  "alt": "Denza Z9 GT verte, vue avant trois-quarts",
+  "auteur": "Matti Blume",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Denza_Z9_GT,_Auto_2026,_Zurich_(20261104-P1109491).jpg",
+  "annee": "2026"
+ },
  "ds-3-e-tense": {
   "fichier": "/images/modeles/ds-3-e-tense.webp",
   "largeur": 1000,
@@ -637,6 +648,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Fiat_E-Doblò_1X7A6788.jpg",
   "annee": "2023"
  },
+ "fiat-e-ducato": {
+  "fichier": "/images/modeles/fiat-e-ducato.webp",
+  "largeur": 1000,
+  "hauteur": 667,
+  "alt": "Fiat E-Ducato gris en fourgon frigorifique, vue avant trois-quarts",
+  "auteur": "MarcelX42",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fiat_E-Ducato_IAA_Transportation_2026_(DSC8046).jpg",
+  "annee": "2026"
+ },
  "fiat-e-scudo": {
   "fichier": "/images/modeles/fiat-e-scudo.webp",
   "largeur": 1000,
@@ -690,6 +712,17 @@
   "licence": "CC BY-SA 3.0 DE",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Ford_E-Tourneo_Courier_Trend_%28II%29_%E2%80%93_f_29032026.jpg",
+  "annee": "2026"
+ },
+ "ford-e-transit-courier": {
+  "fichier": "/images/modeles/ford-e-transit-courier.webp",
+  "largeur": 1000,
+  "hauteur": 751,
+  "alt": "Ford E-Transit Courier blanc, vue de profil",
+  "auteur": "Matti Blume",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:IAA_Transportation_2026,_Hanover_(20260914-P1086903).jpg",
   "annee": "2026"
  },
  "ford-e-transit-custom": {
@@ -1297,6 +1330,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mazda_MX-30_EV_1X7A0376.jpg",
   "annee": "2022"
  },
+ "mega-e-scouty": {
+  "fichier": "/images/modeles/mega-e-scouty.webp",
+  "largeur": 1000,
+  "hauteur": 1000,
+  "alt": "Mega e-Scouty rouge et noir, vue avant trois-quarts",
+  "auteur": "Matti Blume",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mega_e-Scouty,_BAS_24,_Brussels_(P1170405-RR).jpg",
+  "annee": "2024"
+ },
  "mercedes-amg-gt-4-portes-electrique": {
   "fichier": "/images/modeles/mercedes-amg-gt-4-portes-electrique.webp",
   "largeur": 1000,
@@ -1471,6 +1515,17 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Vans,_IAA_2026,_Hanover_(20260914-P1086819).jpg",
+  "annee": "2026"
+ },
+ "mercedes-gla-electrique": {
+  "fichier": "/images/modeles/mercedes-gla-electrique.webp",
+  "largeur": 1000,
+  "hauteur": 622,
+  "alt": "Mercedes GLA électrique rouge, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_H244_Auto_Zuerich_2026_IMG_8544.jpg",
   "annee": "2026"
  },
  "mercedes-glb-electrique": {
@@ -1825,6 +1880,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Opel_Astra_L_Electric_Automesse_Ludwigsburg_2023_1X7A0049.jpg",
   "annee": "2023"
  },
+ "opel-combo-cargo-electric": {
+  "fichier": "/images/modeles/opel-combo-cargo-electric.webp",
+  "largeur": 1000,
+  "hauteur": 667,
+  "alt": "Opel Combo Electric blanc et jaune, vue avant trois-quarts",
+  "auteur": "Matti Blume",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stellantis_Pro_One,_IAA_2024,_Hanover_(P1200028).jpg",
+  "annee": "2024"
+ },
  "opel-combo-electric": {
   "fichier": "/images/modeles/opel-combo-electric.webp",
   "largeur": 1000,
@@ -1890,6 +1956,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Opel_Mokka_GSE_IAA_2025_DSC_1465.jpg",
   "annee": "2025"
+ },
+ "opel-vivaro-electric": {
+  "fichier": "/images/modeles/opel-vivaro-electric.webp",
+  "largeur": 1000,
+  "hauteur": 708,
+  "alt": "Opel Vivaro Electric gris foncé, vue avant trois-quarts",
+  "auteur": "Rutger van der Maar",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://www.flickr.com/photos/rutgervandermaar/54033573956/",
+  "annee": "2024"
  },
  "peugeot-e-2008": {
   "fichier": "/images/modeles/peugeot-e-2008.webp",
@@ -1967,6 +2044,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:2024_Peugeot_e-Expert_DSC_8780.jpg",
   "annee": "2025"
+ },
+ "peugeot-e-partner": {
+  "fichier": "/images/modeles/peugeot-e-partner.webp",
+  "largeur": 1000,
+  "hauteur": 751,
+  "alt": "Peugeot e-Partner gris, vue avant trois-quarts",
+  "auteur": "Matti Blume",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stellantis_Pro_One,_IAA_2026,_Hanover_(20260914-P1086781).jpg",
+  "annee": "2026"
  },
  "peugeot-e-rifter": {
   "fichier": "/images/modeles/peugeot-e-rifter.webp",
@@ -2143,6 +2231,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:2021_Renault_Kangoo_Z.E._i_33_Business+_ML20_Front.jpg",
   "annee": "2021"
+ },
+ "renault-master-van-e-tech": {
+  "fichier": "/images/modeles/renault-master-van-e-tech.webp",
+  "largeur": 1000,
+  "hauteur": 750,
+  "alt": "Renault Master Van E-Tech blanc, vue avant trois-quarts",
+  "auteur": "Matti Blume",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Renault_Pro%2B,_IAA_2024,_Hanover_(P1200061).jpg",
+  "annee": "2024"
  },
  "renault-megane-e-tech": {
   "fichier": "/images/modeles/renault-megane-e-tech.webp",
@@ -2781,6 +2880,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_IAA_2023_1X7A0606.jpg",
   "annee": "2023"
+ },
+ "xpeng-g9l": {
+  "fichier": "/images/modeles/xpeng-g9l.webp",
+  "largeur": 1000,
+  "hauteur": 669,
+  "alt": "Xpeng G9L vert foncé, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9L_Auto_Zuerich_2026_IMG_8675.jpg",
+  "annee": "2026"
  },
  "xpeng-l03": {
   "fichier": "/images/modeles/xpeng-l03.webp",
