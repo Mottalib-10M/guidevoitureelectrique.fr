@@ -98,6 +98,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Audi_Q8_e-tron_edition_Dakar_DSC_7487.jpg",
   "annee": "2025"
  },
+ "bmw-i3": {
+  "fichier": "/images/modeles/bmw-i3.webp",
+  "largeur": 1000,
+  "hauteur": 675,
+  "alt": "BMW i3 blanche, vue avant trois-quarts",
+  "auteur": "M 93",
+  "licence": "CC BY-SA 3.0 de",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_First_Edition_(NA0)_%E2%80%93_f1_20082026.jpg",
+  "annee": "2026"
+ },
  "bmw-i4": {
   "fichier": "/images/modeles/bmw-i4.webp",
   "largeur": 1000,
@@ -615,6 +626,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Jeep_Avenger_1X7A0818.jpg",
   "annee": "2023"
  },
+ "jeep-compass-electric": {
+  "fichier": "/images/modeles/jeep-compass-electric.webp",
+  "largeur": 1000,
+  "hauteur": 600,
+  "alt": "Jeep Compass électrique bleue, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jeep_Compass_e_(J4U)_Auto_Zuerich_2025_DSC_3001.jpg",
+  "annee": "2025"
+ },
  "kia-ev2": {
   "fichier": "/images/modeles/kia-ev2.webp",
   "largeur": 1000,
@@ -822,6 +844,17 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B_avec_technologie_EQ_Limited_Edition_(55085144824).jpg",
+  "annee": "2026"
+ },
+ "mercedes-classe-c-electrique": {
+  "fichier": "/images/modeles/mercedes-classe-c-electrique.webp",
+  "largeur": 1000,
+  "hauteur": 558,
+  "alt": "Mercedes Classe C électrique gris clair, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W520_Auto_Zuerich_2026_IMG_8786.jpg",
   "annee": "2026"
  },
  "mercedes-classe-g-electrique": {
@@ -1044,6 +1077,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_(ZE2)_IMG_8770.jpg",
   "annee": "2026"
  },
+ "nissan-pixo": {
+  "fichier": "/images/modeles/nissan-pixo.webp",
+  "largeur": 1000,
+  "hauteur": 669,
+  "alt": "Nissan Pixo violette, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nissan_Pixo_EV_Auto_Zuerich_2026_IMG_8614.jpg",
+  "annee": "2026"
+ },
  "opel-astra-electric": {
   "fichier": "/images/modeles/opel-astra-electric.webp",
   "largeur": 1000,
@@ -1054,6 +1098,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Opel_Astra_L_Electric_Automesse_Ludwigsburg_2023_1X7A0049.jpg",
   "annee": "2023"
+ },
+ "opel-combo-electric": {
+  "fichier": "/images/modeles/opel-combo-electric.webp",
+  "largeur": 1000,
+  "hauteur": 820,
+  "alt": "Opel Combo-e Life cuivrée, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Opel_Combo-e_Auto_Zuerich_2021_IMG_0054.jpg",
+  "annee": "2021"
  },
  "opel-corsa-electric": {
   "fichier": "/images/modeles/opel-corsa-electric.webp",
