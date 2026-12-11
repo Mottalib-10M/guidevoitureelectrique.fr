@@ -7,5 +7,8 @@
   {"page": "/modeles/bmw-ix4/", "chiffre": "Lancement commercial (annoncé en mars 2027) et tarif définitif", "source": "bmw.fr, communiqué BMW France", "relireLe": "2027-03-15"},
   {"page": "/modeles/bmw-ix5/", "chiffre": "Lancement commercial (annoncé en mars 2027) et tarif définitif", "source": "bmw.fr, communiqué BMW France", "relireLe": "2027-03-15"},
   {"page": "/modeles/", "chiffre": "Tarifs constructeurs de janvier 2027 et nouvelle version de la liste ADEME du score environnemental (prime coup de pouce)", "source": "sites constructeurs France, data.ademe.fr (bonus-ecologique-score-environnemental)", "relireLe": "2027-01-20"},
-  {"page": "/acheter/leasing-social-100-euros/", "chiffre": "Liste des modèles éligibles au leasing social pour 2027", "source": "ecologie.gouv.fr/leasing-social", "relireLe": "2027-01-15"}
+  {"page": "/acheter/leasing-social-100-euros/", "chiffre": "Liste des modèles éligibles au leasing social pour 2027", "source": "ecologie.gouv.fr/leasing-social", "relireLe": "2027-01-15"},
+  {"page": "/modeles/smart-2/", "chiffre": "Homologation WLTP, début des livraisons (annoncé au premier semestre 2027) et tarif définitif", "source": "fr.smart.com", "relireLe": "2027-03-01"},
+  {"page": "/modeles/lucid-air/", "chiffre": "Ouverture des points de vente en France (annoncée début 2027), tarif et capacité de batterie", "source": "lucidmotors.com/fr-fr", "relireLe": "2027-02-15"},
+  {"page": "/modeles/lucid-gravity/", "chiffre": "Ouverture des points de vente en France (annoncée début 2027), tarif et capacité de batterie", "source": "lucidmotors.com/fr-fr", "relireLe": "2027-02-15"}
 ]

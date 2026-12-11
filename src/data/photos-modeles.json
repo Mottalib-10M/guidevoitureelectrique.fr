@@ -1,4 +1,15 @@
 {
+ "abarth-500e": {
+  "fichier": "/images/modeles/abarth-500e.webp",
+  "largeur": 1000,
+  "hauteur": 665,
+  "alt": "Abarth 500e vert acide, vue avant trois-quarts",
+  "auteur": "Alexander-93",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Abarth_500e_IMG_7996_without_dealer-stickers_2023.jpg",
+  "annee": "2023"
+ },
  "abarth-600e": {
   "fichier": "/images/modeles/abarth-600e.webp",
   "largeur": 1000,
@@ -41,6 +52,17 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Alpine_A390_IMG_4939.jpg",
+  "annee": "2026"
+ },
+ "audi-a2-e-tron": {
+  "fichier": "/images/modeles/audi-a2-e-tron.webp",
+  "largeur": 1000,
+  "hauteur": 668,
+  "alt": "Audi A2 e-tron vert pâle, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Audi_A2_e-tron_Auto_Zuerich_2026_IMG_8601.jpg",
   "annee": "2026"
  },
  "audi-a6-e-tron": {
@@ -87,6 +109,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7829.jpg",
   "annee": "2025"
  },
+ "audi-q6-sportback-e-tron": {
+  "fichier": "/images/modeles/audi-q6-sportback-e-tron.webp",
+  "largeur": 1000,
+  "hauteur": 562,
+  "alt": "Audi Q6 Sportback e-tron blanche, vue avant trois-quarts",
+  "auteur": "Y.Leclercq",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_Sportback_-_01.jpg",
+  "annee": "2024"
+ },
  "audi-q8-e-tron": {
   "fichier": "/images/modeles/audi-q8-e-tron.webp",
   "largeur": 1000,
@@ -130,6 +163,28 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:BMW_i5_1X7A1826.jpg",
   "annee": "2024"
+ },
+ "bmw-i5-touring": {
+  "fichier": "/images/modeles/bmw-i5-touring.webp",
+  "largeur": 1000,
+  "hauteur": 750,
+  "alt": "BMW i5 Touring gris, vue avant trois-quarts",
+  "auteur": "Tokumeigakarinoaoshima",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_i5_eDrive40_Touring_(G61)_front.jpg",
+  "annee": "2024"
+ },
+ "bmw-i7": {
+  "fichier": "/images/modeles/bmw-i7.webp",
+  "largeur": 1000,
+  "hauteur": 562,
+  "alt": "BMW i7 gris argent, vue avant trois-quarts",
+  "auteur": "Chanokchon",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2026_BMW_i7_50_xDrive_M_Sport.jpg",
+  "annee": "2026"
  },
  "bmw-ix": {
   "fichier": "/images/modeles/bmw-ix.webp",
@@ -274,6 +329,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_U_EV_DSC_8762.jpg",
   "annee": "2025"
  },
+ "byd-sealion-7": {
+  "fichier": "/images/modeles/byd-sealion-7.webp",
+  "largeur": 1000,
+  "hauteur": 505,
+  "alt": "BYD Sealion 7 gris argent, vue avant trois-quarts",
+  "auteur": "M 93",
+  "licence": "CC BY-SA 3.0 DE",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de",
+  "source": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_7_Performance_%E2%80%93_f_09012026.jpg",
+  "annee": "2026"
+ },
  "byd-tang": {
   "fichier": "/images/modeles/byd-tang.webp",
   "largeur": 1000,
@@ -295,6 +361,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Ami,_Par%C3%ADs,_Francia,_2022-10-30,_DD_03.jpg",
   "annee": "2022"
+ },
+ "citroen-e-berlingo": {
+  "fichier": "/images/modeles/citroen-e-berlingo.webp",
+  "largeur": 1000,
+  "hauteur": 666,
+  "alt": "Citroën ë-Berlingo XL blanc, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Citro%C3%ABn_%C3%AB-Berlingo_Auto_Zuerich_2025_DSC_3488.jpg",
+  "annee": "2025"
  },
  "citroen-e-c3": {
   "fichier": "/images/modeles/citroen-e-c3.webp",
@@ -395,6 +472,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:2024_Dacia_Spring_Extreme_DSC_6037.jpg",
   "annee": "2024"
  },
+ "denza-z": {
+  "fichier": "/images/modeles/denza-z.webp",
+  "largeur": 1000,
+  "hauteur": 588,
+  "alt": "Denza Z bleu, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Denza_Z_Auto_Zuerich_2026_IMG_8686.jpg",
+  "annee": "2026"
+ },
  "ds-3-e-tense": {
   "fichier": "/images/modeles/ds-3-e-tense.webp",
   "largeur": 1000,
@@ -472,6 +560,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Fiat_Grande_Panda_E_DSC_0734.jpg",
   "annee": "2025"
  },
+ "fiat-topolino": {
+  "fichier": "/images/modeles/fiat-topolino.webp",
+  "largeur": 1000,
+  "hauteur": 771,
+  "alt": "Fiat Topolino vert d'eau, vue avant trois-quarts",
+  "auteur": "Alexander-93",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fiat_Topolino_(2023)_IMG_0749.jpg",
+  "annee": "2024"
+ },
  "ford-capri-ev": {
   "fichier": "/images/modeles/ford-capri-ev.webp",
   "largeur": 1000,
@@ -482,6 +581,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Ford_Capri_(2024)_Auto_Zuerich_2024_DSC_6382.jpg",
   "annee": "2024"
+ },
+ "ford-e-tourneo-courier": {
+  "fichier": "/images/modeles/ford-e-tourneo-courier.webp",
+  "largeur": 1000,
+  "hauteur": 634,
+  "alt": "Ford E-Tourneo Courier grise, vue avant trois-quarts",
+  "auteur": "M 93",
+  "licence": "CC BY-SA 3.0 DE",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Ford_E-Tourneo_Courier_Trend_%28II%29_%E2%80%93_f_29032026.jpg",
+  "annee": "2026"
  },
  "ford-explorer-ev": {
   "fichier": "/images/modeles/ford-explorer-ev.webp",
@@ -494,6 +604,39 @@
   "source": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_EV_IAA_2023_1X7A0565.jpg",
   "annee": "2023"
  },
+ "ford-mustang-mach-e": {
+  "fichier": "/images/modeles/ford-mustang-mach-e.webp",
+  "largeur": 1000,
+  "hauteur": 540,
+  "alt": "Ford Mustang Mach-E rouge, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Mach-E_Leonberg_2022_1X7A0434.jpg",
+  "annee": "2022"
+ },
+ "ford-puma-gen-e": {
+  "fichier": "/images/modeles/ford-puma-gen-e.webp",
+  "largeur": 1000,
+  "hauteur": 564,
+  "alt": "Ford Puma Gen-E jaune, vue avant trois-quarts",
+  "auteur": "M 93",
+  "licence": "CC BY-SA 3.0 DE",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_Premium_%E2%80%93_f_28022026.jpg",
+  "annee": "2026"
+ },
+ "geely-e2": {
+  "fichier": "/images/modeles/geely-e2.webp",
+  "largeur": 1000,
+  "hauteur": 668,
+  "alt": "Geely E2 gris, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Geely_E2_Auto_Zuerich_2026_IMG_8739.jpg",
+  "annee": "2026"
+ },
  "geely-e5": {
   "fichier": "/images/modeles/geely-e5.webp",
   "largeur": 1000,
@@ -504,6 +647,39 @@
   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Geely_Galaxy_E5_001.jpg",
   "annee": "2024"
+ },
+ "genesis-electrified-g80": {
+  "fichier": "/images/modeles/genesis-electrified-g80.webp",
+  "largeur": 1000,
+  "hauteur": 664,
+  "alt": "Genesis Electrified G80 argent, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_G80_IAA_2025_DSC_2483.jpg",
+  "annee": "2025"
+ },
+ "genesis-electrified-gv70": {
+  "fichier": "/images/modeles/genesis-electrified-gv70.webp",
+  "largeur": 1000,
+  "hauteur": 536,
+  "alt": "Genesis Electrified GV70 gris mat, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_GV70_Auto_Zuerich_2025_DSC_3348.jpg",
+  "annee": "2025"
+ },
+ "genesis-gv60": {
+  "fichier": "/images/modeles/genesis-gv60.webp",
+  "largeur": 1000,
+  "hauteur": 540,
+  "alt": "Genesis GV60 gris-bleu, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_GV60_Auto_Zuerich_2025_DSC_3347.jpg",
+  "annee": "2025"
  },
  "honda-e-ny1": {
   "fichier": "/images/modeles/honda-e-ny1.webp",
@@ -571,6 +747,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_1X7A7258.jpg",
   "annee": "2023"
  },
+ "hyundai-ioniq-6-n": {
+  "fichier": "/images/modeles/hyundai-ioniq-6-n.webp",
+  "largeur": 1000,
+  "hauteur": 750,
+  "alt": "Hyundai Ioniq 6 N bleu Performance Blue Pearl, vue avant trois-quarts",
+  "auteur": "Damian B Oh",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Performance_Blue_Pearl_(6).jpg",
+  "annee": "2025"
+ },
  "hyundai-ioniq-9": {
   "fichier": "/images/modeles/hyundai-ioniq-9.webp",
   "largeur": 1000,
@@ -592,6 +779,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Kona_Electric_(SX2)_1X7A1554.jpg",
   "annee": "2023"
+ },
+ "hyundai-staria-electric": {
+  "fichier": "/images/modeles/hyundai-staria-electric.webp",
+  "largeur": 1000,
+  "hauteur": 750,
+  "alt": "Hyundai Staria Electric blanc, vue avant trois-quarts",
+  "auteur": "Damian B Oh",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Electric_US4_EV_Creamy_White_(1).jpg",
+  "annee": "2026"
  },
  "jaecoo-5-electrique": {
   "fichier": "/images/modeles/jaecoo-5-electrique.webp",
@@ -714,6 +912,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_Niro_EV.jpg",
   "annee": "2022"
  },
+ "kia-pv5-passenger": {
+  "fichier": "/images/modeles/kia-pv5-passenger.webp",
+  "largeur": 1000,
+  "hauteur": 590,
+  "alt": "Kia PV5 Passenger bleu clair et noir, vue avant trois-quarts",
+  "auteur": "TTTNIS",
+  "licence": "CC0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kia_PV5_Passenger_JMS_2025.jpg",
+  "annee": "2025"
+ },
  "kia-soul-ev": {
   "fichier": "/images/modeles/kia-soul-ev.webp",
   "largeur": 1000,
@@ -725,6 +934,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Kia_e-Soul_1X7A0328.jpg",
   "annee": "2022"
  },
+ "lancia-gamma-elettrica": {
+  "fichier": "/images/modeles/lancia-gamma-elettrica.webp",
+  "largeur": 1000,
+  "hauteur": 559,
+  "alt": "Lancia Gamma Elettrica grise, vue avant trois-quarts",
+  "auteur": "Abra65",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2026_Lancia_Gamma_EV_front.jpg",
+  "annee": "2026"
+ },
  "lancia-ypsilon": {
   "fichier": "/images/modeles/lancia-ypsilon.webp",
   "largeur": 1000,
@@ -735,6 +955,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Lancia_Ypsilon_BEV.jpg",
   "annee": "2025"
+ },
+ "leapmotor-b03x": {
+  "fichier": "/images/modeles/leapmotor-b03x.webp",
+  "largeur": 1000,
+  "hauteur": 668,
+  "alt": "Leapmotor B03X gris, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_B03X_Sindelfingen_2026_IMG_8246.jpg",
+  "annee": "2026"
  },
  "leapmotor-b05": {
   "fichier": "/images/modeles/leapmotor-b05.webp",
@@ -780,6 +1011,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_T03_DSC_8024.jpg",
   "annee": "2025"
  },
+ "lexus-es-350e": {
+  "fichier": "/images/modeles/lexus-es-350e.webp",
+  "largeur": 1000,
+  "hauteur": 750,
+  "alt": "Lexus ES 350e bleu-gris, vue avant trois-quarts",
+  "auteur": "JustAnotherCarDesigner",
+  "licence": "CC0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lexus_ES_VIII_001.jpg",
+  "annee": "2025"
+ },
  "lexus-rz-450e": {
   "fichier": "/images/modeles/lexus-rz-450e.webp",
   "largeur": 1000,
@@ -790,6 +1032,50 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Lexus_RZ_450e_(XEBM15)_1X7A0836.jpg",
   "annee": "2023"
+ },
+ "lotus-eletre": {
+  "fichier": "/images/modeles/lotus-eletre.webp",
+  "largeur": 1000,
+  "hauteur": 643,
+  "alt": "Lotus Eletre gris, vue avant",
+  "auteur": "Ethan Llamas",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Lotus_Eletre_EV_in_Blossom_Grey,_front_right.jpg",
+  "annee": "2024"
+ },
+ "lotus-emeya": {
+  "fichier": "/images/modeles/lotus-emeya.webp",
+  "largeur": 1000,
+  "hauteur": 621,
+  "alt": "Lotus Emeya orange, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lotus_Emeya_Auto_Zuerich_2025_DSC_3301.jpg",
+  "annee": "2025"
+ },
+ "lucid-air": {
+  "fichier": "/images/modeles/lucid-air.webp",
+  "largeur": 1000,
+  "hauteur": 557,
+  "alt": "Lucid Air blanche, vue avant trois-quarts",
+  "auteur": "Mr.choppers",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Lucid_Air_Pure_in_Stellar_White,_front_left.jpg",
+  "annee": "2024"
+ },
+ "lucid-gravity": {
+  "fichier": "/images/modeles/lucid-gravity.webp",
+  "largeur": 1000,
+  "hauteur": 753,
+  "alt": "Lucid Gravity grise, vue avant trois-quarts",
+  "auteur": "Premeditated",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
+  "annee": "2026"
  },
  "lynk-co-02": {
   "fichier": "/images/modeles/lynk-co-02.webp",
@@ -835,6 +1121,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mazda_MX-30_EV_1X7A0376.jpg",
   "annee": "2022"
  },
+ "mercedes-amg-gt-4-portes-electrique": {
+  "fichier": "/images/modeles/mercedes-amg-gt-4-portes-electrique.webp",
+  "largeur": 1000,
+  "hauteur": 552,
+  "alt": "Mercedes-AMG GT 4 portes électrique gris mat, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_590_Auto_Zuerich_2026_IMG_8538.jpg",
+  "annee": "2026"
+ },
  "mercedes-cla-electrique": {
   "fichier": "/images/modeles/mercedes-cla-electrique.webp",
   "largeur": 1000,
@@ -844,6 +1141,17 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B_avec_technologie_EQ_Limited_Edition_(55085144824).jpg",
+  "annee": "2026"
+ },
+ "mercedes-cla-shooting-brake-electrique": {
+  "fichier": "/images/modeles/mercedes-cla-shooting-brake-electrique.webp",
+  "largeur": 1000,
+  "hauteur": 509,
+  "alt": "Mercedes CLA Shooting Brake électrique blanche, vue arrière trois-quarts",
+  "auteur": "M 93",
+  "licence": "CC BY-SA 3.0 de",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_200_mit_EQ-Technologie_Shooting_Brake_AMG_Line_(X_174)_%E2%80%93_h_04062026.jpg",
   "annee": "2026"
  },
  "mercedes-classe-c-electrique": {
@@ -934,6 +1242,28 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQS_SUV_01_China_2023-04-10.jpg",
   "annee": "2023"
  },
+ "mercedes-eqt": {
+  "fichier": "/images/modeles/mercedes-eqt.webp",
+  "largeur": 1000,
+  "hauteur": 606,
+  "alt": "Mercedes EQT bordeaux, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQT_IMG_6086.jpg",
+  "annee": "2026"
+ },
+ "mercedes-glb-electrique": {
+  "fichier": "/images/modeles/mercedes-glb-electrique.webp",
+  "largeur": 1000,
+  "hauteur": 577,
+  "alt": "Mercedes GLB électrique gris, vue avant trois-quarts",
+  "auteur": "M 93",
+  "licence": "CC BY-SA 3.0 de",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLB_250%2B_mit_EQ-Technologie_AMG_Line_(X_244)_%E2%80%93_f_18042026.jpg",
+  "annee": "2026"
+ },
  "mercedes-glc-electrique": {
   "fichier": "/images/modeles/mercedes-glc-electrique.webp",
   "largeur": 1000,
@@ -943,6 +1273,17 @@
   "licence": "CC BY-SA 3.0 de",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_400_4MATIC_mit_EQ-Technologie_AMG_Line_(X_540)_%E2%80%93_f_12042026.jpg",
+  "annee": "2026"
+ },
+ "mercedes-vle": {
+  "fichier": "/images/modeles/mercedes-vle.webp",
+  "largeur": 1000,
+  "hauteur": 667,
+  "alt": "Mercedes VLE bronze, vue avant trois-quarts",
+  "auteur": "Y.Leclercq",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_VLE_-_Avant.jpg",
   "annee": "2026"
  },
  "mg-cyberster": {
@@ -956,6 +1297,28 @@
   "source": "https://commons.wikimedia.org/wiki/File:MG_Cyberster,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0135).jpg",
   "annee": "2024"
  },
+ "mg-im5": {
+  "fichier": "/images/modeles/mg-im5.webp",
+  "largeur": 1000,
+  "hauteur": 750,
+  "alt": "MG IM5 bleue, vue avant trois-quarts",
+  "auteur": "Matti Blume",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MG_IM5,_Auto_2025,_Zurich_(20251029-P1074534).jpg",
+  "annee": "2025"
+ },
+ "mg-im6": {
+  "fichier": "/images/modeles/mg-im6.webp",
+  "largeur": 1000,
+  "hauteur": 557,
+  "alt": "MG IM6 bleu-gris, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MG_IM6_Auto_Zuerich_2025_DSC_2981.jpg",
+  "annee": "2025"
+ },
  "mg-s5-ev": {
   "fichier": "/images/modeles/mg-s5-ev.webp",
   "largeur": 1000,
@@ -966,6 +1329,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:MGS5_EV_Automesse_Ludwigsburg_2025_DSC_2557.jpg",
   "annee": "2025"
+ },
+ "mg-s6-ev": {
+  "fichier": "/images/modeles/mg-s6-ev.webp",
+  "largeur": 1000,
+  "hauteur": 612,
+  "alt": "MG S6 EV gris foncé, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MG_S6_EV_IMG_8377.jpg",
+  "annee": "2026"
  },
  "mg-zs-ev": {
   "fichier": "/images/modeles/mg-zs-ev.webp",
@@ -1033,6 +1407,28 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mini_Countryman_S_Electric_U25_Classic_ALL4_Melting_Silver_-_front.jpg",
   "annee": "2025"
  },
+ "mini-john-cooper-works-electrique": {
+  "fichier": "/images/modeles/mini-john-cooper-works-electrique.webp",
+  "largeur": 1000,
+  "hauteur": 668,
+  "alt": "Mini John Cooper Works électrique noire, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mini_Hatch_(J01)_John_Cooper_Works_DSC_2850.jpg",
+  "annee": "2025"
+ },
+ "mitsubishi-eclipse-cross": {
+  "fichier": "/images/modeles/mitsubishi-eclipse-cross.webp",
+  "largeur": 1000,
+  "hauteur": 668,
+  "alt": "Mitsubishi Eclipse Cross électrique grise, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Eclipse_Cross_%28second_generation%29_Auto_Zuerich_2025_DSC_3302.jpg",
+  "annee": "2025"
+ },
  "nio-et5": {
   "fichier": "/images/modeles/nio-et5.webp",
   "largeur": 1000,
@@ -1076,6 +1472,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_(ZE2)_IMG_8770.jpg",
   "annee": "2026"
+ },
+ "nissan-micra": {
+  "fichier": "/images/modeles/nissan-micra.webp",
+  "largeur": 1000,
+  "hauteur": 660,
+  "alt": "Nissan Micra blanche à toit noir, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nissan_Micra_EV_Auto_Zuerich_2025_DSC_3187.jpg",
+  "annee": "2025"
  },
  "nissan-pixo": {
   "fichier": "/images/modeles/nissan-pixo.webp",
@@ -1132,6 +1539,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Opel_Frontera_C_Electric_Auto_Zuerich_2024_DSC_6135.jpg",
   "annee": "2024"
  },
+ "opel-grandland-electric": {
+  "fichier": "/images/modeles/opel-grandland-electric.webp",
+  "largeur": 1000,
+  "hauteur": 728,
+  "alt": "Opel Grandland Electric cuivré, vue avant trois-quarts",
+  "auteur": "Alexander-93",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Opel_Grandland_B_Electric_DSC_6030.jpg",
+  "annee": "2024"
+ },
  "opel-mokka-electric": {
   "fichier": "/images/modeles/opel-mokka-electric.webp",
   "largeur": 1000,
@@ -1142,6 +1560,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Opel_Mokka_e_im_Emsland_(2022).jpg",
   "annee": "2022"
+ },
+ "opel-mokka-gse": {
+  "fichier": "/images/modeles/opel-mokka-gse.webp",
+  "largeur": 1000,
+  "hauteur": 671,
+  "alt": "Opel Mokka GSE gris à toit noir, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Opel_Mokka_GSE_IAA_2025_DSC_1465.jpg",
+  "annee": "2025"
  },
  "peugeot-e-2008": {
   "fichier": "/images/modeles/peugeot-e-2008.webp",
@@ -1164,6 +1593,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Peugeot_e-208_facelift_Auto_Zuerich_2023_1X7A1204.jpg",
   "annee": "2023"
+ },
+ "peugeot-e-208-gti": {
+  "fichier": "/images/modeles/peugeot-e-208-gti.webp",
+  "largeur": 1000,
+  "hauteur": 674,
+  "alt": "Peugeot e-208 GTi rouge, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Peugeot_E-208_GTi_Auto_Zuerich_2025_DSC_3025.jpg",
+  "annee": "2025"
  },
  "peugeot-e-3008": {
   "fichier": "/images/modeles/peugeot-e-3008.webp",
@@ -1241,6 +1681,17 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Polestar_4_DSC_8232_(cropped).jpg",
   "annee": "2025"
+ },
+ "polestar-5": {
+  "fichier": "/images/modeles/polestar-5.webp",
+  "largeur": 1000,
+  "hauteur": 597,
+  "alt": "Polestar 5 blanche, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Polestar_5_Auto_Zuerich_2026_IMG_8557.jpg",
+  "annee": "2026"
  },
  "porsche-cayenne-electric": {
   "fichier": "/images/modeles/porsche-cayenne-electric.webp",
@@ -1429,6 +1880,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Smart_Hashtag_1_IMG_7328.jpg",
   "annee": "2023"
  },
+ "smart-2": {
+  "fichier": "/images/modeles/smart-2.webp",
+  "largeur": 1000,
+  "hauteur": 667,
+  "alt": "smart #2 rouge, vue avant trois-quarts",
+  "auteur": "Y.Leclercq",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Smart_2_-_03.jpg",
+  "annee": "2026"
+ },
  "smart-3": {
   "fichier": "/images/modeles/smart-3.webp",
   "largeur": 1000,
@@ -1450,6 +1912,17 @@
   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Smart_5_003.jpg",
   "annee": "2025"
+ },
+ "subaru-e-outback": {
+  "fichier": "/images/modeles/subaru-e-outback.webp",
+  "largeur": 1000,
+  "hauteur": 668,
+  "alt": "Subaru E-Outback bronze, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Subaru_E-Outback_Auto_Zuerich_2026_IMG_8932.jpg",
+  "annee": "2026"
  },
  "subaru-solterra": {
   "fichier": "/images/modeles/subaru-solterra.webp",
@@ -1561,6 +2034,39 @@
   "source": "https://commons.wikimedia.org/wiki/File:Toyota_C-HR%2B_Auto_Zuerich_2025_DSC_3067.jpg",
   "annee": "2025"
  },
+ "toyota-proace-verso-electric": {
+  "fichier": "/images/modeles/toyota-proace-verso-electric.webp",
+  "largeur": 1000,
+  "hauteur": 750,
+  "alt": "Toyota Proace Verso Electric blanc, vue latérale avant porte coulissante ouverte",
+  "auteur": "Ssu",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Proace_Verso_Electric_Lang_Executive_Family_Plus.jpg",
+  "annee": "2025"
+ },
+ "vinfast-vf6": {
+  "fichier": "/images/modeles/vinfast-vf6.webp",
+  "largeur": 1000,
+  "hauteur": 669,
+  "alt": "VinFast VF 6 vert foncé, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF_6_DSC_8468.jpg",
+  "annee": "2025"
+ },
+ "vinfast-vf8": {
+  "fichier": "/images/modeles/vinfast-vf8.webp",
+  "largeur": 1000,
+  "hauteur": 590,
+  "alt": "VinFast VF 8 noir, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8568.jpg",
+  "annee": "2025"
+ },
  "volkswagen-id-buzz": {
   "fichier": "/images/modeles/volkswagen-id-buzz.webp",
   "largeur": 1000,
@@ -1581,6 +2087,28 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Cross_au_Mondial_de_l%27Auto_2026_(01).jpg",
+  "annee": "2026"
+ },
+ "volkswagen-id-polo-gti": {
+  "fichier": "/images/modeles/volkswagen-id-polo-gti.webp",
+  "largeur": 1000,
+  "hauteur": 606,
+  "alt": "Volkswagen ID. Polo GTI rouge, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.Polo_GTI_Auto_Zuerich_2026_IMG_9218.jpg",
+  "annee": "2026"
+ },
+ "volkswagen-id-tiguan": {
+  "fichier": "/images/modeles/volkswagen-id-tiguan.webp",
+  "largeur": 1000,
+  "hauteur": 669,
+  "alt": "Volkswagen ID. Tiguan jaune, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.Tiguan_Auto_Zuerich_2026_IMG_8591.jpg",
   "annee": "2026"
  },
  "volkswagen-id2": {
@@ -1637,6 +2165,28 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_IAA_2023_1X7A0375.jpg",
   "annee": "2023"
+ },
+ "volkswagen-id7-tourer": {
+  "fichier": "/images/modeles/volkswagen-id7-tourer.webp",
+  "largeur": 1000,
+  "hauteur": 541,
+  "alt": "Volkswagen ID.7 Tourer noire, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_Tourer_DSC_7489.jpg",
+  "annee": "2025"
+ },
+ "volvo-ec40": {
+  "fichier": "/images/modeles/volvo-ec40.webp",
+  "largeur": 1000,
+  "hauteur": 667,
+  "alt": "Volvo EC40 beige, vue avant trois-quarts",
+  "auteur": "Bene Riobó",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Volvo_EC40.jpg",
+  "annee": "2026"
  },
  "volvo-es90": {
   "fichier": "/images/modeles/volvo-es90.webp",
@@ -1715,6 +2265,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:XPeng_G9_IAA_2023_1X7A0606.jpg",
   "annee": "2023"
  },
+ "xpeng-l03": {
+  "fichier": "/images/modeles/xpeng-l03.webp",
+  "largeur": 1000,
+  "hauteur": 700,
+  "alt": "Xpeng L03 gris Rock Gray, vue avant trois-quarts",
+  "auteur": "Ethan Llamas",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:XPeng_L03_EV_Standard_Range_Rock_Gray_01.jpg",
+  "annee": "2026"
+ },
  "xpeng-p7-plus": {
   "fichier": "/images/modeles/xpeng-p7-plus.webp",
   "largeur": 1000,
@@ -1736,6 +2297,28 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Mobileye_Zeekr_001,_IAA_Summit_2023,_Munich_(P1120233-RR).jpg",
   "annee": "2023"
+ },
+ "zeekr-7gt": {
+  "fichier": "/images/modeles/zeekr-7gt.webp",
+  "largeur": 1000,
+  "hauteur": 555,
+  "alt": "Zeekr 7GT blanc, vue avant trois-quarts",
+  "auteur": "Alexander Migl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zeekr_7GT_Auto_Zuerich_2026_IMG_8738.jpg",
+  "annee": "2026"
+ },
+ "zeekr-7x": {
+  "fichier": "/images/modeles/zeekr-7x.webp",
+  "largeur": 1000,
+  "hauteur": 750,
+  "alt": "Zeekr 7X noir, vue avant trois-quarts",
+  "auteur": "JustAnotherCarDesigner",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Zeekr_7X_facelift_001.jpg",
+  "annee": "2025"
  },
  "zeekr-x": {
   "fichier": "/images/modeles/zeekr-x.webp",
