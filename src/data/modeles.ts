@@ -1,7 +1,7 @@
 import { COUP_DE_POUCE, eur } from "./aides-2026";
 
 export type Origine = "FR" | "EU" | "Chine" | "US";
-export type StatutModele = "dispo" | "a-venir";
+export type StatutModele = "dispo" | "a-venir" | "arrete"; // arrete : plus vendu neuf en France, page gardée
 
 export interface Modele {
   slug: string;
@@ -53,19 +53,19 @@ const catalogue: Modele[] = [
     modele: "Renault 5 E-Tech",
     marque: "Renault",
     marqueSlug: "renault",
-    prixBase: 25000,
+    prixBase: 28490,
     prixOccasion: null,
-    autonomieWLTP: 400,
-    autonomieReelle: 320,
-    batterieKwh: 52,
+    autonomieWLTP: 312,
+    autonomieReelle: 250,
+    batterieKwh: 40,
     conso: 14.9,
-    puissanceCh: 150,
-    puissanceKw: 110,
-    chargeRapideKw: 100,
+    puissanceCh: 120,
+    puissanceKw: 90,
+    chargeRapideKw: 80,
     tempsChargeRapide: "30 min (15-80 %)",
     tempsChargeAC: "3h45 (10-100 % sur 11 kW)",
     coffre: 326,
-    poids: 1449,
+    poids: 1372,
     longueur: 3922,
     segment: "citadine",
     origine: "FR",
@@ -75,9 +75,9 @@ const catalogue: Modele[] = [
     annee: 2024,
     description: `La Renault 5 E-Tech marque le grand retour d'une icône française sous forme 100 % électrique. Produite à Douai (Hauts-de-France) sur la plateforme AmpR Small, elle incarne la stratégie de Renault pour démocratiser la voiture électrique en Europe. Avec un design néo-rétro signé Gilles Vidal, elle séduit autant par son style que par sa fiche technique équilibrée.
 
-Disponible en deux niveaux de batterie (40 kWh / 300 km WLTP et 52 kWh / 400 km WLTP), la Renault 5 E-Tech cible les conducteurs urbains et périurbains qui souhaitent passer à l'électrique sans compromis sur le budget. Son prix d'entrée à 25 000 € en fait l'une des citadines électriques les plus compétitives du marché français.
+Disponible en plusieurs niveaux de batterie (40 kWh / 312 km WLTP et 52 kWh / jusqu'à 430 km WLTP), la Renault 5 E-Tech cible les conducteurs urbains et périurbains qui souhaitent passer à l'électrique sans compromis sur le budget. Son prix catalogue d'entrée à 28 490 € en fait l'une des citadines électriques les plus compétitives du marché français.
 
-Côté recharge, la plateforme AmpR Small accepte la charge rapide DC jusqu'à 100 kW, permettant de récupérer 200 km d'autonomie en environ 30 minutes. En courant alternatif, le chargeur embarqué de 11 kW permet une recharge complète en moins de 4 heures sur une borne domestique ou publique adaptée.
+Côté recharge, la plateforme AmpR Small accepte la charge rapide DC jusqu'à 100 kW (80 kW avec la batterie de 40 kWh), permettant de récupérer 200 km d'autonomie en environ 30 minutes. En courant alternatif, le chargeur embarqué de 11 kW permet une recharge complète en moins de 4 heures sur une borne domestique ou publique adaptée.
 
 La Renault 5 E-Tech embarque le système multimédia openR link basé sur Google, avec Google Maps, Google Assistant et le Google Play Store intégrés. L'instrumentation numérique de 10 pouces et l'écran central de 10,1 pouces offrent une expérience connectée moderne.
 
@@ -92,18 +92,18 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Design néo-rétro réussi et identité forte",
       "Fabrication française (Douai), éligible à la prime coup de pouce CEE",
       "Rapport prix/autonomie parmi les meilleurs du marché",
-      "Charge rapide 100 kW (30 min 15-80 %)",
+      "Charge rapide 80 à 100 kW selon batterie (30 min 15-80 %)",
       "Système multimédia openR link (Google intégré)",
       "Comportement routier dynamique grâce au centre de gravité bas",
     ],
     pointsFaibles: [
       "Coffre limité à 326 litres (pas de frunk)",
-      "Pas de version longue autonomie au-dessus de 400 km WLTP",
+      "Pas de version longue autonomie au-dessus de 430 km WLTP",
       "Places arrière justes pour les grands gabarits",
       "Pas encore de données fiabilité long terme (modèle récent)",
     ],
     source: "https://www.renault.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── RENAULT 4 E-TECH ─────────────────────────────────────────────
@@ -112,20 +112,20 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Renault 4 E-Tech",
     marque: "Renault",
     marqueSlug: "renault",
-    prixBase: 28700,
+    prixBase: 29990,
     prixOccasion: null,
-    autonomieWLTP: 400,
-    autonomieReelle: 320,
-    batterieKwh: 52,
+    autonomieWLTP: 310,
+    autonomieReelle: 250,
+    batterieKwh: 40,
     conso: 15.2,
-    puissanceCh: 150,
-    puissanceKw: 110,
-    chargeRapideKw: 100,
+    puissanceCh: 120,
+    puissanceKw: 90,
+    chargeRapideKw: 80,
     tempsChargeRapide: "30 min (15-80 %)",
     tempsChargeAC: "3h45 (10-100 % sur 11 kW)",
     coffre: 420,
-    poids: 1510,
-    longueur: 4140,
+    poids: 1410,
+    longueur: 4144,
     segment: "SUV-urbain",
     origine: "FR",
     aidesEligible: true,
@@ -145,7 +145,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Design qui peut diviser (moins iconique que la R5)",
     ],
     source: "https://www.renault.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── RENAULT TWINGO E-TECH ────────────────────────────────────────
@@ -154,39 +154,39 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Renault Twingo E-Tech",
     marque: "Renault",
     marqueSlug: "renault",
-    prixBase: 20000,
+    prixBase: 19490,
     prixOccasion: null,
-    autonomieWLTP: 300,
-    autonomieReelle: 240,
-    batterieKwh: 40,
+    autonomieWLTP: 263,
+    autonomieReelle: 210,
+    batterieKwh: 27.5,
     conso: 14.0,
-    puissanceCh: 113,
-    puissanceKw: 83,
-    chargeRapideKw: 80,
+    puissanceCh: 80,
+    puissanceKw: 60,
+    chargeRapideKw: 50,
     tempsChargeRapide: "30 min (15-80 %)",
     tempsChargeAC: "4h (10-100 % sur 11 kW)",
-    coffre: 270,
-    poids: 1350,
-    longueur: 3760,
+    coffre: 305,
+    poids: 1200,
+    longueur: 3789,
     segment: "mini-citadine",
-    origine: "FR",
+    origine: "EU",
     aidesEligible: true,
     note: 8,
-    tags: ["pas-cher", "petite-voiture", "citadine", "made-in-france"],
+    tags: ["pas-cher", "petite-voiture", "citadine", "made-in-europe"],
     annee: 2026,
-    description: `La Renault Twingo E-Tech est la future citadine électrique d'entrée de gamme de Renault, annoncée sous la barre des 20 000 € avant aides. Basée sur une version simplifiée de la plateforme AmpR Small, elle vise à devenir la voiture électrique la moins chère produite en Europe.`,
+    description: `La Renault Twingo E-Tech est la citadine électrique d'entrée de gamme de Renault, vendue à partir de 19 490 € avant aides. Basée sur une version simplifiée de la plateforme AmpR Small, elle est assemblée dans l'usine Revoz de Novo Mesto, en Slovénie, comme sa cousine la Nissan Pixo. Ses 27,5 kWh de batterie LFP donnent 263 km WLTP, assez pour la semaine d'un conducteur urbain qui recharge chez lui.`,
     pointsForts: [
-      "Prix annoncé sous 20 000 €",
+      "Prix catalogue de 19 490 € avant aides",
       "Gabarit ultra-compact pour la ville",
-      "Production européenne prévue",
+      "Recharge rapide 15-80 % en 28 minutes",
     ],
     pointsFaibles: [
-      "Pas encore en vente (lancement prévu 2026)",
-      "Autonomie limitée à 300 km WLTP",
-      "Fiche technique encore provisoire",
+      "Charge rapide limitée à 50 kW",
+      "Autonomie limitée à 263 km WLTP",
+      "Petite batterie de 27,5 kWh",
     ],
     source: "https://www.renault.fr/vehicules-electriques.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── RENAULT MEGANE E-TECH ────────────────────────────────────────
@@ -195,19 +195,19 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Renault Mégane E-Tech",
     marque: "Renault",
     marqueSlug: "renault",
-    prixBase: 37200,
+    prixBase: 37900,
     prixOccasion: 24000,
-    autonomieWLTP: 470,
-    autonomieReelle: 370,
-    batterieKwh: 60,
+    autonomieWLTP: 501,
+    autonomieReelle: 395,
+    batterieKwh: 67,
     conso: 15.5,
     puissanceCh: 220,
     puissanceKw: 160,
-    chargeRapideKw: 130,
+    chargeRapideKw: 165,
     tempsChargeRapide: "30 min (15-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 7,4 kW)",
     coffre: 440,
-    poids: 1636,
+    poids: 1772,
     longueur: 4200,
     segment: "compacte",
     origine: "FR",
@@ -215,10 +215,10 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["compacte", "grande-autonomie", "made-in-france"],
     annee: 2022,
-    description: `La Renault Mégane E-Tech Electric est la première voiture électrique de Renault construite sur la plateforme CMF-EV. Avec son profil de crossover compact, sa batterie ultra-fine de 60 kWh et sa charge rapide à 130 kW, elle se positionne face aux Volkswagen ID.3 et Peugeot e-308.`,
+    description: `La Renault Mégane E-Tech Electric est la première voiture électrique de Renault construite sur la plateforme CMF-EV. Avec son profil de crossover compact, sa nouvelle batterie de 67 kWh (jusqu'à 501 km WLTP) et sa charge rapide à 165 kW, elle se positionne face aux Volkswagen ID.3 et Peugeot e-308.`,
     pointsForts: [
       "Batterie ultra-fine, habitabilité préservée",
-      "Charge rapide 130 kW",
+      "Charge rapide 165 kW",
       "Système openR link avec Google intégré",
       "Bon comportement routier",
     ],
@@ -228,7 +228,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Autonomie réelle en dessous des 400 km sur autoroute",
     ],
     source: "https://www.renault.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── RENAULT SCENIC E-TECH ────────────────────────────────────────
@@ -237,19 +237,19 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Renault Scénic E-Tech",
     marque: "Renault",
     marqueSlug: "renault",
-    prixBase: 41700,
+    prixBase: 39990,
     prixOccasion: null,
-    autonomieWLTP: 625,
-    autonomieReelle: 490,
-    batterieKwh: 87,
+    autonomieWLTP: 467,
+    autonomieReelle: 365,
+    batterieKwh: 67,
     conso: 16.2,
     puissanceCh: 220,
     puissanceKw: 160,
-    chargeRapideKw: 150,
+    chargeRapideKw: 165,
     tempsChargeRapide: "35 min (15-80 %)",
     tempsChargeAC: "9h (0-100 % sur 11 kW)",
     coffre: 545,
-    poids: 1874,
+    poids: 1841,
     longueur: 4470,
     segment: "SUV-familial",
     origine: "FR",
@@ -257,20 +257,20 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 9,
     tags: ["familiale", "grande-autonomie", "SUV", "made-in-france"],
     annee: 2024,
-    description: `Le Renault Scénic E-Tech est le premier SUV familial 100 % électrique de Renault. Avec sa batterie de 87 kWh offrant jusqu'à 625 km d'autonomie WLTP, il est l'un des véhicules électriques les plus endurants du marché. Son coffre de 545 litres et son habitabilité familiale en font un choix pertinent pour les familles.`,
+    description: `Le Renault Scénic E-Tech est le premier SUV familial 100 % électrique de Renault. Avec jusqu'à 642 km d'autonomie WLTP en grande autonomie (467 km avec la batterie de 67 kWh de la version d'entrée), il est l'un des véhicules électriques les plus endurants du marché. Son coffre de 545 litres et son habitabilité familiale en font un choix pertinent pour les familles.`,
     pointsForts: [
-      "Autonomie de référence : 625 km WLTP",
+      "Autonomie de référence : jusqu'à 642 km WLTP",
       "Coffre généreux de 545 litres",
-      "Charge rapide 150 kW",
+      "Charge rapide jusqu'à 165 kW",
       "5 étoiles Euro NCAP (meilleur score 2024)",
     ],
     pointsFaibles: [
-      "Prix d'entrée supérieur à 41 000 €",
-      "Poids élevé (1 874 kg)",
+      "Prix d'entrée proche de 40 000 € avant aides",
+      "Poids élevé (1 841 kg à vide)",
       "Consommation sur autoroute plus importante",
     ],
     source: "https://www.renault.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── PEUGEOT e-208 ────────────────────────────────────────────────
@@ -279,14 +279,14 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Peugeot e-208",
     marque: "Peugeot",
     marqueSlug: "peugeot",
-    prixBase: 33470,
+    prixBase: 28400,
     prixOccasion: 19000,
-    autonomieWLTP: 400,
-    autonomieReelle: 310,
-    batterieKwh: 51,
+    autonomieWLTP: 363,
+    autonomieReelle: 280,
+    batterieKwh: 46.3,
     conso: 15.1,
-    puissanceCh: 156,
-    puissanceKw: 115,
+    puissanceCh: 136,
+    puissanceKw: 100,
     chargeRapideKw: 100,
     tempsChargeRapide: "25 min (20-80 %)",
     tempsChargeAC: "5h15 (0-100 % sur 11 kW)",
@@ -299,20 +299,20 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["citadine", "pas-cher", "made-in-france"],
     annee: 2024,
-    description: `La Peugeot e-208 est la citadine électrique best-seller de Peugeot. Restylée en 2024 avec une batterie de 51 kWh (contre 50 kWh auparavant) et un moteur de 156 ch, elle offre jusqu'à 400 km d'autonomie WLTP. Son i-Cockpit 3D et son design félin en font l'une des citadines les plus désirables du segment.`,
+    description: `La Peugeot e-208 est la citadine électrique best-seller de Peugeot. Restylée en 2024, elle existe en 136 ch (46 kWh, 363 km WLTP) et en 156 ch (51 kWh, jusqu'à 433 km WLTP). Son i-Cockpit 3D et son design félin en font l'une des citadines les plus désirables du segment.`,
     pointsForts: [
       "Design séduisant avec i-Cockpit",
-      "400 km d'autonomie WLTP (version 2024)",
+      "Jusqu'à 433 km d'autonomie WLTP (version 156 ch)",
       "Bonne tenue de route",
       "Large réseau Peugeot en France",
     ],
     pointsFaibles: [
-      "Prix supérieur à la Renault 5 E-Tech",
+      "Version d'entrée limitée à 363 km WLTP",
       "Coffre limité à 309 litres",
       "Charge rapide plafonnée à 100 kW",
     ],
     source: "https://www.peugeot.fr/nos-vehicules/e-208.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── CITROËN ë-C3 ─────────────────────────────────────────────────
@@ -321,16 +321,16 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Citroën ë-C3",
     marque: "Citroën",
     marqueSlug: "citroen",
-    prixBase: 23300,
+    prixBase: 20390,
     prixOccasion: null,
-    autonomieWLTP: 320,
-    autonomieReelle: 260,
-    batterieKwh: 44,
+    autonomieWLTP: 205,
+    autonomieReelle: 165,
+    batterieKwh: 30,
     conso: 15.3,
     puissanceCh: 113,
     puissanceKw: 83,
-    chargeRapideKw: 100,
-    tempsChargeRapide: "26 min (20-80 %)",
+    chargeRapideKw: 30,
+    tempsChargeRapide: "36 min (20-80 %)",
     tempsChargeAC: "4h10 (0-100 % sur 11 kW)",
     coffre: 310,
     poids: 1416,
@@ -341,20 +341,20 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["pas-cher", "citadine", "petite-voiture"],
     annee: 2024,
-    description: `La Citroën ë-C3 est la citadine électrique abordable du groupe Stellantis, construite sur la plateforme Smart Car. Avec un prix d'entrée à 23 300 €, elle vise à démocratiser l'accès à la voiture électrique. Son confort de suspension (programme Citroën Advanced Comfort) est un atout distinctif.`,
+    description: `La Citroën ë-C3 est la citadine électrique abordable du groupe Stellantis, construite sur la plateforme Smart Car. Avec un prix d'entrée à 20 390 € (version autonomie urbaine 30 kWh), elle vise à démocratiser l'accès à la voiture électrique. Son confort de suspension (programme Citroën Advanced Comfort) est un atout distinctif.`,
     pointsForts: [
-      "Prix très compétitif à 23 300 €",
+      "Prix très compétitif à 20 390 €",
       "Confort de suspension Citroën Advanced Comfort",
       "Design moderne et spacieux pour le segment",
-      "Charge rapide 100 kW",
+      "Charge rapide 100 kW en autonomie confort (30 kW en version d'entrée)",
     ],
     pointsFaibles: [
-      "Autonomie limitée à 320 km WLTP",
+      "Autonomie limitée à 205 km WLTP en version 30 kWh (325 km en 44 kWh)",
       "Équipement de série basique sur la version d'entrée",
       "Pas de compteur numérique sur la version de base",
     ],
     source: "https://www.citroen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── CITROËN AMI ──────────────────────────────────────────────────
@@ -363,17 +363,17 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Citroën Ami",
     marque: "Citroën",
     marqueSlug: "citroen",
-    prixBase: 7990,
+    prixBase: 8490,
     prixOccasion: 5500,
     autonomieWLTP: 75,
     autonomieReelle: 60,
-    batterieKwh: 5.5,
+    batterieKwh: 5.4,
     conso: 7.3,
     puissanceCh: 8,
     puissanceKw: 6,
     chargeRapideKw: 0,
     tempsChargeRapide: "Non compatible",
-    tempsChargeAC: "3h (0-100 % sur prise domestique)",
+    tempsChargeAC: "4h (0-100 % sur prise domestique)",
     coffre: 63,
     poids: 485,
     longueur: 2410,
@@ -383,11 +383,11 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 7,
     tags: ["sans-permis", "pas-cher", "petite-voiture"],
     annee: 2021,
-    description: `La Citroën Ami est un quadricycle léger électrique accessible dès 14 ans (avec permis AM). Avec un prix de 7 990 € et une recharge sur prise domestique en 3 heures, c'est la solution de mobilité urbaine la plus économique. Sa vitesse maximale de 45 km/h la destine exclusivement à la ville.`,
+    description: `La Citroën Ami est un quadricycle léger électrique accessible dès 14 ans (avec permis AM). Avec un prix de 8 490 € et une recharge sur prise domestique en 4 heures, c'est la solution de mobilité urbaine la plus économique. Sa vitesse maximale de 45 km/h la destine exclusivement à la ville.`,
     pointsForts: [
-      "Prix imbattable à 7 990 €",
+      "Prix imbattable à 8 490 €",
       "Accessible dès 14 ans (permis AM)",
-      "Recharge sur prise domestique en 3h",
+      "Recharge sur prise domestique en 4h",
       "Encombrement minimal pour la ville",
     ],
     pointsFaibles: [
@@ -397,7 +397,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Pas de climatisation ni chauffage performant",
     ],
     source: "https://www.citroen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── FIAT 500e ─────────────────────────────────────────────────────
@@ -406,14 +406,14 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Fiat 500e",
     marque: "Fiat",
     marqueSlug: "fiat",
-    prixBase: 30400,
+    prixBase: 28900,
     prixOccasion: 18000,
-    autonomieWLTP: 321,
-    autonomieReelle: 250,
-    batterieKwh: 42,
+    autonomieWLTP: 190,
+    autonomieReelle: 150,
+    batterieKwh: 24,
     conso: 14.7,
-    puissanceCh: 118,
-    puissanceKw: 87,
+    puissanceCh: 95,
+    puissanceKw: 70,
     chargeRapideKw: 85,
     tempsChargeRapide: "25 min (20-80 %)",
     tempsChargeAC: "6h15 (0-100 % sur 7,4 kW)",
@@ -436,11 +436,11 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     pointsFaibles: [
       "Coffre minuscule (185 L)",
       "Prix élevé pour le segment",
-      "Autonomie réelle autour de 250 km",
+      "Autonomie de 190 km WLTP en version 24 kWh (334 km en 118 ch)",
       "Charge rapide limitée à 85 kW",
     ],
     source: "https://www.fiat.fr/500e",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── DACIA SPRING ─────────────────────────────────────────────────
@@ -495,41 +495,41 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Tesla Model Y",
     marque: "Tesla",
     marqueSlug: "tesla",
-    prixBase: 44990,
+    prixBase: 40990,
     prixOccasion: 30000,
-    autonomieWLTP: 533,
-    autonomieReelle: 420,
+    autonomieWLTP: 525,
+    autonomieReelle: 415,
     batterieKwh: 75,
     conso: 15.7,
     puissanceCh: 299,
     puissanceKw: 220,
-    chargeRapideKw: 250,
+    chargeRapideKw: 175,
     tempsChargeRapide: "25 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
     coffre: 854,
-    poids: 1979,
-    longueur: 4751,
+    poids: 1906,
+    longueur: 4790,
     segment: "SUV-compact",
     origine: "EU",
     aidesEligible: true,
     note: 9,
     tags: ["SUV", "familiale", "grande-autonomie"],
     annee: 2025,
-    description: `Le Tesla Model Y est le SUV électrique le plus vendu au monde. Restylé en 2025 (« Juniper »), il gagne un intérieur revu, un écran passager, et une autonomie en hausse. Sa charge rapide à 250 kW sur le réseau Supercharger et son réseau de recharge propriétaire restent des atouts majeurs.`,
+    description: `Le Tesla Model Y est le SUV électrique le plus vendu au monde. Restylé en 2025 (« Juniper »), il gagne un intérieur revu, un écran passager, et une autonomie en hausse. Sa charge rapide jusqu'à 175 kW sur le réseau Supercharger et son réseau de recharge propriétaire restent des atouts majeurs.`,
     pointsForts: [
       "SUV électrique le plus vendu au monde",
-      "Charge rapide 250 kW (Supercharger)",
+      "Charge rapide 175 kW (Supercharger)",
       "Coffre très généreux (854 L)",
       "Autopilot de série, mises à jour OTA",
     ],
     pointsFaibles: [
-      "Prix élevé (à partir de 44 990 €)",
+      "Prix élevé (à partir de 40 990 €)",
       "Qualité de finition parfois critiquée",
       "SAV Tesla perfectible en France",
       "Pas de CarPlay / Android Auto",
     ],
     source: "https://www.tesla.com/fr_fr/modely",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── TESLA MODEL 3 ────────────────────────────────────────────────
@@ -538,31 +538,31 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Tesla Model 3",
     marque: "Tesla",
     marqueSlug: "tesla",
-    prixBase: 39990,
+    prixBase: 36990,
     prixOccasion: 26000,
-    autonomieWLTP: 513,
-    autonomieReelle: 410,
+    autonomieWLTP: 572,
+    autonomieReelle: 455,
     batterieKwh: 60,
-    conso: 13.5,
+    conso: 12.2,
     puissanceCh: 283,
     puissanceKw: 208,
-    chargeRapideKw: 250,
+    chargeRapideKw: 175,
     tempsChargeRapide: "25 min (10-80 %)",
     tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
-    coffre: 561,
-    poids: 1761,
+    coffre: 682,
+    poids: 1772,
     longueur: 4720,
     segment: "berline",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 9,
     tags: ["berline", "grande-autonomie"],
     annee: 2024,
-    description: `La Tesla Model 3 « Highland » (restylée 2024) est la berline électrique de référence. Avec un intérieur entièrement revu, un éclairage ambiant configurable et une autonomie atteignant 513 km WLTP, elle reste la porte d'entrée la plus aboutie dans l'univers Tesla.`,
+    description: `La Tesla Model 3 « Highland » (restylée 2024) est la berline électrique de référence. Avec un intérieur entièrement revu, un éclairage ambiant configurable et une autonomie atteignant 572 km WLTP en Propulsion, elle reste la porte d'entrée la plus aboutie dans l'univers Tesla.`,
     pointsForts: [
-      "Autonomie de référence (513 km WLTP)",
-      "Réseau Supercharger (250 kW)",
-      "Faible consommation (13,5 kWh/100)",
+      "Autonomie de référence (572 km WLTP)",
+      "Réseau Supercharger (175 kW en Propulsion)",
+      "Faible consommation (12,2 kWh/100)",
       "Mises à jour OTA régulières",
     ],
     pointsFaibles: [
@@ -572,7 +572,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Suspension ferme sur mauvaise route",
     ],
     source: "https://www.tesla.com/fr_fr/model3",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── VOLKSWAGEN ID.4 ──────────────────────────────────────────────
@@ -581,19 +581,19 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Volkswagen ID.4",
     marque: "Volkswagen",
     marqueSlug: "volkswagen",
-    prixBase: 42990,
+    prixBase: 42000,
     prixOccasion: 28000,
-    autonomieWLTP: 572,
-    autonomieReelle: 430,
-    batterieKwh: 77,
+    autonomieWLTP: 433,
+    autonomieReelle: 325,
+    batterieKwh: 58,
     conso: 15.8,
-    puissanceCh: 286,
-    puissanceKw: 210,
-    chargeRapideKw: 175,
-    tempsChargeRapide: "28 min (10-80 %)",
-    tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
+    puissanceCh: 190,
+    puissanceKw: 140,
+    chargeRapideKw: 105,
+    tempsChargeRapide: "26 min (10-80 %)",
+    tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
     coffre: 543,
-    poids: 2124,
+    poids: 2065,
     longueur: 4584,
     segment: "SUV-compact",
     origine: "EU",
@@ -601,21 +601,21 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["SUV", "familiale", "grande-autonomie"],
     annee: 2024,
-    description: `Le Volkswagen ID.4 est le SUV compact électrique de Volkswagen, basé sur la plateforme MEB. Avec sa batterie de 77 kWh et jusqu'à 572 km d'autonomie WLTP, il offre un habitacle spacieux et une conduite confortable. La version restylée 2024 améliore le système d'infodivertissement et la charge rapide.`,
+    description: `Le Volkswagen ID.4 est le SUV compact électrique de Volkswagen, basé sur la plateforme MEB. En version d'entrée Pure, sa batterie de 58 kWh nets offre 433 km d'autonomie WLTP, et jusqu'à 569 km avec la batterie de 77 kWh ; il propose un habitacle spacieux et une conduite confortable. La version restylée 2024 améliore le système d'infodivertissement et la charge rapide.`,
     pointsForts: [
       "Habitacle spacieux et familial",
-      "Grande autonomie (572 km WLTP)",
+      "Jusqu'à 569 km WLTP (batterie 77 kWh)",
       "Confort de conduite",
       "Réseau de concessionnaires dense",
     ],
     pointsFaibles: [
       "Logiciel d'infodivertissement perfectible",
-      "Poids élevé (2 124 kg)",
+      "Poids élevé (2 065 kg en version d'entrée)",
       "Design extérieur conservateur",
       "Prix en hausse sur les dernières séries",
     ],
     source: "https://www.volkswagen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── SKODA ELROQ ──────────────────────────────────────────────────
@@ -624,19 +624,19 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Skoda Elroq",
     marque: "Skoda",
     marqueSlug: "skoda",
-    prixBase: 33900,
+    prixBase: 36460,
     prixOccasion: null,
-    autonomieWLTP: 560,
-    autonomieReelle: 420,
-    batterieKwh: 77,
+    autonomieWLTP: 452,
+    autonomieReelle: 340,
+    batterieKwh: 58,
     conso: 15.6,
-    puissanceCh: 286,
-    puissanceKw: 210,
-    chargeRapideKw: 175,
-    tempsChargeRapide: "28 min (10-80 %)",
+    puissanceCh: 190,
+    puissanceKw: 140,
+    chargeRapideKw: 105,
+    tempsChargeRapide: "26 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
-    coffre: 490,
-    poids: 2030,
+    coffre: 470,
+    poids: 2035,
     longueur: 4488,
     segment: "SUV-compact",
     origine: "EU",
@@ -647,8 +647,8 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     description: `Le Skoda Elroq est le SUV compact électrique de Skoda, cousin technique du Volkswagen ID.4 mais proposé à un tarif plus agressif. Son rapport équipement/prix et son coffre généreux en font une alternative pragmatique dans le segment.`,
     pointsForts: [
       "Rapport qualité-prix excellent",
-      "Coffre généreux (490 L)",
-      "Grande autonomie (560 km WLTP)",
+      "Coffre généreux (470 L)",
+      "Grande autonomie (jusqu'à 576 km WLTP en batterie 85)",
       "Astuces « Simply Clever » Skoda",
     ],
     pointsFaibles: [
@@ -657,7 +657,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Réseau Skoda moins dense que VW en France",
     ],
     source: "https://www.skoda.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── KIA EV3 ──────────────────────────────────────────────────────
@@ -666,11 +666,11 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Kia EV3",
     marque: "Kia",
     marqueSlug: "kia",
-    prixBase: 35990,
+    prixBase: 36490,
     prixOccasion: null,
-    autonomieWLTP: 600,
-    autonomieReelle: 460,
-    batterieKwh: 81.4,
+    autonomieWLTP: 436,
+    autonomieReelle: 335,
+    batterieKwh: 58.3,
     conso: 15.2,
     puissanceCh: 204,
     puissanceKw: 150,
@@ -682,24 +682,24 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     longueur: 4300,
     segment: "SUV-compact",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 9,
     tags: ["SUV", "grande-autonomie", "familiale"],
     annee: 2025,
-    description: `Le Kia EV3 est le SUV compact électrique de Kia, proposé avec une batterie de 81,4 kWh offrant jusqu'à 600 km d'autonomie WLTP. C'est l'un des meilleurs rapports autonomie/prix du marché. La plateforme E-GMP de Hyundai-Kia permet une architecture 800V pour une recharge rapide efficace.`,
+    description: `Le Kia EV3 est le SUV compact électrique de Kia, proposé à partir de 36 490 € avec une batterie de 58,3 kWh (436 km WLTP) ou de 81,4 kWh offrant jusqu'à 605 km d'autonomie WLTP. C'est l'un des meilleurs rapports autonomie/prix du marché. La plateforme E-GMP de Hyundai-Kia permet une architecture 800V pour une recharge rapide efficace.`,
     pointsForts: [
-      "600 km d'autonomie WLTP",
+      "Jusqu'à 605 km d'autonomie WLTP (81,4 kWh)",
       "Architecture 800V (charge ultra-rapide)",
       "Garantie 7 ans Kia",
       "Rapport autonomie/prix imbattable",
     ],
     pointsFaibles: [
       "Charge rapide plafonnée à 128 kW (vs 240 kW sur EV6)",
-      "Pas de transmission intégrale",
+      "Transmission intégrale (265 ch) réservée à la grande batterie",
       "Réseau Kia moins dense en France",
     ],
     source: "https://www.kia.com/fr/modeles/ev3.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── KIA SOUL EV ──────────────────────────────────────────────────
@@ -724,7 +724,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     longueur: 4195,
     segment: "crossover",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 7,
     tags: ["crossover"],
     annee: 2023,
@@ -742,7 +742,8 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Peu de mises à jour récentes",
     ],
     source: "https://www.kia.com/fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BYD DOLPHIN SURF ─────────────────────────────────────────────
@@ -751,18 +752,18 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "BYD Dolphin Surf",
     marque: "BYD",
     marqueSlug: "byd",
-    prixBase: 25000,
+    prixBase: 24490,
     prixOccasion: null,
-    autonomieWLTP: 427,
-    autonomieReelle: 340,
-    batterieKwh: 60.4,
+    autonomieWLTP: 322,
+    autonomieReelle: 255,
+    batterieKwh: 43.2,
     conso: 15.5,
     puissanceCh: 204,
     puissanceKw: 150,
-    chargeRapideKw: 88,
-    tempsChargeRapide: "30 min (10-80 %)",
+    chargeRapideKw: 85,
+    tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
-    coffre: 440,
+    coffre: 308,
     poids: 1620,
     longueur: 4290,
     segment: "compacte",
@@ -771,21 +772,21 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["pas-cher", "chinoise", "compacte"],
     annee: 2025,
-    description: `La BYD Dolphin Surf (anciennement Seal U / Sea Lion 06 en Chine) est la compacte électrique de BYD positionnée face à la Renault Mégane E-Tech et la VW ID.3. Avec sa batterie Blade LFP et un prix agressif, elle illustre l'offensive des constructeurs chinois en Europe.`,
+    description: `La BYD Dolphin Surf est la citadine électrique d'entrée de gamme de BYD, cinq places, posée sur l'e-Platform 3.0. La version Boost (24 490 € hors remise) reçoit une batterie Blade de 43,2 kWh pour 322 km WLTP et se recharge de 10 à 80 % en 30 minutes jusqu'à 85 kW. Son coffre de 308 L grimpe à 1 037 L sièges rabattus.`,
     pointsForts: [
-      "Prix agressif pour une compacte",
+      "Prix serré pour une citadine (24 490 € en Boost)",
       "Batterie Blade LFP (sécurité, longévité)",
-      "Bonne autonomie (427 km WLTP)",
+      "Autonomie correcte pour une citadine (322 km WLTP en Boost)",
       "Équipement riche de série",
     ],
     pointsFaibles: [
       "Non éligible à la prime coup de pouce CEE (fabriquée en Chine)",
       "Réseau de distribution BYD encore limité en France",
       "Image de marque encore méconnue",
-      "Charge rapide plafonnée à 88 kW",
+      "Charge rapide plafonnée à 85 kW",
     ],
     source: "https://www.byd.com/fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BYD DOLPHIN ──────────────────────────────────────────────────
@@ -794,7 +795,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "BYD Dolphin",
     marque: "BYD",
     marqueSlug: "byd",
-    prixBase: 29990,
+    prixBase: 34990,
     prixOccasion: 22000,
     autonomieWLTP: 427,
     autonomieReelle: 340,
@@ -828,7 +829,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Charge rapide limitée à 88 kW",
     ],
     source: "https://www.byd.com/fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BYD SEAL ─────────────────────────────────────────────────────
@@ -837,7 +838,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "BYD Seal",
     marque: "BYD",
     marqueSlug: "byd",
-    prixBase: 41990,
+    prixBase: 47990,
     prixOccasion: null,
     autonomieWLTP: 570,
     autonomieReelle: 440,
@@ -846,9 +847,9 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     puissanceCh: 313,
     puissanceKw: 230,
     chargeRapideKw: 150,
-    tempsChargeRapide: "25 min (10-80 %)",
+    tempsChargeRapide: "26 min (30-80 %)",
     tempsChargeAC: "9h (0-100 % sur 11 kW)",
-    coffre: 402,
+    coffre: 485,
     poids: 2015,
     longueur: 4800,
     segment: "berline",
@@ -871,7 +872,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Valeur de revente incertaine",
     ],
     source: "https://www.byd.com/fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BYD ATTO 3 ───────────────────────────────────────────────────
@@ -923,18 +924,18 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "MG4",
     marque: "MG",
     marqueSlug: "mg",
-    prixBase: 27990,
+    prixBase: 33490,
     prixOccasion: 18000,
-    autonomieWLTP: 450,
+    autonomieWLTP: 452,
     autonomieReelle: 350,
     batterieKwh: 64,
     conso: 16.0,
-    puissanceCh: 203,
-    puissanceKw: 150,
+    puissanceCh: 190,
+    puissanceKw: 140,
     chargeRapideKw: 135,
-    tempsChargeRapide: "26 min (10-80 %)",
+    tempsChargeRapide: "25 min (10-80 %)",
     tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
-    coffre: 363,
+    coffre: 350,
     poids: 1655,
     longueur: 4287,
     segment: "compacte",
@@ -943,12 +944,12 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["pas-cher", "compacte", "chinoise"],
     annee: 2024,
-    description: `La MG4 est la compacte électrique best-seller de MG (SAIC Motor). Avec un prix sous 28 000 € et une plateforme dédiée offrant un bon comportement routier, elle a bousculé le segment en Europe. Sa version Trophy offre 435 ch et une transmission intégrale.`,
+    description: `La MG4 est la compacte électrique best-seller de MG (SAIC Motor). Avec un prix catalogue de 33 490 € (28 490 € avec l'avantage MG en cours) et une plateforme dédiée offrant un bon comportement routier, elle a bousculé le segment en Europe. Sa version XPOWER offre 435 ch et une transmission intégrale.`,
     pointsForts: [
       "Rapport prix/prestations exceptionnel",
       "Comportement routier dynamique",
-      "Large choix de batteries (51/64/77 kWh)",
-      "Charge rapide 135 kW",
+      "Deux batteries : 64 kWh LFP ou 77 kWh NMC",
+      "Charge 10-80 % en 25 min (64 kWh)",
     ],
     pointsFaibles: [
       "Non éligible à la prime coup de pouce CEE (Chine)",
@@ -957,7 +958,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Infodivertissement basique",
     ],
     source: "https://www.mgmotor.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── MG ZS EV ─────────────────────────────────────────────────────
@@ -1000,7 +1001,8 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Non éligible à la prime coup de pouce CEE (Chine)",
     ],
     source: "https://www.mgmotor.fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── MG S5 EV ─────────────────────────────────────────────────────
@@ -1009,18 +1011,18 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "MG S5 EV",
     marque: "MG",
     marqueSlug: "mg",
-    prixBase: 26990,
+    prixBase: 32490,
     prixOccasion: null,
-    autonomieWLTP: 400,
-    autonomieReelle: 310,
-    batterieKwh: 58.2,
+    autonomieWLTP: 340,
+    autonomieReelle: 265,
+    batterieKwh: 49,
     conso: 15.5,
     puissanceCh: 170,
     puissanceKw: 125,
     chargeRapideKw: 120,
-    tempsChargeRapide: "30 min (10-80 %)",
+    tempsChargeRapide: "24 min (10-80 %)",
     tempsChargeAC: "6h (0-100 % sur 11 kW)",
-    coffre: 410,
+    coffre: 453,
     poids: 1600,
     longueur: 4350,
     segment: "SUV-compact",
@@ -1031,18 +1033,18 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     annee: 2025,
     description: `Le MG S5 EV est le nouveau SUV compact électrique de MG venant remplacer le ZS EV. Basé sur une plateforme plus moderne, il gagne en efficience et en charge rapide tout en conservant un prix agressif.`,
     pointsForts: [
-      "Prix agressif sous 27 000 €",
+      "Prix catalogue de 32 490 € (27 990 € avec l'avantage MG)",
       "Plateforme plus moderne que le ZS EV",
-      "Charge rapide 120 kW",
-      "Bon coffre (410 L)",
+      "Charge 10-80 % en 24 min (49 kWh)",
+      "Bon coffre (453 L)",
     ],
     pointsFaibles: [
-      "Modèle tout juste lancé, peu de retours",
+      "Autonomie de 340 km WLTP seulement en 49 kWh",
       "Non éligible à la prime coup de pouce CEE (Chine)",
       "Image MG encore en construction",
     ],
     source: "https://www.mgmotor.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── LEAPMOTOR T03 ────────────────────────────────────────────────
@@ -1051,18 +1053,18 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Leapmotor T03",
     marque: "Leapmotor",
     marqueSlug: "leapmotor",
-    prixBase: 18900,
+    prixBase: 18300,
     prixOccasion: null,
-    autonomieWLTP: 265,
-    autonomieReelle: 210,
+    autonomieWLTP: 275,
+    autonomieReelle: 220,
     batterieKwh: 37.3,
-    conso: 14.0,
+    conso: 15.8,
     puissanceCh: 95,
     puissanceKw: 70,
-    chargeRapideKw: 48,
-    tempsChargeRapide: "36 min (30-80 %)",
+    chargeRapideKw: 45,
+    tempsChargeRapide: "42 min (10-80 %)",
     tempsChargeAC: "6h30 (0-100 % sur 6,6 kW)",
-    coffre: 210,
+    coffre: 240,
     poids: 1175,
     longueur: 3620,
     segment: "mini-citadine",
@@ -1071,21 +1073,21 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 6,
     tags: ["pas-cher", "petite-voiture", "chinoise", "citadine"],
     annee: 2024,
-    description: `La Leapmotor T03 est une micro-citadine électrique chinoise distribuée en Europe via Stellantis. Son prix ultra-compétitif et son gabarit compact en font une rivale directe de la Dacia Spring. Elle est assemblée en Pologne pour la distribution européenne.`,
+    description: `La Leapmotor T03 est une micro-citadine électrique chinoise distribuée en Europe via Stellantis. Son prix ultra-compétitif et son gabarit compact en font une rivale directe de la Dacia Spring. Après un passage par l'usine Stellantis de Tychy (Pologne), elle est de nouveau fabriquée en Chine.`,
     pointsForts: [
-      "Prix très bas (~18 900 €)",
+      "Prix très bas (18 300 €, 17 930 € prime CEE déduite)",
       "Distribuée via le réseau Stellantis",
       "Compact et agile en ville",
-      "Assemblée en Europe (Pologne)",
+      "Coffre de 240 L extensible à 1 440 L",
     ],
     pointsFaibles: [
-      "Autonomie limitée (265 km WLTP)",
-      "Charge rapide très lente (48 kW)",
+      "Autonomie limitée (275 km WLTP)",
+      "Charge rapide très lente (45 kW)",
       "Finitions basiques",
       "Marque encore inconnue en France",
     ],
     source: "https://www.leapmotor.eu",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── LEAPMOTOR C10 ────────────────────────────────────────────────
@@ -1094,20 +1096,20 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Leapmotor C10",
     marque: "Leapmotor",
     marqueSlug: "leapmotor",
-    prixBase: 36400,
+    prixBase: 40400,
     prixOccasion: null,
-    autonomieWLTP: 420,
-    autonomieReelle: 330,
-    batterieKwh: 69.9,
-    conso: 16.5,
-    puissanceCh: 231,
-    puissanceKw: 170,
-    chargeRapideKw: 84.4,
-    tempsChargeRapide: "30 min (30-80 %)",
+    autonomieWLTP: 510,
+    autonomieReelle: 400,
+    batterieKwh: 81.9,
+    conso: 18,
+    puissanceCh: 299,
+    puissanceKw: 220,
+    chargeRapideKw: 180,
+    tempsChargeRapide: "29 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
-    coffre: 425,
+    coffre: 500,
     poids: 1890,
-    longueur: 4739,
+    longueur: 4730,
     segment: "SUV",
     origine: "Chine",
     aidesEligible: false,
@@ -1119,16 +1121,16 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Habitacle très spacieux",
       "Prix contenu pour un grand SUV",
       "Distribution Stellantis (SAV)",
-      "Bon coffre (425 L)",
+      "Grand coffre (500 L, 1 905 L sièges rabattus)",
     ],
     pointsFaibles: [
-      "Charge rapide limitée à 84 kW",
+      "Autonomie de 510 km WLTP (81,9 kWh)",
       "Marque encore inconnue",
       "Non éligible à la prime coup de pouce CEE (Chine)",
       "Design intérieur quelconque",
     ],
     source: "https://www.leapmotor.eu",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── LEAPMOTOR B10 ────────────────────────────────────────────────
@@ -1137,41 +1139,41 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Leapmotor B10",
     marque: "Leapmotor",
     marqueSlug: "leapmotor",
-    prixBase: 28900,
+    prixBase: 29900,
     prixOccasion: null,
     autonomieWLTP: 400,
     autonomieReelle: 310,
-    batterieKwh: 57.3,
-    conso: 15.0,
-    puissanceCh: 170,
-    puissanceKw: 125,
-    chargeRapideKw: 80,
+    batterieKwh: 60.8,
+    conso: 17.5,
+    puissanceCh: 218,
+    puissanceKw: 160,
+    chargeRapideKw: 140,
     tempsChargeRapide: "30 min (30-80 %)",
     tempsChargeAC: "6h (0-100 % sur 11 kW)",
-    coffre: 380,
+    coffre: 430,
     poids: 1650,
-    longueur: 4380,
+    longueur: 4510,
     segment: "SUV-compact",
-    origine: "Chine",
-    aidesEligible: false,
+    origine: "EU",
+    aidesEligible: true,
     note: 7,
     tags: ["SUV", "chinoise", "pas-cher"],
     annee: 2025,
-    description: `Le Leapmotor B10 est le SUV compact de Leapmotor, positionné entre le T03 et le C10. Il vise à concurrencer la MG4 et le BYD Atto 3 avec un prix agressif et une distribution via Stellantis.`,
+    description: `Le Leapmotor B10 est le SUV compact de Leapmotor, positionné entre le T03 et le C10. Produit en Europe, il est éligible à la prime coup de pouce CEE et vise la MG4 et le BYD Atto 3 avec un prix agressif et une distribution via Stellantis.`,
     pointsForts: [
-      "Prix compétitif sous 29 000 €",
+      "Prix catalogue de 29 900 € (26 250 € prime coup de pouce déduite)",
       "Bonne autonomie (400 km WLTP)",
       "Distribution Stellantis",
       "Format SUV compact polyvalent",
     ],
     pointsFaibles: [
       "Modèle très récent, peu de recul",
-      "Charge rapide limitée (80 kW)",
-      "Non éligible à la prime coup de pouce CEE",
+      "Charge rapide de 140 kW seulement en batterie Pro",
+      "Autonomie de 400 km WLTP en batterie Pro (450 km en ProMax)",
       "Marque encore à prouver",
     ],
     source: "https://www.leapmotor.eu",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── XPENG G6 ─────────────────────────────────────────────────────
@@ -1182,15 +1184,15 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     marqueSlug: "xpeng",
     prixBase: 42990,
     prixOccasion: null,
-    autonomieWLTP: 570,
-    autonomieReelle: 440,
-    batterieKwh: 87.5,
-    conso: 17.0,
-    puissanceCh: 296,
-    puissanceKw: 218,
-    chargeRapideKw: 215,
-    tempsChargeRapide: "20 min (10-80 %)",
-    tempsChargeAC: "8h (0-100 % sur 11 kW)",
+    autonomieWLTP: 470,
+    autonomieReelle: 365,
+    batterieKwh: 67.8,
+    conso: 17.5,
+    puissanceCh: 250,
+    puissanceKw: 184,
+    chargeRapideKw: 382,
+    tempsChargeRapide: "12 min (10-80 %)",
+    tempsChargeAC: "9h12 (5-100 % sur 10,5 kW)",
     coffre: 571,
     poids: 2065,
     longueur: 4753,
@@ -1200,21 +1202,27 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["SUV", "chinoise", "grande-autonomie"],
     annee: 2024,
-    description: `Le Xpeng G6 est un SUV coupé chinois à architecture 800V, offrant une charge ultra-rapide jusqu'à 215 kW. Avec une grande autonomie et des technologies ADAS avancées, il se positionne comme un rival direct du Tesla Model Y.`,
+    description: `Le Xpeng G6 est un SUV coupé électrique cinq places vendu en France dans sa version renouvelée, que la marque appelle « Nouveau G6 ». La gamme compte trois versions. La RWD Standard Range, à 42 990 €, associe une batterie de 68,5 kWh bruts (67,8 kWh nets) à un moteur de 250 ch : elle annonce 470 km WLTP, une consommation de 17,5 kWh/100 km et un 0 à 100 km/h en 6,9 s. La RWD Long Range, à 46 990 €, passe à 80,8 kWh bruts, 295 ch et 525 km WLTP. La AWD Performance, à 50 990 €, aligne deux moteurs et 485 ch pour un 0 à 100 km/h en 4,13 s et 510 km WLTP.
+
+La recharge est le grand argument du G6. Sur une borne assez puissante, il accepte jusqu'à 382 kW en Standard Range et 451 kW en Long Range, et Xpeng annonce un 10 à 80 % en 12 minutes. Sur une borne courante de 180 kW, la marque indique qu'il récupère l'essentiel de son énergie en moins de 30 minutes. En courant alternatif, le chargeur embarqué plafonne à 10,5 kW, soit environ 9 heures pour une charge complète. Le V2L permet d'alimenter un appareil en 230 V.
+
+Le coffre fait 571 litres et monte à 1 374 litres sièges rabattus. Le G6 a obtenu cinq étoiles à l'Euro NCAP. Xpeng le garantit 7 ans ou 160 000 km, et 8 ans ou 160 000 km pour la batterie et le moteur électrique.`,
     pointsForts: [
-      "Architecture 800V : charge ultra-rapide 215 kW",
-      "Grande autonomie (570 km WLTP)",
-      "Technologies ADAS avancées (XNGP)",
-      "Grand coffre (571 L)",
+      "Recharge DC jusqu'à 382 kW (451 kW en Long Range), 10-80 % annoncé en 12 min",
+      "Autonomie de 470 à 525 km WLTP selon la batterie",
+      "Grand coffre de 571 L (1 374 L sièges rabattus)",
+      "5 étoiles Euro NCAP",
+      "Garantie 7 ans ou 160 000 km",
     ],
     pointsFaibles: [
-      "Non éligible à la prime coup de pouce CEE (Chine)",
-      "Réseau Xpeng quasi inexistant en France",
-      "SAV à construire en Europe",
-      "Image de marque inconnue",
+      "Chargeur AC limité à 10,5 kW (environ 9 h pour une charge complète)",
+      "Non éligible à la prime coup de pouce CEE",
+      "Réseau Xpeng encore restreint en France",
+      "Version Performance à 50 990 €",
+      "Recharge en 12 min réservée aux bornes de très forte puissance",
     ],
     source: "https://www.xpeng.com",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── XPENG G9 ─────────────────────────────────────────────────────
@@ -1223,16 +1231,16 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Xpeng G9",
     marque: "Xpeng",
     marqueSlug: "xpeng",
-    prixBase: 52990,
+    prixBase: 59990,
     prixOccasion: null,
-    autonomieWLTP: 570,
-    autonomieReelle: 430,
-    batterieKwh: 98,
-    conso: 18.5,
-    puissanceCh: 551,
-    puissanceKw: 405,
-    chargeRapideKw: 300,
-    tempsChargeRapide: "15 min (10-80 %)",
+    autonomieWLTP: 502,
+    autonomieReelle: 380,
+    batterieKwh: 79,
+    conso: 18.4,
+    puissanceCh: 350,
+    puissanceKw: 257,
+    chargeRapideKw: 445,
+    tempsChargeRapide: "12 min (10-80 %)",
     tempsChargeAC: "10h (0-100 % sur 11 kW)",
     coffre: 660,
     poids: 2320,
@@ -1243,21 +1251,27 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["SUV", "chinoise", "grande-autonomie", "premium"],
     annee: 2024,
-    description: `Le Xpeng G9 est le grand SUV premium de Xpeng, rival du BMW iX et du Mercedes EQE SUV. Son architecture 800V et sa charge à 300 kW en font l'un des véhicules électriques les plus rapides à recharger au monde (10-80 % en ~15 minutes).`,
+    description: `Le Xpeng G9 est le grand SUV électrique de la marque, vendu en France dans sa version renouvelée, le « Nouveau G9 ». L'entrée de gamme RWD Standard Range, à 59 990 €, reçoit une batterie de 79 kWh bruts et un moteur arrière de 350 ch : elle annonce 502 km WLTP, une consommation de 18,4 kWh/100 km et un 0 à 100 km/h en 6,4 s. La Long Range, à 63 990 €, pousse l'autonomie à 585 km WLTP. La Performance à quatre roues motrices, à 73 990 €, développe 575 ch et 695 Nm pour 540 km WLTP.
+
+Comme le G6, le G9 mise sur une recharge très rapide : jusqu'à 445 kW en courant continu sur la Standard Range, avec un 10 à 80 % annoncé en 12 minutes sur une borne assez puissante. En courant alternatif, le chargeur embarqué de 10,5 kW demande au moins 9 heures. Le V2L délivre jusqu'à 6 kW.
+
+L'habitacle vise le haut de gamme : les sièges avant en cuir Nappa ont 12 réglages électriques, chauffage, ventilation et massage à 10 points. Le coffre offre 660 litres et 1 576 litres sièges rabattus. Xpeng annonce une distance de freinage de 33,9 m à 100 km/h. Le G9 a obtenu cinq étoiles à l'Euro NCAP. La garantie est de 7 ans ou 160 000 km, et de 8 ans ou 160 000 km pour la batterie et le moteur électrique.`,
     pointsForts: [
-      "Charge ultra-rapide 300 kW",
-      "Architecture 800V",
-      "Habitacle très spacieux et premium",
-      "Performances élevées (551 ch en bimotor)",
+      "Recharge DC jusqu'à 445 kW, 10-80 % annoncé en 12 min",
+      "Autonomie de 502 à 585 km WLTP",
+      "Sièges avant Nappa chauffants, ventilés et massants",
+      "Coffre de 660 L (1 576 L sièges rabattus)",
+      "5 étoiles Euro NCAP et garantie 7 ans ou 160 000 km",
     ],
     pointsFaibles: [
-      "Prix élevé (53 000 €)",
-      "Poids très élevé (2 320 kg)",
-      "Réseau Xpeng inexistant en France",
+      "Prix élevé (59 990 € en entrée, 73 990 € en Performance)",
+      "Chargeur AC limité à 10,5 kW",
       "Non éligible à la prime coup de pouce CEE",
+      "Réseau Xpeng encore restreint en France",
+      "Options chères (sièges premium et audio Dynaudio à 3 990 €)",
     ],
     source: "https://www.xpeng.com",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── ZEEKR 001 ────────────────────────────────────────────────────
@@ -1266,31 +1280,31 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Zeekr 001",
     marque: "Zeekr",
     marqueSlug: "zeekr",
-    prixBase: 49990,
+    prixBase: 59990,
     prixOccasion: null,
     autonomieWLTP: 620,
     autonomieReelle: 480,
     batterieKwh: 100,
     conso: 18.0,
-    puissanceCh: 544,
-    puissanceKw: 400,
+    puissanceCh: 272,
+    puissanceKw: 200,
     chargeRapideKw: 200,
     tempsChargeRapide: "25 min (10-80 %)",
     tempsChargeAC: "10h (0-100 % sur 11 kW)",
-    coffre: 587,
+    coffre: 539,
     poids: 2310,
-    longueur: 4970,
+    longueur: 4955,
     segment: "shooting-brake",
     origine: "Chine",
     aidesEligible: false,
     note: 8,
     tags: ["grande-autonomie", "chinoise", "premium"],
     annee: 2024,
-    description: `Le Zeekr 001 est un shooting brake (break de chasse) électrique premium de Zeekr (filiale de Geely). Avec 620 km d'autonomie WLTP, une batterie de 100 kWh et des performances de supercar (544 ch), il se positionne comme une alternative chinoise haut de gamme aux Porsche Taycan et BMW i4.`,
+    description: `Le Zeekr 001 est un shooting brake (break de chasse) électrique premium de Zeekr (filiale de Geely). Avec 620 km d'autonomie WLTP en propulsion Long Range (272 ch) et jusqu'à 544 ch en transmission intégrale, il se positionne comme une alternative chinoise haut de gamme aux Porsche Taycan et BMW i4.`,
     pointsForts: [
       "Design shooting brake original",
       "620 km d'autonomie WLTP",
-      "Performances exceptionnelles (544 ch)",
+      "Jusqu'à 544 ch en AWD (272 ch en Long Range RWD)",
       "Charge rapide 200 kW",
     ],
     pointsFaibles: [
@@ -1300,7 +1314,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "SAV et pièces à construire",
     ],
     source: "https://www.zeekr.com",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BMW i4 ────────────────────────────────────────────────────────
@@ -1309,19 +1323,19 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "BMW i4",
     marque: "BMW",
     marqueSlug: "bmw",
-    prixBase: 53550,
+    prixBase: 57550,
     prixOccasion: 38000,
-    autonomieWLTP: 590,
-    autonomieReelle: 460,
-    batterieKwh: 83.9,
+    autonomieWLTP: 514,
+    autonomieReelle: 400,
+    batterieKwh: 67.1,
     conso: 16.1,
-    puissanceCh: 340,
-    puissanceKw: 250,
-    chargeRapideKw: 205,
+    puissanceCh: 286,
+    puissanceKw: 210,
+    chargeRapideKw: 180,
     tempsChargeRapide: "31 min (10-80 %)",
     tempsChargeAC: "8h15 (0-100 % sur 11 kW)",
     coffre: 470,
-    poids: 2125,
+    poids: 2070,
     longueur: 4783,
     segment: "berline-premium",
     origine: "EU",
@@ -1343,7 +1357,8 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Tableau de bord controversé (iDrive 8)",
     ],
     source: "https://www.bmw.fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BMW iX1 ──────────────────────────────────────────────────────
@@ -1352,19 +1367,19 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "BMW iX1",
     marque: "BMW",
     marqueSlug: "bmw",
-    prixBase: 48950,
+    prixBase: 48980,
     prixOccasion: 35000,
-    autonomieWLTP: 475,
-    autonomieReelle: 370,
-    batterieKwh: 64.7,
+    autonomieWLTP: 516,
+    autonomieReelle: 400,
+    batterieKwh: 65.2,
     conso: 16.3,
-    puissanceCh: 313,
-    puissanceKw: 230,
+    puissanceCh: 204,
+    puissanceKw: 150,
     chargeRapideKw: 130,
-    tempsChargeRapide: "29 min (10-80 %)",
+    tempsChargeRapide: "29 min (10-80 %)",
     tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
     coffre: 490,
-    poids: 1980,
+    poids: 1940,
     longueur: 4500,
     segment: "SUV-compact-premium",
     origine: "EU",
@@ -1372,9 +1387,9 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["SUV", "premium"],
     annee: 2023,
-    description: `Le BMW iX1 est le SUV compact électrique d'entrée de gamme de BMW. Avec sa transmission intégrale de série et son coffre généreux, il offre la polyvalence attendue d'un X1 en version 100 % électrique.`,
+    description: `Le BMW iX1 est le SUV compact électrique d'entrée de gamme de BMW. Avec sa traction avant en eDrive20 (intégrale en xDrive30) et son coffre généreux, il offre la polyvalence attendue d'un X1 en version 100 % électrique.`,
     pointsForts: [
-      "Transmission intégrale de série",
+      "Transmission intégrale disponible (xDrive30)",
       "Bon coffre (490 L)",
       "Qualité premium BMW",
       "Comportement routier solide",
@@ -1382,11 +1397,11 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     pointsFaibles: [
       "Prix élevé pour le segment",
       "Charge rapide limitée à 130 kW",
-      "Autonomie moyenne (475 km WLTP)",
+      "Autonomie correcte (516 km WLTP)",
       "Plateforme partagée avec thermique",
     ],
     source: "https://www.bmw.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── AUDI Q4 e-tron ───────────────────────────────────────────────
@@ -1395,14 +1410,14 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Audi Q4 e-tron",
     marque: "Audi",
     marqueSlug: "audi",
-    prixBase: 47700,
+    prixBase: 45990,
     prixOccasion: 32000,
-    autonomieWLTP: 562,
-    autonomieReelle: 420,
-    batterieKwh: 77,
+    autonomieWLTP: 440,
+    autonomieReelle: 330,
+    batterieKwh: 63,
     conso: 16.4,
-    puissanceCh: 286,
-    puissanceKw: 210,
+    puissanceCh: 204,
+    puissanceKw: 150,
     chargeRapideKw: 175,
     tempsChargeRapide: "28 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
@@ -1418,18 +1433,18 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     description: `L'Audi Q4 e-tron est le SUV compact électrique d'Audi, basé sur la plateforme MEB du groupe Volkswagen. Avec une finition haut de gamme, un habitacle spacieux et une grande autonomie, il se positionne comme le premium accessible de la gamme électrique Audi.`,
     pointsForts: [
       "Finition premium Audi",
-      "Grande autonomie (562 km WLTP)",
+      "Jusqu'à 568 km WLTP (version performance)",
       "Habitacle spacieux et soigné",
       "Affichage tête haute AR en option",
     ],
     pointsFaibles: [
-      "Prix élevé (> 47 000 €)",
+      "Prix élevé (à partir de 45 990 €)",
       "Poids élevé (2 135 kg)",
       "Options très chères",
       "Design conservateur",
     ],
     source: "https://www.audi.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── MERCEDES EQA ─────────────────────────────────────────────────
@@ -1472,7 +1487,8 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Plateforme partagée avec thermique",
     ],
     source: "https://www.mercedes-benz.fr/passengercars/models/suv/eqa.html",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── MERCEDES EQB ─────────────────────────────────────────────────
@@ -1515,7 +1531,8 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Poids élevé (2 175 kg)",
     ],
     source: "https://www.mercedes-benz.fr/passengercars/models/suv/eqb.html",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── SKODA ENYAQ ──────────────────────────────────────────────────
@@ -1524,20 +1541,20 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "Skoda Enyaq",
     marque: "Skoda",
     marqueSlug: "skoda",
-    prixBase: 42990,
+    prixBase: 43710,
     prixOccasion: 30000,
-    autonomieWLTP: 568,
-    autonomieReelle: 430,
-    batterieKwh: 77,
+    autonomieWLTP: 456,
+    autonomieReelle: 345,
+    batterieKwh: 58,
     conso: 15.9,
-    puissanceCh: 286,
-    puissanceKw: 210,
-    chargeRapideKw: 175,
-    tempsChargeRapide: "28 min (10-80 %)",
+    puissanceCh: 190,
+    puissanceKw: 140,
+    chargeRapideKw: 105,
+    tempsChargeRapide: "26 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
     coffre: 585,
-    poids: 2164,
-    longueur: 4649,
+    poids: 2064,
+    longueur: 4658,
     segment: "SUV-familial",
     origine: "EU",
     aidesEligible: true,
@@ -1554,11 +1571,11 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     pointsFaibles: [
       "Design un peu fade",
       "Image de marque moins premium",
-      "Poids élevé (2 164 kg)",
+      "Poids élevé (2 064 kg en version d'entrée)",
       "Réseau Skoda moins dense en France",
     ],
     source: "https://www.skoda.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   // ─── NIO ET5 ──────────────────────────────────────────────────────
   {
@@ -1586,7 +1603,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["berline", "chinoise", "grande-autonomie"],
     annee: 2024,
-    statut: "dispo",
+    statut: "arrete",
     description: `La Nio ET5 est la berline électrique d'accès de la marque chinoise Nio, positionnée face à la Tesla Model 3 et à la BMW i4. Longue de 4,79 m, elle adopte un profil de coupé quatre portes élégant, avec un coefficient de traînée (Cx) de 0,24 qui contribue à une excellente efficience aérodynamique.
 
 Sous le capot, la Nio ET5 embarque deux moteurs électriques (un à induction à l'avant, un à aimants permanents à l'arrière) développant une puissance combinée de 489 ch (360 kW) et un couple de 700 Nm. Le 0 à 100 km/h est abattu en 4,0 secondes, des performances qui la placent au niveau d'une berline sportive thermique haut de gamme.
@@ -1617,7 +1634,7 @@ Avec un prix d'entrée à 45 900 € (avec batterie) ou environ 35 000 € e
       "Stations Battery Swap à déployer en France",
     ],
     source: "https://www.nio.com/et5",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── NIO ET7 ──────────────────────────────────────────────────────
@@ -1646,7 +1663,7 @@ Avec un prix d'entrée à 45 900 € (avec batterie) ou environ 35 000 € e
     note: 8,
     tags: ["berline", "premium", "chinoise", "grande-autonomie"],
     annee: 2024,
-    statut: "dispo",
+    statut: "arrete",
     description: `La Nio ET7 est la berline amiral du constructeur chinois Nio, positionnée face aux Mercedes EQS, BMW i7 et Tesla Model S. Avec ses 5,10 m de longueur et son design fluide signé Kris Tomasson (ex-BMW), elle incarne l'ambition premium de Nio sur le marché mondial.
 
 La motorisation de l'ET7 impressionne : deux moteurs électriques délivrent 653 ch (480 kW) et 850 Nm de couple, propulsant cette grande berline de 2,4 tonnes de 0 à 100 km/h en seulement 3,8 secondes. La suspension pneumatique adaptative et les amortisseurs à variation continue (CDC) assurent un confort de roulement digne des meilleures berlines allemandes.
@@ -1676,7 +1693,7 @@ En France, la Nio ET7 s'adressera à une clientèle recherchant une alternative 
       "Réseau Nio inexistant en France pour l'instant",
     ],
     source: "https://www.nio.com/et7",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── ALPINE A390 ──────────────────────────────────────────────────
@@ -1727,14 +1744,14 @@ En France, la Nio ET7 s'adressera à une clientèle recherchant une alternative 
     modele: "Hyundai Ioniq 5",
     marque: "Hyundai",
     marqueSlug: "hyundai",
-    prixBase: 47000,
+    prixBase: 46200,
     prixOccasion: null,
-    autonomieWLTP: 507,
-    autonomieReelle: 420,
-    batterieKwh: 77.4,
+    autonomieWLTP: 440,
+    autonomieReelle: 365,
+    batterieKwh: 63,
     conso: 16.8,
-    puissanceCh: 325,
-    puissanceKw: 239,
+    puissanceCh: 170,
+    puissanceKw: 125,
     chargeRapideKw: 230,
     tempsChargeRapide: "18 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
@@ -1743,7 +1760,7 @@ En France, la Nio ET7 s'adressera à une clientèle recherchant une alternative 
     longueur: 4635,
     segment: "SUV-compact",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 8,
     tags: ["800V", "charge-ultra-rapide", "SUV", "familial", "V2L"],
     annee: 2024,
@@ -1753,9 +1770,9 @@ Le design extérieur du Ioniq 5 ne laisse personne indifférent. Ses lignes angu
 
 À l'intérieur, l'ambiance est à la fois épurée et technologique. Le double écran de 12,3 pouces intègre l'instrumentation numérique et le système d'infodivertissement, offrant une interface fluide et intuitive. La console centrale coulissante libère un espace de rangement considérable et s'adapte aux besoins du conducteur. Les matériaux recyclés utilisés pour les garnitures de sièges et les panneaux de porte témoignent de l'engagement écologique de Hyundai. Les sièges avant à réglage électrique disposent d'une fonction relaxation permettant de les incliner presque à plat, idéale lors des pauses de recharge.
 
-La motorisation du Ioniq 5 dans sa version à grande batterie de 77,4 kWh développe 325 chevaux en configuration à deux moteurs avec transmission intégrale. Cette puissance permet des accélérations franches avec un 0 à 100 km/h abattu en 5,2 secondes, rendant les dépassements et les insertions sur autoroute parfaitement sereins. La tenue de route est assurée et le confort de suspension bien calibré, même si certains conducteurs pourront trouver la direction légèrement déconnectée à haute vitesse. Le mode de conduite Sport raffermit l'ensemble et offre une expérience plus dynamique.
+La version d'entrée Intuitive associe une batterie de 63 kWh à un moteur de 170 chevaux (125 kW) ; la grande batterie de 84 kWh développe 229 chevaux en propulsion et 325 chevaux en configuration à deux moteurs avec transmission intégrale. Cette puissance permet des accélérations franches avec un 0 à 100 km/h abattu en 5,2 secondes, rendant les dépassements et les insertions sur autoroute parfaitement sereins. La tenue de route est assurée et le confort de suspension bien calibré, même si certains conducteurs pourront trouver la direction légèrement déconnectée à haute vitesse. Le mode de conduite Sport raffermit l'ensemble et offre une expérience plus dynamique.
 
-L'autonomie annoncée de 507 km en cycle WLTP se traduit par environ 420 km en conditions réelles mixtes, un chiffre très honorable pour un SUV de cette taille et de ce poids. La consommation moyenne tourne autour de 16,8 kWh aux 100 km, un résultat remarquable compte tenu du gabarit du véhicule. En conduite exclusivement autoroutière à 130 km/h, l'autonomie descend naturellement aux alentours de 330 km, ce qui reste suffisant pour la plupart des trajets longue distance avec une pause recharge stratégique.
+L'autonomie WLTP atteint 440 km avec la batterie de 63 kWh et jusqu'à 570 km avec celle de 84 kWh (jantes 19 pouces), des chiffres très honorables pour un SUV de cette taille et de ce poids. La consommation moyenne tourne autour de 16,8 kWh aux 100 km, un résultat remarquable compte tenu du gabarit du véhicule. En conduite exclusivement autoroutière à 130 km/h, l'autonomie descend naturellement aux alentours de 330 km, ce qui reste suffisant pour la plupart des trajets longue distance avec une pause recharge stratégique.
 
 C'est justement sur la recharge que le Ioniq 5 excelle de manière spectaculaire. Grâce à son architecture 800 volts et sa capacité de charge maximale de 230 kW en courant continu, le véhicule peut récupérer de 10 à 80 % de batterie en seulement 18 minutes sur une borne compatible. Cette vitesse de recharge place le Ioniq 5 parmi les véhicules les plus rapides à recharger du marché, rivalisant avec des modèles bien plus onéreux. La fonction Vehicle-to-Load (V2L) permet par ailleurs d'utiliser la batterie comme source d'énergie externe, alimentant des appareils électriques jusqu'à 3,6 kW, un atout pratique pour le camping ou les situations d'urgence.
 
@@ -1778,7 +1795,7 @@ Le Ioniq 5 se positionne comme un choix rationnel et séduisant dans le segment 
       "Absence de toit panoramique sur les finitions d'entrée de gamme",
     ],
     source: "https://www.hyundai.com/fr/modeles/ioniq-5.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "hyundai-ioniq-6",
@@ -1801,7 +1818,7 @@ Le Ioniq 5 se positionne comme un choix rationnel et séduisant dans le segment 
     longueur: 4855,
     segment: "berline",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 8,
     tags: ["berline", "aérodynamique", "800V", "charge-ultra-rapide", "efficience"],
     annee: 2024,
@@ -1836,21 +1853,22 @@ L'Ioniq 6 se positionne comme la berline électrique de référence pour les con
       "Visibilité arrière restreinte par la lunette étroite",
     ],
     source: "https://www.hyundai.com/fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "hyundai-kona-electric",
     modele: "Hyundai Kona Electric",
     marque: "Hyundai",
     marqueSlug: "hyundai",
-    prixBase: 36000,
+    prixBase: 37300,
     prixOccasion: null,
-    autonomieWLTP: 490,
-    autonomieReelle: 400,
-    batterieKwh: 65.4,
+    autonomieWLTP: 377,
+    autonomieReelle: 310,
+    batterieKwh: 48.4,
     conso: 14.7,
-    puissanceCh: 218,
-    puissanceKw: 160,
+    puissanceCh: 156,
+    puissanceKw: 114.6,
     chargeRapideKw: 102,
     tempsChargeRapide: "41 min (10-80 %)",
     tempsChargeAC: "6h45 (0-100 % sur 11 kW)",
@@ -1869,9 +1887,9 @@ Le design extérieur du nouveau Kona Electric marque une rupture nette avec son 
 
 À bord, la transformation est encore plus spectaculaire. Le Kona Electric adopte désormais un double écran de 12,3 pouces intégré dans une dalle unique, reprenant les codes du Ioniq 5 dans un format plus compact. L'interface est réactive et intuitive, compatible Apple CarPlay et Android Auto sans fil. La console centrale flottante libère un espace de rangement sous le tunnel central, et les rangements dans les portières sont dimensionnés pour accueillir des bouteilles d'un litre. Les matériaux utilisés sont de bonne facture pour le segment, avec des inserts en tissu recyclé sur les panneaux de porte et une finition soignée dans l'ensemble.
 
-La batterie de 65,4 kWh alimente un moteur électrique de 218 chevaux entraînant les roues avant. Cette puissance est amplement suffisante pour un usage quotidien et permet des reprises franches en ville comme sur route. Le 0 à 100 km/h est abattu en 7,8 secondes, un temps tout à fait honorable pour un SUV compact à vocation familiale. Le châssis a été retravaillé pour offrir un meilleur compromis entre confort et dynamisme, avec une suspension arrière multibras qui absorbe efficacement les irrégularités de la route tout en conservant une bonne tenue en virage.
+La version d'entrée Intuitive reçoit une batterie de 48,4 kWh et un moteur de 156 chevaux (114,6 kW) ; la batterie de 65,4 kWh alimente un moteur de 217 chevaux (160 kW), toujours en traction. Cette puissance est amplement suffisante pour un usage quotidien et permet des reprises franches en ville comme sur route. Le 0 à 100 km/h est abattu en 7,8 secondes, un temps tout à fait honorable pour un SUV compact à vocation familiale. Le châssis a été retravaillé pour offrir un meilleur compromis entre confort et dynamisme, avec une suspension arrière multibras qui absorbe efficacement les irrégularités de la route tout en conservant une bonne tenue en virage.
 
-L'autonomie de 490 km en cycle WLTP est impressionnante pour un véhicule de cette taille et de ce prix. En conditions réelles, comptez environ 400 km en usage mixte ville-route, et autour de 320 km sur autoroute à 130 km/h. La consommation moyenne de 14,7 kWh aux 100 km témoigne de l'efficience du groupe motopropulseur et de l'aérodynamisme travaillé de la carrosserie. Pour les petits budgets ou les conducteurs urbains, une version à batterie de 48,4 kWh est également disponible, offrant environ 370 km d'autonomie WLTP à un tarif encore plus attractif.
+L'autonomie WLTP atteint 377 km avec la petite batterie et jusqu'à 514 km avec la grande, un bon niveau pour un véhicule de cette taille et de ce prix. En conditions réelles, comptez environ 400 km en usage mixte ville-route, et autour de 320 km sur autoroute à 130 km/h. La consommation moyenne de 14,7 kWh aux 100 km témoigne de l'efficience du groupe motopropulseur et de l'aérodynamisme travaillé de la carrosserie. Pour les petits budgets ou les conducteurs urbains, la version 48,4 kWh, vendue à partir de 37 300 €, offre 377 km d'autonomie WLTP.
 
 La recharge rapide en courant continu accepte jusqu'à 102 kW, permettant de passer de 10 à 80 % en environ 41 minutes. Ce n'est certes pas aussi rapide que les modèles 800V de la gamme Ioniq, mais cela reste parfaitement adapté aux pauses déjeuner ou café lors des longs trajets. En courant alternatif sur une wallbox de 11 kW, la recharge complète s'effectue en 6 heures et 45 minutes, idéale pour une recharge nocturne à domicile.
 
@@ -1881,7 +1899,7 @@ L'équipement de sécurité est complet, avec le freinage automatique d'urgence,
 
 Le Kona Electric se positionne comme le choix intelligent pour les familles cherchant un SUV électrique compact alliant grande autonomie, polyvalence au quotidien et budget maîtrisé, sans sacrifier le plaisir de conduite ni les technologies modernes.`,
     pointsForts: [
-      "Excellent rapport autonomie-prix avec 490 km WLTP pour 36 000 euros",
+      "Bon rapport autonomie-prix : jusqu'à 514 km WLTP, à partir de 37 300 euros",
       "Coffre spacieux de 466 litres adapté à un usage familial",
       "Consommation maîtrisée de 14,7 kWh/100 km",
       "Habitabilité en net progrès grâce à l'empattement allongé de la deuxième génération",
@@ -1893,21 +1911,21 @@ Le Kona Electric se positionne comme le choix intelligent pour les familles cher
       "Amortissement un peu ferme sur les routes dégradées avec les jantes de 17 pouces",
     ],
     source: "https://www.hyundai.com/fr/modeles/kona-electric.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "hyundai-inster",
     modele: "Hyundai Inster",
     marque: "Hyundai",
     marqueSlug: "hyundai",
-    prixBase: 25000,
+    prixBase: 25600,
     prixOccasion: null,
-    autonomieWLTP: 370,
-    autonomieReelle: 300,
-    batterieKwh: 49,
+    autonomieWLTP: 323,
+    autonomieReelle: 260,
+    batterieKwh: 42,
     conso: 14.6,
-    puissanceCh: 115,
-    puissanceKw: 85,
+    puissanceCh: 95,
+    puissanceKw: 71,
     chargeRapideKw: 85,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
@@ -1920,15 +1938,15 @@ Le Kona Electric se positionne comme le choix intelligent pour les familles cher
     note: 8,
     tags: ["citadine", "abordable", "compact", "urbain"],
     annee: 2024,
-    description: `Le Hyundai Inster débarque sur le marché européen avec une ambition claire : démocratiser la voiture électrique en proposant une mini-citadine à la fois abordable, bien équipée et dotée d'une autonomie surprenante pour sa catégorie. Dans un segment dominé par la Dacia Spring d'un côté et les Fiat 500e et Renault 5 de l'autre, l'Inster se positionne comme un compromis idéal entre prix contenu et prestations généreuses. Avec un tarif de base autour de 25 000 euros, éligible à la prime coup de pouce CEE, ce petit gabarit promet de séduire un public large à la recherche d'une mobilité électrique sans compromis excessif.
+    description: `Le Hyundai Inster débarque sur le marché européen avec une ambition claire : démocratiser la voiture électrique en proposant une mini-citadine à la fois abordable, bien équipée et dotée d'une autonomie surprenante pour sa catégorie. Dans un segment dominé par la Dacia Spring d'un côté et les Fiat 500e et Renault 5 de l'autre, l'Inster se positionne comme un compromis idéal entre prix contenu et prestations généreuses. Avec un tarif de base de 25 600 euros, éligible à la prime coup de pouce CEE, ce petit gabarit promet de séduire un public large à la recherche d'une mobilité électrique sans compromis excessif.
 
 Le design de l'Inster joue la carte de la sympathie et de la modernité. Ses formes cubiques et ses lignes épurées rappellent les kei cars japonais, ces petites voitures urbaines optimisées pour l'espace. Les feux à LED aux motifs circulaires, les protections de bas de caisse contrastées et les barres de toit de série confèrent au véhicule un look aventurier inattendu pour une citadine. Malgré ses 3 825 mm de longueur compacts, l'Inster parvient à dégager une présence visuelle étonnante grâce à ses proportions bien étudiées, avec un toit haut et des porte-à-faux réduits au minimum.
 
 L'intérieur de l'Inster est une véritable surprise. Hyundai a réussi à intégrer un double écran de 10,25 pouces, une climatisation automatique et un volant multifonction chauffant dans un véhicule de cette catégorie, des équipements habituellement réservés aux segments supérieurs. L'espace à bord est remarquable pour une voiture de moins de 3,9 mètres. Les passagers arrière bénéficient d'une garde au toit généreuse et d'un espace aux genoux acceptable pour des trajets urbains. Les sièges arrière sont rabattables et coulissants, offrant une modularité peu commune dans cette catégorie. Le coffre de 280 litres est correct pour le segment et peut être étendu en rabattant la banquette arrière.
 
-Sous le plancher, la batterie de 49 kWh constitue l'un des atouts majeurs de l'Inster. Cette capacité généreuse pour une mini-citadine lui confère une autonomie WLTP de 370 km, un chiffre qui place le véhicule loin devant la Dacia Spring et ses 230 km, et au niveau de concurrents bien plus onéreux. En conditions réelles, comptez environ 300 km en usage mixte, ce qui rend l'Inster capable de réaliser la majorité des trajets quotidiens sans stress lié à l'autonomie, et même d'envisager des sorties extra-urbaines le week-end sans anxiété.
+Sous le plancher, la batterie de 42 kWh, ou de 49 kWh sur les finitions supérieures, constitue l'un des atouts majeurs de l'Inster. La batterie de 49 kWh lui confère jusqu'à 370 km d'autonomie WLTP (323 km avec 42 kWh), un chiffre qui place le véhicule loin devant la Dacia Spring et ses 230 km, et au niveau de concurrents bien plus onéreux. En conditions réelles, comptez environ 300 km en usage mixte, ce qui rend l'Inster capable de réaliser la majorité des trajets quotidiens sans stress lié à l'autonomie, et même d'envisager des sorties extra-urbaines le week-end sans anxiété.
 
-Le moteur électrique de 115 chevaux procure des performances tout à fait suffisantes pour l'environnement urbain et périurbain. Les accélérations sont vives à basse vitesse, facilitant les insertions dans le trafic et les dépassements en ville. Sur route et autoroute, l'Inster se montre plus limité par son format compact et son poids contenu de 1 400 kg, qui le rendent sensible aux vents latéraux à haute vitesse. La vitesse maximale de 150 km/h est toutefois suffisante pour emprunter ponctuellement le réseau autoroutier.
+Le moteur électrique de 95 chevaux (42 kWh) ou 115 chevaux (49 kWh) procure des performances tout à fait suffisantes pour l'environnement urbain et périurbain. Les accélérations sont vives à basse vitesse, facilitant les insertions dans le trafic et les dépassements en ville. Sur route et autoroute, l'Inster se montre plus limité par son format compact et son poids contenu de 1 400 kg, qui le rendent sensible aux vents latéraux à haute vitesse. La vitesse maximale de 150 km/h est toutefois suffisante pour emprunter ponctuellement le réseau autoroutier.
 
 La recharge rapide en courant continu jusqu'à 85 kW permet de récupérer de 10 à 80 % en environ 30 minutes, un temps très raisonnable pour une citadine. Cette capacité de charge rapide est particulièrement appréciable lors des escapades hors de la ville, où une courte pause café suffit à repartir l'esprit tranquille. En charge lente sur wallbox de 11 kW, une recharge complète nocturne s'effectue en 6 heures et 30 minutes, parfaitement adaptée au rythme domestique.
 
@@ -1939,7 +1957,7 @@ L'Inster embarque également la fonction Vehicle-to-Load (V2L) héritée des Ion
 Le Hyundai Inster se positionne comme la citadine électrique la plus rationnelle du marché, combinant un prix d'accès contenu, une autonomie généreuse et un équipement complet dans un format urbain facile à vivre au quotidien.`,
     pointsForts: [
       "Autonomie de 370 km WLTP exceptionnelle pour une mini-citadine à ce prix",
-      "Prix attractif autour de 25 000 euros, éligible à la prime coup de pouce CEE",
+      "Prix attractif à partir de 25 600 euros, éligible à la prime coup de pouce CEE",
       "Équipement technologique complet avec double écran 10,25 pouces et V2L",
       "Modularité intérieure remarquable avec banquette arrière coulissante",
       "Consommation très contenue de 14,6 kWh/100 km",
@@ -1948,21 +1966,21 @@ Le Hyundai Inster se positionne comme la citadine électrique la plus rationnell
       "Gabarit compact sensible aux vents latéraux sur autoroute",
       "Puissance de recharge rapide limitée à 85 kW",
       "Coffre de 280 litres limité pour des usages familiaux chargés",
-      "Performances modestes sur voies rapides avec 115 chevaux",
+      "Performances modestes sur voies rapides avec 95 à 115 chevaux",
     ],
     source: "https://www.hyundai.com/fr/modeles/inster.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "volvo-ex30",
     modele: "Volvo EX30",
     marque: "Volvo",
     marqueSlug: "volvo",
-    prixBase: 36500,
+    prixBase: 39100,
     prixOccasion: null,
-    autonomieWLTP: 476,
-    autonomieReelle: 390,
-    batterieKwh: 69,
+    autonomieWLTP: 337,
+    autonomieReelle: 275,
+    batterieKwh: 51,
     conso: 16.1,
     puissanceCh: 272,
     puissanceKw: 200,
@@ -1974,11 +1992,11 @@ Le Hyundai Inster se positionne comme la citadine électrique la plus rationnell
     longueur: 4233,
     segment: "SUV-urbain",
     origine: "Chine",
-    aidesEligible: false,
+    aidesEligible: true,
     note: 8,
     tags: ["SUV-urbain", "premium", "compact", "design-scandinave", "performant"],
     annee: 2024,
-    description: `Le Volvo EX30 représente l'entrée de gamme la plus accessible de la marque suédoise dans l'univers 100 % électrique, et il ne déçoit pas. Ce SUV urbain compact de 4 233 mm concentre tout le savoir-faire scandinave en matière de design, de sécurité et de durabilité dans un format citadin agile. Malgré son prix d'attaque compétitif de 36 500 euros, l'EX30 ne fait aucun compromis sur la qualité de finition ni sur les performances, offrant une expérience premium dans un gabarit réduit. Il convient toutefois de noter que sa fabrication en Chine le rend inéligible à la prime coup de pouce CEE, un facteur important dans le calcul du coût total d'acquisition.
+    description: `Le Volvo EX30 représente l'entrée de gamme la plus accessible de la marque suédoise dans l'univers 100 % électrique, et il ne déçoit pas. Ce SUV urbain compact de 4 233 mm concentre tout le savoir-faire scandinave en matière de design, de sécurité et de durabilité dans un format citadin agile. Malgré son prix d'attaque compétitif de 39 100 euros, l'EX30 ne fait aucun compromis sur la qualité de finition ni sur les performances, offrant une expérience premium dans un gabarit réduit. Il convient toutefois de noter que sa fabrication en Chine le rend inéligible à la prime coup de pouce CEE, un facteur important dans le calcul du coût total d'acquisition.
 
 Le design extérieur de l'EX30 est un condensé de l'esthétique Volvo contemporaine. Les lignes sont nettes, tendues, avec le fameux marteau de Thor réinterprété en signature lumineuse LED. La silhouette compacte mais musclée dégage une impression de robustesse et de modernité. Les poignées de porte affleurantes, le toit contrasté en option et les jantes aérodynamiques de 19 pouces renforcent le caractère premium du véhicule. Le noir et le blanc dominent les options de couleur, mais Volvo propose également des teintes vives comme le jaune Moss qui affirment le caractère distinctif du modèle.
 
@@ -1986,9 +2004,9 @@ L'habitacle de l'EX30 constitue une véritable rupture par rapport aux Volvo tra
 
 Les matériaux intérieurs méritent une mention spéciale. Volvo a fait le choix de bannir le cuir au profit de matériaux recyclés et d'origine naturelle. Le tissu en laine mélangée, les inserts en lin composite et les plastiques recyclés créent une ambiance chaleureuse et cohérente avec l'engagement environnemental de la marque. La qualité de fabrication est excellente et dépasse clairement ce que propose la concurrence à ce niveau de prix.
 
-Sous le capot, l'EX30 cache un moteur électrique de 272 chevaux en version propulsion arrière, propulsant ce petit SUV de 0 à 100 km/h en seulement 5,3 secondes. Ces performances quasi sportives sont grisantes dans un véhicule de cette taille et apportent un agrément de conduite remarquable en milieu urbain comme sur les routes sinueuses. La version Twin Motor à transmission intégrale développe même 428 chevaux pour un 0 à 100 km/h en 3,6 secondes, des chiffres dignes d'une sportive. Le châssis, bien que calibré pour le confort, offre une tenue de route sûre et prévisible.
+Sous le capot, l'EX30 cache un moteur électrique de 272 chevaux en version propulsion arrière, propulsant ce petit SUV de 0 à 100 km/h en 5,7 secondes (5,3 secondes avec la batterie Long Range). Ces performances quasi sportives sont grisantes dans un véhicule de cette taille et apportent un agrément de conduite remarquable en milieu urbain comme sur les routes sinueuses. La version Twin Motor à transmission intégrale développe même 428 chevaux pour un 0 à 100 km/h en 3,6 secondes, des chiffres dignes d'une sportive. Le châssis, bien que calibré pour le confort, offre une tenue de route sûre et prévisible.
 
-La batterie de 69 kWh offre une autonomie WLTP de 476 km, se traduisant par environ 390 km en conditions réelles mixtes. La consommation moyenne de 16,1 kWh aux 100 km est raisonnable pour un SUV, bénéficiant du poids contenu de 1 790 kg. La recharge rapide en courant continu accepte jusqu'à 153 kW, permettant de passer de 10 à 80 % en environ 26 minutes, un temps compétitif pour des pauses rapides sur les longs trajets.
+La version d'entrée reçoit une batterie de 51 kWh (337 km WLTP) ; la batterie Long Range de 69 kWh porte l'autonomie WLTP à 475 km. La consommation moyenne de 16,1 kWh aux 100 km est raisonnable pour un SUV, bénéficiant du poids contenu de 1 790 kg. La recharge rapide en courant continu accepte jusqu'à 153 kW, permettant de passer de 10 à 80 % en environ 26 minutes, un temps compétitif pour des pauses rapides sur les longs trajets.
 
 Le coffre de 318 litres est le principal compromis imposé par le gabarit compact. Ce volume, bien qu'honnête pour un véhicule de 4,2 mètres, peut s'avérer juste pour les familles ou les gros chargements. Un frunk de 7 litres sous le capot avant permet tout juste de ranger le câble de recharge. Les places arrière sont correctes pour deux adultes mais étroites pour trois, et l'absence de dossier de banquette rabattable sur certaines versions limite la modularité.
 
@@ -1996,9 +2014,9 @@ La suite de sécurité de l'EX30 est à la hauteur de la réputation de Volvo, a
 
 Le Volvo EX30 se positionne comme la porte d'entrée premium vers la mobilité électrique, offrant un concentré de technologie scandinave dans un format urbain séduisant, bien que l'inéligibilité à la prime coup de pouce CEE en raison de sa fabrication chinoise puisse freiner certains acheteurs français.`,
     pointsForts: [
-      "Performances remarquables avec 272 ch et un 0-100 km/h en 5,3 secondes",
+      "Performances remarquables avec 272 ch et un 0-100 km/h en 5,7 secondes",
       "Design scandinave premium et matériaux durables recyclés de haute qualité",
-      "Prix d'entrée compétitif de 36 500 euros pour un SUV premium",
+      "Prix d'entrée compétitif de 39 100 euros pour un SUV premium",
       "Suite de sécurité Volvo complète avec cinq étoiles Euro NCAP",
       "Format compact de 4,2 mètres idéal pour la ville",
     ],
@@ -2009,18 +2027,18 @@ Le Volvo EX30 se positionne comme la porte d'entrée premium vers la mobilité �
       "Places arrière étroites pour trois passagers adultes",
     ],
     source: "https://www.volvocars.com/fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "volvo-ex40",
     modele: "Volvo EX40",
     marque: "Volvo",
     marqueSlug: "volvo",
-    prixBase: 48000,
+    prixBase: 46950,
     prixOccasion: null,
-    autonomieWLTP: 500,
-    autonomieReelle: 410,
-    batterieKwh: 82,
+    autonomieWLTP: 477,
+    autonomieReelle: 390,
+    batterieKwh: 70,
     conso: 18.0,
     puissanceCh: 238,
     puissanceKw: 175,
@@ -2036,7 +2054,7 @@ Le Volvo EX30 se positionne comme la porte d'entrée premium vers la mobilité �
     note: 8,
     tags: ["SUV-compact", "premium", "sécurité", "familial", "assemblé-en-Europe"],
     annee: 2024,
-    description: `Le Volvo EX40, successeur du populaire XC40 Recharge, marque l'aboutissement de la transformation électrique du SUV compact suédois. Assemblé à Gand en Belgique, ce modèle obtient un meilleur score environnemental que les concurrents fabriqués hors d'Europe, mais son prix d'entrée dépasse le plafond de ${eur(COUP_DE_POUCE.prixMaxTTC)} de la prime coup de pouce CEE. Fort d'une batterie de 82 kWh et d'une autonomie de 500 km WLTP, l'EX40 se positionne comme un choix premium et rationnel pour les familles recherchant un SUV électrique spacieux, sûr et bien équipé.
+    description: `Le Volvo EX40, successeur du populaire XC40 Recharge, marque l'aboutissement de la transformation électrique du SUV compact suédois. Assemblé à Gand en Belgique, ce modèle obtient un meilleur score environnemental que les concurrents fabriqués hors d'Europe, et son prix d'entrée de 46 950 € reste sous le plafond de prix de ${eur(COUP_DE_POUCE.prixMaxTTC)} de la prime coup de pouce CEE. Fort d'une batterie de 70 kWh (477 km WLTP) ou de 82 kWh (jusqu'à 572 km WLTP), l'EX40 se positionne comme un choix premium et rationnel pour les familles recherchant un SUV électrique spacieux, sûr et bien équipé.
 
 Le design de l'EX40 reprend les lignes reconnaissables du XC40, affinées pour la nouvelle ère électrique. La calandre pleine au motif Shield, encadrée par la signature lumineuse en marteau de Thor à technologie full LED, affirme immédiatement l'identité Volvo. Les proportions équilibrées, les épaules marquées et la ligne de toit légèrement plongeante confèrent au véhicule une allure dynamique et urbaine. Le traitement aérodynamique a été optimisé par rapport au XC40, avec des poignées de porte affleurantes et un soubassement carené qui contribuent à réduire la traînée et améliorer l'autonomie.
 
@@ -2046,42 +2064,42 @@ L'espace à bord est l'un des points forts de l'EX40. Les passagers arrière dis
 
 Le moteur électrique de 238 chevaux entraîne les roues arrière dans la version à moteur unique, offrant un comportement routier équilibré avec une bonne motricité. Le 0 à 100 km/h est accompli en 7,3 secondes, des performances suffisantes pour un usage quotidien sans frustration. La direction est précise et bien dosée, le confort de suspension remarquable grâce à la calibration soignée des amortisseurs. Le poids de 2 100 kg se fait sentir dans les virages serrés, mais le centre de gravité bas de la batterie compense partiellement cette masse, offrant une stabilité rassurante.
 
-L'autonomie de 500 km en cycle WLTP se traduit par environ 410 km en conditions réelles mixtes, un chiffre convaincant pour un SUV compact de ce gabarit. La consommation moyenne de 18 kWh aux 100 km est honnête compte tenu du poids et de la hauteur de caisse du véhicule. Sur autoroute à 130 km/h, l'autonomie descend aux alentours de 330 km, nécessitant un arrêt recharge pour les longs trajets, mais la planification d'itinéraire intégrée à Google Maps calcule automatiquement les arrêts optimaux.
+L'autonomie WLTP va de 477 km (70 kWh) à 572 km (82 kWh, Long Range), un chiffre convaincant pour un SUV compact de ce gabarit. La consommation moyenne de 18 kWh aux 100 km est honnête compte tenu du poids et de la hauteur de caisse du véhicule. Sur autoroute à 130 km/h, l'autonomie descend aux alentours de 330 km, nécessitant un arrêt recharge pour les longs trajets, mais la planification d'itinéraire intégrée à Google Maps calcule automatiquement les arrêts optimaux.
 
-La recharge rapide en courant continu accepte jusqu'à 150 kW, permettant de passer de 10 à 80 % en environ 34 minutes. La courbe de charge est régulière, avec un maintien satisfaisant du débit au-delà de 50 % de batterie. En charge domestique sur wallbox de 11 kW, la recharge complète s'effectue en 8 heures et 30 minutes, parfaitement adaptée à une recharge nocturne.
+Sur une borne rapide de 200 kW, la recharge de 10 à 80 % demande environ 26 minutes (28 minutes avec la batterie Long Range). La courbe de charge est régulière, avec un maintien satisfaisant du débit au-delà de 50 % de batterie. En charge domestique sur wallbox de 11 kW, la recharge complète s'effectue en 8 heures et 30 minutes, parfaitement adaptée à une recharge nocturne.
 
 La sécurité constitue naturellement un pilier fondamental de l'EX40. Le véhicule intègre l'ensemble des technologies Volvo de dernière génération, incluant le freinage automatique d'urgence avec détection de véhicules, piétons, cyclistes et grands animaux, le Pilot Assist combinant régulateur adaptatif et maintien dans la voie, le Cross Traffic Alert avec freinage automatique, et le système de surveillance de l'angle mort avec intervention corrective. La structure renforcée et les multiples airbags assurent une protection maximale en cas de collision.
 
 Le Volvo EX40 se distingue comme le SUV compact électrique premium de référence pour les acheteurs européens, combinant l'excellence sécuritaire de Volvo, une fabrication européenne et un confort scandinave raffiné dans un format familial polyvalent.`,
     pointsForts: [
       "Assemblé en Belgique (fabrication européenne)",
-      "Autonomie solide de 500 km WLTP avec une batterie de 82 kWh",
+      "Jusqu'à 572 km WLTP avec la batterie Long Range de 82 kWh",
       "Système Google Built-in avec mises à jour OTA et planification d'itinéraire intégrée",
       "Sécurité de référence avec suite complète d'aides à la conduite Volvo",
       "Coffre pratique de 452 litres avec plancher de rangement intégré",
     ],
     pointsFaibles: [
       "Poids élevé de 2 100 kg pénalisant la consommation autoroutière",
-      "Recharge rapide limitée à 150 kW, en retrait face aux architectures 800V",
+      "Recharge 10-80 % en 26 à 28 minutes, en retrait face aux architectures 800V",
       "Écran central de 9 pouces un peu petit par rapport à la concurrence",
-      "Prix de base de 48 000 euros, au-dessus du plafond de la prime coup de pouce CEE",
+      "Prix de base de 46 950 euros, élevé pour un SUV compact",
     ],
     source: "https://www.volvocars.com/fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "volvo-ex90",
     modele: "Volvo EX90",
     marque: "Volvo",
     marqueSlug: "volvo",
-    prixBase: 83000,
+    prixBase: 95700,
     prixOccasion: null,
-    autonomieWLTP: 580,
-    autonomieReelle: 470,
-    batterieKwh: 111,
+    autonomieWLTP: 564,
+    autonomieReelle: 455,
+    batterieKwh: 92,
     conso: 20.5,
-    puissanceCh: 408,
-    puissanceKw: 300,
+    puissanceCh: 333,
+    puissanceKw: 245,
     chargeRapideKw: 250,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "11h00 (0-100 % sur 11 kW)",
@@ -2094,7 +2112,7 @@ Le Volvo EX40 se distingue comme le SUV compact électrique premium de référen
     note: 8,
     tags: ["SUV-premium", "luxe", "7-places", "lidar", "sécurité-avancée", "grande-autonomie"],
     annee: 2024,
-    description: `Le Volvo EX90 est le vaisseau amiral de la gamme électrique Volvo, un grand SUV premium de plus de cinq mètres qui incarne la vision de la marque suédoise pour l'avenir de la mobilité haut de gamme. Successeur du XC90, il en reprend la vocation familiale sept places tout en intégrant des technologies de pointe inédites dans le segment, notamment un lidar de série fourni par Luminar. Avec sa batterie de 111 kWh, son autonomie de 580 km WLTP et ses 408 chevaux, l'EX90 se positionne en rival direct du BMW iX et du Mercedes EQS SUV, tout en cultivant l'identité scandinave qui fait la renommée de Volvo.
+    description: `Le Volvo EX90 est le vaisseau amiral de la gamme électrique Volvo, un grand SUV premium de plus de cinq mètres qui incarne la vision de la marque suédoise pour l'avenir de la mobilité haut de gamme. Successeur du XC90, il en reprend la vocation familiale sept places tout en intégrant des technologies de pointe inédites dans le segment, notamment un lidar de série fourni par Luminar. Avec ses batteries de 92 ou 106 kWh, jusqu'à 617 km d'autonomie WLTP et de 333 à 680 chevaux, l'EX90 se positionne en rival direct du BMW iX et du Mercedes EQS SUV, tout en cultivant l'identité scandinave qui fait la renommée de Volvo.
 
 Le design extérieur de l'EX90 marque une évolution subtile mais significative du langage stylistique Volvo. Les lignes sont plus tendues, plus horizontales que celles du XC90, avec un capot long et plat, une ceinture de caisse haute et des montants arrière massifs qui confèrent une impression de solidité et de prestance. La calandre Shield est entièrement pleine, intégrant discrètement le lidar Luminar au niveau du toit, un capteur capable de détecter des objets jusqu'à 250 mètres de distance, y compris dans des conditions de faible luminosité. Les feux en marteau de Thor ont été redessinés et adoptent une technologie full LED avec clignotants séquentiels.
 
@@ -2102,46 +2120,46 @@ L'habitacle de l'EX90 est un écrin de confort scandinave. Le grand écran tacti
 
 Les matériaux intérieurs sont sélectionnés avec soin, mêlant boiseries authentiques, textiles en laine recyclée et surfaces douces au toucher. L'option Bowers & Wilkins avec système audio à 25 haut-parleurs offre une expérience sonore de référence, avec une puissance de 1 610 watts créant une immersion musicale exceptionnelle. La modularité à sept places est préservée, avec une troisième rangée de sièges utilisable par des adultes de taille moyenne, un atout précieux pour les grandes familles.
 
-Sur la route, l'EX90 impressionne par son raffinement. La suspension pneumatique adaptive, de série sur l'ensemble de la gamme, absorbe les imperfections de la route avec maestria et permet d'ajuster la hauteur de caisse selon les situations. Les deux moteurs électriques délivrent 408 chevaux et une transmission intégrale permanente, propulsant cette masse de 2 818 kg de 0 à 100 km/h en 5,9 secondes, un temps remarquable pour un véhicule de cette taille. La direction est douce et précise, le freinage puissant et endurant, et l'insonorisation de l'habitacle atteint des niveaux de silence rarement égalés dans l'automobile.
+Sur la route, l'EX90 impressionne par son raffinement. La suspension pneumatique adaptive, de série sur l'ensemble de la gamme, absorbe les imperfections de la route avec maestria et permet d'ajuster la hauteur de caisse selon les situations. La version d'entrée Single, à un moteur, délivre 333 chevaux (245 kW) et abat le 0 à 100 km/h en 6,8 secondes ; les versions Twin à deux moteurs et transmission intégrale offrent 456 ou 680 chevaux, un niveau remarquable pour un véhicule de cette taille. La direction est douce et précise, le freinage puissant et endurant, et l'insonorisation de l'habitacle atteint des niveaux de silence rarement égalés dans l'automobile.
 
-L'autonomie de 580 km en cycle WLTP se traduit par environ 470 km en conditions réelles mixtes, un rayon d'action très confortable pour un grand SUV de ce gabarit. La consommation moyenne de 20,5 kWh aux 100 km est contenue compte tenu du poids et de la surface frontale du véhicule. La batterie de 111 kWh peut également servir de réserve d'énergie bidirectionnelle pour alimenter le domicile, une fonctionnalité Vehicle-to-Home particulièrement intéressante en cas de coupure de courant ou pour optimiser sa consommation d'énergie solaire.
+L'autonomie WLTP atteint 564 km en Single et jusqu'à 617 km en Twin, un rayon d'action très confortable pour un grand SUV de ce gabarit. La consommation WLTP de 18,6 à 19,8 kWh aux 100 km est contenue compte tenu du poids et de la surface frontale du véhicule. La batterie peut également servir de réserve d'énergie bidirectionnelle pour alimenter le domicile, une fonctionnalité Vehicle-to-Home particulièrement intéressante en cas de coupure de courant ou pour optimiser sa consommation d'énergie solaire.
 
-La recharge rapide accepte jusqu'à 250 kW en courant continu, permettant de passer de 10 à 80 % en environ 30 minutes. Cette puissance élevée, combinée à la grande capacité de la batterie, rend les longs trajets autoroutiers parfaitement gérables avec des pauses de recharge raisonnables. Le planificateur d'itinéraire intégré optimise automatiquement les arrêts en fonction du niveau de batterie, de la disponibilité des bornes et des conditions de trafic.
+Grâce à l'architecture 800 volts, la recharge rapide en courant continu fait passer la batterie de 10 à 80 % en environ 22 minutes sur une borne de 350 kW. Cette puissance élevée, combinée à la grande capacité de la batterie, rend les longs trajets autoroutiers parfaitement gérables avec des pauses de recharge raisonnables. Le planificateur d'itinéraire intégré optimise automatiquement les arrêts en fonction du niveau de batterie, de la disponibilité des bornes et des conditions de trafic.
 
 Le lidar Luminar de série constitue la véritable révolution technologique de l'EX90. Ce capteur laser, combiné à cinq radars, huit caméras et seize capteurs ultrasoniques, crée un système de perception de l'environnement d'une précision inégalée. Il pose les bases de la conduite autonome supervisée et améliore significativement le fonctionnement des aides à la conduite actuelles, notamment le freinage automatique d'urgence et le Pilot Assist.
 
 Le Volvo EX90 s'impose comme le grand SUV électrique le plus abouti pour les familles exigeantes, alliant technologie de sécurité révolutionnaire, confort scandinave raffiné et autonomie généreuse dans un format sept places accueillant.`,
     pointsForts: [
       "Lidar Luminar de série offrant une détection d'obstacles jusqu'à 250 mètres",
-      "Batterie de 111 kWh avec 580 km d'autonomie WLTP et recharge jusqu'à 250 kW",
+      "Jusqu'à 617 km d'autonomie WLTP et recharge 10-80 % en 22 minutes",
       "Configuration sept places conservée avec une troisième rangée utilisable",
       "Suspension pneumatique adaptive de série et insonorisation exceptionnelle",
       "Coffre généreux de 655 litres et fonctionnalité Vehicle-to-Home bidirectionnelle",
       "Système audio Bowers & Wilkins à 25 haut-parleurs en option",
     ],
     pointsFaibles: [
-      "Prix élevé de 83 000 euros et inéligible à la prime coup de pouce CEE (fabriqué en Chine)",
+      "Prix élevé de 95 700 euros et inéligible à la prime coup de pouce CEE (fabriqué en Chine)",
       "Poids massif de 2 818 kg impactant la consommation et l'agilité",
       "Encombrement important de 5,03 mètres limitant la maniabilité urbaine",
       "Consommation autoroutière élevée réduisant significativement l'autonomie réelle",
     ],
     source: "https://www.volvocars.com/fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "polestar-2",
     modele: "Polestar 2",
     marque: "Polestar",
     marqueSlug: "polestar",
-    prixBase: 48000,
+    prixBase: 46800,
     prixOccasion: null,
-    autonomieWLTP: 551,
+    autonomieWLTP: 554,
     autonomieReelle: 450,
-    batterieKwh: 82,
+    batterieKwh: 70,
     conso: 16.5,
-    puissanceCh: 299,
-    puissanceKw: 220,
-    chargeRapideKw: 200,
+    puissanceCh: 272,
+    puissanceKw: 200,
+    chargeRapideKw: 180,
     tempsChargeRapide: "28 min (10-80 %)",
     tempsChargeAC: "8h00 (0-100 % sur 11 kW)",
     coffre: 405,
@@ -2161,9 +2179,9 @@ L'intérieur de la Polestar 2 reflète l'ADN scandinave de la marque : minimali
 
 Les sièges sport, disponibles en textile recyclé WeaveTech ou en option Nappa, offrent un excellent maintien latéral sans sacrifier le confort sur les longs trajets. L'espace aux places arrière est correct pour deux adultes, avec une garde au toit un peu juste en raison de la ligne de toit plongeante. Le coffre de 405 litres, accessible par le hayon motorisé, est complété par un frunk de 41 litres sous le capot avant, un volume appréciable pour les câbles ou les petits sacs.
 
-Le millésime 2024 apporte des évolutions mécaniques significatives. La batterie passe à 82 kWh, offrant une autonomie de 551 km en cycle WLTP avec le moteur unique de 299 chevaux en propulsion arrière. En conditions réelles, comptez environ 450 km en usage mixte, un progrès considérable par rapport aux premières versions. La consommation moyenne de 16,5 kWh aux 100 km témoigne de l'efficience du nouveau groupe motopropulseur arrière à aimants permanents, plus efficient que l'ancienne architecture à moteur avant.
+Le millésime 2024 apporte des évolutions mécaniques significatives. La version d'entrée Standard range associe une batterie de 70 kWh à un moteur arrière de 272 chevaux (554 km WLTP) ; la Long range de 82 kWh et 299 chevaux atteint 659 km WLTP en propulsion arrière. En conditions réelles, comptez environ 450 km en usage mixte, un progrès considérable par rapport aux premières versions. La consommation moyenne de 16,5 kWh aux 100 km témoigne de l'efficience du nouveau groupe motopropulseur arrière à aimants permanents, plus efficient que l'ancienne architecture à moteur avant.
 
-La recharge rapide a également été améliorée, avec une puissance maximale portée à 200 kW en courant continu. Le passage de 10 à 80 % s'effectue désormais en environ 28 minutes, un progrès notable qui rend les longs trajets plus fluides. La courbe de charge est bien gérée par le système de gestion thermique de la batterie, maintenant un débit élevé sur une large plage de pourcentage.
+La recharge rapide en courant continu atteint 180 kW sur la Standard range et 205 kW sur les versions Long range. Le passage de 10 à 80 % s'effectue désormais en environ 28 minutes, un progrès notable qui rend les longs trajets plus fluides. La courbe de charge est bien gérée par le système de gestion thermique de la batterie, maintenant un débit élevé sur une large plage de pourcentage.
 
 Sur la route, la Polestar 2 dévoile son véritable caractère. Le châssis, développé avec l'expertise de la compétition Polestar, offre un équilibre remarquable entre confort et dynamisme. La version Performance intègre les amortisseurs Öhlins à double flux réglables manuellement, permettant au conducteur d'ajuster finement le comportement du châssis selon ses préférences. Les freins Brembo à quatre pistons complètent l'arsenal sportif. La direction est précise et communicative, transmettant les informations de la route avec fidélité, un point qui distingue clairement la Polestar 2 de la Tesla Model 3 aux yeux des puristes.
 
@@ -2172,7 +2190,7 @@ Le système de freinage régénératif est configurable sur plusieurs niveaux, d
 La Polestar 2 s'affirme comme la berline électrique des conducteurs exigeants, combinant plaisir de conduite authentique, raffinement scandinave et technologies de pointe dans un ensemble cohérent qui justifie pleinement son positionnement premium face à la concurrence.`,
     pointsForts: [
       "Châssis sportif de référence avec amortisseurs Öhlins et freins Brembo en option Performance",
-      "Autonomie de 551 km WLTP et recharge rapide améliorée jusqu'à 200 kW",
+      "Jusqu'à 659 km WLTP (Long range) et recharge rapide jusqu'à 205 kW",
       "Système Google Built-in avec planification de recharge intégrée à Google Maps",
       "Direction précise et communicative offrant un vrai plaisir de conduite",
       "Design scandinave distinctif et matériaux durables de haute qualité",
@@ -2184,22 +2202,22 @@ La Polestar 2 s'affirme comme la berline électrique des conducteurs exigeants, 
       "Réseau de concessionnaires et service après-vente encore limité en France",
     ],
     source: "https://www.polestar.com/fr/polestar-2/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "polestar-3",
     modele: "Polestar 3",
     marque: "Polestar",
     marqueSlug: "polestar",
-    prixBase: 86000,
+    prixBase: 79800,
     prixOccasion: null,
-    autonomieWLTP: 560,
-    autonomieReelle: 450,
-    batterieKwh: 111,
+    autonomieWLTP: 603,
+    autonomieReelle: 485,
+    batterieKwh: 92,
     conso: 21.5,
-    puissanceCh: 489,
-    puissanceKw: 360,
-    chargeRapideKw: 250,
+    puissanceCh: 333,
+    puissanceKw: 245,
+    chargeRapideKw: 310,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "11h00 (0-100 % sur 11 kW)",
     coffre: 484,
@@ -2211,7 +2229,7 @@ La Polestar 2 s'affirme comme la berline électrique des conducteurs exigeants, 
     note: 8,
     tags: ["SUV-premium", "luxe", "performance", "transmission-intégrale", "lidar-option"],
     annee: 2024,
-    description: `Le Polestar 3 marque l'entrée de la marque suédoise dans le segment très disputé des grands SUV électriques premium. Partageant sa plateforme SPA2 avec le Volvo EX90, ce SUV imposant de 4 900 mm se distingue par une approche résolument plus sportive et dynamique que son cousin suédois. Avec 489 chevaux, une batterie de 111 kWh et un design extérieur saisissant, le Polestar 3 ambitionne de rivaliser avec les Porsche Cayenne Electric, BMW iX et Mercedes EQE SUV sur le terrain de l'émotion automobile autant que du luxe technologique.
+    description: `Le Polestar 3 marque l'entrée de la marque suédoise dans le segment très disputé des grands SUV électriques premium. Partageant sa plateforme SPA2 avec le Volvo EX90, ce SUV imposant de 4 900 mm se distingue par une approche résolument plus sportive et dynamique que son cousin suédois. Avec de 333 à 680 chevaux, des batteries de 92 ou 106 kWh et un design extérieur saisissant, le Polestar 3 ambitionne de rivaliser avec les Porsche Cayenne Electric, BMW iX et Mercedes EQE SUV sur le terrain de l'émotion automobile autant que du luxe technologique.
 
 Le design extérieur du Polestar 3 est spectaculaire. La face avant massive est dominée par la grille SmartZone intégrant les capteurs de sécurité derrière une surface lisse et épurée. Les feux de jour verticaux, baptisés Thor's Hammer Split, constituent une interprétation audacieuse du motif iconique de Volvo, créant une identité visuelle propre à Polestar. Le profil est dynamique, avec une ligne d'épaule prononcée, des passages de roue musclés et un toit légèrement incliné vers l'arrière qui confère au véhicule une attitude athlétique inhabituelle pour un SUV de ce gabarit. L'arrière est traité avec un bandeau lumineux traversant et un diffuseur intégré qui souligne le caractère sportif du modèle.
 
@@ -2219,11 +2237,11 @@ Le design extérieur du Polestar 3 est spectaculaire. La face avant massive est 
 
 Les sièges avant à réglage électrique 14 voies offrent un confort exceptionnel, avec ventilation, chauffage et fonction massage. Les passagers arrière disposent d'un espace généreux grâce à l'empattement de 2 985 mm, avec des sièges chauffants et des prises USB-C dédiées. Le système audio Harman Kardon de série offre une restitution de qualité, mais c'est l'option Bowers & Wilkins à 25 haut-parleurs et 1 610 watts qui transforme l'habitacle en véritable salle de concert.
 
-Le groupe motopropulseur du Polestar 3 se compose de deux moteurs électriques développant une puissance combinée de 489 chevaux et un couple généreux de 840 Nm, transmis aux quatre roues via la transmission intégrale permanente. Le 0 à 100 km/h est expédié en 4,7 secondes, des performances qui placent ce SUV de 2 584 kg au niveau de véritables sportives. Le pack Performance optionnel, équipé d'amortisseurs à double valve et de ressorts sport, transforme le comportement routier en affinant la précision du châssis sans compromettre excessivement le confort.
+La version d'entrée Rear motor, à moteur arrière unique, développe 333 chevaux (245 kW) et 480 Nm ; la Dual motor à transmission intégrale atteint 544 chevaux et 740 Nm, la Performance 680 chevaux et 870 Nm. Le 0 à 100 km/h est expédié en 6,5 secondes en Rear motor et en 4,7 secondes en Dual motor, des performances de véritable sportive pour les versions à deux moteurs. Le pack Performance optionnel, équipé d'amortisseurs à double valve et de ressorts sport, transforme le comportement routier en affinant la précision du châssis sans compromettre excessivement le confort.
 
 La suspension pneumatique à double chambre est de série, offrant la possibilité d'ajuster la hauteur de caisse sur plusieurs niveaux. En mode sport, le véhicule s'abaisse pour améliorer la stabilité et l'aérodynamisme, tandis que le mode Off-road relève la garde au sol pour franchir des obstacles modérés. Le comportement en virage est étonnamment agile pour un véhicule de ce poids, grâce au torque vectoring électronique qui répartit le couple entre les essieux avant et arrière.
 
-La batterie de 111 kWh offre une autonomie WLTP de 560 km, se traduisant par environ 450 km en conditions réelles mixtes. La consommation moyenne de 21,5 kWh aux 100 km est dans la norme du segment, pénalisée par le poids et la surface frontale importants. La recharge rapide accepte jusqu'à 250 kW en courant continu, permettant de passer de 10 à 80 % en environ 30 minutes, un temps compétitif qui rend les longs voyages parfaitement gérables.
+L'autonomie WLTP atteint 603 km en Rear motor (92 kWh) et 647 km en Dual motor (106 kWh). La consommation WLTP de 17,7 à 23,1 kWh aux 100 km selon la version est dans la norme du segment, pénalisée par le poids et la surface frontale importants. Grâce à l'architecture 800 V, la recharge rapide accepte jusqu'à 310 kW (Rear motor) ou 350 kW (Dual motor), permettant de passer de 10 à 80 % en environ 22 minutes, un temps compétitif qui rend les longs voyages parfaitement gérables.
 
 Le coffre de 484 litres est complété par un frunk de 32 litres sous le capot avant. Le hayon motorisé mains libres facilite l'accès au compartiment de chargement, et les dossiers de la banquette arrière se rabattent en configuration 40/20/40, offrant une modularité appréciable.
 
@@ -2231,31 +2249,31 @@ Le Polestar 3 propose en option le lidar Luminar, créant un système de percept
 
 Le Polestar 3 s'impose comme le grand SUV électrique pour les passionnés d'automobile qui veulent conjuguer performances sportives, luxe scandinave et conscience environnementale dans un véhicule au caractère affirmé et à la personnalité distincte.`,
     pointsForts: [
-      "Performances impressionnantes avec 489 ch, 840 Nm et un 0-100 km/h en 4,7 secondes",
+      "Performances impressionnantes : jusqu'à 680 ch et un 0-100 km/h en 3,9 secondes (Performance)",
       "Suspension pneumatique à double chambre de série avec modes adaptatifs",
-      "Recharge rapide jusqu'à 250 kW permettant un 10-80 % en 30 minutes",
+      "Recharge 800 V jusqu'à 350 kW, 10-80 % en 22 minutes",
       "Lidar Luminar disponible en option pour une sécurité de pointe",
       "Habitacle luxueux avec matériaux premium et système audio Bowers & Wilkins en option",
     ],
     pointsFaibles: [
-      "Prix élevé de 86 000 euros, non éligible à la prime coup de pouce CEE (fabrication en Chine)",
+      "Prix élevé de 79 800 euros, non éligible à la prime coup de pouce CEE (fabrication en Chine)",
       "Poids massif de 2 584 kg impactant la consommation et l'agilité",
       "Coffre de 484 litres en retrait par rapport à certains concurrents du segment",
       "Réseau de service après-vente Polestar encore peu développé en France",
       "Consommation autoroutière élevée réduisant l'autonomie réelle sous les 400 km",
     ],
     source: "https://www.polestar.com/fr/polestar-3/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "polestar-4",
     modele: "Polestar 4",
     marque: "Polestar",
     marqueSlug: "polestar",
-    prixBase: 58000,
+    prixBase: 61800,
     prixOccasion: null,
-    autonomieWLTP: 590,
-    autonomieReelle: 480,
+    autonomieWLTP: 620,
+    autonomieReelle: 505,
     batterieKwh: 100,
     conso: 18.2,
     puissanceCh: 272,
@@ -2272,7 +2290,7 @@ Le Polestar 3 s'impose comme le grand SUV électrique pour les passionnés d'aut
     note: 8,
     tags: ["SUV-coupé", "design-radical", "sans-lunette-arrière", "grande-autonomie", "premium"],
     annee: 2024,
-    description: `Le Polestar 4 est sans doute le véhicule électrique le plus audacieux de sa catégorie, et pour cause : il est dépourvu de lunette arrière. Ce choix de design radical, qui supprime la vitre arrière traditionnelle au profit d'un toit plein prolongé jusqu'au hayon, redéfinit les codes esthétiques du segment SUV-coupé et place le Polestar 4 au centre de toutes les conversations automobiles. Au-delà de cette particularité visuelle, ce modèle offre une autonomie généreuse de 590 km WLTP, un habitacle lumineux et spacieux, et un positionnement tarifaire agressif à 58 000 euros qui le place en concurrence directe avec le Tesla Model Y Grande Autonomie et le BMW iX xDrive40.
+    description: `Le Polestar 4 est sans doute le véhicule électrique le plus audacieux de sa catégorie, et pour cause : il est dépourvu de lunette arrière. Ce choix de design radical, qui supprime la vitre arrière traditionnelle au profit d'un toit plein prolongé jusqu'au hayon, redéfinit les codes esthétiques du segment SUV-coupé et place le Polestar 4 au centre de toutes les conversations automobiles. Au-delà de cette particularité visuelle, ce modèle offre une autonomie généreuse de 620 km WLTP, un habitacle lumineux et spacieux, et un positionnement tarifaire à 61 800 euros au catalogue qui le place en concurrence directe avec le Tesla Model Y Grande Autonomie et le BMW iX xDrive40.
 
 Le design extérieur du Polestar 4 est une déclaration d'intention. L'absence de lunette arrière crée une ligne de toit d'un seul tenant, parfaitement lisse, qui s'écoule depuis le pare-brise jusqu'à l'extrémité du hayon dans un mouvement continu et fluide. Cette silhouette unique confère au véhicule une allure futuriste et sculptée qui ne ressemble à rien d'autre sur la route. La face avant reprend les codes Polestar avec le bouclier SmartZone et les feux Thor's Hammer Split, tandis que l'arrière, traité comme un volume plein, intègre un bandeau lumineux traversant et un hayon motorisé à ouverture généreuse.
 
@@ -2282,7 +2300,7 @@ L'intérieur du Polestar 4 tire pleinement parti de l'absence de lunette arrièr
 
 L'interface utilisateur repose sur un écran central de 15,4 pouces sous Google Built-in, le plus grand de la gamme Polestar. L'écran conducteur de 10,2 pouces affiche les informations essentielles, et l'affichage tête haute en option complète l'instrumentation. Les matériaux intérieurs suivent la philosophie durable de la marque, avec des textiles en microfibres recyclées et des inserts en aluminium anodisé noir qui créent une ambiance à la fois moderne et chaleureuse.
 
-Sous le plancher, la batterie de 100 kWh alimente un moteur arrière de 272 chevaux en version propulsion, offrant une autonomie WLTP de 590 km. En conditions réelles, comptez environ 480 km en usage mixte, un rayon d'action qui place le Polestar 4 parmi les véhicules les plus endurants de sa catégorie. La consommation moyenne de 18,2 kWh aux 100 km est maîtrisée grâce à l'aérodynamisme travaillé de la carrosserie, dont le coefficient de traînée de 0,269 est excellent pour un SUV-coupé. Une version à deux moteurs et transmission intégrale développant 544 chevaux est également disponible pour les conducteurs recherchant des performances maximales.
+Sous le plancher, la batterie de 100 kWh alimente un moteur arrière de 272 chevaux en version propulsion, offrant une autonomie WLTP de 620 km. En conditions réelles, comptez environ 480 km en usage mixte, un rayon d'action qui place le Polestar 4 parmi les véhicules les plus endurants de sa catégorie. La consommation moyenne de 18,2 kWh aux 100 km est maîtrisée grâce à l'aérodynamisme travaillé de la carrosserie, dont le coefficient de traînée de 0,269 est excellent pour un SUV-coupé. Une version à deux moteurs et transmission intégrale développant 544 chevaux est également disponible pour les conducteurs recherchant des performances maximales.
 
 La recharge rapide en courant continu accepte jusqu'à 200 kW, permettant de récupérer de 10 à 80 % en environ 30 minutes. Le préconditionnement thermique de la batterie est activé automatiquement lorsqu'un arrêt de recharge est programmé dans le planificateur d'itinéraire, optimisant la puissance acceptée dès le branchement. La recharge en courant alternatif sur wallbox de 11 kW nécessite environ 10 heures pour une charge complète de 0 à 100 %.
 
@@ -2290,7 +2308,7 @@ Le coffre de 526 litres est l'un des plus généreux du segment SUV-coupé, bén
 
 Le Polestar 4 s'impose comme le choix des non-conformistes du premium électrique, offrant une proposition radicale et cohérente qui transforme une audace esthétique en avantages fonctionnels concrets, dans un ensemble technologiquement abouti et séduisant à conduire.`,
     pointsForts: [
-      "Autonomie de 590 km WLTP parmi les meilleures du segment grâce à la batterie de 100 kWh",
+      "Autonomie de 620 km WLTP parmi les meilleures du segment grâce à la batterie de 100 kWh",
       "Habitabilité arrière exceptionnelle grâce à l'absence de lunette arrière et au toit panoramique intégral",
       "Coffre généreux de 526 litres, le plus grand du segment SUV-coupé",
       "Design unique et immédiatement reconnaissable dans le paysage automobile",
@@ -2303,7 +2321,7 @@ Le Polestar 4 s'impose comme le choix des non-conformistes du premium électriqu
       "Réseau de service après-vente Polestar limité sur le territoire français",
     ],
     source: "https://www.polestar.com/fr/polestar-4/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 {
     // Relu le 10/12/2026 dans le tarif Skoda Epiq MY2027 au 01/12/2026 (skoda.fr) : prix, batteries, puissances, autonomies, charge, coffre, masse, longueur.
@@ -2351,11 +2369,11 @@ Le Polestar 4 s'impose comme le choix des non-conformistes du premium électriqu
     modele: "BMW iX2",
     marque: "BMW",
     marqueSlug: "bmw",
-    prixBase: 52000,
+    prixBase: 46990,
     prixOccasion: null,
-    autonomieWLTP: 449,
-    autonomieReelle: 370,
-    batterieKwh: 66.5,
+    autonomieWLTP: 516,
+    autonomieReelle: 425,
+    batterieKwh: 65.2,
     conso: 16.3,
     puissanceCh: 204,
     puissanceKw: 150,
@@ -2363,11 +2381,11 @@ Le Polestar 4 s'impose comme le choix des non-conformistes du premium électriqu
     tempsChargeRapide: "29 min (10-80 %)",
     tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
     coffre: 525,
-    poids: 1995,
+    poids: 1960,
     longueur: 4554,
     segment: "SUV-compact",
     origine: "EU",
-    aidesEligible: false,
+    aidesEligible: true,
     note: 8,
     tags: ["SUV", "compact", "premium", "coupé"],
     annee: 2024,
@@ -2375,7 +2393,7 @@ Le Polestar 4 s'impose comme le choix des non-conformistes du premium électriqu
 
 Le design du BMW iX2 se distingue par sa ligne de toit plongeante typique des silhouettes coupé, qui lui confère une allure résolument dynamique. Long de 4 554 millimètres, il affiche des proportions équilibrées avec un capot court, un habitacle avancé et un arrière musclé. La calandre fermée spécifique aux modèles électriques BMW est flanquée de phares effilés à technologie LED, tandis que les flancs sculptés par des lignes de tension prononcées renforcent l'impression de mouvement, même à l'arrêt. Les jantes aérodynamiques de série contribuent à optimiser la traînée et donc l'autonomie du véhicule.
 
-Sous le plancher, une batterie lithium-ion de 66,5 kWh alimente un moteur électrique développant 204 chevaux et 250 Nm de couple instantané. Cette configuration propulse le BMW iX2 eDrive20 de 0 à 100 km/h en 7,4 secondes, offrant des accélérations franches et un agrément de conduite typiquement BMW. L'autonomie WLTP annoncée de 449 kilomètres se traduit par environ 370 kilomètres en conditions réelles, un chiffre confortable pour un usage quotidien et les trajets du week-end. La consommation moyenne d'environ 16,3 kWh aux 100 kilomètres reste contenue pour un SUV de ce gabarit.
+Sous le plancher, une batterie lithium-ion de 65,2 kWh utiles alimente un moteur électrique développant 204 chevaux et 250 Nm de couple instantané. Cette configuration propulse le BMW iX2 eDrive20 de 0 à 100 km/h en 8,6 secondes, offrant des accélérations franches et un agrément de conduite typiquement BMW. L'autonomie WLTP annoncée de 449 kilomètres se traduit par environ 370 kilomètres en conditions réelles, un chiffre confortable pour un usage quotidien et les trajets du week-end. La consommation moyenne d'environ 16,3 kWh aux 100 kilomètres reste contenue pour un SUV de ce gabarit.
 
 En matière de recharge, le BMW iX2 accepte jusqu'à 130 kW en courant continu sur les bornes rapides, permettant de passer de 10 à 80 % en approximativement 29 minutes. Sur une wallbox domestique de 11 kW, la charge complète s'effectue en environ 6 heures et 30 minutes, idéal pour une recharge nocturne. Le système de préchauffage de la batterie optimise automatiquement la température avant l'arrivée sur une borne rapide, garantissant des performances de charge optimales quelle que soit la saison.
 
@@ -2383,22 +2401,22 @@ L'habitacle du BMW iX2 reflète le niveau de qualité attendu d'un véhicule pre
 
 Le comportement routier constitue le point fort majeur du BMW iX2. La répartition des masses optimisée par la position basse de la batterie, associée à une direction précise et à un châssis finement calibré, procure des sensations de conduite enthousiasmantes. Le centre de gravité abaissé limite efficacement le roulis en virage et confère au véhicule une agilité remarquable pour un SUV. Les différents modes de conduite permettent d'adapter le caractère du véhicule, du mode Efficient privilégiant l'autonomie au mode Sport libérant toute la puissance du moteur électrique.
 
-Face à ses concurrents directs comme le Volvo EX40 ou l'Audi Q4 e-tron Sportback, le BMW iX2 joue la carte de l'émotion et du plaisir de conduite. Son tarif de 52 000 euros le positionne dans le haut du segment, mais l'équipement de série généreux et les prestations dynamiques justifient cet investissement pour les amateurs de la marque. Non éligible à la prime coup de pouce CEE en raison de son prix, il reste néanmoins compétitif face à la concurrence premium et constitue une porte d'entrée séduisante dans l'univers électrique de BMW pour les amateurs de SUV au profil sportif.`,
+Face à ses concurrents directs comme le Volvo EX40 ou l'Audi Q4 e-tron Sportback, le BMW iX2 joue la carte de l'émotion et du plaisir de conduite. Son tarif de 52 000 euros le positionne dans le haut du segment, mais l'équipement de série généreux et les prestations dynamiques justifient cet investissement pour les amateurs de la marque. Éligible à la prime coup de pouce CEE (3 500 € annoncés par BMW en eDrive20), il reste compétitif face à la concurrence premium et constitue une porte d'entrée séduisante dans l'univers électrique de BMW pour les amateurs de SUV au profil sportif.`,
     pointsForts: [
       "Comportement routier dynamique et précis, fidèle à l'ADN sportif de BMW",
-      "Autonomie WLTP de 449 km confortable pour un SUV compact premium",
+      "Autonomie WLTP de 516 km confortable pour un SUV compact premium",
       "Coffre de 525 litres très pratique malgré la silhouette coupé",
       "Système multimédia iDrive 8.5 parmi les plus aboutis du marché",
       "Design coupé distinctif alliant élégance et sportivité",
     ],
     pointsFaibles: [
-      "Prix de 52 000 euros élevé et non éligible à la prime coup de pouce CEE",
+      "Prix de 46 990 euros élevé pour un SUV compact",
       "Puissance de charge rapide limitée à 130 kW, inférieure à certains rivaux",
       "Garde au toit arrière réduite par la ligne coupé pour les grands gabarits",
       "Poids de près de 2 tonnes impactant la consommation sur autoroute",
     ],
     source: "https://www.bmw.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "mercedes-eqe-suv",
@@ -2452,7 +2470,8 @@ Au tarif de 89 000 euros, le Mercedes EQE SUV se positionne clairement dans le 
       "Puissance de charge rapide de 170 kW correcte mais en retrait face aux meilleurs du segment",
     ],
     source: "https://www.mercedes-benz.fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "mercedes-eqs-suv",
@@ -2507,27 +2526,28 @@ Au tarif de 120 000 euros, le Mercedes EQS SUV joue dans la cour des véhicules
       "Coût d'entretien et d'assurance élevés inhérents au segment ultra-premium",
     ],
     source: "https://www.mercedes-benz.fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "renault-kangoo-e-tech",
     modele: "Renault Kangoo E-Tech",
     marque: "Renault",
     marqueSlug: "renault",
-    prixBase: 38000,
+    prixBase: 39000,
     prixOccasion: null,
-    autonomieWLTP: 285,
-    autonomieReelle: 230,
-    batterieKwh: 45,
+    autonomieWLTP: 344,
+    autonomieReelle: 280,
+    batterieKwh: 52,
     conso: 17.0,
     puissanceCh: 122,
     puissanceKw: 90,
-    chargeRapideKw: 80,
+    chargeRapideKw: 100,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "4h30 (0-100 % sur 11 kW)",
-    coffre: 775,
-    poids: 1840,
-    longueur: 4486,
+    coffre: 850,
+    poids: 1908,
+    longueur: 4490,
     segment: "utilitaire",
     origine: "FR",
     aidesEligible: true,
@@ -2538,15 +2558,15 @@ Au tarif de 120 000 euros, le Mercedes EQS SUV joue dans la cour des véhicules
 
 Sur le plan esthétique, le Kangoo E-Tech arbore un design fonctionnel modernisé qui a gagné en caractère par rapport à la génération précédente. La face avant adopte le nouveau visuel lumineux de Renault avec une signature en forme de C, tandis que les proportions verticales et le pare-brise panoramique confèrent une excellente visibilité au conducteur. Long de 4 486 millimètres, le Kangoo E-Tech propose des dimensions parfaitement adaptées à l'environnement urbain comme aux trajets périurbains. Les portes coulissantes arrière, véritable marque de fabrique du modèle, facilitent considérablement l'accès aux places arrière dans les espaces de stationnement étroits.
 
-La motorisation électrique du Kangoo E-Tech développe 122 chevaux et 245 Nm de couple, alimentée par une batterie de 45 kWh. Si ces chiffres restent modestes, ils s'avèrent parfaitement adaptés à la vocation utilitaire et familiale du véhicule. L'autonomie WLTP de 285 kilomètres, soit environ 230 kilomètres en conditions réelles, couvre largement les besoins quotidiens des familles et des professionnels effectuant des tournées urbaines ou périurbaines. La consommation d'environ 17 kWh aux 100 kilomètres reflète le gabarit généreux du véhicule et ses qualités aérodynamiques naturellement limitées par sa silhouette haute et carrée.
+La motorisation électrique du Kangoo E-Tech développe 122 chevaux et 245 Nm de couple, alimentée par une batterie de 52 kWh. Si ces chiffres restent modestes, ils s'avèrent parfaitement adaptés à la vocation utilitaire et familiale du véhicule. L'autonomie WLTP de 285 kilomètres, soit environ 230 kilomètres en conditions réelles, couvre largement les besoins quotidiens des familles et des professionnels effectuant des tournées urbaines ou périurbaines. La consommation d'environ 17 kWh aux 100 kilomètres reflète le gabarit généreux du véhicule et ses qualités aérodynamiques naturellement limitées par sa silhouette haute et carrée.
 
-La recharge du Kangoo E-Tech s'effectue jusqu'à 80 kW en courant continu sur les bornes rapides, permettant de passer de 10 à 80 % en environ 30 minutes. Si cette puissance de charge reste en retrait par rapport aux berlines et SUV électriques récents, elle s'avère suffisante pour les pauses déjeuner ou les arrêts lors des déplacements professionnels. Sur une wallbox domestique de 11 kW, la charge complète ne nécessite que 4 heures et 30 minutes environ, un atout considérable pour une recharge nocturne rapide.
+La recharge du Kangoo E-Tech s'effectue jusqu'à 100 kW en courant continu sur les bornes rapides, permettant de passer de 10 à 80 % en environ 30 minutes. Si cette puissance de charge reste en retrait par rapport aux berlines et SUV électriques récents, elle s'avère suffisante pour les pauses déjeuner ou les arrêts lors des déplacements professionnels. Sur une wallbox domestique de 11 kW, la charge complète ne nécessite que 4 heures et 30 minutes environ, un atout considérable pour une recharge nocturne rapide.
 
 L'habitacle du Kangoo E-Tech exploite magistralement chaque centimètre cube disponible. Le coffre de 775 litres, accessible par un large hayon, engloutit poussettes, courses hebdomadaires et équipements de loisirs avec une facilité déconcertante. La banquette arrière rabattable en 60/40 permet d'augmenter encore le volume de chargement. L'équipement embarqué comprend un écran multimédia OpenR Link de 8 pouces avec navigation intégrée et planification des recharges, Apple CarPlay et Android Auto sans fil, ainsi qu'une instrumentation numérique. Les rangements sont omniprésents dans l'habitacle : vide-poches, bacs sous les sièges et compartiments dans les portières permettent de tout organiser efficacement.
 
 Le comportement routier du Kangoo E-Tech bénéficie de la position basse de la batterie dans le plancher, qui abaisse le centre de gravité et améliore la stabilité par rapport à la version thermique. La conduite se montre souple et prévisible, parfaitement adaptée aux manœuvres urbaines et au confort sur route. Le rayon de braquage contenu facilite les créneaux et les demi-tours dans les rues étroites.
 
-Au tarif de 38 000 euros, le Kangoo E-Tech bénéficie de l'éligibilité à la prime coup de pouce CEE grâce à sa fabrication hexagonale. Ce coup de pouce financier le rend plus accessible face aux alternatives thermiques et aux concurrents comme le Citroën ë-Berlingo ou le Peugeot e-Rifter. Pour les familles nombreuses cherchant un véhicule électrique spacieux et pratique fabriqué en France, ou les professionnels souhaitant verdir leur flotte sans sacrifier l'espace de chargement, le Kangoo E-Tech constitue un choix rationnel et patriotique.`,
+Au tarif de 39 000 euros, le Kangoo E-Tech bénéficie de l'éligibilité à la prime coup de pouce CEE grâce à sa fabrication hexagonale. Ce coup de pouce financier le rend plus accessible face aux alternatives thermiques et aux concurrents comme le Citroën ë-Berlingo ou le Peugeot e-Rifter. Pour les familles nombreuses cherchant un véhicule électrique spacieux et pratique fabriqué en France, ou les professionnels souhaitant verdir leur flotte sans sacrifier l'espace de chargement, le Kangoo E-Tech constitue un choix rationnel et patriotique.`,
     pointsForts: [
       "Volume de coffre exceptionnel de 775 litres, idéal pour les familles et les professionnels",
       "Portes coulissantes arrière facilitant l'accès dans les espaces restreints",
@@ -2555,13 +2575,13 @@ Au tarif de 38 000 euros, le Kangoo E-Tech bénéficie de l'éligibilité à la
       "Nombreux rangements et modularité de l'habitacle héritée du Kangoo thermique",
     ],
     pointsFaibles: [
-      "Autonomie WLTP de 285 km limitée pour les longs trajets",
-      "Puissance de charge rapide plafonnée à 80 kW, pénalisant les déplacements longue distance",
+      "Autonomie WLTP de 344 km limitée pour les longs trajets",
+      "Puissance de charge rapide plafonnée à 100 kW, pénalisant les déplacements longue distance",
       "Consommation de 17 kWh/100 km élevée en raison de l'aérodynamique défavorable",
       "Agrément de conduite basique, orienté utilitaire plutôt que plaisir",
     ],
     source: "https://www.renault.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "opel-combo-electric",
@@ -2570,9 +2590,9 @@ Au tarif de 38 000 euros, le Kangoo E-Tech bénéficie de l'éligibilité à la
     marqueSlug: "opel",
     prixBase: 37000,
     prixOccasion: null,
-    autonomieWLTP: 329,
-    autonomieReelle: 265,
-    batterieKwh: 50,
+    autonomieWLTP: 344,
+    autonomieReelle: 275,
+    batterieKwh: 54,
     conso: 16.2,
     puissanceCh: 136,
     puissanceKw: 100,
@@ -2592,7 +2612,7 @@ Au tarif de 38 000 euros, le Kangoo E-Tech bénéficie de l'éligibilité à la
 
 Le design extérieur de l'Opel Combo Electric se distingue de ses cousins par l'identité visuelle propre à la marque au Blitz. La face avant arbore le nouveau visuel Opel Vizor, une bande noire intégrant les optiques et le logo de la marque dans un ensemble cohérent et reconnaissable. La silhouette haute et carrée, longue de 4 403 millimètres, assume pleinement sa vocation utilitaire tout en offrant une allure plus moderne que les générations précédentes. Les portes coulissantes arrière de série, de chaque côté du véhicule, constituent l'un des atouts majeurs du modèle, permettant un accès aisé aux places arrière même dans les espaces de stationnement les plus exigus.
 
-Sous le plancher, une batterie lithium-ion de 50 kWh alimente un moteur électrique de 136 chevaux et 260 Nm de couple. Cette motorisation procure des performances suffisantes pour un usage quotidien, avec des accélérations franches en ville et un bon agrément sur voies rapides. L'autonomie WLTP de 329 kilomètres, estimée à environ 265 kilomètres en conditions réelles, dépasse les besoins quotidiens de la plupart des utilisateurs et permet même d'envisager des trajets interurbains modérés. La consommation d'environ 16,2 kWh aux 100 kilomètres se montre raisonnable pour un véhicule de cette catégorie.
+Sous le plancher, une batterie lithium-ion de 54 kWh alimente un moteur électrique de 136 chevaux et 260 Nm de couple. Cette motorisation procure des performances suffisantes pour un usage quotidien, avec des accélérations franches en ville et un bon agrément sur voies rapides. L'autonomie WLTP de 344 kilomètres, estimée à environ 265 kilomètres en conditions réelles, dépasse les besoins quotidiens de la plupart des utilisateurs et permet même d'envisager des trajets interurbains modérés. La consommation d'environ 16,2 kWh aux 100 kilomètres se montre raisonnable pour un véhicule de cette catégorie.
 
 En matière de recharge, l'Opel Combo Electric accepte jusqu'à 100 kW en courant continu, un progrès notable par rapport à la génération précédente. Le passage de 10 à 80 % s'effectue en approximativement 26 minutes sur une borne rapide, un temps comparable aux SUV compacts du marché. Sur une wallbox domestique de 11 kW, la charge complète nécessite environ 5 heures, idéal pour une recharge nocturne. Le chargeur embarqué triphasé de 11 kW est proposé de série, évitant les surcoûts optionnels qui pénalisent certains concurrents.
 
@@ -2603,7 +2623,7 @@ Le confort de conduite de l'Opel Combo Electric satisfait pleinement pour un usa
 À 37 000 euros, l'Opel Combo Electric se positionne de manière compétitive face au Peugeot e-Rifter et au Citroën ë-Berlingo. Éligible à la prime coup de pouce CEE, il devient encore plus attractif pour les familles soucieuses de leur budget. Le Combo Electric prouve qu'il est possible de rouler en électrique au quotidien avec une famille nombreuse, sans sacrifier ni l'espace, ni la praticité, ni le portefeuille. Un choix de raison qui ne manque pas de bon sens.`,
     pointsForts: [
       "Portes coulissantes des deux côtés de série, extrêmement pratiques au quotidien",
-      "Autonomie WLTP de 329 km suffisante pour un usage familial et périurbain",
+      "Autonomie WLTP de 344 km suffisante pour un usage familial et périurbain",
       "Charge rapide jusqu'à 100 kW avec passage 10-80 % en 26 minutes",
       "Éligible à la prime coup de pouce CEE, rendant l'acquisition plus abordable",
       "Chargeur embarqué triphasé 11 kW inclus de série",
@@ -2615,18 +2635,18 @@ Le confort de conduite de l'Opel Combo Electric satisfait pleinement pour un usa
       "Insonorisation perfectible à haute vitesse sur autoroute",
     ],
     source: "https://www.opel.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "peugeot-e-rifter",
     modele: "Peugeot e-Rifter",
     marque: "Peugeot",
     marqueSlug: "peugeot",
-    prixBase: 38000,
+    prixBase: 38250,
     prixOccasion: null,
-    autonomieWLTP: 329,
-    autonomieReelle: 265,
-    batterieKwh: 50,
+    autonomieWLTP: 339,
+    autonomieReelle: 275,
+    batterieKwh: 54,
     conso: 16.2,
     puissanceCh: 136,
     puissanceKw: 100,
@@ -2646,7 +2666,7 @@ Le confort de conduite de l'Opel Combo Electric satisfait pleinement pour un usa
 
 Le design du Peugeot e-Rifter tranche avec l'image austère habituellement associée aux ludospaces. La face avant reprend les codes stylistiques de la gamme Peugeot avec les crocs lumineux verticaux caractéristiques, le logo central proéminent et une calandre fermée spécifique à la version électrique. La carrosserie bicolore disponible avec un toit contrastant ajoute une touche de personnalisation appréciable. Les protections latérales robustes et les barres de toit intégrées renforcent le caractère aventurier du modèle, qui mesure 4 403 millimètres de longueur. Les portes coulissantes arrière, indispensables dans ce segment, offrent un accès facilité aux places arrière.
 
-La motorisation du e-Rifter repose sur un moteur électrique de 136 chevaux et 260 Nm de couple, alimenté par une batterie de 50 kWh logée dans le plancher. Cette configuration permet d'atteindre une autonomie WLTP de 329 kilomètres, soit environ 265 kilomètres en conditions réelles de conduite mixte. La puissance délivrée se révèle suffisante pour un usage familial, avec des accélérations correctes en ville et une vitesse de croisière confortable sur autoroute. La consommation maîtrisée d'environ 16,2 kWh aux 100 kilomètres permet d'optimiser chaque kilowattheure embarqué.
+La motorisation du e-Rifter repose sur un moteur électrique de 136 chevaux et 260 Nm de couple, alimenté par une batterie de 54 kWh logée dans le plancher. Cette configuration permet d'atteindre une autonomie WLTP de 329 kilomètres, soit environ 265 kilomètres en conditions réelles de conduite mixte. La puissance délivrée se révèle suffisante pour un usage familial, avec des accélérations correctes en ville et une vitesse de croisière confortable sur autoroute. La consommation maîtrisée d'environ 16,2 kWh aux 100 kilomètres permet d'optimiser chaque kilowattheure embarqué.
 
 La recharge constitue un point fort de cette nouvelle génération de e-Rifter. La compatibilité avec les bornes rapides jusqu'à 100 kW en courant continu permet de récupérer de 10 à 80 % de charge en seulement 26 minutes environ, un progrès considérable par rapport à la version précédente. Sur une wallbox domestique de 11 kW, la charge complète s'effectue en approximativement 5 heures, parfaitement compatible avec une recharge nocturne pendant les heures creuses. Le chargeur embarqué triphasé de 11 kW est inclus de série sur l'ensemble de la gamme.
 
@@ -2654,7 +2674,7 @@ L'intérieur du e-Rifter se démarque de ses cousins Stellantis par l'adoption d
 
 Sur la route, le e-Rifter bénéficie du centre de gravité abaissé par la batterie positionnée dans le plancher, ce qui améliore la tenue de route par rapport à l'ancien modèle thermique. La direction assistée électrique se montre légère et facile en manœuvre, tandis que le confort de suspension reste globalement satisfaisant. La suite d'aides à la conduite de niveau 2 comprend le freinage automatique d'urgence, la surveillance d'angle mort et l'aide au maintien dans la voie, assurant une sécurité active complète pour toute la famille.
 
-Au tarif de 38 000 euros, le Peugeot e-Rifter se positionne légèrement au-dessus de l'Opel Combo Electric, mais compense par une présentation intérieure plus valorisante grâce au i-Cockpit et une image de marque plus désirable. Éligible à la prime coup de pouce CEE grâce à sa fabrication française, il constitue un choix pertinent pour les familles qui souhaitent combiner conscience écologique, praticité au quotidien et un minimum de plaisir visuel dans un véhicule capable de tout transporter.`,
+Au tarif de 38 250 euros, le Peugeot e-Rifter se positionne légèrement au-dessus de l'Opel Combo Electric, mais compense par une présentation intérieure plus valorisante grâce au i-Cockpit et une image de marque plus désirable. Éligible à la prime coup de pouce CEE grâce à sa fabrication française, il constitue un choix pertinent pour les familles qui souhaitent combiner conscience écologique, praticité au quotidien et un minimum de plaisir visuel dans un véhicule capable de tout transporter.`,
     pointsForts: [
       "i-Cockpit Peugeot offrant une expérience de conduite plus moderne et engageante que la concurrence",
       "Fabrication française ce qui permet de prétendre à la prime coup de pouce CEE",
@@ -2669,14 +2689,14 @@ Au tarif de 38 000 euros, le Peugeot e-Rifter se positionne légèrement au-des
       "Performances modestes avec 136 chevaux pour un véhicule de près de 1 875 kg",
     ],
     source: "https://www.peugeot.fr/nos-vehicules/e-rifter.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "hyundai-ioniq-5-n",
     modele: "Hyundai IONIQ 5 N",
     marque: "Hyundai",
     marqueSlug: "hyundai",
-    prixBase: 74000,
+    prixBase: 79000,
     prixOccasion: null,
     autonomieWLTP: 448,
     autonomieReelle: 370,
@@ -2708,7 +2728,7 @@ Mais la véritable révolution du IONIQ 5 N réside dans sa technologie N e-shif
 
 L'intérieur du IONIQ 5 N reçoit des sièges baquets sport à réglages électriques offrant un maintien exceptionnel, un volant gainé d'Alcantara avec boutons N personnalisables et une instrumentation numérique spécifique avec modes d'affichage orientés performance. Le coffre de 527 litres préserve la praticité quotidienne, permettant d'utiliser le IONIQ 5 N comme véhicule principal sans compromis.
 
-À 74 000 euros, le Hyundai IONIQ 5 N n'est pas donné, mais il offre un rapport performances-prix sans équivalent face aux Tesla Model 3 Performance, Porsche Taycan GTS ou BMW i4 M50. Son positionnement unique de SUV compact ultra-performant capable de procurer des sensations dignes d'une voiture de sport thermique, tout en restant parfaitement utilisable au quotidien avec son coffre généreux et son autonomie confortable, en fait l'un des véhicules électriques les plus passionnants et aboutis jamais créés.`,
+À 79 000 euros, le Hyundai IONIQ 5 N n'est pas donné, mais il offre un rapport performances-prix sans équivalent face aux Tesla Model 3 Performance, Porsche Taycan GTS ou BMW i4 M50. Son positionnement unique de SUV compact ultra-performant capable de procurer des sensations dignes d'une voiture de sport thermique, tout en restant parfaitement utilisable au quotidien avec son coffre généreux et son autonomie confortable, en fait l'un des véhicules électriques les plus passionnants et aboutis jamais créés.`,
     pointsForts: [
       "Puissance phénoménale de 650 chevaux avec 0-100 km/h en 3,4 secondes",
       "Charge ultra-rapide 350 kW grâce à l'architecture 800 volts, 10-80 % en 18 minutes",
@@ -2717,29 +2737,29 @@ L'intérieur du IONIQ 5 N reçoit des sièges baquets sport à réglages électr
       "Praticité quotidienne préservée avec 527 litres de coffre et 448 km d'autonomie WLTP",
     ],
     pointsFaibles: [
-      "Prix de 74 000 euros élevé et non éligible à la prime coup de pouce CEE",
+      "Prix de 79 000 euros élevé et non éligible à la prime coup de pouce CEE",
       "Consommation importante d'environ 20 kWh/100 km en conduite dynamique",
       "Poids de 2 190 kg se ressentant dans les enchaînements de virages serrés",
       "Autonomie réelle chutant significativement en usage sportif sur circuit",
     ],
     source: "https://www.hyundai.com/fr/modeles/ioniq5-n.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "mg-cyberster",
     modele: "MG Cyberster",
     marque: "MG",
     marqueSlug: "mg",
-    prixBase: 45000,
+    prixBase: 62990,
     prixOccasion: null,
-    autonomieWLTP: 443,
-    autonomieReelle: 360,
-    batterieKwh: 77,
+    autonomieWLTP: 507,
+    autonomieReelle: 410,
+    batterieKwh: 74.4,
     conso: 18.5,
     puissanceCh: 510,
-    puissanceKw: 375,
+    puissanceKw: 250,
     chargeRapideKw: 140,
-    tempsChargeRapide: "33 min (10-80 %)",
+    tempsChargeRapide: "28 min (10-80 %)",
     tempsChargeAC: "8h00 (0-100 % sur 11 kW)",
     coffre: 249,
     poids: 1985,
@@ -2754,7 +2774,7 @@ L'intérieur du IONIQ 5 N reçoit des sièges baquets sport à réglages électr
 
 Le design du MG Cyberster est spectaculaire. Sa silhouette basse et effilée, longue de 4 535 millimètres, évoque les grands roadsters classiques tout en y ajoutant une touche cyberpunk assumée. Le capot plongeant et allongé, les portes en ciseaux spectaculaires, les optiques à LED en forme de larme et les feux arrière en bandeau continu composent un ensemble visuellement saisissant. Le toit souple électrique s'escamote en quelques secondes, dévoilant un habitacle intimiste tourné vers le conducteur. Les proportions parfaitement équilibrées entre l'avant et l'arrière confèrent au Cyberster une allure de concept car roulant qui ne laisse personne indifférent dans la rue.
 
-Sous les lignes affolantes se cache une mécanique tout aussi impressionnante. Dans sa version la plus puissante à transmission intégrale, le MG Cyberster développe 510 chevaux grâce à deux moteurs électriques, un sur chaque essieu. Cette cavalerie catapulte le roadster de 0 à 100 km/h en moins de 3,2 secondes, des performances dignes d'une supercar. La batterie de 77 kWh offre une autonomie WLTP de 443 kilomètres, soit environ 360 kilomètres en conditions réelles, un rayon d'action remarquable pour un roadster qui permet d'envisager de véritables escapades sans se soucier constamment de la prochaine borne de recharge.
+Sous les lignes affolantes se cache une mécanique tout aussi impressionnante. Dans sa version la plus puissante à transmission intégrale, le MG Cyberster développe 496 chevaux (375 kW) grâce à deux moteurs électriques, un sur chaque essieu. Cette cavalerie catapulte le roadster de 0 à 100 km/h en moins de 3,2 secondes, des performances dignes d'une supercar. La batterie de 74,4 kWh offre une autonomie WLTP de 443 kilomètres en 4WD et 507 kilomètres en 2WD, soit environ 360 kilomètres en conditions réelles, un rayon d'action remarquable pour un roadster qui permet d'envisager de véritables escapades sans se soucier constamment de la prochaine borne de recharge.
 
 La recharge s'effectue jusqu'à 140 kW en courant continu, permettant de passer de 10 à 80 % en environ 33 minutes. Si cette puissance de charge n'atteint pas les sommets de certains concurrents, elle reste parfaitement fonctionnelle pour les haltes lors des road-trips. Sur une wallbox de 11 kW, la charge complète nécessite approximativement 8 heures. La consommation d'environ 18,5 kWh aux 100 kilomètres se montre raisonnable pour un véhicule aussi puissant, témoignant d'un travail aérodynamique efficace malgré la configuration décapotable.
 
@@ -2762,11 +2782,11 @@ L'habitacle du MG Cyberster enveloppe ses deux occupants dans un cockpit résolu
 
 Le comportement routier du MG Cyberster constitue sa raison d'être. Le châssis rigide, la direction précise et le centre de gravité bas procurent des sensations de conduite grisantes, que ce soit sur les routes sinueuses de campagne ou sur les voies rapides. La transmission intégrale assure une motricité infaillible, tandis que les modes de conduite permettent de moduler le caractère du véhicule entre confort et sport extrême. La conduite cheveux au vent, avec le couple instantané des moteurs électriques et le silence troublant rompu uniquement par le sifflement du vent, crée une expérience sensorielle véritablement unique.
 
-À 45 000 euros pour la version d'entrée de gamme, le MG Cyberster propose un rapport prix-prestations spectaculaire dans l'univers des roadsters. Non éligible à la prime coup de pouce CEE en raison de sa fabrication chinoise, il reste néanmoins bien plus accessible qu'un Tesla Roadster ou un Porsche Boxster électrique. Pour les passionnés d'automobile qui rêvent d'un cabriolet électrique alliant performances, autonomie et design spectaculaire, le MG Cyberster constitue une proposition unique sur le marché, une invitation au plaisir de conduire réinventé pour l'ère électrique.`,
+À 62 990 euros pour la version d'entrée de gamme (2WD, 250 kW), le MG Cyberster propose un rapport prix-prestations spectaculaire dans l'univers des roadsters. Non éligible à la prime coup de pouce CEE en raison de sa fabrication chinoise, il reste néanmoins bien plus accessible qu'un Tesla Roadster ou un Porsche Boxster électrique. Pour les passionnés d'automobile qui rêvent d'un cabriolet électrique alliant performances, autonomie et design spectaculaire, le MG Cyberster constitue une proposition unique sur le marché, une invitation au plaisir de conduire réinventé pour l'ère électrique.`,
     pointsForts: [
       "Design spectaculaire de roadster avec portes en ciseaux, unique sur le marché électrique",
-      "Puissance de 510 chevaux et 0-100 km/h en moins de 3,2 secondes",
-      "Prix de 45 000 euros très compétitif pour un roadster de cette catégorie de performances",
+      "Puissance de 496 chevaux et 0-100 km/h en 3,2 secondes (4WD)",
+      "Prix de 62 990 euros (2WD) contenu pour un roadster de cette catégorie de performances",
       "Autonomie WLTP de 443 km remarquable pour un cabriolet permettant de vrais road-trips",
       "Expérience de conduite à ciel ouvert incomparable en propulsion électrique",
     ],
@@ -2778,21 +2798,21 @@ Le comportement routier du MG Cyberster constitue sa raison d'être. Le châssis
       "Poids de près de 2 tonnes élevé pour un roadster, impactant l'agilité",
     ],
     source: "https://www.mgmotor.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "alpine-a290",
     modele: "Alpine A290",
     marque: "Alpine",
     marqueSlug: "alpine",
-    prixBase: 38000,
+    prixBase: 39500,
     prixOccasion: null,
     autonomieWLTP: 380,
     autonomieReelle: 310,
     batterieKwh: 52,
     conso: 14.6,
-    puissanceCh: 220,
-    puissanceKw: 162,
+    puissanceCh: 180,
+    puissanceKw: 130,
     chargeRapideKw: 100,
     tempsChargeRapide: "27 min (10-80 %)",
     tempsChargeAC: "5h15 (0-100 % sur 11 kW)",
@@ -2811,17 +2831,17 @@ Le design de l'Alpine A290 se distingue immédiatement de la Renault 5 par des �
 
 Sous le capot, le moteur électrique de l'Alpine A290 développe 220 chevaux dans sa version la plus puissante, soit près de 100 chevaux de plus que la Renault 5 standard. La batterie de 52 kWh assure une autonomie WLTP de 380 kilomètres, ce qui se traduit par environ 310 kilomètres en conditions réelles. Le poids contenu de 1 479 kilogrammes, remarquablement léger pour un véhicule électrique, constitue l'atout secret de l'A290. Ce rapport poids-puissance favorable lui confère des accélérations vives et une agilité exceptionnelle qui font toute la différence sur les routes sinueuses.
 
-La recharge du A290 accepte jusqu'à 100 kW en courant continu, permettant un passage de 10 à 80 % en environ 27 minutes. Sur une wallbox domestique de 11 kW, la charge complète s'effectue en approximativement 5 heures et 15 minutes. La consommation d'environ 14,6 kWh aux 100 kilomètres témoigne de l'efficience remarquable de cette citadine sportive, un chiffre rendu possible par son poids plume et son aérodynamique travaillée.
+La recharge du A290 accepte jusqu'à 100 kW en courant continu, permettant un passage de 15 à 80 % en environ 30 minutes. Sur une wallbox domestique de 11 kW, la charge complète s'effectue en approximativement 5 heures et 15 minutes. La consommation d'environ 14,6 kWh aux 100 kilomètres témoigne de l'efficience remarquable de cette citadine sportive, un chiffre rendu possible par son poids plume et son aérodynamique travaillée.
 
 L'habitacle de l'Alpine A290 mêle habilement l'esprit sportif et la technologie moderne. Les sièges baquets Sabelt intégrés, gainés d'un tissu technique spécifique, assurent un maintien sans faille dans les enchaînements de virages. Le volant sport au diamètre réduit intègre un bouton OV (overtake) hérité de la compétition, offrant un surplus de puissance temporaire à l'image du système DRS en Formule 1. L'instrumentation numérique propose des affichages spécifiques Alpine avec télémétrie embarquée, chronomètre de circuit et indicateurs de performance en temps réel. Le coffre de 326 litres préserve une praticité quotidienne acceptable pour les courses et les escapades du week-end.
 
 Le comportement routier constitue le coeur de la proposition de l'Alpine A290. Le châssis a été intégralement retravaillé par rapport à la Renault 5 : ressorts et amortisseurs spécifiques, barres antiroulis renforcées, voie élargie et direction recalibrée pour offrir une précision et un feedback supérieurs. Le train avant directif permet de placer le véhicule avec une exactitude chirurgicale, tandis que l'arrière joueuse autorise de légères glissades contrôlées. Les différents modes de conduite (Normal, Sport et Track) modifient la cartographie moteur, la direction, la récupération d'énergie et la réponse de l'accélérateur pour s'adapter à chaque situation.
 
-Au tarif de 38 000 euros, l'Alpine A290 se positionne comme la voiture de sport électrique la plus accessible du marché. Éligible à la prime coup de pouce CEE grâce à sa fabrication française à Douai, elle devient encore plus attrayante une fois la prime déduite. Face aux MINI Cooper SE ou Abarth 500e, elle offre des performances et un châssis d'un tout autre calibre. L'A290 prouve brillamment qu'il est possible de conjuguer plaisir de conduite intense, conscience environnementale et budget maîtrisé, ouvrant une nouvelle page passionnante de l'histoire centenaire d'Alpine.`,
+Au tarif de 39 500 euros en version GT de 180 ch, l'Alpine A290 se positionne comme la voiture de sport électrique la plus accessible du marché. Éligible à la prime coup de pouce CEE grâce à sa fabrication française à Douai, elle devient encore plus attrayante une fois la prime déduite. Face aux MINI Cooper SE ou Abarth 500e, elle offre des performances et un châssis d'un tout autre calibre. L'A290 prouve brillamment qu'il est possible de conjuguer plaisir de conduite intense, conscience environnementale et budget maîtrisé, ouvrant une nouvelle page passionnante de l'histoire centenaire d'Alpine.`,
     pointsForts: [
       "Poids plume de 1 479 kg offrant un rapport poids-puissance exceptionnel pour une électrique",
       "Châssis intégralement retravaillé par Alpine pour un plaisir de conduite sans concession",
-      "Prix de 38 000 euros en faisant la sportive électrique la plus accessible, éligible à la prime coup de pouce CEE",
+      "Prix de 39 500 euros en faisant la sportive électrique la plus accessible, éligible à la prime coup de pouce CEE",
       "Bouton OV hérité de la compétition pour un surplus de puissance instantané",
       "Consommation de seulement 14,6 kWh/100 km, parmi les plus basses du marché",
       "Design distinctif avec quatre projecteurs ronds et élargisseurs d'ailes marquant l'identité Alpine",
@@ -2832,7 +2852,7 @@ Au tarif de 38 000 euros, l'Alpine A290 se positionne comme la voiture de sport
       "Habitabilité arrière restreinte par le gabarit compact de citadine",
     ],
     source: "https://www.alpinecars.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 // ─── PEUGEOT E-308 ─────────────────────────────────────────────
   {
@@ -2840,20 +2860,20 @@ Au tarif de 38 000 euros, l'Alpine A290 se positionne comme la voiture de sport
     modele: "Peugeot e-308",
     marque: "Peugeot",
     marqueSlug: "peugeot",
-    prixBase: 37000,
+    prixBase: 42600,
     prixOccasion: null,
-    autonomieWLTP: 410,
-    autonomieReelle: 330,
-    batterieKwh: 54,
+    autonomieWLTP: 450,
+    autonomieReelle: 360,
+    batterieKwh: 55.4,
     conso: 15.2,
     puissanceCh: 156,
     puissanceKw: 115,
     chargeRapideKw: 100,
     tempsChargeRapide: "30 min (20-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 7,4 kW)",
-    coffre: 412,
-    poids: 1640,
-    longueur: 4367,
+    coffre: 361,
+    poids: 1749,
+    longueur: 4360,
     segment: "compacte",
     origine: "FR",
     aidesEligible: true,
@@ -2862,23 +2882,23 @@ Au tarif de 38 000 euros, l'Alpine A290 se positionne comme la voiture de sport
     annee: 2024,
     description: `La Peugeot e-308 représente l'entrée de la marque au lion dans le segment des compactes 100 % électriques. Construite sur la plateforme EMP2 évoluée du groupe Stellantis, elle reprend la silhouette élégante et dynamique de la 308 thermique tout en adoptant une motorisation entièrement électrique. Ce choix de plateforme multi-énergie permet à Peugeot de proposer une compacte électrique à un prix contenu, tout en conservant l'habitabilité et le volume de coffre qui ont fait le succès de la 308 dans sa version essence et diesel.
 
-Sous le capot, la e-308 embarque un moteur électrique de 156 ch (115 kW) alimenté par une batterie de 54 kWh. Ces caractéristiques permettent d'atteindre une autonomie homologuée WLTP de 410 km, soit environ 330 km en conditions réelles de conduite mixte. La consommation moyenne annoncée de 15,2 kWh aux 100 km la place parmi les compactes électriques les plus efficientes du marché, un atout non négligeable pour réduire le coût d'utilisation au quotidien.
+Sous le capot, la e-308 embarque un moteur électrique de 156 ch (115 kW) alimenté par une batterie de 55,4 kWh utiles. Ces caractéristiques permettent d'atteindre une autonomie homologuée WLTP de 443 à 450 km selon l'équipement. La consommation moyenne annoncée de 15,2 kWh aux 100 km la place parmi les compactes électriques les plus efficientes du marché, un atout non négligeable pour réduire le coût d'utilisation au quotidien.
 
 En matière de recharge, la Peugeot e-308 accepte la charge rapide en courant continu jusqu'à 100 kW, permettant de récupérer de 20 à 80 % de batterie en environ 30 minutes sur une borne compatible. En courant alternatif, le chargeur embarqué de 7,4 kW permet une recharge complète en 7h30 environ, idéale pour une recharge nocturne à domicile via une wallbox. L'option du chargeur embarqué 11 kW est disponible pour les utilisateurs qui souhaitent accélérer la recharge AC.
 
 L'intérieur de la e-308 bénéficie du célèbre i-Cockpit de Peugeot dans sa dernière évolution. Le petit volant et l'instrumentation numérique en position haute offrent une ergonomie de conduite distinctive et appréciée. L'écran central tactile de 10 pouces intègre le système d'infodivertissement compatible Apple CarPlay et Android Auto sans fil. La qualité des matériaux est soignée, avec des inserts en tissu recyclé et un habillage de planche de bord qui reflète les ambitions premium de la marque.
 
-Le coffre de 412 litres est l'un des plus généreux de la catégorie des compactes électriques, offrant un volume comparable à celui de la version thermique. L'habitabilité arrière est correcte pour deux adultes et un enfant, bien que l'empattement ne soit pas aussi généreux que celui des véhicules conçus sur une plateforme native électrique. La banquette arrière se rabat en 60/40 pour augmenter la capacité de chargement.
+Le coffre de 361 litres de la berline électrique reste dans la moyenne des compactes, un peu en retrait des versions thermiques (412 litres). L'habitabilité arrière est correcte pour deux adultes et un enfant, bien que l'empattement ne soit pas aussi généreux que celui des véhicules conçus sur une plateforme native électrique. La banquette arrière se rabat en 60/40 pour augmenter la capacité de chargement.
 
 En conduite, la e-308 affiche un comportement routier précis et agréable, hérité de la version thermique. Le centre de gravité abaissé par la batterie dans le plancher renforce la stabilité en courbe. Le confort de suspension est bien calibré, filtrant efficacement les irrégularités de la route. La direction, fidèle à l'ADN Peugeot, est vive et communicative.
 
 Côté sécurité et aides à la conduite, la e-308 embarque de série le freinage automatique d'urgence avec détection des piétons et cyclistes, le maintien actif dans la voie, la reconnaissance des panneaux de signalisation et le régulateur de vitesse adaptatif avec Stop & Go. La conduite semi-autonome de niveau 2 est disponible sur les finitions supérieures.
 
-Fabriquée en France à l'usine de Mulhouse, la Peugeot e-308 est éligible à la prime coup de pouce CEE, ce qui permet de réduire significativement son prix d'achat. Avec un tarif de base à 37 000 € avant aides, elle se positionne face à la Renault Mégane E-Tech, la Volkswagen ID.3 et la MG4. Son positionnement mise sur la qualité de finition, le style et l'agrément de conduite typiquement français pour se démarquer dans un segment de plus en plus concurrentiel.
+Fabriquée en France à l'usine de Mulhouse, la Peugeot e-308 est éligible à la prime coup de pouce CEE, ce qui permet de réduire significativement son prix d'achat. Avec un tarif de base à 42 600 € avant aides, elle se positionne face à la Renault Mégane E-Tech, la Volkswagen ID.3 et la MG4. Son positionnement mise sur la qualité de finition, le style et l'agrément de conduite typiquement français pour se démarquer dans un segment de plus en plus concurrentiel.
 
 La garantie constructeur couvre 8 ans ou 160 000 km pour la batterie, et 2 ans sans limitation de kilométrage pour le véhicule. Peugeot propose également des offres de leasing social et de location longue durée pour faciliter l'accès à la mobilité électrique.`,
     pointsForts: [
-      "Coffre généreux de 412 litres, parmi les meilleurs du segment",
+      "Existe aussi en break SW électrique, au même prix",
       "i-Cockpit dernière génération avec instrumentation numérique en hauteur",
       "Fabrication française (Mulhouse), éligible à la prime coup de pouce CEE",
       "Consommation contenue de 15,2 kWh/100 km",
@@ -2891,7 +2911,7 @@ La garantie constructeur couvre 8 ans ou 160 000 km pour la batterie, et 2 ans 
       "Places arrière justes pour trois adultes",
     ],
     source: "https://www.peugeot.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── PEUGEOT E-3008 ────────────────────────────────────────────
@@ -2900,9 +2920,9 @@ La garantie constructeur couvre 8 ans ou 160 000 km pour la batterie, et 2 ans 
     modele: "Peugeot e-3008",
     marque: "Peugeot",
     marqueSlug: "peugeot",
-    prixBase: 44800,
+    prixBase: 45090,
     prixOccasion: null,
-    autonomieWLTP: 527,
+    autonomieWLTP: 529,
     autonomieReelle: 420,
     batterieKwh: 73,
     conso: 16.7,
@@ -2912,7 +2932,7 @@ La garantie constructeur couvre 8 ans ou 160 000 km pour la batterie, et 2 ans 
     tempsChargeRapide: "30 min (20-80 %)",
     tempsChargeAC: "7h (0-100 % sur 11 kW)",
     coffre: 520,
-    poids: 2108,
+    poids: 2148,
     longueur: 4542,
     segment: "SUV-familial",
     origine: "FR",
@@ -2924,7 +2944,7 @@ La garantie constructeur couvre 8 ans ou 160 000 km pour la batterie, et 2 ans 
 
 Le design extérieur du e-3008 rompt avec les codes de son prédécesseur. La calandre fermée intègre les phares LED à trois griffes caractéristiques de Peugeot dans un ensemble sculptural et futuriste. Le profil est plus aérodynamique, avec un Cx optimisé grâce à des poignées de porte affleurantes et un becquet arrière intégré. La silhouette fastback lui confère une allure de SUV-coupé distincte dans le segment.
 
-Sous le plancher, la batterie de 73 kWh (version de lancement) alimente un moteur électrique de 213 ch (157 kW) sur l'essieu avant. L'autonomie WLTP atteint 527 km, soit environ 420 km en usage réel mixte, un chiffre qui le place parmi les meilleurs de sa catégorie. Peugeot propose également une version à batterie longue autonomie de 98 kWh, capable d'atteindre jusqu'à 700 km WLTP, une première pour un SUV familial européen à ce niveau de prix.
+Sous le plancher, la batterie de 73 kWh (version de lancement) alimente un moteur électrique de 213 ch (157 kW) sur l'essieu avant. L'autonomie WLTP atteint 529 km, soit environ 420 km en usage réel mixte, un chiffre qui le place parmi les meilleurs de sa catégorie. Peugeot propose également une version Grande Autonomie à batterie de 97 kWh, capable d'atteindre jusqu'à 701 km WLTP, une première pour un SUV familial européen à ce niveau de prix.
 
 La recharge constitue l'un des points forts du e-3008. Grâce à l'architecture 400 V de la plateforme STLA Medium, la charge rapide DC atteint 160 kW, permettant de passer de 20 à 80 % en environ 30 minutes. Le chargeur embarqué 11 kW de série autorise une recharge complète à domicile en 7 heures sur une wallbox adaptée.
 
@@ -2936,9 +2956,9 @@ En matière de conduite, le e-3008 offre un comportement rassurant et confortabl
 
 En matière de sécurité, le e-3008 propose de série le freinage automatique d'urgence avec détection des piétons et cyclistes, le maintien actif dans la voie et le régulateur de vitesse adaptatif avec Stop & Go. La conduite semi-autonome de niveau 2 est intégrée dans les finitions GT, combinant le contrôle longitudinal et latéral du véhicule. La caméra 360° et les capteurs à ultrasons facilitent les manœuvres de stationnement.
 
-Fabriqué à Sochaux, le Peugeot e-3008 est éligible à la prime coup de pouce CEE. Avec un prix de départ de 44 800 €, il se positionne comme un SUV électrique familial premium accessible, combinant technologie de pointe, autonomie généreuse et fabrication française. La garantie batterie de 8 ans ou 160 000 km rassure quant à la pérennité de l'investissement. Le e-3008 est proposé en finitions Allure, GT et GT Pack, avec des options de personnalisation extérieure et intérieure variées.`,
+Fabriqué à Sochaux, le Peugeot e-3008 est éligible à la prime coup de pouce CEE. Avec un prix de départ de 45 090 €, il se positionne comme un SUV électrique familial premium accessible, combinant technologie de pointe, autonomie généreuse et fabrication française. La garantie batterie de 8 ans ou 160 000 km rassure quant à la pérennité de l'investissement. Le e-3008 est proposé en finitions Allure, GT et GT Pack, avec des options de personnalisation extérieure et intérieure variées.`,
     pointsForts: [
-      "Plateforme STLA Medium native électrique, autonomie jusqu'à 700 km (version 98 kWh)",
+      "Plateforme STLA Medium native électrique, autonomie jusqu'à 701 km (version 97 kWh)",
       "Panoramic i-Cockpit avec écran incurvé de 21 pouces",
       "Coffre de 520 L avec banquette arrière coulissante",
       "Charge rapide DC jusqu'à 160 kW",
@@ -2952,7 +2972,7 @@ Fabriqué à Sochaux, le Peugeot e-3008 est éligible à la prime coup de pouce 
       "Architecture 400 V (pas de 800 V comme certains concurrents)",
     ],
     source: "https://www.peugeot.fr/nos-vehicules/e-3008.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── PEUGEOT E-5008 ────────────────────────────────────────────
@@ -2961,19 +2981,19 @@ Fabriqué à Sochaux, le Peugeot e-3008 est éligible à la prime coup de pouce 
     modele: "Peugeot e-5008",
     marque: "Peugeot",
     marqueSlug: "peugeot",
-    prixBase: 50000,
+    prixBase: 46690,
     prixOccasion: null,
     autonomieWLTP: 502,
     autonomieReelle: 400,
-    batterieKwh: 73,
+    batterieKwh: 74,
     conso: 17.1,
-    puissanceCh: 213,
+    puissanceCh: 210,
     puissanceKw: 157,
     chargeRapideKw: 160,
     tempsChargeRapide: "30 min (20-80 %)",
     tempsChargeAC: "7h (0-100 % sur 11 kW)",
     coffre: 348,
-    poids: 2232,
+    poids: 2225,
     longueur: 4791,
     segment: "SUV-7-places",
     origine: "FR",
@@ -2985,7 +3005,7 @@ Fabriqué à Sochaux, le Peugeot e-3008 est éligible à la prime coup de pouce 
 
 Le design du e-5008 reprend les codes stylistiques inaugurés par le e-3008 : calandre fermée avec les trois griffes LED, profil sculpté et silhouette de SUV haut perché. La longueur accrue de 25 cm par rapport au e-3008 est principalement dédiée au porte-à-faux arrière allongé et à l'empattement étiré, permettant l'installation d'une troisième rangée de sièges.
 
-Le moteur électrique de 213 ch (157 kW) est identique à celui du e-3008, et la batterie de 73 kWh offre une autonomie WLTP de 502 km, soit environ 400 km en conditions réelles. Cette autonomie légèrement inférieure à celle du e-3008 s'explique par le poids supplémentaire du véhicule (2 232 kg). Une version à batterie longue autonomie de 98 kWh sera également proposée pour ceux qui ont besoin de parcourir de plus longues distances.
+Le moteur électrique de 213 ch (157 kW) est identique à celui du e-3008, et la batterie de 73 kWh offre une autonomie WLTP de 502 km, soit environ 400 km en conditions réelles. Cette autonomie légèrement inférieure à celle du e-3008 s'explique par le poids supplémentaire du véhicule (2 232 kg). Une version Grande Autonomie à batterie de 97 kWh (jusqu'à 667 km WLTP) est également proposée pour ceux qui ont besoin de parcourir de plus longues distances.
 
 La recharge du e-5008 bénéficie de la même architecture que le e-3008 : charge rapide DC jusqu'à 160 kW (20 à 80 % en 30 minutes) et chargeur embarqué AC de 11 kW pour la recharge quotidienne. Le planificateur d'itinéraire intégré au système de navigation anticipe les arrêts de recharge nécessaires et préconditionne la batterie pour optimiser la vitesse de charge à l'arrivée à la borne.
 
@@ -2997,7 +3017,7 @@ Le comportement routier du e-5008 est étonnamment confortable pour un véhicule
 
 Les aides à la conduite comprennent le freinage automatique d'urgence, le régulateur adaptatif avec Stop & Go, le maintien actif dans la voie et la vision nocturne infrarouge en option. Le système de stationnement automatique avec mémorisation de manœuvres est disponible sur les finitions supérieures, un atout pour un véhicule de ce gabarit.
 
-Fabriqué à Sochaux aux côtés du e-3008, le Peugeot e-5008 dépasse toutefois le plafond de ${eur(COUP_DE_POUCE.prixMaxTTC)} de la prime coup de pouce CEE. À 50 000 €, il se positionne comme l'un des seuls SUV électriques 7 places accessibles sur le marché, loin devant le Tesla Model X ou le Mercedes EQB en termes de rapport prestations/prix. Il constitue une proposition unique pour les familles nombreuses souhaitant passer à l'électrique sans renoncer à la troisième rangée de sièges. La garantie batterie de 8 ans ou 160 000 km apporte la sérénité nécessaire pour un investissement familial de long terme.`,
+Fabriqué à Sochaux aux côtés du e-3008, le Peugeot e-5008 reste, en version d'entrée, sous le plafond de ${eur(COUP_DE_POUCE.prixMaxTTC)} de la prime coup de pouce CEE. À 46 690 €, il se positionne comme l'un des seuls SUV électriques 7 places accessibles sur le marché, loin devant le Tesla Model X ou le Mercedes EQB en termes de rapport prestations/prix. Il constitue une proposition unique pour les familles nombreuses souhaitant passer à l'électrique sans renoncer à la troisième rangée de sièges. La garantie batterie de 8 ans ou 160 000 km apporte la sérénité nécessaire pour un investissement familial de long terme.`,
     pointsForts: [
       "Sept vraies places, l'un des rares SUV électriques 7 places du marché",
       "Plateforme STLA Medium native électrique avec 502 km WLTP",
@@ -3009,11 +3029,11 @@ Fabriqué à Sochaux aux côtés du e-3008, le Peugeot e-5008 dépasse toutefois
       "Coffre limité à 348 litres en configuration 7 places",
       "Poids élevé (2 232 kg) impactant la consommation",
       "Troisième rangée contraignante pour les adultes de grande taille",
-      "Prix de départ à 50 000 € avant aides",
+      "Prix de départ à 46 690 € avant aides",
       "Pas de transmission intégrale au lancement",
     ],
     source: "https://www.peugeot.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── CITROËN Ë-C4 ──────────────────────────────────────────────
@@ -3022,20 +3042,20 @@ Fabriqué à Sochaux aux côtés du e-3008, le Peugeot e-5008 dépasse toutefois
     modele: "Citroën ë-C4",
     marque: "Citroën",
     marqueSlug: "citroen",
-    prixBase: 36000,
+    prixBase: 34500,
     prixOccasion: 20000,
-    autonomieWLTP: 350,
-    autonomieReelle: 280,
+    autonomieWLTP: 342,
+    autonomieReelle: 275,
     batterieKwh: 50,
     conso: 15.3,
     puissanceCh: 136,
     puissanceKw: 100,
     chargeRapideKw: 100,
-    tempsChargeRapide: "30 min (20-80 %)",
-    tempsChargeAC: "7h30 (0-100 % sur 7,4 kW)",
+    tempsChargeRapide: "25 min (20-80 %)",
+    tempsChargeAC: "3h05 (20-80 % sur 11 kW)",
     coffre: 380,
     poids: 1588,
-    longueur: 4360,
+    longueur: 4350,
     segment: "compacte",
     origine: "FR",
     aidesEligible: true,
@@ -3046,7 +3066,7 @@ Fabriqué à Sochaux aux côtés du e-3008, le Peugeot e-5008 dépasse toutefois
 
 Le design de la ë-C4 est l'un de ses atouts majeurs. Avec sa ligne de toit fuyante, ses chevrons chromés proéminents et ses protections latérales Airbump, elle affiche une personnalité forte qui tranche avec le conformisme du segment. La garde au sol rehaussée de 156 mm lui confère une allure de crossover sans en avoir les proportions, séduisant les conducteurs qui souhaitent un véhicule polyvalent sans opter pour un véritable SUV.
 
-Sous le plancher, la batterie de 50 kWh alimente un moteur électrique de 136 ch (100 kW) placé sur l'essieu avant. L'autonomie WLTP de 350 km se traduit par environ 280 km en conditions réelles, un chiffre suffisant pour l'essentiel des trajets quotidiens mais qui peut nécessiter une planification pour les longs parcours autoroutiers. La consommation moyenne de 15,3 kWh aux 100 km est contenue pour le segment.
+Sous le plancher, la batterie de 50 kWh alimente un moteur électrique de 136 ch (100 kW) placé sur l'essieu avant. L'autonomie WLTP de 342 km se traduit par environ 280 km en conditions réelles, un chiffre suffisant pour l'essentiel des trajets quotidiens mais qui peut nécessiter une planification pour les longs parcours autoroutiers. La consommation moyenne de 15,3 kWh aux 100 km est contenue pour le segment.
 
 La recharge rapide en courant continu atteint 100 kW, permettant de récupérer de 20 à 80 % en 30 minutes environ. En AC, le chargeur embarqué de 7,4 kW assure une recharge complète en 7h30. L'option chargeur 11 kW est disponible pour accélérer la recharge domestique. Citroën propose également le service Free2Move Charge pour accéder à un large réseau de bornes publiques.
 
@@ -3056,7 +3076,7 @@ Le coffre de 380 litres est correct pour la catégorie, bien que légèrement in
 
 Côté équipement, la ë-C4 offre de série la climatisation automatique bi-zone, le chargeur de smartphone par induction, la caméra de recul et un pack de sécurité incluant le freinage automatique d'urgence et le régulateur de vitesse adaptatif. Les finitions supérieures ajoutent le toit panoramique fixe, la navigation connectée et les sièges chauffants.
 
-Fabriquée en Espagne (Madrid) sous label européen, la Citroën ë-C4 est éligible à la prime coup de pouce CEE. Son positionnement tarifaire à 36 000 € avant aides la rend compétitive, d'autant plus qu'elle se trouve régulièrement en promotion ou en offre de leasing avantageuse. Elle constitue un excellent choix pour les conducteurs privilégiant le confort absolu et un style distinctif, même si son autonomie et sa puissance de charge restent en retrait face aux compactes électriques les plus récentes.`,
+Fabriquée en Espagne (Madrid) sous label européen, la Citroën ë-C4 est éligible à la prime coup de pouce CEE. Son positionnement tarifaire à 34 500 € avant aides la rend compétitive, d'autant plus qu'elle se trouve régulièrement en promotion ou en offre de leasing avantageuse. Elle constitue un excellent choix pour les conducteurs privilégiant le confort absolu et un style distinctif, même si son autonomie et sa puissance de charge restent en retrait face aux compactes électriques les plus récentes.`,
     pointsForts: [
       "Confort de référence grâce aux sièges Advanced Comfort et suspension hydraulique",
       "Design distinctif mi-berline mi-crossover",
@@ -3065,13 +3085,13 @@ Fabriquée en Espagne (Madrid) sous label européen, la Citroën ë-C4 est élig
       "Équipement de série généreux",
     ],
     pointsFaibles: [
-      "Autonomie limitée à 350 km WLTP (280 km réels)",
+      "Autonomie limitée à 342 km WLTP (280 km réels)",
       "Puissance modeste de 136 ch",
       "Chargeur embarqué AC de 7,4 kW de série seulement",
       "Habitabilité arrière pénalisée par la ligne de toit fuyante",
     ],
     source: "https://www.citroen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── CITROËN Ë-C4 X ────────────────────────────────────────────
@@ -3080,10 +3100,10 @@ Fabriquée en Espagne (Madrid) sous label européen, la Citroën ë-C4 est élig
     modele: "Citroën ë-C4 X",
     marque: "Citroën",
     marqueSlug: "citroen",
-    prixBase: 38000,
+    prixBase: 35200,
     prixOccasion: null,
-    autonomieWLTP: 360,
-    autonomieReelle: 290,
+    autonomieWLTP: 352,
+    autonomieReelle: 285,
     batterieKwh: 50,
     conso: 15.0,
     puissanceCh: 136,
@@ -3093,7 +3113,7 @@ Fabriquée en Espagne (Madrid) sous label européen, la Citroën ë-C4 est élig
     tempsChargeAC: "7h30 (0-100 % sur 7,4 kW)",
     coffre: 510,
     poids: 1614,
-    longueur: 4600,
+    longueur: 4580,
     segment: "berline-compacte",
     origine: "FR",
     aidesEligible: true,
@@ -3102,7 +3122,7 @@ Fabriquée en Espagne (Madrid) sous label européen, la Citroën ë-C4 est élig
     annee: 2024,
     description: `La Citroën ë-C4 X est la déclinaison berline de la ë-C4, offrant une malle arrière prononcée qui augmente considérablement le volume de coffre à 510 litres. Ce modèle occupe une niche peu exploitée dans l'univers des voitures électriques : celle de la berline compacte confortable et pratique, à mi-chemin entre une compacte classique et une berline familiale.
 
-Le design de la ë-C4 X reprend la face avant de la ë-C4 avec ses chevrons caractéristiques et sa signature lumineuse distinctive, mais se distingue par sa partie arrière allongée de 24 cm. Le profil fastback avec malle intégrée lui confère une silhouette unique, élégante et aérodynamique. Le coefficient de traînée amélioré par cette forme plus lisse contribue à une autonomie légèrement supérieure à celle de la ë-C4, atteignant 360 km WLTP.
+Le design de la ë-C4 X reprend la face avant de la ë-C4 avec ses chevrons caractéristiques et sa signature lumineuse distinctive, mais se distingue par sa partie arrière allongée de 24 cm. Le profil fastback avec malle intégrée lui confère une silhouette unique, élégante et aérodynamique. Le coefficient de traînée amélioré par cette forme plus lisse contribue à une autonomie légèrement supérieure à celle de la ë-C4, atteignant 352 km WLTP.
 
 La motorisation est identique à celle de la ë-C4 : un moteur électrique de 136 ch (100 kW) alimenté par une batterie de 50 kWh. La consommation de 15,0 kWh aux 100 km est légèrement inférieure à celle de la ë-C4, grâce à l'aérodynamique plus favorable de la carrosserie berline. En conditions réelles, l'autonomie se situe autour de 290 km, suffisante pour les trajets domicile-travail et les escapades du week-end.
 
@@ -3116,7 +3136,7 @@ L'habitabilité aux places arrière bénéficie également de l'empattement allo
 
 En matière d'aides à la conduite, la ë-C4 X dispose de série du Highway Driver Assist combinant le régulateur de vitesse adaptatif et le centrage dans la voie, du freinage automatique d'urgence et de l'alerte de franchissement involontaire de ligne. La caméra de recul avec guidelines dynamiques facilite les manœuvres.
 
-Éligible à la prime coup de pouce CEE et positionnée à 38 000 € avant aides, la Citroën ë-C4 X s'adresse aux conducteurs qui recherchent avant tout le confort, l'espace et la praticité d'un grand coffre dans un format compact. Elle constitue une alternative originale et pertinente aux berlines compactes électriques plus conventionnelles comme la Peugeot e-308 ou la Volkswagen ID.3.`,
+Éligible à la prime coup de pouce CEE et positionnée à 35 200 € avant aides, la Citroën ë-C4 X s'adresse aux conducteurs qui recherchent avant tout le confort, l'espace et la praticité d'un grand coffre dans un format compact. Elle constitue une alternative originale et pertinente aux berlines compactes électriques plus conventionnelles comme la Peugeot e-308 ou la Volkswagen ID.3.`,
     pointsForts: [
       "Coffre de 510 litres, parmi les plus grands du segment compact électrique",
       "Confort de suspension et de sièges de référence (ADN Citroën)",
@@ -3126,12 +3146,12 @@ En matière d'aides à la conduite, la ë-C4 X dispose de série du Highway Driv
     ],
     pointsFaibles: [
       "Puissance modeste de 136 ch (dépassements moins aisés)",
-      "Autonomie WLTP de 360 km (limitée pour les longs trajets)",
+      "Autonomie WLTP de 352 km (limitée pour les longs trajets)",
       "Charge rapide plafonnée à 100 kW",
       "Positionnement de niche, réseau de revente moins établi",
     ],
     source: "https://www.citroen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── CITROËN Ë-C3 AIRCROSS ─────────────────────────────────────
@@ -3140,17 +3160,17 @@ En matière d'aides à la conduite, la ë-C4 X dispose de série du Highway Driv
     modele: "Citroën ë-C3 Aircross",
     marque: "Citroën",
     marqueSlug: "citroen",
-    prixBase: 27000,
+    prixBase: 26090,
     prixOccasion: null,
-    autonomieWLTP: 350,
-    autonomieReelle: 280,
+    autonomieWLTP: 309,
+    autonomieReelle: 245,
     batterieKwh: 44,
     conso: 15.5,
     puissanceCh: 113,
     puissanceKw: 83,
     chargeRapideKw: 100,
-    tempsChargeRapide: "26 min (20-80 %)",
-    tempsChargeAC: "4h10 (0-100 % sur 11 kW)",
+    tempsChargeRapide: "25 min (20-80 %)",
+    tempsChargeAC: "3h05 (20-80 % sur 11 kW)",
     coffre: 460,
     poids: 1540,
     longueur: 4390,
@@ -3160,11 +3180,11 @@ En matière d'aides à la conduite, la ë-C4 X dispose de série du Highway Driv
     note: 8,
     tags: ["SUV", "familiale", "pas-cher", "7-places-option"],
     annee: 2025,
-    description: `Le Citroën ë-C3 Aircross est le petit SUV familial électrique de Citroën, construit sur la plateforme Smart Car du groupe Stellantis. Positionné comme le SUV électrique le plus abordable du marché européen, il ambitionne de démocratiser l'accès à la mobilité électrique familiale avec un prix d'entrée à 27 000 € et une configuration en option à 5+2 places.
+    description: `Le Citroën ë-C3 Aircross est le petit SUV familial électrique de Citroën, construit sur la plateforme Smart Car du groupe Stellantis. Positionné comme le SUV électrique le plus abordable du marché européen, il ambitionne de démocratiser l'accès à la mobilité électrique familiale avec un prix d'entrée à 26 090 € et une configuration en option à 5+2 places.
 
 Le design du ë-C3 Aircross s'inscrit dans la nouvelle identité visuelle de Citroën inaugurée par la ë-C3. Les lignes sont carrées et robustes, avec des protections latérales prononcées et une garde au sol surélevée qui lui donnent un air de baroudeur urbain. La face avant reprend le nouveau logo Citroën et les feux verticaux distinctifs. Malgré ses 4,39 mètres de longueur contenue, le ë-C3 Aircross offre une présence visuelle affirmée sur la route.
 
-Le moteur électrique de 113 ch (83 kW) est associé à une batterie de 44 kWh. L'autonomie WLTP de 350 km (environ 280 km en conditions réelles) est remarquable pour un véhicule de ce prix. La consommation de 15,5 kWh aux 100 km bénéficie d'un poids contenu de 1 540 kg, largement inférieur à celui de la plupart des SUV électriques du marché.
+Le moteur électrique de 113 ch (83 kW) est associé à une batterie de 44 kWh. L'autonomie WLTP de 309 km (jusqu'à 400 km avec la batterie de 54 kWh) est remarquable pour un véhicule de ce prix. La consommation de 15,5 kWh aux 100 km bénéficie d'un poids contenu de 1 540 kg, largement inférieur à celui de la plupart des SUV électriques du marché.
 
 La recharge rapide DC atteint 100 kW, avec une courbe de charge optimisée permettant de récupérer de 20 à 80 % en seulement 26 minutes. Le chargeur embarqué AC de 11 kW de série assure une recharge complète en 4h10 sur une wallbox, un excellent temps pour cette catégorie de prix.
 
@@ -3176,9 +3196,9 @@ Citroën a fait le choix du confort avec sa suspension améliorée et ses siège
 
 En matière d'équipement, le ë-C3 Aircross propose de série le freinage automatique d'urgence, l'aide au maintien dans la voie, le régulateur de vitesse, la climatisation et les vitres électriques avant et arrière. Les finitions supérieures ajoutent le toit ouvrant, les sièges chauffants et le pack de stationnement avec caméra 180°.
 
-Fabriqué en Slovaquie, le ë-C3 Aircross est éligible à la prime coup de pouce CEE. À 27 000 € avant aides, il est le SUV familial électrique le moins cher d'Europe, une proposition unique qui le positionne comme l'outil de démocratisation de la mobilité électrique pour les familles à budget maîtrisé. Il concurrence directement la Dacia Spring en termes de prix, tout en offrant nettement plus d'espace et d'autonomie.`,
+Fabriqué en Slovaquie, le ë-C3 Aircross est éligible à la prime coup de pouce CEE. À 26 090 € avant aides, il est le SUV familial électrique le moins cher d'Europe, une proposition unique qui le positionne comme l'outil de démocratisation de la mobilité électrique pour les familles à budget maîtrisé. Il concurrence directement la Dacia Spring en termes de prix, tout en offrant nettement plus d'espace et d'autonomie.`,
     pointsForts: [
-      "Prix imbattable pour un SUV électrique familial (27 000 €)",
+      "Prix imbattable pour un SUV électrique familial (26 090 €)",
       "Configuration 5+2 places en option, rare à ce prix",
       "Coffre généreux de 460 litres en configuration 5 places",
       "Recharge rapide 100 kW et chargeur AC 11 kW de série",
@@ -3190,7 +3210,7 @@ Fabriqué en Slovaquie, le ë-C3 Aircross est éligible à la prime coup de pouc
       "Autonomie réelle d'environ 280 km (planification nécessaire pour longs trajets)",
     ],
     source: "https://www.citroen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── VOLKSWAGEN ID.3 ───────────────────────────────────────────
@@ -3199,58 +3219,47 @@ Fabriqué en Slovaquie, le ë-C3 Aircross est éligible à la prime coup de pouc
     modele: "Volkswagen ID.3",
     marque: "Volkswagen",
     marqueSlug: "volkswagen",
-    prixBase: 38000,
+    prixBase: 34990,
     prixOccasion: 24000,
-    autonomieWLTP: 560,
-    autonomieReelle: 440,
-    batterieKwh: 77,
+    autonomieWLTP: 417,
+    autonomieReelle: 330,
+    batterieKwh: 50,
     conso: 15.9,
-    puissanceCh: 204,
-    puissanceKw: 150,
-    chargeRapideKw: 170,
-    tempsChargeRapide: "30 min (10-80 %)",
-    tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
-    coffre: 385,
-    poids: 1870,
-    longueur: 4261,
+    puissanceCh: 170,
+    puissanceKw: 125,
+    chargeRapideKw: 105,
+    tempsChargeRapide: "25 min (10-80 %)",
+    tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
+    coffre: 383,
+    poids: 1885,
+    longueur: 4265,
     segment: "compacte",
     origine: "EU",
     aidesEligible: true,
     note: 8,
     tags: ["compacte", "grande-autonomie"],
     annee: 2024,
-    description: `La Volkswagen ID.3 est la compacte électrique emblématique du groupe Volkswagen, conçue sur la plateforme MEB (Modularer Elektrobaukasten) dédiée aux véhicules électriques. Lancée en 2020 comme la « Golf de l'ère électrique », elle a bénéficié d'une mise à jour majeure en 2023 qui a corrigé plusieurs défauts de jeunesse et renforcé son attractivité. Elle constitue aujourd'hui l'une des compactes électriques les plus vendues en Europe.
+    description: `La Volkswagen ID.3 Neo est la nouvelle version de la compacte électrique ID.3, entièrement repensée à l'intérieur comme à l'extérieur. Volkswagen la vend en France à partir de 34 990 € TTC en finition Trend, avec une batterie LFP de 50 kWh nets, un moteur de 170 ch (125 kW) et jusqu'à 417 km d'autonomie WLTP. La gamme compte trois batteries. La 58 kWh (190 ch) atteint 492 km WLTP et la 79 kWh NMC (231 ch) jusqu'à 629 km, à partir de 45 900 € en finition Life. Les finitions Life (36 800 €) et Style (40 500 €) complètent l'offre.
 
-Le design de l'ID.3 a été affiné lors de sa mise à jour. La face avant intègre désormais un bandeau lumineux LED continu, les pare-chocs sont redessinés et la palette de couleurs a été élargie. Le profil compact de 4,26 m reste pratique pour la conduite urbaine, tandis que l'empattement long de 2,77 m (rendu possible par la plateforme native EV) maximise l'espace intérieur.
+En courant continu, les batteries de 50 et 58 kWh acceptent 105 kW et passent de 10 à 80 % en 25 à 26 minutes ; la 79 kWh monte à 183 kW et fait le même exercice en 29 minutes. Le chargeur embarqué de 11 kW recharge la version 50 kWh en 6 h 30 sur une borne murale.
 
-La version la plus populaire embarque une batterie de 77 kWh (net) associée à un moteur électrique arrière de 204 ch (150 kW). L'autonomie WLTP atteint 560 km, soit environ 440 km en conditions réelles, un chiffre qui place l'ID.3 parmi les compactes électriques les plus endurantes du marché. La version d'entrée de gamme avec batterie de 58 kWh offre 420 km WLTP.
-
-La charge rapide DC culmine à 170 kW sur la version 77 kWh, permettant de récupérer de 10 à 80 % en environ 30 minutes. Cette puissance de charge est significativement supérieure à celle de la plupart des compactes françaises concurrentes (100 kW). Le chargeur embarqué AC de 11 kW est de série.
-
-L'intérieur de l'ID.3 a été considérablement amélioré lors de la mise à jour 2023. Les matériaux de la planche de bord sont plus qualitatifs, les boutons de commande de climatisation sont désormais rétroéclairés, et le système d'infodivertissement a gagné en réactivité. L'écran central de 12 pouces est complété par un combiné d'instrumentation de 5,3 pouces et un affichage tête haute en réalité augmentée en option. L'intégration de ChatGPT dans l'assistant vocal IDA est disponible depuis 2024.
-
-L'espace intérieur est l'un des points forts de l'ID.3. Grâce à la plateforme MEB, l'habitabilité est comparable à celle d'une Golf VIII malgré une longueur extérieure inférieure. Le plancher plat (sans tunnel de transmission) libère un espace généreux aux places arrière. Le coffre de 385 litres est correct, bien que la forme de la malle limite parfois le chargement d'objets volumineux.
-
-Le comportement routier de l'ID.3 est caractérisé par un confort de suspension bien calibré et un rayon de braquage exceptionnellement réduit de 10,2 m, idéal pour la ville. La motricité arrière offre une sensation de conduite agréable et dynamique, sans patinage des roues avant en accélération.
-
-En matière de sécurité, l'ID.3 a obtenu 5 étoiles Euro NCAP et propose de série le freinage automatique d'urgence, le maintien dans la voie, le régulateur adaptatif ACC et la détection de fatigue. Le Travel Assist (conduite semi-autonome niveau 2) est disponible en option.
-
-Fabriquée à Zwickau en Allemagne, l'ID.3 est éligible à la prime coup de pouce CEE en France. À 38 000 € (version 77 kWh), elle offre un rapport autonomie/prix très compétitif et représente une valeur sûre pour les conducteurs souhaitant passer à l'électrique sans compromis sur l'autonomie.`,
+Longue de 4,27 m, l'ID.3 Neo offre un coffre de 383 litres, 1 336 litres banquette rabattue, et pèse 1 885 kg en version d'entrée. À bord, Volkswagen revient aux boutons physiques et installe un combiné numérique de 10,2 pouces avec un grand écran central. Toutes les versions de 50 et 58 kWh sont éligibles à la prime coup de pouce selon le tarif de Volkswagen France.`,
     pointsForts: [
-      "Grande autonomie de 560 km WLTP (77 kWh), parmi les meilleures du segment",
-      "Charge rapide DC jusqu'à 170 kW",
-      "Plateforme MEB native électrique, habitabilité maximisée",
-      "Rayon de braquage exceptionnel de 10,2 m",
-      "Intégration de ChatGPT dans l'assistant vocal IDA",
+      "Prix d'entrée de 34 990 € (Trend 50 kWh)",
+      "Jusqu'à 629 km WLTP avec la batterie de 79 kWh",
+      "Charge rapide jusqu'à 183 kW sur la batterie de 79 kWh",
+      "Retour des boutons physiques dans l'habitacle",
+      "Éligible à la prime coup de pouce (batteries 50 et 58 kWh)",
     ],
     pointsFaibles: [
-      "Coffre de 385 litres un peu juste pour une familiale",
-      "Qualité perçue intérieure en retrait face aux français (malgré améliorations)",
-      "Interface tactile perfectible (boutons capacitifs au volant)",
-      "Pas de frunk ni de rangement sous le capot avant",
+      "Autonomie de 417 km WLTP en version d'entrée",
+      "Charge rapide limitée à 105 kW sur les batteries de 50 et 58 kWh",
+      "Coffre de 383 litres dans la moyenne basse des compactes",
+      "Grande batterie de 79 kWh à partir de 45 900 €",
+      "Finition Trend limitée à la batterie de 50 kWh",
     ],
     source: "https://www.volkswagen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── VOLKSWAGEN ID.5 ───────────────────────────────────────────
@@ -3259,19 +3268,19 @@ Fabriquée à Zwickau en Allemagne, l'ID.3 est éligible à la prime coup de pou
     modele: "Volkswagen ID.5",
     marque: "Volkswagen",
     marqueSlug: "volkswagen",
-    prixBase: 48000,
+    prixBase: 51900,
     prixOccasion: 33000,
-    autonomieWLTP: 548,
-    autonomieReelle: 430,
+    autonomieWLTP: 570,
+    autonomieReelle: 445,
     batterieKwh: 77,
     conso: 16.3,
     puissanceCh: 286,
     puissanceKw: 210,
-    chargeRapideKw: 175,
+    chargeRapideKw: 165,
     tempsChargeRapide: "29 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
     coffre: 549,
-    poids: 2174,
+    poids: 2126,
     longueur: 4599,
     segment: "SUV-coupé",
     origine: "EU",
@@ -3283,9 +3292,9 @@ Fabriquée à Zwickau en Allemagne, l'ID.3 est éligible à la prime coup de pou
 
 Le design de l'ID.5 est sa principale différenciation par rapport à l'ID.4. La ligne de toit descend harmonieusement vers l'arrière, se terminant par un becquet intégré. Cette silhouette coupée améliore le coefficient aérodynamique (Cx de 0,26 contre 0,28 pour l'ID.4), ce qui contribue à une autonomie légèrement supérieure malgré un gabarit comparable. Le bandeau lumineux LED traverse toute la face avant, et les feux arrière 3D renforcent l'identité visuelle.
 
-La motorisation la plus populaire est la version GTX à transmission intégrale, avec deux moteurs développant 286 ch (210 kW) au total. Cette configuration offre des accélérations dynamiques (0 à 100 km/h en 6,3 secondes) tout en conservant la stabilité de la transmission intégrale sur routes mouillées ou enneigées. La version propulsion de 204 ch est également disponible pour ceux qui privilégient l'autonomie.
+La motorisation la plus populaire est la version GTX à transmission intégrale, avec deux moteurs développant 340 ch (250 kW) au total. Cette configuration offre des accélérations dynamiques (0 à 100 km/h en 6,3 secondes) tout en conservant la stabilité de la transmission intégrale sur routes mouillées ou enneigées. La version propulsion Pro de 286 ch (210 kW) est également disponible pour ceux qui privilégient l'autonomie.
 
-La batterie de 77 kWh (net) offre une autonomie WLTP de 548 km en version propulsion et environ 515 km en version GTX. En conditions réelles, comptez environ 430 km en conduite mixte. La charge rapide DC culmine à 175 kW, permettant de récupérer de 10 à 80 % en 29 minutes environ. Le pré-conditionnement automatique de la batterie via le planificateur d'itinéraire optimise chaque session de charge.
+La batterie de 77 kWh (net) offre une autonomie WLTP de 570 km en version propulsion et 534 km en version GTX. En conditions réelles, comptez environ 430 km en conduite mixte. La charge rapide DC culmine à 165 kW (185 kW en GTX), permettant de récupérer de 10 à 80 % en 29 minutes environ. Le pré-conditionnement automatique de la batterie via le planificateur d'itinéraire optimise chaque session de charge.
 
 L'intérieur de l'ID.5 reprend l'agencement épuré de la famille ID, avec le petit écran d'instrumentation de 5,3 pouces, l'écran central de 12 pouces et l'affichage tête haute en réalité augmentée. La mise à jour logicielle 3.5 apportée en 2024 a significativement amélioré la réactivité du système d'infodivertissement et ajouté la compatibilité Plug & Charge pour simplifier la recharge sur les bornes compatibles.
 
@@ -3295,22 +3304,22 @@ Le comportement routier de l'ID.5 GTX est l'un de ses atouts. La transmission in
 
 En matière d'équipement de sécurité, l'ID.5 propose le Travel Assist avec changement de voie semi-automatique, le Park Assist Plus avec mémorisation de manœuvre, le freinage autonome d'urgence et la détection d'angle mort. La structure MEB offre une rigidité élevée et une protection optimale de la batterie en cas de choc.
 
-Fabriqué à Zwickau en Allemagne, le Volkswagen ID.5 dépasse, à partir de 48 000 €, le plafond de ${eur(COUP_DE_POUCE.prixMaxTTC)} de la prime coup de pouce CEE. À partir de 48 000 €, il constitue une alternative premium à l'ID.4 pour les conducteurs sensibles au style et au dynamisme, tout en conservant la polyvalence et l'espace d'un SUV familial.`,
+Fabriqué à Zwickau en Allemagne, le Volkswagen ID.5 dépasse, à partir de 51 900 €, le plafond de ${eur(COUP_DE_POUCE.prixMaxTTC)} de la prime coup de pouce CEE. À partir de 51 900 €, il constitue une alternative premium à l'ID.4 pour les conducteurs sensibles au style et au dynamisme, tout en conservant la polyvalence et l'espace d'un SUV familial.`,
     pointsForts: [
       "Design SUV-coupé élégant avec aérodynamique optimisée (Cx 0,26)",
-      "Transmission intégrale GTX dynamique et sûre (286 ch)",
+      "Transmission intégrale GTX dynamique et sûre (340 ch)",
       "Coffre généreux de 549 litres malgré la silhouette coupée",
-      "Charge rapide DC jusqu'à 175 kW avec pré-conditionnement batterie",
-      "Grande autonomie (548 km WLTP en propulsion)",
+      "Charge rapide DC jusqu'à 185 kW (GTX) avec pré-conditionnement batterie",
+      "Grande autonomie (570 km WLTP en propulsion)",
     ],
     pointsFaibles: [
-      "Prix élevé (à partir de 48 000 €)",
+      "Prix élevé (à partir de 51 900 €)",
       "Garde au toit arrière réduite par la ligne de toit plongeante",
       "Commandes capacitives au volant peu intuitives",
-      "Poids conséquent de 2 174 kg (version GTX)",
+      "Poids conséquent de 2 226 kg (version GTX)",
     ],
     source: "https://www.volkswagen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── VOLKSWAGEN ID.7 ───────────────────────────────────────────
@@ -3319,23 +3328,23 @@ Fabriqué à Zwickau en Allemagne, le Volkswagen ID.5 dépasse, à partir de 48 
     modele: "Volkswagen ID.7",
     marque: "Volkswagen",
     marqueSlug: "volkswagen",
-    prixBase: 55000,
+    prixBase: 53000,
     prixOccasion: null,
-    autonomieWLTP: 621,
-    autonomieReelle: 500,
-    batterieKwh: 77,
+    autonomieWLTP: 474,
+    autonomieReelle: 380,
+    batterieKwh: 59,
     conso: 14.1,
-    puissanceCh: 286,
-    puissanceKw: 210,
-    chargeRapideKw: 175,
+    puissanceCh: 204,
+    puissanceKw: 150,
+    chargeRapideKw: 160,
     tempsChargeRapide: "28 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
     coffre: 532,
-    poids: 2150,
+    poids: 2062,
     longueur: 4961,
     segment: "berline",
     origine: "EU",
-    aidesEligible: false,
+    aidesEligible: true,
     note: 9,
     tags: ["berline", "grande-autonomie", "premium", "routière"],
     annee: 2024,
@@ -3343,11 +3352,11 @@ Fabriqué à Zwickau en Allemagne, le Volkswagen ID.5 dépasse, à partir de 48 
 
 Le design de l'ID.7 est une rupture avec le langage stylistique rond et futuriste des ID.3 et ID.4. Les lignes sont tendues, fluides et aérodynamiques, avec un Cx record de 0,23 qui en fait l'une des berlines les plus aérodynamiques du marché. La face avant est basse et plongeante, le capot long et les épaules marquées donnent une impression de puissance contenue. La longueur de 4,96 m la place dans le segment des grandes berlines.
 
-L'aérodynamique exceptionnelle de l'ID.7 se traduit par une autonomie remarquable : jusqu'à 621 km WLTP avec la batterie de 77 kWh (net), soit environ 500 km en conditions réelles. Cette autonomie est la meilleure de toute la famille ID et rivalise avec les meilleures berlines électriques du marché, le tout sans recourir à une batterie de capacité extravagante. La consommation de 14,1 kWh aux 100 km est exceptionnellement basse pour un véhicule de cette taille.
+L'aérodynamique exceptionnelle de l'ID.7 se traduit par une autonomie remarquable : jusqu'à 599 km WLTP avec la batterie de 77 kWh (net) et 703 km avec celle de 86 kWh de l'ID.7 Pro S, soit environ 500 km en conditions réelles avec la 77 kWh. Cette autonomie est la meilleure de toute la famille ID et rivalise avec les meilleures berlines électriques du marché, le tout sans recourir à une batterie de capacité extravagante. La consommation de 14,1 kWh aux 100 km est exceptionnellement basse pour un véhicule de cette taille.
 
-La motorisation propose 286 ch (210 kW) dans la version Pro S, avec une transmission arrière. Le 0 à 100 km/h est abattu en 6,5 secondes, des performances suffisantes pour une grande routière. La version ID.7 GTX, à transmission intégrale, sera également proposée pour les conducteurs souhaitant plus de dynamisme et de motricité.
+La motorisation propose 286 ch (210 kW) dans la version Pro S, avec une transmission arrière. Le 0 à 100 km/h est abattu en 6,5 secondes, des performances suffisantes pour une grande routière. La version break ID.7 Tourer GTX, à transmission intégrale, est proposée à partir de 76 000 € pour les conducteurs souhaitant plus de dynamisme et de motricité.
 
-La recharge rapide DC atteint 175 kW, permettant de passer de 10 à 80 % en 28 minutes. Le planificateur d'itinéraire intégré au système de navigation anticipe les arrêts de recharge et préconditionne automatiquement la batterie pour maintenir des temps de charge optimaux même par temps froid.
+La recharge rapide DC atteint 185 kW sur l'ID.7 Pro et 199 kW sur la Pro S (160 kW sur la Pure). Le planificateur d'itinéraire intégré au système de navigation anticipe les arrêts de recharge et préconditionne automatiquement la batterie pour maintenir des temps de charge optimaux même par temps froid.
 
 L'intérieur de l'ID.7 marque un bond qualitatif par rapport aux premiers modèles ID. Les matériaux sont nettement plus soignés, avec du cuir synthétique de qualité, des inserts décoratifs rétroéclairés et une finition d'ensemble qui se rapproche des standards premium. L'écran central de 15 pouces est le plus grand de la gamme ID, et le système d'infodivertissement bénéficie des dernières améliorations logicielles de Volkswagen. La climatisation intelligente « Smart Air » avec capteurs de présence permet de diriger l'air de manière ciblée ou de l'éloigner des occupants.
 
@@ -3355,9 +3364,9 @@ Le coffre de 532 litres est vaste et parfaitement exploitable, avec un seuil de 
 
 Le comportement routier de l'ID.7 est celui d'une grande routière : confortable, stable et silencieuse à haute vitesse. La suspension adaptative DCC de série ajuste la fermeté en temps réel, et l'isolation phonique est de haut niveau, faisant de l'ID.7 une compagne idéale pour les longs trajets autoroutiers.
 
-À 55 000 €, l'ID.7 n'est pas éligible à la prime coup de pouce CEE en France (prix supérieur au plafond de 47 000 €). Elle se positionne toutefois comme une alternative significativement moins chère que les BMW i5 et Mercedes EQE, tout en offrant une autonomie comparable voire supérieure. C'est la grande routière électrique de la gamme Volkswagen, pensée pour les conducteurs parcourant de longues distances au quotidien.`,
+À partir de 53 000 €, l'ID.7 n'est pas éligible à la prime coup de pouce CEE en France (prix supérieur au plafond de 47 000 €). Elle se positionne toutefois comme une alternative significativement moins chère que les BMW i5 et Mercedes EQE, tout en offrant une autonomie comparable voire supérieure. C'est la grande routière électrique de la gamme Volkswagen, pensée pour les conducteurs parcourant de longues distances au quotidien.`,
     pointsForts: [
-      "Autonomie exceptionnelle de 621 km WLTP grâce à un Cx de 0,23",
+      "Autonomie jusqu'à 703 km WLTP (Pro S 86 kWh) grâce à un Cx de 0,23",
       "Consommation record de 14,1 kWh/100 km pour une grande berline",
       "Habitabilité arrière de niveau limousine (empattement 2,97 m)",
       "Coffre vaste de 532 litres avec seuil de chargement bas",
@@ -3366,12 +3375,12 @@ Le comportement routier de l'ID.7 est celui d'une grande routière : confortabl
     ],
     pointsFaibles: [
       "Non éligible à la prime coup de pouce CEE (prix > 47 000 €)",
-      "Pas de version break au lancement",
+      "Version d'entrée Pure limitée à 474 km WLTP",
       "Image de marque généraliste face à BMW/Mercedes/Audi",
-      "Poids élevé de 2 150 kg",
+      "Poids élevé de 2 062 kg dès la version Pure",
     ],
     source: "https://www.volkswagen.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── VOLKSWAGEN ID. BUZZ ───────────────────────────────────────
@@ -3380,14 +3389,14 @@ Le comportement routier de l'ID.7 est celui d'une grande routière : confortabl
     modele: "Volkswagen ID. Buzz",
     marque: "Volkswagen",
     marqueSlug: "volkswagen",
-    prixBase: 56000,
+    prixBase: 49500,
     prixOccasion: null,
     autonomieWLTP: 423,
     autonomieReelle: 340,
     batterieKwh: 77,
     conso: 21.7,
-    puissanceCh: 286,
-    puissanceKw: 210,
+    puissanceCh: 170,
+    puissanceKw: 125,
     chargeRapideKw: 185,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
@@ -3396,7 +3405,7 @@ Le comportement routier de l'ID.7 est celui d'une grande routière : confortabl
     longueur: 4962,
     segment: "van",
     origine: "EU",
-    aidesEligible: false,
+    aidesEligible: true,
     note: 8,
     tags: ["van", "familiale", "7-places", "iconique"],
     annee: 2024,
@@ -3404,9 +3413,9 @@ Le comportement routier de l'ID.7 est celui d'une grande routière : confortabl
 
 Le design de l'ID. Buzz est immédiatement reconnaissable et résolument unique dans le paysage automobile. La face avant ronde avec ses grands phares circulaires et le logo VW en position centrale rappellent directement le Combi T1 original. La carrosserie bicolore est de série, avec un large choix de combinaisons de couleurs vives. Les dimensions généreuses (4,96 m en version longue) et la silhouette de van lui confèrent une présence sur la route que peu de véhicules électriques peuvent égaler.
 
-La version longue empattement (LWB) est équipée d'une batterie de 77 kWh alimentant un moteur arrière de 286 ch (210 kW). L'autonomie WLTP de 423 km se traduit par environ 340 km en conditions réelles, un chiffre influencé par la surface frontale importante du van et un Cx naturellement plus élevé. La consommation de 21,7 kWh aux 100 km reflète la physique d'un véhicule de ce format.
+La version longue empattement (LWB) est équipée d'une batterie de 86 kWh nets alimentant un moteur arrière de 286 ch (210 kW). L'autonomie WLTP de 469 km se traduit par environ 340 km en conditions réelles, un chiffre influencé par la surface frontale importante du van et un Cx naturellement plus élevé. La consommation de 21,7 kWh aux 100 km reflète la physique d'un véhicule de ce format.
 
-La recharge rapide DC atteint 185 kW, un excellent chiffre qui permet de récupérer de 10 à 80 % en 30 minutes. Cette puissance de charge compense en partie l'autonomie plus modeste et rend les longs trajets praticables avec des pauses raisonnables. Le chargeur embarqué AC de 11 kW est de série.
+La recharge rapide DC atteint 170 kW (batterie Pro), un bon chiffre qui permet de récupérer de 10 à 80 % en 30 minutes. Cette puissance de charge compense en partie l'autonomie plus modeste et rend les longs trajets praticables avec des pauses raisonnables. Le chargeur embarqué AC de 11 kW est de série.
 
 L'intérieur de l'ID. Buzz est son territoire de prédilection. L'espace habitable est tout simplement monumental : le plancher plat de la plateforme MEB et l'architecture de van offrent un volume intérieur sans équivalent dans l'univers des véhicules électriques. La version LWB propose 6 ou 7 places, avec une deuxième rangée de sièges individuels coulissants et pivotants (en option) et une troisième rangée pour deux passagers.
 
@@ -3416,24 +3425,24 @@ L'aménagement intérieur est modulable et ludique, avec des rangements astucieu
 
 Le comportement routier de l'ID. Buzz est étonnamment bon pour un van. La batterie dans le plancher abaisse le centre de gravité, ce qui limite le roulis en courbe et donne une stabilité inattendue. La direction est légère et le rayon de braquage de 11,1 m est contenu pour un véhicule de cette longueur. Les suspensions sont confortables et filtrent bien les défauts de la route.
 
-L'ID. Buzz est proposé à partir de 56 000 €, un prix qui le rend non éligible à la prime coup de pouce CEE. Il se positionne comme un véhicule de loisirs et familial haut de gamme, concurrent du Mercedes EQV et du Hyundai Staria. Son charme rétro, son habitabilité exceptionnelle et son statut d'icône automobile en font un véhicule profondément attachant et unique sur le marché.`,
+L'ID. Buzz est proposé à partir de 49 500 € (Pure, court, 5 places), un prix qui le rend non éligible à la prime coup de pouce CEE. Il se positionne comme un véhicule de loisirs et familial haut de gamme, concurrent du Mercedes EQV et du Hyundai Staria. Son charme rétro, son habitabilité exceptionnelle et son statut d'icône automobile en font un véhicule profondément attachant et unique sur le marché.`,
     pointsForts: [
       "Design iconique, réinterprétation moderne du Combi VW",
       "Espace intérieur et coffre monumentaux (1 121 L en 7 places)",
       "Modularité exceptionnelle avec sièges pivotants et table centrale",
-      "Charge rapide DC jusqu'à 185 kW",
+      "Charge rapide DC jusqu'à 170 kW",
       "Centre de gravité bas malgré la silhouette de van",
       "6 ou 7 places avec configuration modulable",
     ],
     pointsFaibles: [
       "Consommation élevée de 21,7 kWh/100 km (surface frontale)",
       "Autonomie réelle limitée à environ 340 km",
-      "Prix élevé (56 000 €), non éligible à la prime coup de pouce CEE",
+      "Prix élevé (49 500 €), non éligible à la prime coup de pouce CEE",
       "Poids très élevé de 2 469 kg",
       "Gabarit imposant peu adapté aux centres-villes étroits",
     ],
     source: "https://www.volkswagen.fr/fr/modeles/id-buzz.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BMW iX ─────────────────────────────────────────────────────
@@ -3444,18 +3453,18 @@ L'ID. Buzz est proposé à partir de 56 000 €, un prix qui le rend non élig
     marqueSlug: "bmw",
     prixBase: 77000,
     prixOccasion: 50000,
-    autonomieWLTP: 630,
-    autonomieReelle: 500,
-    batterieKwh: 105.2,
+    autonomieWLTP: 602,
+    autonomieReelle: 480,
+    batterieKwh: 94.8,
     conso: 19.4,
-    puissanceCh: 326,
-    puissanceKw: 240,
-    chargeRapideKw: 195,
+    puissanceCh: 408,
+    puissanceKw: 300,
+    chargeRapideKw: 175,
     tempsChargeRapide: "35 min (10-80 %)",
     tempsChargeAC: "11h (0-100 % sur 11 kW)",
     coffre: 500,
-    poids: 2510,
-    longueur: 4953,
+    poids: 2525,
+    longueur: 4965,
     segment: "SUV-premium",
     origine: "EU",
     aidesEligible: false,
@@ -3494,7 +3503,8 @@ La conduite de l'iX est remarquablement agile pour un véhicule de 2,5 tonnes. L
       "Non éligible à la prime coup de pouce CEE",
     ],
     source: "https://www.bmw.fr/fr/all-models/bmw-i/ix/overview.html",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BMW i5 ─────────────────────────────────────────────────────
@@ -3503,10 +3513,10 @@ La conduite de l'iX est remarquablement agile pour un véhicule de 2,5 tonnes. L
     modele: "BMW i5",
     marque: "BMW",
     marqueSlug: "bmw",
-    prixBase: 70000,
+    prixBase: 78300,
     prixOccasion: null,
-    autonomieWLTP: 582,
-    autonomieReelle: 460,
+    autonomieWLTP: 627,
+    autonomieReelle: 495,
     batterieKwh: 81.2,
     conso: 15.9,
     puissanceCh: 340,
@@ -3515,7 +3525,7 @@ La conduite de l'iX est remarquablement agile pour un véhicule de 2,5 tonnes. L
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "8h15 (0-100 % sur 11 kW)",
     coffre: 490,
-    poids: 2215,
+    poids: 2195,
     longueur: 5060,
     segment: "berline-premium",
     origine: "EU",
@@ -3527,7 +3537,7 @@ La conduite de l'iX est remarquablement agile pour un véhicule de 2,5 tonnes. L
 
 Le design de la i5 est quasiment identique à celui de la Série 5 thermique, seuls quelques détails la distinguent : la calandre fermée avec double haricot illuminé, les inserts bleus BMW i et les jantes aérodynamiques spécifiques. Cette approche discrète rassure les conducteurs traditionnels de BMW qui ne souhaitent pas afficher ostensiblement le caractère électrique de leur véhicule. La longueur de 5,06 m la place dans le haut du segment.
 
-La version i5 eDrive40 embarque un moteur électrique arrière de 340 ch (250 kW) alimenté par une batterie de 81,2 kWh. L'autonomie WLTP de 582 km se traduit par environ 460 km en conditions réelles, un chiffre excellent rendu possible par une aérodynamique soignée et une gestion thermique efficace de la batterie. La version i5 M60 xDrive propose quant à elle 601 ch avec transmission intégrale pour des performances de sportive.
+La version i5 eDrive40 embarque un moteur électrique arrière de 340 ch (250 kW) alimenté par une batterie de 81,2 kWh. L'autonomie WLTP de 627 km se traduit par environ 460 km en conditions réelles, un chiffre excellent rendu possible par une aérodynamique soignée et une gestion thermique efficace de la batterie. La version i5 M60 xDrive propose quant à elle 601 ch avec transmission intégrale pour des performances de sportive.
 
 La charge rapide DC atteint 205 kW, l'une des meilleures de sa catégorie. Le temps de charge de 10 à 80 % est de 30 minutes environ, et la courbe de charge est réputée stable, maintenant une puissance élevée sur une large plage. Le planificateur d'itinéraire préconditionne automatiquement la batterie avant l'arrivée à une borne rapide.
 
@@ -3539,23 +3549,23 @@ Le comportement routier de la i5 est le point fort incontestable du véhicule. B
 
 L'équipement de série est complet : la conduite semi-autonome Highway Assistant (niveau 2+), le stationnement automatique à distance, le système audio Harman Kardon et la sellerie cuir. La version Touring (break) est également disponible, une rareté dans le monde des berlines électriques.
 
-À 70 000 €, la BMW i5 n'est pas éligible à la prime coup de pouce CEE. Elle rivalise directement avec la Mercedes EQE et la Tesla Model S, offrant un dynamisme de conduite supérieur et une finition premium typiquement bavaroise qui la distinguent dans ce segment très concurrentiel.`,
+À 78 300 €, la BMW i5 n'est pas éligible à la prime coup de pouce CEE. Elle rivalise directement avec la Mercedes EQE et la Tesla Model S, offrant un dynamisme de conduite supérieur et une finition premium typiquement bavaroise qui la distinguent dans ce segment très concurrentiel.`,
     pointsForts: [
       "Comportement routier de référence, plaisir de conduite BMW intact",
       "Charge rapide DC jusqu'à 205 kW avec courbe stable",
-      "Grande autonomie de 582 km WLTP",
+      "Grande autonomie de 627 km WLTP",
       "Finition intérieure luxueuse avec iDrive 8.5",
       "Version Touring (break) disponible, rare en électrique",
       "Conduite semi-autonome Highway Assistant de série",
     ],
     pointsFaibles: [
-      "Prix élevé (à partir de 70 000 €), non éligible à la prime coup de pouce CEE",
+      "Prix élevé (à partir de 78 300 €), non éligible à la prime coup de pouce CEE",
       "Plateforme partagée avec les versions thermiques (pas native EV)",
-      "Poids conséquent de 2 215 kg",
+      "Poids conséquent de 2 195 kg",
       "Options très onéreuses (facture peut dépasser 100 000 €)",
     ],
     source: "https://www.bmw.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── MERCEDES EQE ───────────────────────────────────────────────
@@ -3616,7 +3626,8 @@ Le confort de roulement de l'EQE est de très haut niveau. La suspension pneumat
       "Options très chères (Hyperscreen à plus de 5 000 €)",
     ],
     source: "https://www.mercedes-benz.fr/passengercars/models/saloon/eqe.html",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── MERCEDES EQS ───────────────────────────────────────────────
@@ -3625,33 +3636,33 @@ Le confort de roulement de l'EQE est de très haut niveau. La suspension pneumat
     modele: "Mercedes EQS",
     marque: "Mercedes-Benz",
     marqueSlug: "mercedes",
-    prixBase: 110000,
+    prixBase: 108900,
     prixOccasion: 65000,
-    autonomieWLTP: 770,
-    autonomieReelle: 620,
-    batterieKwh: 108.4,
+    autonomieWLTP: 809,
+    autonomieReelle: 650,
+    batterieKwh: 112,
     conso: 15.7,
-    puissanceCh: 333,
-    puissanceKw: 245,
-    chargeRapideKw: 200,
-    tempsChargeRapide: "31 min (10-80 %)",
-    tempsChargeAC: "11h30 (0-100 % sur 11 kW)",
+    puissanceCh: 367,
+    puissanceKw: 270,
+    chargeRapideKw: 330,
+    tempsChargeRapide: "25 min (10-80 %)",
+    tempsChargeAC: "11,5 h (0-100 % sur 11 kW)",
     coffre: 610,
-    poids: 2480,
-    longueur: 5216,
+    poids: 2550,
+    longueur: 5225,
     segment: "berline-luxe",
     origine: "EU",
     aidesEligible: false,
     note: 9,
     tags: ["berline", "luxe", "grande-autonomie", "premium", "technologie"],
     annee: 2024,
-    description: `La Mercedes EQS est le porte-étendard de la mobilité électrique chez Mercedes-Benz, l'équivalent électrique de la Classe S. Avec ses 770 km d'autonomie WLTP, son Cx record de 0,20 et son intérieur digne d'un salon de première classe, l'EQS repousse les limites de ce qu'une berline électrique de luxe peut offrir. Elle est la voiture la plus aérodynamique au monde en production de série.
+    description: `La Mercedes EQS est le porte-étendard de la mobilité électrique chez Mercedes-Benz, l'équivalent électrique de la Classe S. Avec ses 809 km d'autonomie WLTP, son Cx record de 0,20 et son intérieur digne d'un salon de première classe, l'EQS repousse les limites de ce qu'une berline électrique de luxe peut offrir. Elle est la voiture la plus aérodynamique au monde en production de série.
 
 Le design de l'EQS est une ode à la pureté aérodynamique. La silhouette « one-bow » (arche unique) élimine toute aspérité, créant une forme qui fend l'air avec une efficacité inégalée. Le Cx de 0,20 est le plus bas jamais atteint par un véhicule de série, résultat de milliers d'heures en soufflerie et de choix radicaux : poignées de porte affleurantes motorisées, soubassement entièrement caréné, jantes aérodynamiques et obturateurs de refroidissement actifs.
 
-La batterie de 108,4 kWh (la plus grande disponible chez Mercedes) alimente un moteur arrière de 333 ch (245 kW) dans la version 450+. L'autonomie WLTP de 770 km se traduit par environ 620 km en conditions réelles, un chiffre qui élimine pratiquement l'anxiété d'autonomie et place l'EQS au sommet de toutes les voitures électriques en matière d'autonomie. La version AMG EQS 53 4MATIC+ développe 658 ch pour des performances de supercar.
+La batterie de 112 kWh utiles alimente un moteur arrière de 367 ch (270 kW) dans la version EQS 400 (408 ch et 122 kWh en 450+). L'autonomie WLTP de 809 km se traduit par environ 620 km en conditions réelles, un chiffre qui élimine pratiquement l'anxiété d'autonomie et place l'EQS au sommet de toutes les voitures électriques en matière d'autonomie. La version AMG EQS 53 4MATIC+ développe 658 ch pour des performances de supercar.
 
-La charge rapide DC atteint 200 kW, permettant de récupérer de 10 à 80 % en environ 31 minutes. La gestion thermique sophistiquée de la batterie maintient des temps de charge optimaux quelles que soient les conditions météorologiques. La fonction de pré-conditionnement automatique via le planificateur d'itinéraire est intégrée de série.
+La charge rapide DC atteint 330 kW, permettant de récupérer de 10 à 80 % en environ 25 minutes. La gestion thermique sophistiquée de la batterie maintient des temps de charge optimaux quelles que soient les conditions météorologiques. La fonction de pré-conditionnement automatique via le planificateur d'itinéraire est intégrée de série.
 
 L'intérieur de l'EQS est un concentré de raffinement et de technologie. Le Hyperscreen MBUX de série sur les versions supérieures déploie sa dalle de 141 cm de large, mais c'est la qualité des matériaux et l'attention aux détails qui distinguent véritablement l'EQS : cuir Nappa, bois véritable rétroéclairé, aluminium brossé et inserts acoustiques qui participent à l'insonorisation de l'habitacle.
 
@@ -3663,9 +3674,9 @@ Le coffre de 610 litres est le plus grand de sa catégorie, avec un hayon motori
 
 Le système de conduite autonome DRIVE PILOT de niveau 3 est disponible en option sur l'EQS. Il permet au conducteur de déléguer entièrement la conduite au véhicule dans certaines conditions (autoroute, vitesse inférieure à 60 km/h, embouteillages), faisant de l'EQS le premier véhicule de série homologué pour la conduite autonome de niveau 3 en Europe.
 
-À 110 000 €, l'EQS est un objet de luxe qui ne connaît pas d'équivalent direct. Elle se mesure à la Porsche Taycan et à la Tesla Model S dans un registre de confort et de prestige inégalé. C'est tout simplement la berline électrique la plus aboutie du marché.`,
+À 108 900 €, l'EQS est un objet de luxe qui ne connaît pas d'équivalent direct. Elle se mesure à la Porsche Taycan et à la Tesla Model S dans un registre de confort et de prestige inégalé. C'est tout simplement la berline électrique la plus aboutie du marché.`,
     pointsForts: [
-      "Autonomie record de 770 km WLTP, la meilleure du marché",
+      "Autonomie de 809 km WLTP (919 km en EQS 450+)",
       "Cx de 0,20, voiture de série la plus aérodynamique au monde",
       "Intérieur de classe Classe S avec Hyperscreen MBUX",
       "DRIVE PILOT niveau 3 disponible (conduite autonome homologuée)",
@@ -3673,13 +3684,13 @@ Le système de conduite autonome DRIVE PILOT de niveau 3 est disponible en optio
       "Coffre de 610 litres avec hayon motorisé",
     ],
     pointsFaibles: [
-      "Prix très élevé (à partir de 110 000 €)",
-      "Poids conséquent de 2 480 kg",
-      "Recharge AC lente (11 kW max, 11h30 pour une batterie complète)",
+      "Prix très élevé (à partir de 108 900 €)",
+      "Poids conséquent de 2 550 kg",
+      "Recharge AC lente (11 kW de série, 11h30 pour une batterie complète)",
       "Visibilité arrière limitée par la ligne de toit plongeante",
     ],
     source: "https://www.mercedes-benz.fr/passengercars/models/saloon/eqs.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── AUDI Q6 e-tron ─────────────────────────────────────────────
@@ -3688,15 +3699,15 @@ Le système de conduite autonome DRIVE PILOT de niveau 3 est disponible en optio
     modele: "Audi Q6 e-tron",
     marque: "Audi",
     marqueSlug: "audi",
-    prixBase: 65000,
+    prixBase: 70900,
     prixOccasion: null,
-    autonomieWLTP: 625,
-    autonomieReelle: 500,
-    batterieKwh: 100,
+    autonomieWLTP: 644,
+    autonomieReelle: 515,
+    batterieKwh: 94.9,
     conso: 17.0,
-    puissanceCh: 387,
-    puissanceKw: 285,
-    chargeRapideKw: 270,
+    puissanceCh: 306,
+    puissanceKw: 225,
+    chargeRapideKw: 260,
     tempsChargeRapide: "21 min (10-80 %)",
     tempsChargeAC: "10h15 (0-100 % sur 11 kW)",
     coffre: 526,
@@ -3704,7 +3715,7 @@ Le système de conduite autonome DRIVE PILOT de niveau 3 est disponible en optio
     longueur: 4771,
     segment: "SUV-compact-premium",
     origine: "EU",
-    aidesEligible: false,
+    aidesEligible: true,
     note: 9,
     tags: ["SUV", "premium", "grande-autonomie", "charge-ultra-rapide"],
     annee: 2024,
@@ -3712,7 +3723,7 @@ Le système de conduite autonome DRIVE PILOT de niveau 3 est disponible en optio
 
 Le design du Q6 e-tron inaugure le nouveau langage stylistique d'Audi pour la gamme électrique. La calandre Singleframe inversée (plus large en bas qu'en haut) rompt avec la tradition Audi et donne au Q6 une identité forte et immédiatement reconnaissable. Les feux arrière OLED numériques sont une première dans l'industrie : ils peuvent afficher différentes signatures lumineuses et même communiquer avec les véhicules suiveurs. Le profil est musclé et les proportions sont équilibrées, avec un empattement long de 2,899 m.
 
-La motorisation de la version quattro S line develop 387 ch (285 kW) grâce à deux moteurs électriques (transmission intégrale). La batterie de 100 kWh offre une autonomie WLTP de 625 km, soit environ 500 km en conditions réelles. Le 0 à 100 km/h est expédié en 5,9 secondes, et la vitesse maximale est limitée à 210 km/h.
+La version quattro développe 428 ch (315 kW) grâce à deux moteurs électriques (transmission intégrale) ; l'entrée de gamme performance est une propulsion de 306 ch (225 kW). La batterie de 100 kWh bruts (94,9 kWh nets) offre jusqu'à 652 km WLTP en version performance, soit environ 500 km en conditions réelles. Le 0 à 100 km/h est expédié en 5,4 secondes en quattro, et la vitesse maximale est limitée à 210 km/h.
 
 La recharge constitue l'atout majeur du Q6 e-tron. Grâce à l'architecture 800 V de la plateforme PPE, la charge rapide DC atteint 270 kW, la plus élevée de tous les SUV Audi. Le temps de charge de 10 à 80 % est de seulement 21 minutes, un record dans la catégorie. En 10 minutes de charge, le Q6 e-tron récupère jusqu'à 255 km d'autonomie. Cette capacité de recharge transforme l'expérience des longs trajets, réduisant les pauses au minimum.
 
@@ -3724,7 +3735,7 @@ Le coffre de 526 litres est complété par un frunk (coffre avant) de 64 litres,
 
 Le comportement routier du Q6 e-tron bénéficie de la suspension pneumatique adaptative de série, qui offre un compromis remarquable entre confort et dynamisme. Le système quattro électrique répartit instantanément le couple entre les essieux, offrant une motricité exemplaire en toutes circonstances.
 
-À 65 000 €, l'Audi Q6 e-tron n'est pas éligible à la prime coup de pouce CEE. Il se positionne face au BMW iX1, au Mercedes EQC et au Porsche Macan Electric, avec l'avantage décisif de la charge ultra-rapide 800 V et d'une autonomie de premier plan. C'est le SUV électrique le plus technologiquement avancé d'Audi.`,
+À partir de 70 900 €, l'Audi Q6 e-tron n'est pas éligible à la prime coup de pouce CEE. Il se positionne face au BMW iX1, au Mercedes EQC et au Porsche Macan Electric, avec l'avantage décisif de la charge ultra-rapide 800 V et d'une autonomie de premier plan. C'est le SUV électrique le plus technologiquement avancé d'Audi.`,
     pointsForts: [
       "Charge ultra-rapide 270 kW grâce à l'architecture 800 V (10-80 % en 21 min)",
       "Plateforme PPE native électrique développée avec Porsche",
@@ -3734,13 +3745,13 @@ Le comportement routier du Q6 e-tron bénéficie de la suspension pneumatique ad
       "Transmission intégrale quattro électrique instantanée",
     ],
     pointsFaibles: [
-      "Prix élevé (65 000 €), non éligible à la prime coup de pouce CEE",
+      "Prix élevé (70 900 €), non éligible à la prime coup de pouce CEE",
       "Poids conséquent de 2 325 kg",
       "Options coûteuses qui font grimper la facture",
       "Consommation réelle sur autoroute pouvant dépasser 22 kWh/100 km",
     ],
     source: "https://www.audi.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── AUDI Q8 e-tron ─────────────────────────────────────────────
@@ -3785,7 +3796,7 @@ Le système de suspension pneumatique adaptative est de série. Il ajuste automa
 
 L'équipement de sécurité comprend la conduite semi-autonome adaptive, le freinage autonome d'urgence avec détection des piétons et cyclistes, la surveillance des angles morts et l'avertisseur de trafic transversal arrière. Le système de stationnement automatique avec télécommande depuis le smartphone est disponible en option.
 
-À 74 000 €, l'Audi Q8 e-tron n'est pas éligible à la prime coup de pouce CEE. Bien que sa plateforme MLB evo ne soit pas native électrique, elle a été optimisée au fil des années pour offrir des prestations de haut niveau. Le Q8 e-tron reste un choix pertinent pour les amateurs de grands SUV de luxe, en attendant l'arrivée du futur Q8 e-tron sur plateforme PPE.`,
+À 74 000 €, l'Audi Q8 e-tron n'est pas éligible à la prime coup de pouce CEE. Bien que sa plateforme MLB evo ne soit pas native électrique, elle a été optimisée au fil des années pour offrir des prestations de haut niveau. Le Q8 e-tron n'est plus proposé neuf sur le site Audi France : il reste un choix pertinent en occasion pour les amateurs de grands SUV de luxe.`,
     pointsForts: [
       "Finition intérieure luxueuse, parmi les meilleures du segment",
       "Grande batterie de 106 kWh pour une autonomie confortable",
@@ -3801,7 +3812,8 @@ L'équipement de sécurité comprend la conduite semi-autonome adaptive, le frei
       "Prix élevé (74 000 €), non éligible à la prime coup de pouce CEE",
     ],
     source: "https://www.audi.fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── AUDI e-tron GT ─────────────────────────────────────────────
@@ -3810,19 +3822,19 @@ L'équipement de sécurité comprend la conduite semi-autonome adaptive, le frei
     modele: "Audi e-tron GT",
     marque: "Audi",
     marqueSlug: "audi",
-    prixBase: 106000,
+    prixBase: 119000,
     prixOccasion: 65000,
-    autonomieWLTP: 495,
-    autonomieReelle: 390,
-    batterieKwh: 97,
+    autonomieWLTP: 616,
+    autonomieReelle: 485,
+    batterieKwh: 105,
     conso: 19.6,
-    puissanceCh: 646,
-    puissanceKw: 475,
+    puissanceCh: 503,
+    puissanceKw: 370,
     chargeRapideKw: 270,
-    tempsChargeRapide: "18 min (10-80 %)",
+    tempsChargeRapide: "18 min (10-80 %)",
     tempsChargeAC: "10h (0-100 % sur 11 kW)",
     coffre: 405,
-    poids: 2340,
+    poids: 2355,
     longueur: 4989,
     segment: "berline-sport",
     origine: "EU",
@@ -3836,7 +3848,7 @@ Le design de l'e-tron GT est unanimement salué comme l'un des plus réussis de 
 
 La version RS e-tron GT Performance (mise à jour 2024) développe 925 ch en mode overboost, faisant d'elle la voiture de série la plus puissante jamais produite par Audi. La version « standard » RS e-tron GT propose 646 ch (475 kW) avec deux moteurs à aimants permanents et transmission intégrale quattro. Le 0 à 100 km/h est abattu en 3,3 secondes (2,5 secondes pour la Performance), et la vitesse maximale est de 250 km/h.
 
-La batterie de 97 kWh (mise à jour 2024, contre 84 kWh auparavant) offre une autonomie WLTP de 495 km, soit environ 390 km en conditions réelles. L'architecture 800 V permet une charge ultra-rapide DC jusqu'à 270 kW, récupérant de 10 à 80 % en seulement 18 minutes. En 5 minutes de charge, l'e-tron GT peut récupérer plus de 100 km d'autonomie, un chiffre qui rend les longs trajets sportifs parfaitement viables.
+La batterie de 105 kWh bruts (mise à jour 2024) offre jusqu'à 616 km WLTP en e-tron GT quattro, soit environ 390 km en conditions réelles. L'architecture 800 V permet une charge ultra-rapide DC jusqu'à 270 kW, récupérant de 10 à 80 % en seulement 18 minutes. En 5 minutes de charge, l'e-tron GT peut récupérer plus de 100 km d'autonomie, un chiffre qui rend les longs trajets sportifs parfaitement viables.
 
 L'intérieur de l'e-tron GT est un mélange de sportivité et de raffinement. Le poste de conduite est enveloppant, avec des sièges baquets Sport Plus qui maintiennent parfaitement le corps en conduite dynamique. Le Virtual Cockpit de 12,3 pouces et l'écran central MMI de 10,1 pouces reprennent l'interface Audi avec des graphismes spécifiques à la gamme GT. La qualité des matériaux est exemplaire, avec des options de sellerie en cuir Nappa, Alcantara ou microfibre Dinamica recyclée.
 
@@ -3846,7 +3858,7 @@ Le coffre de 405 litres (plus un frunk de 85 litres) est correct pour une GT de 
 
 Le système audio Bang & Olufsen Premium de 710 W et 16 haut-parleurs offre une expérience sonore immersive. Un générateur de son extérieur e-sound donne à l'e-tron GT une signature sonore synthétique distinctive et sportive, ajoutant une dimension émotionnelle à l'expérience de conduite.
 
-À 106 000 €, l'Audi e-tron GT est une berline sportive de luxe qui rivalise avec la Porsche Taycan et la Tesla Model S Plaid. Elle se distingue par un design exceptionnel, une qualité de finition irréprochable et une capacité de charge ultra-rapide 800 V qui en fait l'une des GT électriques les plus abouties du marché.`,
+À partir de 119 000 €, l'Audi e-tron GT est une berline sportive de luxe qui rivalise avec la Porsche Taycan et la Tesla Model S Plaid. Elle se distingue par un design exceptionnel, une qualité de finition irréprochable et une capacité de charge ultra-rapide 800 V qui en fait l'une des GT électriques les plus abouties du marché.`,
     pointsForts: [
       "Charge ultra-rapide 270 kW en architecture 800 V (10-80 % en 18 min)",
       "Design unanimement salué, l'une des plus belles berlines sportives actuelles",
@@ -3855,13 +3867,13 @@ Le système audio Bang & Olufsen Premium de 710 W et 16 haut-parleurs offre une 
       "Qualité de finition Audi de très haut niveau",
     ],
     pointsFaibles: [
-      "Prix très élevé (à partir de 106 000 €)",
+      "Prix très élevé (à partir de 119 000 €)",
       "Autonomie réelle limitée à environ 390 km (conduite sportive)",
       "Consommation élevée de 19,6 kWh/100 km",
       "Places arrière exiguës pour les grands gabarits",
     ],
     source: "https://www.audi.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── KIA EV6 ────────────────────────────────────────────────────
@@ -3870,14 +3882,14 @@ Le système audio Bang & Olufsen Premium de 710 W et 16 haut-parleurs offre une 
     modele: "Kia EV6",
     marque: "Kia",
     marqueSlug: "kia",
-    prixBase: 47990,
+    prixBase: 49990,
     prixOccasion: 32000,
-    autonomieWLTP: 528,
-    autonomieReelle: 420,
-    batterieKwh: 77.4,
+    autonomieWLTP: 582,
+    autonomieReelle: 465,
+    batterieKwh: 84,
     conso: 16.5,
-    puissanceCh: 325,
-    puissanceKw: 239,
+    puissanceCh: 229,
+    puissanceKw: 168,
     chargeRapideKw: 240,
     tempsChargeRapide: "18 min (10-80 %)",
     tempsChargeAC: "7h10 (0-100 % sur 11 kW)",
@@ -3886,7 +3898,7 @@ Le système audio Bang & Olufsen Premium de 710 W et 16 haut-parleurs offre une 
     longueur: 4695,
     segment: "SUV-compact",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 9,
     tags: ["SUV", "charge-ultra-rapide", "grande-autonomie", "familiale"],
     annee: 2024,
@@ -3894,7 +3906,7 @@ Le système audio Bang & Olufsen Premium de 710 W et 16 haut-parleurs offre une 
 
 Le design du EV6 est l'un des plus audacieux du segment. Dessiné par le centre de design de Francfort sous la direction de Karim Habib, il adopte un profil de crossover-coupé avec une ligne de toit très plongeante vers l'arrière, un bandeau lumineux continu à l'avant et une signature arrière en boomerang très distinctive. Les proportions sont tendues et dynamiques, avec un capot court et un habitacle reculé. Le EV6 ne ressemble à aucune autre voiture sur la route, et c'est l'un de ses atouts majeurs.
 
-La version AWD (transmission intégrale) embarque deux moteurs développant au total 325 ch (239 kW), alimentés par une batterie de 77,4 kWh. L'autonomie WLTP atteint 528 km (jusqu'à 573 km en version propulsion), soit environ 420 km en conditions réelles. La version GT, avec ses 585 ch, expédie le 0 à 100 km/h en 3,5 secondes, rivalisant avec les sportives thermiques les plus performantes.
+La version d'entrée Earth en propulsion développe 229 ch (168 kW) et la version AWD (transmission intégrale) 325 ch (239 kW), toutes deux alimentées par une batterie de 84 kWh. L'autonomie WLTP atteint 582 km en version propulsion et 546 km en AWD, avec des jantes de 19 pouces. La version GT, avec ses 585 ch, expédie le 0 à 100 km/h en 3,5 secondes, rivalisant avec les sportives thermiques les plus performantes.
 
 La recharge est le point fort technologique du EV6. L'architecture 800 V de la plateforme E-GMP permet une charge ultra-rapide DC jusqu'à 240 kW, récupérant de 10 à 80 % en seulement 18 minutes. C'est l'un des temps de charge les plus rapides du marché, comparable à celui de la Porsche Taycan qui coûte le double. En 4,5 minutes de charge, le EV6 récupère 100 km d'autonomie. La fonction Vehicle-to-Load (V2L) permet d'utiliser la batterie du EV6 comme source d'énergie externe (prises 220 V) pour alimenter des appareils électriques, un atout unique pour le camping ou les situations d'urgence.
 
@@ -3906,7 +3918,7 @@ Le comportement routier du EV6 est dynamique et engageant. La direction est pré
 
 La garantie Kia de 7 ans ou 150 000 km (et 7 ans pour la batterie) est l'une des plus généreuses du marché et constitue un argument de poids face aux concurrents européens.
 
-À 47 990 €, le Kia EV6 dépasse de peu le plafond de ${eur(COUP_DE_POUCE.prixMaxTTC)} de la prime coup de pouce CEE. Il offre un rapport prestations/prix exceptionnel, combinant charge ultra-rapide 800 V, autonomie généreuse, design distinctif et garantie de 7 ans. C'est l'un des meilleurs véhicules électriques du marché, tous segments confondus.`,
+À 49 990 €, le Kia EV6 dépasse le plafond de ${eur(COUP_DE_POUCE.prixMaxTTC)} de la prime coup de pouce CEE. Il offre un rapport prestations/prix exceptionnel, combinant charge ultra-rapide 800 V, autonomie généreuse, design distinctif et garantie de 7 ans. C'est l'un des meilleurs véhicules électriques du marché, tous segments confondus.`,
     pointsForts: [
       "Charge ultra-rapide 800 V jusqu'à 240 kW (10-80 % en 18 min)",
       "Fonction Vehicle-to-Load (V2L), prise 220 V intégrée",
@@ -3922,27 +3934,27 @@ La garantie Kia de 7 ans ou 150 000 km (et 7 ans pour la batterie) est l'une de
       "Interface multimédia perfectible (menus parfois complexes)",
     ],
     source: "https://www.kia.com/fr/modeles/ev6.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 {
     slug: "cupra-born",
     modele: "Cupra Born",
     marque: "Cupra",
     marqueSlug: "cupra",
-    prixBase: 37000,
+    prixBase: 40200,
     prixOccasion: null,
-    autonomieWLTP: 548,
-    autonomieReelle: 440,
-    batterieKwh: 77,
+    autonomieWLTP: 484,
+    autonomieReelle: 390,
+    batterieKwh: 58,
     conso: 16.8,
-    puissanceCh: 231,
-    puissanceKw: 170,
-    chargeRapideKw: 135,
-    tempsChargeRapide: "33 min (10-80 %)",
-    tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
+    puissanceCh: 190,
+    puissanceKw: 140,
+    chargeRapideKw: 105,
+    tempsChargeRapide: "26 min (10-80 %)",
+    tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
     coffre: 385,
     poids: 1820,
-    longueur: 4322,
+    longueur: 4336,
     segment: "compacte",
     origine: "EU",
     aidesEligible: true,
@@ -3955,17 +3967,17 @@ Le design extérieur de la Born arbore les codes stylistiques caractéristiques 
 
 À bord, l'habitacle reprend les fondamentaux de la plateforme MEB avec un tableau de bord épuré centré autour d'un écran tactile de 12,9 pouces intégrant le système d'infodivertissement maison. Les sièges sport baquets, revêtus de matériaux recyclés dans certaines finitions, offrent un excellent maintien latéral tout en s'inscrivant dans une démarche écoresponsable. L'espace aux places arrière se révèle généreux grâce à l'empattement allongé permis par la plateforme dédiée, et le coffre de 385 litres, bien que modeste pour le segment, reste fonctionnel au quotidien.
 
-Sous le capot, la version équipée de la batterie de 77 kWh délivre 231 chevaux aux roues arrière, permettant un 0 à 100 km/h en 6,6 secondes. Cette motorisation procure des accélérations franches et un agrément de conduite remarquable, renforcé par un châssis rigoureusement calibré qui privilégie le plaisir de conduite sans sacrifier le confort. La direction, précise et bien pondérée, transmet un excellent ressenti, tandis que les suspensions Sport DCC en option permettent de moduler le comportement entre confort et dynamisme.
+Sous le capot, la version d'entrée associe une batterie de 58 kWh nets à 190 ch (140 kW) aux roues arrière ; l'Endurance reçoit 79 kWh nets et 230 ch. Cette motorisation procure des accélérations franches et un agrément de conduite remarquable, renforcé par un châssis rigoureusement calibré qui privilégie le plaisir de conduite sans sacrifier le confort. La direction, précise et bien pondérée, transmet un excellent ressenti, tandis que les suspensions Sport DCC en option permettent de moduler le comportement entre confort et dynamisme.
 
-L'autonomie constitue l'un des atouts majeurs de la Born. Avec 548 km annoncés en cycle WLTP, elle se positionne parmi les meilleures de sa catégorie. En conditions réelles de conduite mixte, comptez environ 440 km, un chiffre très honorable qui permet d'envisager sereinement les longs trajets. La consommation moyenne relevée de 16,8 kWh/100 km témoigne d'une efficience énergétique exemplaire pour une compacte de ce gabarit.
+L'autonomie constitue l'un des atouts majeurs de la Born. Avec 484 km annoncés en cycle WLTP en version d'entrée et jusqu'à 627 km en Endurance, elle se positionne parmi les meilleures de sa catégorie. En conditions réelles de conduite mixte, comptez environ 440 km, un chiffre très honorable qui permet d'envisager sereinement les longs trajets. La consommation moyenne relevée de 16,8 kWh/100 km témoigne d'une efficience énergétique exemplaire pour une compacte de ce gabarit.
 
-La recharge rapide en courant continu accepte jusqu'à 135 kW, permettant de récupérer de 10 à 80 % de batterie en environ 33 minutes sur une borne compatible. En courant alternatif sur une wallbox domestique de 11 kW, il faut compter environ 7 heures 30 pour une charge complète, ce qui convient parfaitement à une recharge nocturne. L'absence de chargeur embarqué 22 kW constitue toutefois une limitation pour ceux qui disposent d'une installation triphasée plus puissante.
+La recharge rapide en courant continu accepte 105 kW sur la batterie de 58 kWh et 183 kW sur celle de 79 kWh, permettant de récupérer de 10 à 80 % de batterie en 26 à 29 minutes sur une borne compatible. En courant alternatif sur une wallbox domestique de 11 kW, il faut compter environ 6 heures 30 (58 kWh) à 8 heures 30 (79 kWh) pour une charge complète, ce qui convient parfaitement à une recharge nocturne. L'absence de chargeur embarqué 22 kW constitue toutefois une limitation pour ceux qui disposent d'une installation triphasée plus puissante.
 
 Sur le plan technologique, la Born embarque une suite complète d'aides à la conduite incluant le régulateur de vitesse adaptatif prédictif, l'assistant de maintien dans la voie et le freinage d'urgence autonome. Le système de navigation intègre la planification d'itinéraire avec prise en compte des arrêts de recharge, optimisant ainsi les trajets longue distance.
 
 Positionnée à partir de 37 000 euros, la Cupra Born se situe dans une gamme de prix compétitive pour une compacte électrique offrant cette combinaison de performances, d'autonomie et d'agrément de conduite. Son éligibilité à la prime coup de pouce CEE en France renforce encore son attractivité économique. Elle constitue un choix de premier plan pour les conducteurs recherchant une alternative électrique sans compromis sur le plaisir de conduire, tout en restant dans un budget maîtrisé par rapport à des concurrentes premium comme la BMW i4 ou la Tesla Model 3.`,
     pointsForts: [
-      "Autonomie généreuse de 548 km WLTP grâce à la batterie 77 kWh",
+      "Autonomie jusqu'à 627 km WLTP avec la batterie 79 kWh (Endurance)",
       "Comportement routier sportif et châssis dynamique typé Cupra",
       "Consommation très contenue de 16,8 kWh/100 km en usage réel",
       "Éligible à la prime coup de pouce CEE avec fabrication européenne",
@@ -3974,28 +3986,28 @@ Positionnée à partir de 37 000 euros, la Cupra Born se situe dans une gamme d
     pointsFaibles: [
       "Coffre limité à 385 litres pour une compacte",
       "Chargeur embarqué plafonné à 11 kW en courant alternatif",
-      "Charge rapide DC limitée à 135 kW face à certaines concurrentes",
+      "Charge rapide DC limitée à 105 kW sur la version 58 kWh",
       "Système d'infodivertissement parfois lent à réagir",
     ],
     source: "https://www.automobile-propre.com/voitures/cupra-born/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "cupra-tavascan",
     modele: "Cupra Tavascan",
     marque: "Cupra",
     marqueSlug: "cupra",
-    prixBase: 52000,
+    prixBase: 44990,
     prixOccasion: null,
-    autonomieWLTP: 568,
-    autonomieReelle: 450,
-    batterieKwh: 77,
+    autonomieWLTP: 441,
+    autonomieReelle: 350,
+    batterieKwh: 58,
     conso: 17.2,
-    puissanceCh: 340,
-    puissanceKw: 250,
-    chargeRapideKw: 135,
-    tempsChargeRapide: "28 min (10-80 %)",
-    tempsChargeAC: "8h00 (0-100 % sur 11 kW)",
+    puissanceCh: 190,
+    puissanceKw: 140,
+    chargeRapideKw: 105,
+    tempsChargeRapide: "26 min (10-80 %)",
+    tempsChargeAC: "6h00 (0-100 % sur 11 kW)",
     coffre: 540,
     poids: 2198,
     longueur: 4644,
@@ -4013,43 +4025,43 @@ L'habitacle du Tavascan propose un environnement résolument tourné vers la tec
 
 Mécaniquement, la version VZ à transmission intégrale embarque deux moteurs électriques développant une puissance combinée de 340 chevaux et un couple instantané de 545 Nm. Cette configuration permet d'abattre le 0 à 100 km/h en seulement 5,6 secondes, des performances qui justifient pleinement l'appellation sportive revendiquée par Cupra. La motricité intégrale assure par ailleurs une adhérence optimale en toutes circonstances, renforçant la polyvalence du véhicule.
 
-La batterie de 77 kWh utiles offre une autonomie WLTP annoncée de 568 km pour la version propulsion, un chiffre qui place le Tavascan parmi les références de son segment. En conduite réelle mixte, on peut tabler sur environ 450 km, une valeur qui satisfait amplement les besoins quotidiens et autorise des escapades longue distance sans planification excessive des arrêts recharge. La consommation moyenne de 17,2 kWh/100 km reste contenue eu égard au gabarit et aux performances du véhicule.
+La batterie de 77 kWh utiles offre une autonomie WLTP annoncée jusqu'à 557 km pour la version propulsion Endurance (441 km pour la version d'entrée 58 kWh), un chiffre qui place le Tavascan parmi les références de son segment. En conduite réelle mixte, on peut tabler sur environ 450 km, une valeur qui satisfait amplement les besoins quotidiens et autorise des escapades longue distance sans planification excessive des arrêts recharge. La consommation moyenne de 17,2 kWh/100 km reste contenue eu égard au gabarit et aux performances du véhicule.
 
-Côté recharge, le Tavascan accepte jusqu'à 135 kW en courant continu, permettant de passer de 10 à 80 % en 28 minutes environ. En courant alternatif, le chargeur embarqué de 11 kW nécessite approximativement 8 heures pour une charge complète, un temps compatible avec la recharge nocturne à domicile. La planification intelligente des arrêts recharge, intégrée au système de navigation, pré-conditionne la batterie à la température idéale avant l'arrivée à la borne.
+Côté recharge, le Tavascan accepte jusqu'à 135 kW en courant continu (105 kW avec la batterie de 58 kWh), permettant de passer de 10 à 80 % en 26 à 29 minutes. En courant alternatif, le chargeur embarqué de 11 kW nécessite approximativement 8 heures pour une charge complète, un temps compatible avec la recharge nocturne à domicile. La planification intelligente des arrêts recharge, intégrée au système de navigation, pré-conditionne la batterie à la température idéale avant l'arrivée à la borne.
 
 Le Tavascan embarque une suite complète d'aides à la conduite de niveau 2, incluant le Travel Assist qui combine le régulateur de vitesse adaptatif et le maintien actif dans la voie, permettant une conduite semi-autonome sur autoroute. Le système audio Sennheiser immersif et la connectivité smartphone sans fil complètent un équipement technologique de haut niveau.
 
 Point d'attention majeur : fabriqué en Chine, le Cupra Tavascan n'est pas éligible à la prime coup de pouce CEE, ce qui pénalise significativement son positionnement tarifaire à 52 000 euros. Cette absence de subvention le place en compétition directe avec des modèles mieux subventionnés, un handicap commercial non négligeable sur le marché français.`,
     pointsForts: [
       "Performances sportives remarquables avec 340 ch et transmission intégrale",
-      "Autonomie de référence dans le segment avec 568 km WLTP",
+      "Autonomie jusqu'à 557 km WLTP en version Endurance",
       "Volume de coffre généreux de 540 litres pour un coupé-SUV",
       "Design audacieux et identité de marque forte",
       "Suite technologique complète avec conduite semi-autonome",
     ],
     pointsFaibles: [
       "Non éligible à la prime coup de pouce CEE car fabriqué en Chine",
-      "Prix élevé à 52 000 € sans aide gouvernementale",
+      "Prix catalogue à partir de 44 990 € sans aide gouvernementale",
       "Poids conséquent de 2 198 kg impactant la maniabilité",
       "Chargeur embarqué AC limité à 11 kW",
     ],
     source: "https://www.automobile-propre.com/voitures/cupra-tavascan/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "smart-1",
     modele: "Smart #1",
     marque: "Smart",
     marqueSlug: "smart",
-    prixBase: 34000,
+    prixBase: 35815,
     prixOccasion: null,
-    autonomieWLTP: 440,
-    autonomieReelle: 350,
-    batterieKwh: 66,
+    autonomieWLTP: 310,
+    autonomieReelle: 245,
+    batterieKwh: 49,
     conso: 18.1,
     puissanceCh: 272,
     puissanceKw: 200,
-    chargeRapideKw: 150,
+    chargeRapideKw: 130,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "3h30 (0-100 % sur 22 kW)",
     coffre: 313,
@@ -4069,7 +4081,7 @@ L'intérieur de la Smart #1 surprend par son raffinement et sa générosité en 
 
 La motorisation de la version Premium délivre 272 chevaux aux roues arrière, un chiffre impressionnant qui propulse le véhicule de 0 à 100 km/h en 6,7 secondes. Ce surcroît de puissance confère à la Smart #1 un tempérament joueur et réactif, particulièrement appréciable en milieu urbain où les reprises vives facilitent les insertions et les dépassements. Le châssis, développé sur la plateforme SEA de Geely, offre un compromis satisfaisant entre confort et tenue de route.
 
-La batterie de 66 kWh autorise une autonomie WLTP de 440 km, tandis qu'en conduite réelle, on peut raisonnablement compter sur environ 350 km en usage mixte. La consommation moyenne de 18,1 kWh/100 km se situe dans la norme du segment. Un atout notable de la Smart #1 réside dans son chargeur embarqué de 22 kW en courant alternatif, une caractéristique rare dans cette gamme de prix qui permet de récupérer l'intégralité de la charge en seulement 3 heures 30 sur une borne AC triphasée. En charge rapide DC, la puissance maximale de 150 kW permet de passer de 10 à 80 % en environ 30 minutes.
+La version d'entrée Pure dispose d'une batterie de 49 kWh brut (310 km WLTP) ; la batterie de 66 kWh brut (62 kWh net) des versions Pro+, Premium, Pulse et BRABUS autorise jusqu'à 440 km WLTP. La consommation moyenne de 18,1 kWh/100 km se situe dans la norme du segment. Un atout notable de la Smart #1 réside dans son chargeur embarqué de 22 kW en courant alternatif, une caractéristique rare dans cette gamme de prix qui permet de récupérer l'intégralité de la charge en seulement 3 heures 30 sur une borne AC triphasée. En charge rapide DC, la puissance maximale de 150 kW (130 kW sur les Pure et Pro) permet de passer de 10 à 80 % en environ 30 minutes.
 
 L'équipement technologique inclut un système audio Beats, la compatibilité Apple CarPlay et Android Auto sans fil, ainsi qu'une suite d'aides à la conduite comprenant le stationnement automatique télécommandé depuis le smartphone. Le toit panoramique fixe, de série sur certaines finitions, inonde l'habitacle de lumière naturelle et amplifie la sensation d'espace.
 
@@ -4089,22 +4101,22 @@ Fabriquée en Chine, la Smart #1 ne ouvre pas droit à la prime coup de pouce CE
       "Poids élevé de 1 875 kg pour le gabarit",
     ],
     source: "https://www.automobile-propre.com/voitures/smart-1/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "smart-3",
     modele: "Smart #3",
     marque: "Smart",
     marqueSlug: "smart",
-    prixBase: 38000,
+    prixBase: 39970,
     prixOccasion: null,
-    autonomieWLTP: 455,
-    autonomieReelle: 365,
-    batterieKwh: 66,
+    autonomieWLTP: 325,
+    autonomieReelle: 260,
+    batterieKwh: 49,
     conso: 17.4,
     puissanceCh: 272,
     puissanceKw: 200,
-    chargeRapideKw: 150,
+    chargeRapideKw: 130,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "3h30 (0-100 % sur 22 kW)",
     coffre: 370,
@@ -4126,11 +4138,11 @@ Aux places arrière, l'espace aux genoux se montre correct malgré la ligne de t
 
 Techniquement, la Smart #3 partage sa plateforme SEA et sa motorisation avec la Smart #1. Le moteur arrière de 272 chevaux assure des performances dynamiques avec un 0 à 100 km/h en 5,8 secondes, tandis que la version Brabus à transmission intégrale pousse la puissance à 428 chevaux pour un 0 à 100 km/h en 3,7 secondes, la propulsant dans la catégorie des véhicules électriques performants.
 
-La batterie de 66 kWh confère à la Smart #3 une autonomie WLTP de 455 km, en légère progression par rapport à la #1 grâce à un aérodynamisme optimisé par la silhouette coupé. En usage réel mixte, on peut compter sur environ 365 km, un rayon d'action convenable pour les déplacements quotidiens et les sorties du week-end. Comme sa sœur, la Smart #3 profite du chargeur embarqué triphasé de 22 kW, un avantage compétitif indéniable qui permet de récupérer l'intégralité de la batterie en 3 heures 30 sur une borne adaptée. La charge rapide DC de 150 kW autorise un passage de 10 à 80 % en une demi-heure.
+La batterie de 66 kWh brut confère à la Smart #3 jusqu'à 455 km d'autonomie WLTP (Premium), en légère progression par rapport à la #1 grâce à un aérodynamisme optimisé par la silhouette coupé ; la version d'entrée Pro se contente de 49 kWh brut et 325 km. En usage réel mixte, on peut compter sur environ 365 km, un rayon d'action convenable pour les déplacements quotidiens et les sorties du week-end. Comme sa sœur, la Smart #3 profite du chargeur embarqué triphasé de 22 kW, un avantage compétitif indéniable qui permet de récupérer l'intégralité de la batterie en 3 heures 30 sur une borne adaptée. La charge rapide DC de 150 kW (130 kW sur la Pro) autorise un passage de 10 à 80 % en une demi-heure.
 
 L'équipement de série se montre généreux, avec le stationnement automatique, la caméra 360 degrés, le régulateur de vitesse adaptatif et le système multimédia complet avec navigation connectée. L'application smartphone permet de contrôler à distance la climatisation, le niveau de charge et la localisation du véhicule.
 
-Vendue à partir de 38 000 euros, la Smart #3 souffre comme sa sœur de l'absence de prime coup de pouce CEE en raison de sa fabrication chinoise. Ce positionnement tarifaire la place en concurrence frontale avec des modèles subventionnés qui deviennent mécaniquement plus accessibles. Néanmoins, son style distinctif, ses performances relevées et surtout son chargeur AC 22 kW constituent des arguments solides pour les acheteurs qui valorisent ces critères techniques au-delà du simple prix catalogue.`,
+Vendue à partir de 39 970 euros, la Smart #3 souffre comme sa sœur de l'absence de prime coup de pouce CEE en raison de sa fabrication chinoise. Ce positionnement tarifaire la place en concurrence frontale avec des modèles subventionnés qui deviennent mécaniquement plus accessibles. Néanmoins, son style distinctif, ses performances relevées et surtout son chargeur AC 22 kW constituent des arguments solides pour les acheteurs qui valorisent ces critères techniques au-delà du simple prix catalogue.`,
     pointsForts: [
       "Silhouette coupé-SUV élégante et aérodynamique",
       "Chargeur embarqué 22 kW triphasé pour recharge rapide en AC",
@@ -4144,73 +4156,73 @@ Vendue à partir de 38 000 euros, la Smart #3 souffre comme sa sœur de l'absen
       "Tarif élevé sans subvention face aux concurrentes européennes",
     ],
     source: "https://www.automobile-propre.com/voitures/smart-3/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "mini-cooper-se",
     modele: "Mini Cooper SE",
     marque: "Mini",
     marqueSlug: "mini",
-    prixBase: 33000,
+    prixBase: 34500,
     prixOccasion: null,
-    autonomieWLTP: 402,
+    autonomieWLTP: 400,
     autonomieReelle: 320,
-    batterieKwh: 54.2,
+    batterieKwh: 49.2,
     conso: 14.7,
     puissanceCh: 218,
     puissanceKw: 160,
     chargeRapideKw: 95,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "5h15 (0-100 % sur 11 kW)",
-    coffre: 200,
-    poids: 1535,
-    longueur: 3862,
+    coffre: 210,
+    poids: 1680,
+    longueur: 3858,
     segment: "citadine",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 8,
     tags: ["citadine", "premium", "go-kart-feeling", "faible-consommation"],
     annee: 2024,
     description: `La Mini Cooper SE nouvelle génération réinvente l'icône automobile britannique pour l'ère électrique, en conservant intégralement l'esprit fun et le fameux « go-kart feeling » qui ont fait la réputation de la marque depuis plus de six décennies. Cette quatrième génération de Mini, entièrement repensée, adopte une motorisation 100 % électrique qui s'accorde naturellement avec le caractère urbain et agile de ce modèle légendaire.
 
-Le design de la nouvelle Cooper SE constitue une évolution majeure par rapport à sa devancière. La face avant arbore un dessin minimaliste avec une calandre octogonale fermée et des projecteurs LED ronds qui conservent l'identité immédiatement reconnaissable de la marque. Le profil latéral se distingue par des surfaces plus lisses et des lignes plus tendues, tandis que l'arrière adopte un traitement inédit avec la disparition du drapeau britannique dans les feux au profit d'un graphisme triangulaire moderne. La compacité du véhicule, avec ses 3 862 mm de longueur, reste un atout majeur en milieu urbain dense.
+Le design de la nouvelle Cooper SE constitue une évolution majeure par rapport à sa devancière. La face avant arbore un dessin minimaliste avec une calandre octogonale fermée et des projecteurs LED ronds qui conservent l'identité immédiatement reconnaissable de la marque. Le profil latéral se distingue par des surfaces plus lisses et des lignes plus tendues, tandis que l'arrière adopte un traitement inédit avec la disparition du drapeau britannique dans les feux au profit d'un graphisme triangulaire moderne. La compacité du véhicule, avec ses 3 858 mm de longueur, reste un atout majeur en milieu urbain dense.
 
 L'intérieur opère une véritable révolution technologique avec l'introduction d'un écran OLED circulaire de 240 mm de diamètre qui trône au centre de la planche de bord. Cet écran, véritable pièce maîtresse de l'habitacle, concentre l'ensemble des fonctions du véhicule dans une interface graphique élégante avec des modes d'ambiance animés. La disparition quasi totale des boutons physiques au profit de commandes tactiles et vocales confère à l'habitacle une pureté visuelle saisissante. Les matériaux, mêlant textile tricoté en 3D et surfaces texturées, abandonnent le cuir au profit de solutions durables et originales.
 
-Sous le plancher, la batterie de 54,2 kWh alimente un moteur électrique de 218 chevaux et 330 Nm de couple, installé sur le train avant. Les performances sont à la hauteur de l'héritage sportif de Mini : le 0 à 100 km/h est expédié en 6,7 secondes, accompagné d'un son de conduite spécifique développé par Hans Zimmer qui accompagne les accélérations d'une signature sonore immersive et futuriste.
+Sous le plancher, la batterie de 49,2 kWh alimente un moteur électrique de 218 chevaux et 330 Nm de couple, installé sur le train avant. Les performances sont à la hauteur de l'héritage sportif de Mini : le 0 à 100 km/h est expédié en 6,7 secondes, accompagné d'un son de conduite spécifique développé par Hans Zimmer qui accompagne les accélérations d'une signature sonore immersive et futuriste.
 
-L'autonomie WLTP de 402 km représente un bond spectaculaire par rapport à l'ancienne Cooper SE qui plafonnait à 234 km. En conditions réelles, comptez environ 320 km en usage mixte, un rayon d'action désormais suffisant pour dépasser largement le cadre strictement urbain. La consommation de 14,7 kWh/100 km en cycle mixte place la Cooper SE parmi les voitures électriques les plus efficientes du marché, un atout considérable qui réduit le coût d'usage au quotidien.
+L'autonomie WLTP de 400 km représente un bond spectaculaire par rapport à l'ancienne Cooper SE qui plafonnait à 234 km. En conditions réelles, comptez environ 320 km en usage mixte, un rayon d'action désormais suffisant pour dépasser largement le cadre strictement urbain. La consommation de 14,7 kWh/100 km en cycle mixte place la Cooper SE parmi les voitures électriques les plus efficientes du marché, un atout considérable qui réduit le coût d'usage au quotidien.
 
 La charge rapide en courant continu atteint 95 kW, un chiffre modeste par rapport à la concurrence mais suffisant pour récupérer de 10 à 80 % en environ 30 minutes. Sur une wallbox domestique de 11 kW en courant alternatif, la charge complète nécessite 5 heures 15, un temps très raisonnable pour une recharge nocturne. Le planificateur de trajets intégré identifie automatiquement les bornes compatibles et optimise les temps d'arrêt.
 
-Le coffre de 200 litres constitue la contrainte majeure de la Cooper SE, une limitation inhérente au format citadin du véhicule. Ce volume, réduit par rapport à certaines concurrentes, impose des compromis pour les bagages. Toutefois, la banquette rabattable permet de tripler pratiquement le volume disponible pour les transports occasionnels d'objets encombrants.
+Le coffre de 210 litres constitue la contrainte majeure de la Cooper SE, une limitation inhérente au format citadin du véhicule. Ce volume, réduit par rapport à certaines concurrentes, impose des compromis pour les bagages. Toutefois, la banquette rabattable permet de tripler pratiquement le volume disponible pour les transports occasionnels d'objets encombrants.
 
-Éligible à la prime coup de pouce CEE grâce à sa fabrication européenne, la Mini Cooper SE se positionne à partir de 33 000 euros, un tarif compétitif pour une citadine premium électrique. Elle s'adresse aux conducteurs urbains qui recherchent une voiture à forte personnalité, efficiente et plaisante à conduire, sans sacrifier l'élégance ni la modernité technologique.`,
+Éligible à la prime coup de pouce CEE grâce à sa fabrication européenne, la Mini Cooper SE se positionne à 34 500 euros (30 700 euros en Cooper E de 184 ch), un tarif compétitif pour une citadine premium électrique. Elle s'adresse aux conducteurs urbains qui recherchent une voiture à forte personnalité, efficiente et plaisante à conduire, sans sacrifier l'élégance ni la modernité technologique.`,
     pointsForts: [
       "Consommation exemplaire de 14,7 kWh/100 km parmi les meilleures du marché",
       "Plaisir de conduite intact avec le légendaire go-kart feeling",
       "Interface OLED circulaire innovante et design intérieur avant-gardiste",
       "Éligible à la prime coup de pouce CEE avec fabrication européenne",
-      "Compacité idéale pour la ville avec 3 862 mm de longueur",
+      "Compacité idéale pour la ville avec 3 858 mm de longueur",
     ],
     pointsFaibles: [
-      "Coffre très limité à 200 litres",
+      "Coffre très limité à 210 litres",
       "Charge rapide DC plafonnée à 95 kW",
       "Commandes principalement tactiles peu pratiques en conduite",
     ],
     source: "https://www.automobile-propre.com/voitures/mini-cooper-se/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "mini-countryman-se",
     modele: "Mini Countryman SE",
     marque: "Mini",
     marqueSlug: "mini",
-    prixBase: 44000,
+    prixBase: 39240,
     prixOccasion: null,
-    autonomieWLTP: 462,
-    autonomieReelle: 370,
-    batterieKwh: 66.5,
+    autonomieWLTP: 500,
+    autonomieReelle: 400,
+    batterieKwh: 65.2,
     conso: 16.3,
     puissanceCh: 204,
     puissanceKw: 150,
@@ -4218,8 +4230,8 @@ Le coffre de 200 litres constitue la contrainte majeure de la Cooper SE, une lim
     tempsChargeRapide: "29 min (10-80 %)",
     tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
     coffre: 460,
-    poids: 2000,
-    longueur: 4433,
+    poids: 1940,
+    longueur: 4445,
     segment: "SUV-compact",
     origine: "EU",
     aidesEligible: true,
@@ -4228,7 +4240,7 @@ Le coffre de 200 litres constitue la contrainte majeure de la Cooper SE, une lim
     annee: 2024,
     description: `Le Mini Countryman SE troisième génération incarne l'ambition de la marque britannique de conquérir le segment des SUV compacts électriques premium, en proposant un véhicule familial qui conserve l'identité ludique et distinctive de Mini tout en offrant un espace et une polyvalence inédits pour la marque. Construit sur la plateforme FAAR de BMW, il bénéficie d'une base technique solide et éprouvée, spécifiquement adaptée aux motorisations électriques.
 
-Le design du nouveau Countryman SE opère une montée en gamme significative. Plus grand que son prédécesseur avec 4 433 mm de longueur, il adopte des proportions plus imposantes tout en conservant les éléments stylistiques iconiques de Mini : la ligne de vitrage caractéristique, les passages de roue prononcés et le traitement bi-ton du toit. La face avant se modernise avec des projecteurs LED aux contours anguleux et une calandre octogonale fermée intégrant des éléments chromés. L'arrière se pare de feux Union Jack tridimensionnels qui assurent une signature nocturne immédiatement identifiable.
+Le design du nouveau Countryman SE opère une montée en gamme significative. Plus grand que son prédécesseur avec 4 445 mm de longueur, il adopte des proportions plus imposantes tout en conservant les éléments stylistiques iconiques de Mini : la ligne de vitrage caractéristique, les passages de roue prononcés et le traitement bi-ton du toit. La face avant se modernise avec des projecteurs LED aux contours anguleux et une calandre octogonale fermée intégrant des éléments chromés. L'arrière se pare de feux Union Jack tridimensionnels qui assurent une signature nocturne immédiatement identifiable.
 
 À bord, le Countryman SE offre un habitacle spacieux qui rompt avec l'image traditionnellement compacte de Mini. Le tableau de bord est structuré autour d'un écran OLED circulaire de 240 mm, hérité de la Cooper, qui regroupe instrumentation, navigation et divertissement dans une interface fluide et intuitive. Les modes d'expérience (Personal, Green, Go-Kart) modifient non seulement les paramètres de conduite mais aussi l'ambiance visuelle et sonore de l'habitacle, une approche immersive propre à Mini. La console centrale accueille un sélecteur de vitesses rotatif rétroéclairé, tandis que la barre de basculement caractéristique est conservée pour les commandes essentielles.
 
@@ -4236,40 +4248,40 @@ L'espace aux places arrière progresse considérablement grâce à l'empattement
 
 Le moteur électrique de 204 chevaux et 250 Nm entraîne les roues avant, proposant des accélérations suffisamment vives pour le profil d'utilisation du véhicule avec un 0 à 100 km/h en 8,6 secondes. La version SE ALL4, équipée de deux moteurs et de la transmission intégrale, pousse la puissance à 313 chevaux pour un 0 à 100 km/h en 5,6 secondes, mais à un tarif significativement supérieur.
 
-La batterie de 66,5 kWh assure une autonomie WLTP de 462 km, un chiffre très compétitif qui permet d'envisager sereinement les trajets du quotidien et les déplacements occasionnels sur autoroute. En conduite réelle, comptez environ 370 km en usage mixte, une valeur rassurante qui élimine l'anxiété d'autonomie. La consommation mesurée de 16,3 kWh/100 km témoigne d'une bonne efficience malgré le gabarit et le poids de 2 000 kg.
+La batterie de 65,2 kWh assure une autonomie WLTP de 500 km, un chiffre très compétitif qui permet d'envisager sereinement les trajets du quotidien et les déplacements occasionnels sur autoroute. En conduite réelle, comptez environ 370 km en usage mixte, une valeur rassurante qui élimine l'anxiété d'autonomie. La consommation mesurée de 16,3 kWh/100 km témoigne d'une bonne efficience malgré le gabarit et le poids de 1 940 kg.
 
 La recharge rapide DC accepte jusqu'à 130 kW, permettant de récupérer de 10 à 80 % en environ 29 minutes, un temps très raisonnable pour les pauses autoroutières. En courant alternatif sur wallbox de 11 kW, la charge complète demande 6 heures 30, parfaitement adapté à la recharge nocturne résidentielle.
 
-Éligible à la prime coup de pouce CEE grâce à sa fabrication européenne à Leipzig, le Mini Countryman SE se positionne à 44 000 euros. Ce tarif, certes élevé, se justifie par le positionnement premium, l'équipement généreux et la qualité de fabrication héritée du partenariat avec BMW. Il constitue une alternative crédible au BMW iX1 et au Volvo EX30 pour les familles recherchant un SUV électrique distinctif et bien équipé.`,
+Éligible à la prime coup de pouce CEE grâce à sa fabrication européenne à Leipzig, le Mini Countryman SE se positionne à partir de 39 240 euros en Countryman E. Ce tarif, certes élevé, se justifie par le positionnement premium, l'équipement généreux et la qualité de fabrication héritée du partenariat avec BMW. Il constitue une alternative crédible au BMW iX1 et au Volvo EX30 pour les familles recherchant un SUV électrique distinctif et bien équipé.`,
     pointsForts: [
       "Habitabilité et coffre de 460 litres remarquables pour un Mini",
-      "Autonomie confortable de 462 km WLTP pour les trajets familiaux",
+      "Autonomie confortable de 500 km WLTP pour les trajets familiaux",
       "Éligible à la prime coup de pouce CEE avec fabrication à Leipzig",
       "Identité Mini préservée avec modernité technologique",
       "Charge rapide DC efficace à 130 kW",
     ],
     pointsFaibles: [
-      "Prix de départ élevé à 44 000 euros pour le segment",
-      "Poids de 2 000 kg impactant l'agilité urbaine",
+      "Prix de départ de 39 240 euros, élevé pour le segment",
+      "Poids de 1 940 kg impactant l'agilité urbaine",
       "Chargeur embarqué AC limité à 11 kW",
-      "Version SE de base en propulsion avant uniquement",
+      "Version E de base en traction avant uniquement",
     ],
     source: "https://www.automobile-propre.com/voitures/mini-countryman-electrique/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "opel-corsa-electric",
     modele: "Opel Corsa Electric",
     marque: "Opel",
     marqueSlug: "opel",
-    prixBase: 34000,
+    prixBase: 32160,
     prixOccasion: null,
-    autonomieWLTP: 402,
-    autonomieReelle: 330,
+    autonomieWLTP: 355,
+    autonomieReelle: 290,
     batterieKwh: 54,
     conso: 15.2,
-    puissanceCh: 156,
-    puissanceKw: 115,
+    puissanceCh: 136,
+    puissanceKw: 100,
     chargeRapideKw: 100,
     tempsChargeRapide: "27 min (20-80 %)",
     tempsChargeAC: "5h15 (0-100 % sur 11 kW)",
@@ -4292,13 +4304,13 @@ Le coffre de 267 litres est identique à celui de la version thermique, un avant
 
 Sous le plancher, la nouvelle batterie de 54 kWh alimente un moteur électrique de 156 chevaux et 260 Nm, offrant des performances en net progrès par rapport à la version précédente de 136 ch. Le 0 à 100 km/h est abattu en 8,1 secondes, une valeur plus que suffisante pour l'usage urbain et périurbain qui constitue le terrain de prédilection de la Corsa. La conduite se révèle plaisante et sans surprise, avec une direction légère en ville qui se raffermit à vitesse élevée et un comportement routier sain et prévisible.
 
-L'autonomie WLTP de 402 km constitue un progrès considérable qui repositionne la Corsa Electric parmi les citadines électriques les plus endurantes. En conditions réelles, comptez environ 330 km en usage mixte, un rayon d'action qui couvre aisément les besoins hebdomadaires de la majorité des conducteurs. La consommation mesurée de 15,2 kWh/100 km témoigne de l'efficience de la chaîne de traction, optimisée par la dernière génération de moteur électrique Stellantis.
+L'autonomie WLTP de 424 km de la version 156 ch constitue un progrès considérable qui repositionne la Corsa Electric parmi les citadines électriques les plus endurantes. En conditions réelles, comptez environ 330 km en usage mixte, un rayon d'action qui couvre aisément les besoins hebdomadaires de la majorité des conducteurs. La consommation mesurée de 15,2 kWh/100 km témoigne de l'efficience de la chaîne de traction, optimisée par la dernière génération de moteur électrique Stellantis.
 
 La recharge rapide DC accepte jusqu'à 100 kW, permettant de récupérer de 20 à 80 % en seulement 27 minutes. Sur wallbox domestique de 11 kW, une charge complète nécessite environ 5 heures 15. Le chargeur embarqué de 11 kW en triphasé constitue un équipement de série bienvenu qui optimise la recharge à domicile ou au bureau.
 
-Avec un prix de départ de 34 000 euros et son éligibilité à la prime coup de pouce CEE, l'Opel Corsa Electric se positionne comme l'une des portes d'entrée les plus accessibles vers la mobilité électrique premium en Europe. Sa fabrication européenne et son appartenance au groupe Stellantis garantissent un réseau de distribution dense et un service après-vente rassurant pour les automobilistes qui effectuent leur transition vers l'électrique.`,
+Avec un prix de départ de 32 160 euros (136 ch) et son éligibilité à la prime coup de pouce CEE, l'Opel Corsa Electric se positionne comme l'une des portes d'entrée les plus accessibles vers la mobilité électrique premium en Europe. Sa fabrication européenne et son appartenance au groupe Stellantis garantissent un réseau de distribution dense et un service après-vente rassurant pour les automobilistes qui effectuent leur transition vers l'électrique.`,
     pointsForts: [
-      "Autonomie en progression majeure à 402 km WLTP",
+      "Autonomie de 355 km WLTP en 136 ch, 424 km en 156 ch",
       "Éligible à la prime coup de pouce CEE avec production européenne",
       "Sièges certifiés AGR pour le confort ergonomique",
       "Dimensions urbaines idéales avec 4 060 mm de longueur",
@@ -4307,21 +4319,21 @@ Avec un prix de départ de 34 000 euros et son éligibilité à la prime coup d
     pointsFaibles: [
       "Coffre de 267 litres limité pour les vacances",
       "Charge rapide DC plafonnée à 100 kW",
-      "Puissance de 156 ch modeste sur voie rapide",
+      "Puissance de 136 ch modeste sur voie rapide (156 ch en option)",
       "Habitabilité arrière contrainte sur longs trajets",
     ],
     source: "https://www.automobile-propre.com/voitures/opel-corsa-electric/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "opel-mokka-electric",
     modele: "Opel Mokka Electric",
     marque: "Opel",
     marqueSlug: "opel",
-    prixBase: 39000,
+    prixBase: 37500,
     prixOccasion: null,
-    autonomieWLTP: 406,
-    autonomieReelle: 335,
+    autonomieWLTP: 402,
+    autonomieReelle: 330,
     batterieKwh: 54,
     conso: 15.6,
     puissanceCh: 156,
@@ -4348,41 +4360,41 @@ L'espace intérieur, sans être pléthorique, se révèle bien exploité. Les si
 
 La motorisation électrique du Mokka Electric fait appel au même groupe motopropulseur que la Corsa Electric millésimée : un moteur de 156 chevaux et 260 Nm de couple alimenté par une batterie de 54 kWh. Le 0 à 100 km/h est réalisé en 9 secondes, une valeur en phase avec les attentes du segment. Le comportement routier se montre équilibré et rassurant, avec un centre de gravité abaissé par les batteries qui contribue à une bonne stabilité dans les courbes et un confort de suspension bien calibré pour le tout-venant routier.
 
-L'autonomie WLTP de 406 km marque un progrès décisif par rapport aux 322 km de la version précédente. En conditions de conduite réelle, on peut compter sur environ 335 km en usage mixte, un rayon d'action qui couvre sans difficulté les déplacements de la semaine et les sorties du week-end. La consommation de 15,6 kWh/100 km positionne le Mokka dans la moyenne haute de sa catégorie en matière d'efficience.
+L'autonomie WLTP de 402 km marque un progrès décisif par rapport aux 322 km de la version précédente. En conditions de conduite réelle, on peut compter sur environ 335 km en usage mixte, un rayon d'action qui couvre sans difficulté les déplacements de la semaine et les sorties du week-end. La consommation de 15,6 kWh/100 km positionne le Mokka dans la moyenne haute de sa catégorie en matière d'efficience.
 
 La recharge rapide DC à 100 kW permet de récupérer de 20 à 80 % en 27 minutes, tandis que la recharge sur wallbox de 11 kW nécessite environ 5 heures 15 pour une charge intégrale. Ces temps de recharge, sans être exceptionnels, s'avèrent tout à fait compatibles avec les usages quotidiens et les pauses autoroutières.
 
-Proposé à partir de 39 000 euros et éligible à la prime coup de pouce CEE, le Mokka Electric se positionne comme un choix rationnel pour les acheteurs souhaitant un SUV urbain électrique au style distinctif, fabriqué en Europe et bénéficiant du réseau étendu de concessionnaires Opel. Sa principale concurrence vient de son cousin technique, le Peugeot e-2008, avec lequel il partage la plateforme mais pas le caractère stylistique.`,
+Proposé à partir de 37 500 euros et éligible à la prime coup de pouce CEE, le Mokka Electric se positionne comme un choix rationnel pour les acheteurs souhaitant un SUV urbain électrique au style distinctif, fabriqué en Europe et bénéficiant du réseau étendu de concessionnaires Opel. Sa principale concurrence vient de son cousin technique, le Peugeot e-2008, avec lequel il partage la plateforme mais pas le caractère stylistique.`,
     pointsForts: [
       "Design extérieur Vizor distinctif et premium",
       "Pure Panel numérique avec double écran 12 pouces",
-      "Autonomie améliorée à 406 km WLTP",
+      "Autonomie de 402 km WLTP",
       "Éligible à la prime coup de pouce CEE avec fabrication européenne",
     ],
     pointsFaibles: [
       "Coffre de 310 litres en retrait face aux concurrents directs",
       "Charge rapide DC limitée à 100 kW",
-      "Prix supérieur de 5 000 € à la Corsa Electric pour prestations similaires",
+      "Prix supérieur d'environ 5 300 € à la Corsa Electric pour prestations similaires",
       "Habitabilité arrière juste pour trois passagers",
     ],
     source: "https://www.automobile-propre.com/voitures/opel-mokka-e/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "opel-astra-electric",
     modele: "Opel Astra Electric",
     marque: "Opel",
     marqueSlug: "opel",
-    prixBase: 40000,
+    prixBase: 38990,
     prixOccasion: null,
-    autonomieWLTP: 413,
-    autonomieReelle: 340,
-    batterieKwh: 54,
+    autonomieWLTP: 454,
+    autonomieReelle: 375,
+    batterieKwh: 58,
     conso: 15.4,
     puissanceCh: 156,
     puissanceKw: 115,
     chargeRapideKw: 100,
-    tempsChargeRapide: "28 min (10-80 %)",
+    tempsChargeRapide: "30 min (20-80 %)",
     tempsChargeAC: "5h30 (0-100 % sur 11 kW)",
     coffre: 352,
     poids: 1679,
@@ -4401,13 +4413,13 @@ L'habitacle de l'Astra Electric reprend la philosophie du Pure Panel inauguré p
 
 L'espace aux places arrière profite de l'empattement de 2 675 mm pour offrir une habitabilité satisfaisante aux passagers adultes. Le coffre de 352 litres, inférieur aux versions thermiques en raison de l'implantation des batteries, reste néanmoins exploitable pour un usage familial courant. La banquette arrière 60/40 s'abaisse pour libérer un volume de chargement étendu lors des besoins ponctuels en espace supplémentaire. Le seuil de chargement est toutefois relevé par rapport aux versions thermiques, un compromis technique lié à la présence du pack batterie sous le plancher.
 
-La chaîne de traction électrique combine un moteur de 156 chevaux et 260 Nm avec une batterie de 54 kWh, l'ensemble reposant sur la plateforme e-CMP2 de Stellantis. Les performances s'avèrent correctes avec un 0 à 100 km/h en 9,2 secondes, un résultat dans la norme pour une compacte familiale électrique. La conduite de l'Astra Electric se distingue par un confort de roulement appréciable, fruit d'un travail d'amortissement soigné qui filtre efficacement les irrégularités de la route. L'insonorisation, poussée sur cette version électrique, contribue à un sentiment de quiétude remarquable à bord.
+La chaîne de traction électrique combine un moteur de 156 chevaux et 260 Nm avec une batterie de 58 kWh, l'ensemble reposant sur la plateforme e-CMP2 de Stellantis. Les performances s'avèrent correctes avec un 0 à 100 km/h en 9,2 secondes, un résultat dans la norme pour une compacte familiale électrique. La conduite de l'Astra Electric se distingue par un confort de roulement appréciable, fruit d'un travail d'amortissement soigné qui filtre efficacement les irrégularités de la route. L'insonorisation, poussée sur cette version électrique, contribue à un sentiment de quiétude remarquable à bord.
 
-L'autonomie WLTP de 413 km positionne l'Astra Electric dans une fourchette compétitive pour son segment. En usage réel mixte, comptez sur environ 340 km, une valeur qui satisfait les trajets domicile-travail et les escapades du week-end sans nécessiter de planification minutieuse des recharges. La consommation de 15,4 kWh/100 km reflète une efficience correcte malgré un poids en hausse de 1 679 kg.
+L'autonomie WLTP de 454 km positionne l'Astra Electric dans une fourchette compétitive pour son segment. En usage réel mixte, comptez sur environ 340 km, une valeur qui satisfait les trajets domicile-travail et les escapades du week-end sans nécessiter de planification minutieuse des recharges. La consommation de 15,4 kWh/100 km reflète une efficience correcte malgré un poids en hausse de 1 679 kg.
 
 La recharge rapide DC à 100 kW autorise un passage de 10 à 80 % en 28 minutes, tandis que la recharge AC sur wallbox de 11 kW demande environ 5 heures 30 pour une charge complète. Le système de navigation Opel intègre un planificateur d'itinéraire intelligent prenant en compte les arrêts de recharge nécessaires.
 
-À 40 000 euros et éligible à la prime coup de pouce CEE, l'Astra Electric cible les conducteurs de compactes traditionnelles prêts à franchir le pas de l'électrique sans bouleverser leurs habitudes. Sa fabrication allemande et son allure sobre et professionnelle en font également un choix pertinent pour les flottes d'entreprise soucieuses d'électrifier leur parc automobile.`,
+À 38 990 euros et éligible à la prime coup de pouce CEE, l'Astra Electric cible les conducteurs de compactes traditionnelles prêts à franchir le pas de l'électrique sans bouleverser leurs habitudes. Sa fabrication allemande et son allure sobre et professionnelle en font également un choix pertinent pour les flottes d'entreprise soucieuses d'électrifier leur parc automobile.`,
     pointsForts: [
       "Fabrication allemande à Rüsselsheim garantissant la qualité d'assemblage",
       "Éclairage Intelli-Lux LED Pixel adaptatif de 168 éléments",
@@ -4417,12 +4429,12 @@ La recharge rapide DC à 100 kW autorise un passage de 10 à 80 % en 28 minutes
     ],
     pointsFaibles: [
       "Coffre de 352 litres réduit par rapport aux versions thermiques",
-      "Puissance de 156 ch modeste pour une compacte à 40 000 euros",
+      "Puissance de 156 ch modeste pour une compacte à 38 990 euros",
       "Charge rapide DC limitée à 100 kW",
       "Seuil de chargement du coffre relevé à cause des batteries",
     ],
     source: "https://www.automobile-propre.com/voitures/opel-astra-electrique-2/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   {
     slug: "ds-3-e-tense",
@@ -4431,7 +4443,7 @@ La recharge rapide DC à 100 kW autorise un passage de 10 à 80 % en 28 minutes
     marqueSlug: "ds",
     prixBase: 40000,
     prixOccasion: null,
-    autonomieWLTP: 402,
+    autonomieWLTP: 404,
     autonomieReelle: 320,
     batterieKwh: 54,
     conso: 15.4,
@@ -4459,7 +4471,7 @@ Le coffre de 350 litres offre un volume pratique et bien agencé, avec un planch
 
 La motorisation électrique fait appel au moteur de 156 chevaux et 260 Nm de couple alimenté par une batterie de 54 kWh, une configuration partagée avec les autres modèles Stellantis du segment. Le 0 à 100 km/h en 9 secondes ne constitue pas une performance sportive, mais s'avère parfaitement adapté à l'usage urbain et périurbain visé par le véhicule. Le confort de conduite constitue le véritable atout dynamique de la DS 3, avec un filtrage des aspérités de la route remarquable pour le segment, complété par le système de suspension pilotée DS Active Scan qui analyse la route via une caméra pour anticiper les irrégularités du revêtement.
 
-L'autonomie WLTP de 402 km permet d'envisager la majorité des déplacements quotidiens sans recharge intermédiaire. En conditions réelles de conduite mixte, comptez environ 320 km, un chiffre honnête mais légèrement inférieur à certains concurrents directs, en partie en raison de l'aérodynamique moins optimisée de la silhouette SUV urbain. La consommation de 15,4 kWh/100 km se situe dans la norme du segment.
+L'autonomie WLTP de 404 km permet d'envisager la majorité des déplacements quotidiens sans recharge intermédiaire. En conditions réelles de conduite mixte, comptez environ 320 km, un chiffre honnête mais légèrement inférieur à certains concurrents directs, en partie en raison de l'aérodynamique moins optimisée de la silhouette SUV urbain. La consommation de 15,4 kWh/100 km se situe dans la norme du segment.
 
 La recharge rapide DC jusqu'à 100 kW autorise un passage de 10 à 80 % en environ 28 minutes. Le chargeur embarqué triphasé de 11 kW permet une recharge complète en 5 heures 15 sur une wallbox adaptée. Le système DS Iris intègre un planificateur d'itinéraire avec gestion intelligente des arrêts recharge.
 
@@ -4478,7 +4490,7 @@ Fabriquée en France à Poissy, la DS 3 E-Tense ouvre droit à la prime coup de 
       "Charge rapide DC plafonnée à 100 kW",
     ],
     source: "https://www.automobile-propre.com/voitures/ds3-crossback-electrique/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 // ─── DS 4 E-TENSE ──────────────────────────────────────────────────
   {
@@ -4537,7 +4549,8 @@ En matière de sécurité et d'aides à la conduite, la DS 4 E-Tense intègre le
       "Réseau DS Automobiles moins étendu que les généralistes",
     ],
     source: "https://www.dsautomobiles.fr/ds-4/ds-4-e-tense.html",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── FORD EXPLORER EV ─────────────────────────────────────────────
@@ -4550,10 +4563,10 @@ En matière de sécurité et d'aides à la conduite, la DS 4 E-Tense intègre le
     prixOccasion: null,
     autonomieWLTP: 602,
     autonomieReelle: 480,
-    batterieKwh: 77,
+    batterieKwh: 58,
     conso: 15.8,
-    puissanceCh: 286,
-    puissanceKw: 210,
+    puissanceCh: 190,
+    puissanceKw: 140,
     chargeRapideKw: 185,
     tempsChargeRapide: "25 min (10-80 %)",
     tempsChargeAC: "7h45 (0-100 % sur 11 kW)",
@@ -4570,9 +4583,9 @@ En matière de sécurité et d'aides à la conduite, la DS 4 E-Tense intègre le
 
 D'un point de vue esthétique, le Ford Explorer EV ne ressemble en rien à son homonyme américain thermique. Le design est résolument européen, avec des lignes tendues, un capot plongeant et une signature lumineuse distinctive composée de feux diurnes en C inversé. La silhouette compacte mais musclée, longue de 4 468 mm, lui confère une présence assurée sur la route sans les excès dimensionnels parfois reprochés aux SUV. Les poignées de portes affleurantes et les jantes aérodynamiques optimisent le Cx pour maximiser l'autonomie.
 
-Sous la carrosserie, la batterie de 77 kWh (capacité nette) alimente un moteur électrique de 286 chevaux (210 kW) positionné sur l'essieu arrière, offrant une propulsion qui ravira les amateurs de conduite dynamique. L'autonomie WLTP atteint l'impressionnant chiffre de 602 km, plaçant le Ford Explorer parmi les SUV électriques les plus endurants du marché. En usage réel, environ 480 km sont accessibles, ce qui élimine pratiquement l'anxiété liée à l'autonomie, même lors de longs trajets autoroutiers.
+Sous la carrosserie, la version d'entrée Standard Range associe une batterie de 58 kWh à un moteur de 190 chevaux, tandis que l'Extended Range de 79 kWh alimente un moteur électrique de 286 chevaux (210 kW) positionné sur l'essieu arrière, offrant une propulsion qui ravira les amateurs de conduite dynamique. L'autonomie WLTP atteint l'impressionnant chiffre de 602 km, plaçant le Ford Explorer parmi les SUV électriques les plus endurants du marché. En usage réel, environ 480 km sont accessibles, ce qui élimine pratiquement l'anxiété liée à l'autonomie, même lors de longs trajets autoroutiers.
 
-La recharge rapide en courant continu culmine à 185 kW, permettant de récupérer de 10 à 80 % de batterie en environ 25 minutes sur une borne compatible. C'est l'une des valeurs les plus élevées du segment grâce à l'architecture 400 V optimisée de la plateforme MEB. En courant alternatif, le chargeur embarqué de 11 kW complète une charge totale en 7 heures 45 minutes, parfait pour les recharges nocturnes.
+Sur une borne rapide de plus de 185 kW, la recharge de 10 à 80 % demande environ 28 minutes avec la batterie Extended Range de 79 kWh. C'est l'une des valeurs les plus élevées du segment grâce à l'architecture 400 V optimisée de la plateforme MEB. En courant alternatif, le chargeur embarqué de 11 kW complète une charge totale en 7 heures 45 minutes, parfait pour les recharges nocturnes.
 
 L'intérieur du Ford Explorer EV se démarque nettement de l'univers Volkswagen. Ford a développé son propre système d'infodivertissement SYNC Move, articulé autour d'un grand écran central de 14,6 pouces orientable qui peut coulisser vers le conducteur ou le passager. L'interface est intuitive et supporte Apple CarPlay et Android Auto sans fil. Le combiné d'instrumentation numérique de 5,3 pouces reste minimaliste, mais un affichage tête haute vient compléter l'information conducteur sur les versions supérieures.
 
@@ -4585,7 +4598,7 @@ En termes de sécurité, le Ford Explorer EV embarque le pack BlueCruise 1.5 ave
 Éligible à la prime coup de pouce CEE grâce à sa fabrication à Cologne, le Ford Explorer EV se positionne comme une alternative sérieuse et séduisante face au Tesla Model Y et au Hyundai Ioniq 5, avec l'avantage d'un réseau de concessionnaires Ford dense et bien établi à travers toute la France.`,
     pointsForts: [
       "Autonomie exceptionnelle de 602 km WLTP",
-      "Recharge rapide à 185 kW (10-80 % en 25 min)",
+      "Recharge rapide 10-80 % en 28 min (Extended Range)",
       "Coffre spacieux de 536 litres avec banquette coulissante",
       "Fabrication européenne (Cologne), éligible à la prime coup de pouce CEE",
       "Écran SYNC Move de 14,6 pouces coulissant et intuitif",
@@ -4597,7 +4610,7 @@ En termes de sécurité, le Ford Explorer EV embarque le pack BlueCruise 1.5 ave
       "Tarif en hausse par rapport au VW ID.4 malgré la plateforme commune",
     ],
     source: "https://www.ford.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── FORD CAPRI EV ────────────────────────────────────────────────
@@ -4610,10 +4623,10 @@ En termes de sécurité, le Ford Explorer EV embarque le pack BlueCruise 1.5 ave
     prixOccasion: null,
     autonomieWLTP: 627,
     autonomieReelle: 500,
-    batterieKwh: 77,
+    batterieKwh: 58,
     conso: 15.0,
-    puissanceCh: 286,
-    puissanceKw: 210,
+    puissanceCh: 190,
+    puissanceKw: 140,
     chargeRapideKw: 185,
     tempsChargeRapide: "25 min (10-80 %)",
     tempsChargeAC: "7h45 (0-100 % sur 11 kW)",
@@ -4632,7 +4645,7 @@ La silhouette du Ford Capri EV est immédiatement reconnaissable avec son toit p
 
 Le groupe motopropulseur reprend l'architecture de l'Explorer avec un moteur de 286 chevaux (210 kW) positionné sur l'essieu arrière. La propulsion, alliée à une répartition des masses soignée grâce à la batterie logée dans le plancher, offre un comportement routier particulièrement engageant. Le Ford Capri EV se montre vif et agile dans les virages, avec une direction précise et un train avant incisif qui justifient pleinement l'héritage sportif de son nom.
 
-L'autonomie est le point fort majeur du Capri EV : avec 627 km WLTP, il se classe parmi les véhicules électriques les plus endurants du marché, toutes catégories confondues. La batterie de 77 kWh bénéficie d'un Cx optimisé grâce au profil aérodynamique du toit coupé, ce qui explique les 25 km supplémentaires par rapport à l'Explorer. En conditions réelles, une autonomie d'environ 500 km est accessible, un chiffre remarquable qui rend les grands trajets confortables même en hiver.
+L'autonomie est le point fort majeur du Capri EV : avec 627 km WLTP, il se classe parmi les véhicules électriques les plus endurants du marché, toutes catégories confondues. La batterie Extended Range de 79 kWh bénéficie d'un Cx optimisé grâce au profil aérodynamique du toit coupé, ce qui explique les 25 km supplémentaires par rapport à l'Explorer. En conditions réelles, une autonomie d'environ 500 km est accessible, un chiffre remarquable qui rend les grands trajets confortables même en hiver.
 
 La recharge rapide en courant continu atteint 185 kW, permettant de passer de 10 à 80 % en 25 minutes. Le préconditionnement thermique de la batterie, activé automatiquement lorsque le GPS guide vers une borne rapide, garantit des temps de charge optimaux quelles que soient les conditions météorologiques. En courant alternatif sur borne 11 kW, comptez 7 heures 45 pour une charge complète.
 
@@ -4657,7 +4670,7 @@ Fabriqué en Allemagne et éligible à la prime coup de pouce CEE, le Ford Capri
       "Garde au sol plus basse que l'Explorer (moins tout-chemin)",
     ],
     source: "https://www.ford.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── PORSCHE TAYCAN ───────────────────────────────────────────────
@@ -4666,11 +4679,11 @@ Fabriqué en Allemagne et éligible à la prime coup de pouce CEE, le Ford Capri
     modele: "Porsche Taycan",
     marque: "Porsche",
     marqueSlug: "porsche",
-    prixBase: 95000,
+    prixBase: 106500,
     prixOccasion: null,
-    autonomieWLTP: 560,
-    autonomieReelle: 440,
-    batterieKwh: 93.4,
+    autonomieWLTP: 609,
+    autonomieReelle: 480,
+    batterieKwh: 89,
     conso: 19.6,
     puissanceCh: 408,
     puissanceKw: 300,
@@ -4690,7 +4703,7 @@ Fabriqué en Allemagne et éligible à la prime coup de pouce CEE, le Ford Capri
 
 Le design du Taycan allie la sportivité caractéristique de Porsche à une aérodynamique travaillée. Le Cx de 0,22 (parmi les meilleurs du segment) est obtenu grâce à des entrées d'air actives, un soubassement entièrement caréné et un spoiler arrière adaptatif. La longueur de 4 963 mm et la largeur généreuse confèrent à la voiture une stature imposante, tempérée par une ligne de toit basse et fluide qui évoque la 911. Les quatre portes et l'empattement long en font toutefois une vraie berline, capable d'accueillir confortablement quatre adultes.
 
-Le coeur technologique du Taycan repose sur son architecture 800 volts, une première dans l'industrie automobile lors de son lancement. Cette tension élevée permet une recharge ultra-rapide en courant continu jusqu'à 270 kW, ramenant le temps de charge de 10 à 80 % à seulement 22 minutes. La batterie Performance Plus de 93,4 kWh (capacité nette) assure une autonomie de 560 km WLTP dans la version de base, soit environ 440 km en conditions réelles. La gestion thermique sophistiquée maintient les performances de la batterie même lors d'utilisations intensives répétées, un point souvent négligé par la concurrence.
+Le coeur technologique du Taycan repose sur son architecture 800 volts, une première dans l'industrie automobile lors de son lancement. Cette tension élevée permet une recharge ultra-rapide en courant continu jusqu'à 270 kW, ramenant le temps de charge de 10 à 80 % à seulement 22 minutes. La batterie Performance de 89 kWh (capacité brute) assure jusqu'à 609 km WLTP dans la version de base (jusqu'à 700 km avec la Performance Plus de 105 kWh), soit environ 440 km en conditions réelles. La gestion thermique sophistiquée maintient les performances de la batterie même lors d'utilisations intensives répétées, un point souvent négligé par la concurrence.
 
 Le moteur de la version d'entrée développe 408 chevaux (300 kW), avec un couple instantané qui propulse les 2 140 kg de la berline de 0 à 100 km/h en 5,4 secondes. Les versions Turbo et Turbo S vont bien au-delà, atteignant respectivement 680 et 952 chevaux. Mais même dans sa version de base, le Taycan offre des sensations de conduite exceptionnelles grâce à sa direction à assistance variable, ses suspensions pneumatiques adaptatives PASM et sa répartition des masses parfaitement équilibrée (49/51 avant/arrière).
 
@@ -4705,17 +4718,17 @@ Non éligible à la prime coup de pouce CEE en raison de son prix, le Porsche Ta
       "Architecture 800V et recharge ultra-rapide à 270 kW",
       "Plaisir de conduite et dynamisme de référence dans le segment",
       "Qualité de fabrication Porsche irréprochable",
-      "Autonomie de 560 km WLTP après le restylage 2024",
+      "Jusqu'à 609 km WLTP en version de base",
       "Gestion thermique exemplaire (performances stables sur circuit)",
     ],
     pointsFaibles: [
-      "Prix d'entrée de 95 000 € (non éligible à la prime coup de pouce CEE)",
+      "Prix d'entrée de 106 500 € (non éligible à la prime coup de pouce CEE)",
       "Consommation élevée sur autoroute (environ 22 kWh/100 km)",
       "Coffre arrière limité à 407 litres",
       "Options onéreuses qui font grimper la facture",
     ],
     source: "https://www.porsche.com/france/models/taycan/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── PORSCHE MACAN ELECTRIC ───────────────────────────────────────
@@ -4724,16 +4737,16 @@ Non éligible à la prime coup de pouce CEE en raison de son prix, le Porsche Ta
     modele: "Porsche Macan Electric",
     marque: "Porsche",
     marqueSlug: "porsche",
-    prixBase: 85000,
+    prixBase: 84100,
     prixOccasion: null,
-    autonomieWLTP: 591,
-    autonomieReelle: 460,
+    autonomieWLTP: 641,
+    autonomieReelle: 500,
     batterieKwh: 100,
     conso: 19.2,
-    puissanceCh: 408,
-    puissanceKw: 300,
+    puissanceCh: 340,
+    puissanceKw: 250,
     chargeRapideKw: 270,
-    tempsChargeRapide: "22 min (10-80 %)",
+    tempsChargeRapide: "21 min (10-80 %)",
     tempsChargeAC: "10h (0-100 % sur 11 kW)",
     coffre: 540,
     poids: 2230,
@@ -4748,9 +4761,9 @@ Non éligible à la prime coup de pouce CEE en raison de son prix, le Porsche Ta
 
 Le design du Macan Electric évolue significativement par rapport à son prédécesseur thermique. Plus long de 59 mm (4 784 mm), plus large et plus bas, il adopte une silhouette résolument sportive avec un capot plongeant, des passages de roues sculptés et un arrière effilé doté d'un bandeau lumineux en trois dimensions. La signature lumineuse à quatre points rappelle celle du Taycan, créant une cohérence visuelle au sein de la gamme électrique Porsche. Les jantes de 20 pouces de série (jusqu'à 22 pouces en option) achèvent de lui conférer une présence visuelle spectaculaire.
 
-L'architecture technique repose sur la plateforme 800 volts PPE, partagée avec l'Audi Q6 e-tron. La batterie de 100 kWh (capacité nette) est la plus généreuse du segment des SUV sportifs, offrant une autonomie WLTP de 591 km. En conditions réelles, environ 460 km sont envisageables, une valeur remarquable qui place le Macan Electric au sommet de sa catégorie. Le moteur de 408 chevaux (300 kW) en version de base entraîne les quatre roues via deux moteurs (un par essieu), avec une transmission intégrale à gestion vectorielle du couple.
+L'architecture technique repose sur la plateforme 800 volts PPE, partagée avec l'Audi Q6 e-tron. La batterie de 100 kWh (capacité brute) est la plus généreuse du segment des SUV sportifs, offrant une autonomie WLTP jusqu'à 641 km. En conditions réelles, environ 460 km sont envisageables, une valeur remarquable qui place le Macan Electric au sommet de sa catégorie. La version de base est une propulsion de 340 ch (250 kW), 360 ch en overboost ; le Macan 4 (408 ch en overboost) entraîne les quatre roues via deux moteurs (un par essieu), avec une transmission intégrale à gestion vectorielle du couple.
 
-La recharge rapide est un atout majeur grâce à l'architecture 800V. La puissance de charge en courant continu culmine à 270 kW, permettant de passer de 10 à 80 % en seulement 22 minutes. Porsche annonce la récupération de 100 km d'autonomie en à peine 5 minutes, un chiffre impressionnant qui réduit considérablement le temps passé aux bornes lors de longs voyages. En courant alternatif sur borne 11 kW, la charge complète nécessite environ 10 heures.
+La recharge rapide est un atout majeur grâce à l'architecture 800V. La puissance de charge en courant continu culmine à 270 kW, permettant de passer de 10 à 80 % en seulement 21 minutes. Porsche annonce la récupération de 100 km d'autonomie en à peine 5 minutes, un chiffre impressionnant qui réduit considérablement le temps passé aux bornes lors de longs voyages. En courant alternatif sur borne 11 kW, la charge complète nécessite environ 10 heures.
 
 La conduite du Macan Electric est un véritable délice pour les amateurs d'automobiles. La direction est précise et communicative, les suspensions pneumatiques adaptatives PASM (de série) offrent un compromis remarquable entre confort et sportivité, et le centre de gravité abaissé grâce à la batterie dans le plancher procure une agilité surprenante pour un véhicule de plus de 2,2 tonnes. Le système Porsche Torque Vectoring Plus répartit le couple entre les quatre roues de manière intelligente, offrant une motricité exemplaire et un comportement neutre en virage.
 
@@ -4761,19 +4774,19 @@ Les aides à la conduite incluent le régulateur de vitesse adaptatif, le mainti
 Non éligible à la prime coup de pouce CEE du fait de son tarif premium, le Macan Electric cible une clientèle fortunée et passionnée qui souhaite conjuguer le dynamisme Porsche avec une conscience environnementale. Il s'impose comme le SUV électrique le plus plaisant à conduire du marché, devant le BMW iX et le Mercedes EQE SUV, tout en offrant une autonomie et une vitesse de recharge de premier plan.`,
     pointsForts: [
       "Architecture 800V avec recharge ultra-rapide à 270 kW",
-      "Autonomie généreuse de 591 km WLTP (batterie 100 kWh)",
+      "Autonomie généreuse jusqu'à 641 km WLTP (batterie 100 kWh)",
       "Dynamisme de conduite Porsche exceptionnel (Torque Vectoring Plus)",
       "Coffre 540 L + frunk 84 L pour une vraie polyvalence",
       "5 étoiles Euro NCAP et équipement de sécurité complet",
     ],
     pointsFaibles: [
-      "Prix élevé de 85 000 € avant options (non éligible à la prime coup de pouce CEE)",
+      "Prix élevé de 84 100 € avant options (non éligible à la prime coup de pouce CEE)",
       "Poids conséquent de 2 230 kg",
       "Consommation importante sur autoroute",
       "Options coûteuses qui alourdissent considérablement la facture",
     ],
     source: "https://www.porsche.com/france/models/macan/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── TOYOTA BZ4X ──────────────────────────────────────────────────
@@ -4782,14 +4795,14 @@ Non éligible à la prime coup de pouce CEE du fait de son tarif premium, le Mac
     modele: "Toyota bZ4X",
     marque: "Toyota",
     marqueSlug: "toyota",
-    prixBase: 43000,
+    prixBase: 44900,
     prixOccasion: null,
-    autonomieWLTP: 513,
-    autonomieReelle: 380,
-    batterieKwh: 71.4,
+    autonomieWLTP: 569,
+    autonomieReelle: 420,
+    batterieKwh: 73.1,
     conso: 16.7,
-    puissanceCh: 218,
-    puissanceKw: 160,
+    puissanceCh: 224,
+    puissanceKw: 165,
     chargeRapideKw: 150,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "9h30 (0-100 % sur 7,4 kW)",
@@ -4798,7 +4811,7 @@ Non éligible à la prime coup de pouce CEE du fait de son tarif premium, le Mac
     longueur: 4690,
     segment: "SUV-compact",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 7,
     tags: ["SUV", "familiale", "made-in-europe"],
     annee: 2024,
@@ -4806,11 +4819,11 @@ Non éligible à la prime coup de pouce CEE du fait de son tarif premium, le Mac
 
 Le design du bZ4X est audacieux et polarisant, avec une face avant sans calandre traditionnelle, des phares effilés reliés par un bandeau noir et un capot en position très basse. La silhouette de SUV compact, longue de 4 690 mm, offre un empattement particulièrement long de 2 850 mm qui maximise l'espace intérieur. Les passages de roues prononcés et le traitement plastique noir de la partie inférieure de la carrosserie lui confèrent un air de robustesse qui plaira aux amateurs de véhicules tout-chemin.
 
-La motorisation de base propose deux moteurs électriques développant conjointement 218 chevaux (160 kW) en version à transmission intégrale (AWD), avec un moteur sur chaque essieu. La batterie lithium-ion de 71,4 kWh est garantie pour conserver au moins 90 % de sa capacité après 10 ans ou 240 000 km, un engagement de durabilité remarquable qui témoigne de l'expertise de Toyota en matière de gestion de batteries accumulée depuis 25 ans avec ses modèles hybrides.
+La version d'entrée Grande Autonomie Design, affichée 44 900 € au catalogue, développe 224 ch DIN ; une version à transmission intégrale complète la gamme. La batterie lithium-ion de 73,1 kWh est garantie pour conserver au moins 90 % de sa capacité après 10 ans ou 240 000 km, un engagement de durabilité remarquable qui témoigne de l'expertise de Toyota en matière de gestion de batteries accumulée depuis 25 ans avec ses modèles hybrides.
 
-L'autonomie WLTP atteint 513 km en version deux roues motrices, un chiffre qui descend à environ 380 km en conditions réelles. Sur autoroute en hiver, comptez plutôt 300 km, un point à prendre en compte pour les longs trajets. La consommation moyenne se situe autour de 16,7 kWh/100 km.
+L'autonomie WLTP varie de 444 à 569 km selon la finition et la transmission. Sur autoroute en hiver, comptez plutôt 300 km, un point à prendre en compte pour les longs trajets. La consommation WLTP va de 13,9 à 15,9 kWh/100 km.
 
-La recharge en courant continu a été améliorée depuis le lancement, avec une puissance maximale portée à 150 kW grâce à des mises à jour logicielles. Le temps de charge de 10 à 80 % est d'environ 30 minutes. En courant alternatif, le chargeur embarqué de 7,4 kW permet une recharge complète en 9 heures 30, un point perfectible dans un segment où le 11 kW est devenu la norme.
+La recharge en courant continu a été améliorée depuis le lancement, avec une puissance maximale portée à 150 kW grâce à des mises à jour logicielles. Le temps de charge de 10 à 80 % est d'environ 28 minutes. En courant alternatif, le chargeur embarqué de 7,4 kW permet une recharge complète en 9 heures 30, un point perfectible dans un segment où le 11 kW est devenu la norme.
 
 L'intérieur du bZ4X se distingue par un poste de conduite original avec un tableau de bord bas et un combiné d'instrumentation situé au-dessus du volant, rappelant l'approche Peugeot du i-Cockpit. L'écran central tactile de 12,3 pouces intègre le système Toyota Smart Connect avec navigation en temps réel, compatibilité Apple CarPlay et Android Auto sans fil, et assistant vocal. La qualité de fabrication est au niveau attendu de Toyota : assemblage impeccable, matériaux durables et ergonomie réfléchie.
 
@@ -4833,7 +4846,7 @@ Toyota a équipé le bZ4X d'un ensemble complet d'aides à la conduite regroupé
       "Design intérieur qui peut diviser (instrumentation haute)",
     ],
     source: "https://www.toyota.fr/new-cars/bz4x",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── HONDA E:NY1 ──────────────────────────────────────────────────
@@ -4842,7 +4855,7 @@ Toyota a équipé le bZ4X d'un ensemble complet d'aides à la conduite regroupé
     modele: "Honda e:Ny1",
     marque: "Honda",
     marqueSlug: "honda",
-    prixBase: 39000,
+    prixBase: 45700,
     prixOccasion: null,
     autonomieWLTP: 412,
     autonomieReelle: 320,
@@ -4891,7 +4904,7 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine
       "Autonomie réelle en retrait face aux concurrents directs",
     ],
     source: "https://www.honda.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── NISSAN LEAF ──────────────────────────────────────────────────
@@ -4900,59 +4913,47 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine
     modele: "Nissan Leaf",
     marque: "Nissan",
     marqueSlug: "nissan",
-    prixBase: 35000,
+    prixBase: 35300,
     prixOccasion: 16000,
-    autonomieWLTP: 385,
-    autonomieReelle: 300,
-    batterieKwh: 62,
+    autonomieWLTP: 453,
+    autonomieReelle: 355,
+    batterieKwh: 52,
     conso: 17.1,
-    puissanceCh: 217,
-    puissanceKw: 160,
-    chargeRapideKw: 100,
+    puissanceCh: 177,
+    puissanceKw: 130,
+    chargeRapideKw: 105,
     tempsChargeRapide: "40 min (20-80 %)",
     tempsChargeAC: "11h30 (0-100 % sur 6,6 kW)",
     coffre: 435,
-    poids: 1730,
-    longueur: 4480,
+    poids: 1789,
+    longueur: 4350,
     segment: "compacte",
     origine: "EU",
     aidesEligible: true,
     note: 7,
     tags: ["compacte", "occasion", "made-in-europe"],
     annee: 2024,
-    description: `La Nissan Leaf est la pionnière des voitures électriques grand public. Lancée en 2010, elle a été la première voiture électrique de grande série au monde et a contribué à démocratiser la mobilité zéro émission auprès de millions de conducteurs. La deuxième génération, commercialisée depuis 2018 et mise à jour en 2024 avec l'adoption du connecteur CCS Combo pour la recharge rapide, reste en vente aux côtés du Nissan Ariya plus moderne.
+    description: `La troisième génération de la Nissan Leaf prend la suite de la pionnière des voitures électriques grand public lancée en 2010. Longue de 4,35 m, elle se décline en deux batteries. La version d'entrée LEAF ENGAGE, affichée à partir de 35 300 €, associe une batterie de 52 kWh à un moteur de 177 ch (130 kW) et annonce 453 km d'autonomie WLTP. La batterie de 75 kWh porte la puissance à 217 ch (160 kW) et l'autonomie jusqu'à 623 km WLTP en finition ENGAGE.
 
-Le design de la Leaf deuxième génération a adopté des lignes plus conventionnelles que le modèle original, se rapprochant d'une compacte classique avec sa silhouette de berline à hayon. Longue de 4 480 mm, elle se situe dans le format des Volkswagen Golf et Peugeot 308. Les phares effilés à LED, la calandre fermée V-Motion et le profil aérodynamique lui confèrent une apparence moderne sans extravagance, un choix de style rassurant pour les conducteurs traditionnels qui hésitent encore à franchir le pas de l'électrique.
+La recharge progresse nettement : la prise CCS accepte 105 kW en courant continu avec la batterie de 52 kWh et 150 kW avec celle de 75 kWh, pour un 20 à 80 % en 30 minutes environ selon Nissan. Le chargeur embarqué de 11 kW, de série, refait le plein de 10 à 100 % en 6 à 7 heures. La pompe à chaleur est de série sur les versions 75 kWh et proposée en option sur la 52 kWh.
 
-La version e+ embarque une batterie de 62 kWh alimentant un moteur de 217 chevaux (160 kW), offrant une autonomie WLTP de 385 km. En conditions réelles, environ 300 km sont accessibles, un chiffre correct mais qui place la Leaf en retrait face aux derniers arrivants du segment. La consommation de 17,1 kWh/100 km est supérieure à la moyenne du segment, reflet d'une plateforme qui accuse le poids des années malgré des mises à jour régulières.
-
-La mise à jour 2024 a enfin apporté le connecteur CCS Combo pour la recharge rapide en courant continu, remplaçant le port CHAdeMO qui était devenu un handicap majeur en Europe avec la raréfaction des bornes compatibles. La puissance de charge rapide atteint désormais 100 kW, permettant un passage de 20 à 80 % en environ 40 minutes. En courant alternatif, le chargeur embarqué plafonne à 6,6 kW, nécessitant 11 heures 30 pour une charge complète, un point faible notable dans un segment où le 11 kW est devenu standard.
-
-L'intérieur de la Leaf est fonctionnel et bien agencé. L'écran tactile central de 8 pouces intègre le système NissanConnect avec navigation, Apple CarPlay et Android Auto. Le combiné d'instrumentation numérique de 7 pouces affiche les informations de conduite essentielles. La qualité des matériaux est honnête sans être exceptionnelle, avec un assemblage rigoureux à la japonaise. Les sièges zéro gravité de Nissan offrent un confort appréciable lors des longs trajets.
-
-Le coffre de 435 litres est l'un des plus généreux du segment des compactes électriques, surpassant celui de la Renault Mégane E-Tech et de la MG4. La banquette arrière rabattable 60/40 offre une bonne modularité. L'habitabilité arrière est correcte pour deux adultes, plus contrainte pour trois en raison du tunnel central résiduel.
-
-La Leaf propose une fonctionnalité unique : l'e-Pedal, qui permet de conduire presque exclusivement avec la pédale d'accélérateur grâce à un freinage régénératif puissant qui immobilise complètement le véhicule lorsque la pédale est relâchée. Cette caractéristique, plébiscitée par les utilisateurs en ville, rend la conduite urbaine particulièrement reposante.
-
-En matière de sécurité, le Nissan ProPILOT de série combine régulateur de vitesse adaptatif et maintien de voie pour une assistance à la conduite sur autoroute. Le freinage automatique d'urgence, la détection des angles morts et l'alerte de franchissement de ligne complètent la dotation.
-
-La Nissan Leaf est un choix particulièrement pertinent en occasion, où elle représente l'une des meilleures affaires du marché électrique avec des prix à partir de 16 000 euros pour des exemplaires récents. Éligible à la prime coup de pouce CEE grâce à sa fabrication à Sunderland (Royaume-Uni, avec dérogation), elle reste une valeur sûre pour une première voiture électrique, portée par l'immense réseau Nissan et une fiabilité éprouvée par des millions de kilomètres parcourus à travers le monde.`,
+À bord, deux écrans de 14,3 pouces donnent accès à NissanConnect avec Google intégré, dont Google Maps qui propose les arrêts de recharge selon le niveau de batterie prévu. La fonction V2L alimente des appareils jusqu'à 3,6 kW. Nissan garantit la capacité de la batterie 8 ans ou 160 000 km. Le constructeur annonce la Leaf éligible à la prime coup de pouce CEE, un argument de poids face aux crossovers compacts électriques vendus au même prix.`,
     pointsForts: [
-      "Pionnière de l'électrique, fiabilité éprouvée sur plus d'une décennie",
-      "Excellent rapport qualité/prix en occasion (à partir de 16 000 €)",
-      "Coffre généreux de 435 litres",
-      "e-Pedal pour conduite à une pédale très appréciée en ville",
-      "Passage au CCS Combo en 2024 (fin du CHAdeMO)",
+      "Jusqu'à 623 km d'autonomie WLTP avec la batterie de 75 kWh",
+      "453 km WLTP dès la version d'entrée à 35 300 €",
+      "Recharge rapide jusqu'à 150 kW sur la batterie de 75 kWh",
+      "Chargeur embarqué de 11 kW de série",
+      "Google intégré et fonction V2L jusqu'à 3,6 kW",
     ],
     pointsFaibles: [
-      "Plateforme vieillissante face à la concurrence récente",
-      "Chargeur AC limité à 6,6 kW (charge lente à domicile)",
-      "Autonomie réelle en retrait (environ 300 km)",
-      "Consommation supérieure à la moyenne du segment",
-      "Design intérieur daté malgré les mises à jour",
+      "Recharge rapide limitée à 105 kW avec la batterie de 52 kWh",
+      "Pompe à chaleur en option sur la version 52 kWh",
+      "224 km d'autonomie sur autoroute à 130 km/h en 52 kWh (donnée Nissan)",
+      "Vitesse maximale limitée à 160 km/h",
+      "Poids à vide de 1 789 kg dès la version 52 kWh",
     ],
     source: "https://www.nissan.fr/vehicules/neufs/leaf.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── NISSAN ARIYA ─────────────────────────────────────────────────
@@ -4977,7 +4978,7 @@ La Nissan Leaf est un choix particulièrement pertinent en occasion, où elle re
     longueur: 4595,
     segment: "SUV-compact",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 8,
     tags: ["SUV", "grande-autonomie", "familiale"],
     annee: 2024,
@@ -5010,7 +5011,7 @@ Le système de conduite assistée ProPILOT 2.0 offre une assistance semi-autonom
       "Réseau de recharge Nissan dédié inexistant (dépendance aux réseaux tiers)",
     ],
     source: "https://www.nissan.fr/vehicules/neufs/ariya.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── SERES 3 ──────────────────────────────────────────────────────
@@ -5068,7 +5069,8 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine
       "Consommation élevée (18 kWh/100 km)",
     ],
     source: "https://www.sfrench.sfrench-auto.com/seres3",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── SERES 5 ──────────────────────────────────────────────────────
@@ -5126,7 +5128,8 @@ Non éligible à la prime coup de pouce CEE, le Seres 5 reste malgré tout comp�
       "Poids élevé de 1 930 kg pour un SUV de ce segment",
     ],
     source: "https://www.seres-auto.fr/seres5",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── TESLA MODEL S ────────────────────────────────────────────────
@@ -5184,7 +5187,8 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication américa
       "Interface 100 % écran tactile peu ergonomique pour certaines commandes courantes",
     ],
     source: "https://www.tesla.com/fr_fr/models",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── KIA NIRO EV ──────────────────────────────────────────────────
@@ -5209,7 +5213,7 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication américa
     longueur: 4420,
     segment: "SUV-compact",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 8,
     tags: ["SUV", "familiale", "made-in-europe"],
     annee: 2024,
@@ -5242,7 +5246,8 @@ La garantie Kia de 7 ans ou 150 000 km reste l'argument commercial le plus puis
       "Places arrière un peu justes pour trois adultes",
     ],
     source: "https://www.kia.com/fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BYD TANG ─────────────────────────────────────────────────────
@@ -5251,16 +5256,16 @@ La garantie Kia de 7 ans ou 150 000 km reste l'argument commercial le plus puis
     modele: "BYD Tang",
     marque: "BYD",
     marqueSlug: "byd",
-    prixBase: 70000,
+    prixBase: 72000,
     prixOccasion: null,
-    autonomieWLTP: 400,
-    autonomieReelle: 310,
+    autonomieWLTP: 530,
+    autonomieReelle: 410,
     batterieKwh: 108.8,
     conso: 24.0,
     puissanceCh: 517,
     puissanceKw: 380,
-    chargeRapideKw: 120,
-    tempsChargeRapide: "45 min (20-80 %)",
+    chargeRapideKw: 170,
+    tempsChargeRapide: "30 min (30-80 %)",
     tempsChargeAC: "12h (0-100 % sur 11 kW)",
     coffre: 235,
     poids: 2580,
@@ -5275,9 +5280,9 @@ La garantie Kia de 7 ans ou 150 000 km reste l'argument commercial le plus puis
 
 Le design du BYD Tang adopte le langage stylistique "Dragon Face" de la marque, avec une face avant imposante dominée par une large bande chromée reliant les phares à LED Matrix. La silhouette massive mais élégante est caractérisée par des épaules marquées, une ligne de toit qui descend progressivement et un traitement arrière avec un bandeau lumineux traversant toute la largeur. Les jantes de 22 pouces (de série sur certaines finitions) renforcent la présence visuelle de ce mastodonte routier.
 
-La motorisation est impressionnante sur le papier : deux moteurs électriques délivrent une puissance combinée de 517 chevaux (380 kW) et 680 Nm de couple, propulsant les 2 580 kg du véhicule de 0 à 100 km/h en seulement 4,6 secondes. La transmission intégrale de série offre une motricité exemplaire en toutes conditions. La batterie Blade LFP de 108,8 kWh est la plus grosse du catalogue BYD, mais son poids considérable et la masse du véhicule limitent l'autonomie WLTP à 400 km, soit environ 310 km en conditions réelles. Sur autoroute, la consommation peut grimper au-delà de 28 kWh/100 km, réduisant l'autonomie à 250-270 km.
+La motorisation est impressionnante sur le papier : deux moteurs électriques délivrent une puissance combinée de 517 chevaux (380 kW) et 680 Nm de couple, propulsant les 2 580 kg du véhicule de 0 à 100 km/h en 4,9 secondes. La transmission intégrale de série offre une motricité exemplaire en toutes conditions. La batterie Blade LFP de 108,8 kWh est la plus grosse du catalogue BYD et annonce 530 km en cycle mixte WLTP, malgré la masse du véhicule. Sur autoroute, la consommation peut grimper au-delà de 28 kWh/100 km, réduisant l'autonomie à 250-270 km.
 
-La recharge en courant continu plafonne à 120 kW, un chiffre décevant pour une batterie de cette capacité. Le passage de 20 à 80 % nécessite environ 45 minutes, un temps long qui, combiné à l'autonomie modeste, rend les très longs trajets plus contraignants. Le préconditionnement de la batterie n'est pas aussi sophistiqué que celui des plateformes 800V des concurrents premium. En courant alternatif, la charge complète sur borne 11 kW demande environ 12 heures.
+La recharge en courant continu monte à 170 kW, ce qui permet de passer de 30 à 80 % en 30 minutes environ. Le préconditionnement de la batterie n'est pas aussi sophistiqué que celui des plateformes 800V des concurrents premium. En courant alternatif, la charge complète sur borne 11 kW demande environ 12 heures.
 
 L'intérieur du Tang est richement équipé. Le grand écran central rotatif de 15,6 pouces (qui peut pivoter du format portrait au paysage) est la pièce maîtresse du tableau de bord, intégrant un système multimédia complet avec navigation, Apple CarPlay et Android Auto. Le combiné d'instrumentation numérique de 12,3 pouces et l'affichage tête haute complètent l'information conducteur. Les matériaux sont de bonne facture avec des sièges en cuir Nappa, des inserts en bois et un éclairage d'ambiance multicolore.
 
@@ -5285,7 +5290,7 @@ La configuration à sept places est le principal argument différenciant du Tang
 
 Les aides à la conduite incluent le système DiPilot de BYD avec régulateur adaptatif, maintien de voie, freinage d'urgence automatique et surveillance des angles morts. Le système de caméras 360 degrés avec vue transparente du châssis facilite les manoeuvres de ce véhicule imposant.
 
-Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine et de son prix élevé de 70 000 euros, le BYD Tang se heurte à une concurrence premium européenne bien établie. Il reste cependant l'une des très rares options sept places entièrement électriques sur le marché, un créneau dans lequel il ne rencontre que très peu de rivaux directs, ce qui en fait un choix pertinent pour les grandes familles qui veulent une mobilité zéro émission.`,
+Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine et de son prix catalogue de 72 000 euros, le BYD Tang se heurte à une concurrence premium européenne bien établie. Il reste cependant l'une des très rares options sept places entièrement électriques sur le marché, un créneau dans lequel il ne rencontre que très peu de rivaux directs, ce qui en fait un choix pertinent pour les grandes familles qui veulent une mobilité zéro émission.`,
     pointsForts: [
       "Configuration 7 places rare dans le segment électrique",
       "Puissance impressionnante (517 ch) et transmission intégrale de série",
@@ -5295,13 +5300,13 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine
     ],
     pointsFaibles: [
       "Coffre très réduit en configuration 7 places (235 L)",
-      "Autonomie modeste au regard de la capacité batterie (400 km WLTP)",
+      "Autonomie de 530 km WLTP à relativiser sur autoroute vu la masse",
       "Consommation élevée (24 kWh/100 km en moyenne, 28+ sur autoroute)",
-      "Charge rapide limitée à 120 kW pour une si grosse batterie",
-      "Non éligible à la prime coup de pouce CEE, prix de 70 000 € en Chine",
+      "Prix catalogue élevé (72 000 €) avant remise",
+      "Non éligible à la prime coup de pouce CEE (fabrication Chine)",
     ],
     source: "https://www.byd.com/fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── FIAT 600e ────────────────────────────────────────────────────
@@ -5310,7 +5315,7 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine
     modele: "Fiat 600e",
     marque: "Fiat",
     marqueSlug: "fiat",
-    prixBase: 36000,
+    prixBase: 36400,
     prixOccasion: null,
     autonomieWLTP: 409,
     autonomieReelle: 320,
@@ -5323,7 +5328,7 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine
     tempsChargeAC: "5h30 (0-100 % sur 11 kW)",
     coffre: 360,
     poids: 1580,
-    longueur: 4171,
+    longueur: 4178,
     segment: "SUV-urbain",
     origine: "EU",
     aidesEligible: true,
@@ -5359,7 +5364,7 @@ En matière de sécurité, la Fiat 600e est bien dotée avec le freinage automat
       "Prix supérieur à certains concurrents mieux dotés techniquement",
     ],
     source: "https://www.fiat.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── FIAT GRANDE PANDA ────────────────────────────────────────────
@@ -5368,7 +5373,7 @@ En matière de sécurité, la Fiat 600e est bien dotée avec le freinage automat
     modele: "Fiat Grande Panda",
     marque: "Fiat",
     marqueSlug: "fiat",
-    prixBase: 25000,
+    prixBase: 23900,
     prixOccasion: null,
     autonomieWLTP: 320,
     autonomieReelle: 250,
@@ -5402,9 +5407,9 @@ Le coffre de 361 litres est remarquable pour une citadine de moins de 4 mètres,
 
 La Grande Panda est bien dotée en aides à la conduite pour son segment : freinage automatique d'urgence avec détection des piétons, maintien de voie, régulateur de vitesse avec limiteur, capteurs de stationnement arrière et caméra de recul. L'ensemble est fonctionnel et non intrusif.
 
-Éligible à la prime coup de pouce CEE grâce à sa production européenne, la Fiat Grande Panda se positionne comme l'une des citadines électriques les plus accessibles du marché avec un prix de départ à 25 000 euros avant aides. Elle cible les primo-accédants à l'électrique et les conducteurs urbains qui souhaitent un véhicule pratique, abordable et au caractère attachant. Son design distinctif et son nom chargé d'histoire lui confèrent une identité forte qui la distingue de la Citroën ë-C3 avec laquelle elle partage pourtant sa base technique.`,
+Éligible à la prime coup de pouce CEE grâce à sa production européenne, la Fiat Grande Panda se positionne comme l'une des citadines électriques les plus accessibles du marché avec un prix de départ à 23 900 euros avant aides. Elle cible les primo-accédants à l'électrique et les conducteurs urbains qui souhaitent un véhicule pratique, abordable et au caractère attachant. Son design distinctif et son nom chargé d'histoire lui confèrent une identité forte qui la distingue de la Citroën ë-C3 avec laquelle elle partage pourtant sa base technique.`,
     pointsForts: [
-      "Prix attractif à 25 000 €, éligible à la prime coup de pouce CEE",
+      "Prix attractif à 23 900 €, éligible à la prime coup de pouce CEE",
       "Coffre étonnamment spacieux (361 L) pour une citadine de 3,99 m",
       "Design rétro-moderne distinctif inspiré de la Panda originale",
       "Charge rapide 100 kW efficace (27 min 20-80 %)",
@@ -5417,7 +5422,7 @@ La Grande Panda est bien dotée en aides à la conduite pour son segment : frei
       "Suspension ferme sur mauvaise route",
     ],
     source: "https://www.fiat.fr/grande-panda",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── ZEEKR X ──────────────────────────────────────────────────────
@@ -5426,16 +5431,16 @@ La Grande Panda est bien dotée en aides à la conduite pour son segment : frei
     modele: "Zeekr X",
     marque: "Zeekr",
     marqueSlug: "zeekr",
-    prixBase: 42000,
+    prixBase: 42990,
     prixOccasion: null,
-    autonomieWLTP: 440,
-    autonomieReelle: 350,
-    batterieKwh: 66,
+    autonomieWLTP: 405,
+    autonomieReelle: 320,
+    batterieKwh: 61,
     conso: 17.0,
-    puissanceCh: 272,
-    puissanceKw: 200,
-    chargeRapideKw: 150,
-    tempsChargeRapide: "28 min (10-80 %)",
+    puissanceCh: 340,
+    puissanceKw: 250,
+    chargeRapideKw: 230,
+    tempsChargeRapide: "18 min (10-80 %)",
     tempsChargeAC: "7h (0-100 % sur 11 kW)",
     coffre: 362,
     poids: 1825,
@@ -5450,9 +5455,9 @@ La Grande Panda est bien dotée en aides à la conduite pour son segment : frei
 
 Le design du Zeekr X est l'oeuvre du studio de design de Gothenburg, en Suède, dirigé par Stefan Sielaff, ancien responsable du design chez Bentley. Cette filiation se ressent dans les lignes tendues et le traitement soigné des surfaces. La face avant est dominée par des phares effilés à LED Matrix reliés par un bandeau lumineux, surmontant un bouclier sculptural aux entrées d'air fonctionnelles. La silhouette compact (4 432 mm de longueur) adopte un profil de crossover musclé avec un toit légèrement plongeant et des passages de roues prononcés. L'arrière arbore des feux en forme de flèche et un becquet intégré qui accentuent le dynamisme visuel.
 
-La motorisation du Zeekr X en version propulsion arrière développe 272 chevaux (200 kW) et 343 Nm de couple, des valeurs qui placent ce SUV compact dans le haut du segment en matière de performances. Le 0 à 100 km/h est abattu en 5,8 secondes, une valeur sportive qui surpasse la plupart des concurrents directs. La version à transmission intégrale (double moteur) pousse la puissance à 428 chevaux pour un 0-100 en 3,7 secondes, un chiffre de hot hatch survitaminé.
+La motorisation du Zeekr X en version propulsion Long Range développe 340 chevaux (250 kW), des valeurs qui placent ce SUV compact dans le haut du segment en matière de performances. Le 0 à 100 km/h est abattu en 5,5 secondes, une valeur sportive qui surpasse la plupart des concurrents directs. La version à transmission intégrale (double moteur) pousse la puissance à 496 chevaux pour un 0-100 en 3,7 secondes, un chiffre de hot hatch survitaminé.
 
-La batterie de 66 kWh (technologie NMC de CATL) offre une autonomie WLTP de 440 km, soit environ 350 km en conditions réelles. La consommation de 17 kWh/100 km est correcte pour le gabarit et les performances du véhicule. La recharge en courant continu culmine à 150 kW grâce à l'architecture 400V, permettant un passage de 10 à 80 % en 28 minutes. La courbe de charge est bien gérée avec un plateau maintenu longtemps. En courant alternatif, le chargeur embarqué de 11 kW assure une charge complète en 7 heures.
+La batterie de 61 kWh de la Long Range offre une autonomie WLTP de 405 km, soit environ 320 km en conditions réelles. La consommation de 17 kWh/100 km est correcte pour le gabarit et les performances du véhicule. La recharge en courant continu culmine à 230 kW, permettant un passage de 10 à 80 % en 18 minutes. La courbe de charge est bien gérée avec un plateau maintenu longtemps. En courant alternatif, le chargeur embarqué de 11 kW assure une charge complète en 7 heures.
 
 L'intérieur du Zeekr X est un véritable écrin technologique. L'écran central AMOLED de 14,6 pouces est l'un des plus beaux du segment, avec des couleurs vibrantes, un contraste infini et une réactivité digne d'une tablette haut de gamme. Le système d'infodivertissement est basé sur un processeur Qualcomm Snapdragon 8295, le plus puissant du marché automobile, assurant une fluidité irréprochable. L'instrumentation numérique de 8,8 pouces, le toit panoramique en verre électrochrome et le système audio Harman Kardon 13 haut-parleurs sont de série sur toutes les finitions, un niveau d'équipement inédit à ce prix.
 
@@ -5465,10 +5470,10 @@ En matière de sécurité et d'aides à la conduite, le Zeekr X embarque 12 rada
 Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine, le Zeekr X doit convaincre par ses qualités intrinsèques plutôt que par un prix subventionné. Il y parvient brillamment grâce à un niveau d'équipement, de performances et de finition qui surclassent la concurrence à tarif équivalent. C'est le véhicule qui illustre le mieux la capacité des constructeurs chinois premium à rivaliser avec les marques européennes établies.`,
     pointsForts: [
       "Niveau d'équipement exceptionnel de série (toit électrochrome, sièges massants)",
-      "Performances sportives (272 ch, 0-100 en 5,8 s en propulsion)",
+      "Performances sportives (340 ch, 0-100 en 5,5 s en propulsion)",
       "Écran AMOLED 14,6 pouces avec processeur Snapdragon 8295",
       "Qualité de finition premium (cuir Nappa, alcantara)",
-      "Charge rapide efficace à 150 kW",
+      "Charge rapide à 230 kW (10-80 % en 18 min)",
     ],
     pointsFaibles: [
       "Non éligible à la prime coup de pouce CEE (fabrication Chine)",
@@ -5478,7 +5483,7 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine
       "SAV et valeur résiduelle incertains (marque récente en Europe)",
     ],
     source: "https://www.zeekr.com/eu/zeekr-x",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
   // ─── FERRARI LUCE ──────────────────────────────────────────────────
   {
@@ -5551,11 +5556,11 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "Peugeot e-2008",
     marque: "Peugeot",
     marqueSlug: "peugeot",
-    prixBase: 37400,
+    prixBase: 38500,
     prixOccasion: 22000,
-    autonomieWLTP: 406,
+    autonomieWLTP: 405,
     autonomieReelle: 310,
-    batterieKwh: 54,
+    batterieKwh: 51,
     conso: 15.8,
     puissanceCh: 156,
     puissanceKw: 115,
@@ -5563,18 +5568,18 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     tempsChargeRapide: "30 min (20-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 7,4 kW)",
     coffre: 434,
-    poids: 1610,
-    longueur: 4300,
+    poids: 1625,
+    longueur: 4304,
     segment: "SUV-urbain",
     origine: "EU",
     aidesEligible: true,
     note: 8,
     tags: ["SUV", "compact"],
     annee: 2024,
-    description: `Le Peugeot e-2008 est la version 100 % électrique du SUV urbain compact de Peugeot. Restylé en 2024 avec le nouveau design de la marque, il bénéficie du i-Cockpit avec un combiné d'instrumentation numérique compact et un écran central de 10 pouces. Équipé d'un moteur de 156 ch et d'une batterie de 54 kWh, il offre jusqu'à 406 km d'autonomie WLTP. La charge rapide 100 kW permet de passer de 20 à 80 % en 30 minutes. Son coffre de 434 litres et son gabarit compact (4,30 m) en font un SUV polyvalent pour la ville et les trajets périurbains. Il partage sa plateforme e-CMP avec les Opel Mokka Electric et DS 3 E-Tense.`,
+    description: `Le Peugeot e-2008 est la version 100 % électrique du SUV urbain compact de Peugeot. Restylé en 2024 avec le nouveau design de la marque, il bénéficie du i-Cockpit avec un combiné d'instrumentation numérique compact et un écran central de 10 pouces. Équipé d'un moteur de 156 ch et d'une batterie de 51 kWh utiles, il offre jusqu'à 405 km d'autonomie WLTP. La charge rapide 100 kW permet de passer de 20 à 80 % en 30 minutes. Son coffre de 434 litres et son gabarit compact (4,30 m) en font un SUV polyvalent pour la ville et les trajets périurbains. Il partage sa plateforme e-CMP avec les Opel Mokka Electric et DS 3 E-Tense.`,
     pointsForts: [
       "Design restylé séduisant avec le nouveau langage Peugeot",
-      "Autonomie correcte de 406 km WLTP pour un SUV compact",
+      "Autonomie correcte de 405 km WLTP pour un SUV compact",
       "Coffre généreux de 434 litres",
       "i-Cockpit ergonomique et intérieur soigné",
       "Éligible à la prime coup de pouce CEE",
@@ -5586,7 +5591,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Pas de version à grosse batterie disponible",
     ],
     source: "https://www.peugeot.fr/nos-vehicules/suv-peugeot-2008/electrique.html",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── TESLA MODEL X ──────────────────────────────────────────────
@@ -5631,7 +5636,8 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Portes Falcon Wing fragiles et coûteuses en réparation",
     ],
     source: "https://www.tesla.com/fr_fr/modelx",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── JEEP AVENGER ELECTRIC ──────────────────────────────────────
@@ -5640,7 +5646,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "Jeep Avenger Electric",
     marque: "Jeep",
     marqueSlug: "jeep",
-    prixBase: 37500,
+    prixBase: 35990,
     prixOccasion: null,
     autonomieWLTP: 400,
     autonomieReelle: 310,
@@ -5649,8 +5655,8 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     puissanceCh: 156,
     puissanceKw: 115,
     chargeRapideKw: 100,
-    tempsChargeRapide: "24 min (20-80 %)",
-    tempsChargeAC: "7h (0-100 % sur 11 kW)",
+    tempsChargeRapide: "27 min (20-80 %)",
+    tempsChargeAC: "5h45 (0-100 % sur 11 kW)",
     coffre: 380,
     poids: 1595,
     longueur: 4084,
@@ -5660,11 +5666,11 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     note: 7,
     tags: ["SUV", "compact"],
     annee: 2024,
-    description: `Le Jeep Avenger Electric est le premier SUV 100 % électrique de Jeep, élu Voiture européenne de l'année 2023. Construit sur la plateforme e-CMP de Stellantis, il adopte un style baroudeur typiquement Jeep avec une garde au sol rehaussée et des protections de carrosserie. Son moteur de 156 ch et sa batterie de 54 kWh offrent 400 km d'autonomie WLTP. Compact (4,08 m), il se faufile facilement en ville tout en proposant un look aventurier. La charge rapide à 100 kW permet de récupérer 20 à 80 % en 24 minutes. L'intérieur propose un écran central de 10,25 pouces et de nombreux rangements.`,
+    description: `Le Jeep Avenger Electric est le premier SUV 100 % électrique de Jeep, élu Voiture européenne de l'année 2023. Construit sur la plateforme e-CMP de Stellantis, il adopte un style baroudeur typiquement Jeep avec une garde au sol rehaussée et des protections de carrosserie. Son moteur de 156 ch et sa batterie de 54 kWh offrent 400 km d'autonomie WLTP. Compact (4,08 m), il se faufile facilement en ville tout en proposant un look aventurier. La charge rapide à 100 kW permet de récupérer 20 à 80 % en environ 27 minutes. L'intérieur propose un écran central de 10,25 pouces et de nombreux rangements.`,
     pointsForts: [
       "Design baroudeur séduisant et identité Jeep forte",
       "Gabarit compact idéal pour la ville (4,08 m)",
-      "Charge rapide efficace (24 min pour 20-80 %)",
+      "Charge rapide efficace (27 min pour 20-80 %)",
       "Éligible à la prime coup de pouce CEE",
       "Garde au sol rehaussée par rapport aux concurrents",
     ],
@@ -5675,7 +5681,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Charge rapide plafonnée à 100 kW",
     ],
     source: "https://www.jeep.fr/nouvelle-jeep-avenger/electrique",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── KIA EV9 ────────────────────────────────────────────────────
@@ -5684,14 +5690,14 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "Kia EV9",
     marque: "Kia",
     marqueSlug: "kia",
-    prixBase: 73990,
+    prixBase: 65400,
     prixOccasion: null,
     autonomieWLTP: 541,
     autonomieReelle: 430,
-    batterieKwh: 99.8,
+    batterieKwh: 76.1,
     conso: 20.6,
-    puissanceCh: 204,
-    puissanceKw: 150,
+    puissanceCh: 218,
+    puissanceKw: 160,
     chargeRapideKw: 240,
     tempsChargeRapide: "24 min (10-80 %)",
     tempsChargeAC: "7h10 (10-100 % sur 11 kW)",
@@ -5704,23 +5710,23 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     note: 9,
     tags: ["grande-autonomie", "7-places", "premium", "800V"],
     annee: 2024,
-    description: `Le Kia EV9 est le grand SUV familial électrique de Kia, long de 5,01 m et proposant une configuration 6 ou 7 places. Construit sur la plateforme E-GMP en architecture 800V, il accepte une charge ultra-rapide jusqu'à 240 kW, passant de 10 à 80 % en seulement 24 minutes. Sa batterie de 99,8 kWh offre jusqu'à 541 km d'autonomie WLTP. Disponible en propulsion ou transmission intégrale (jusqu'à 385 ch en version GT-Line AWD), il combine espace familial généreux, coffre de 828 litres et technologie embarquée avancée. Son design anguleux et futuriste en fait l'un des SUV électriques les plus distinctifs du marché.`,
+    description: `Le Kia EV9 est le grand SUV familial électrique de Kia, long de 5,01 m et proposant une configuration 6 ou 7 places. Construit sur la plateforme E-GMP en architecture 800V, il accepte une charge ultra-rapide jusqu'à 240 kW, passant de 10 à 80 % en 20 minutes environ selon Kia (version Air autonomie standard). Proposé avec une batterie de 76,1 kWh (version Air de 218 ch) ou de 99,8 kWh, il offre jusqu'à 563 km d'autonomie WLTP en propulsion. Disponible en propulsion ou transmission intégrale (jusqu'à 385 ch en version GT-Line AWD), il combine espace familial généreux, coffre de 828 litres et technologie embarquée avancée. Son design anguleux et futuriste en fait l'un des SUV électriques les plus distinctifs du marché.`,
     pointsForts: [
       "Architecture 800V : charge ultra-rapide 10-80 % en 24 min",
       "Espace intérieur exceptionnel avec 6 ou 7 places",
       "Coffre immense de 828 litres",
-      "Autonomie généreuse de 541 km WLTP",
+      "Autonomie généreuse jusqu'à 563 km WLTP",
       "Design audacieux et premium",
     ],
     pointsFaibles: [
-      "Prix élevé à partir de 73 990 €",
+      "Prix élevé à partir de 65 400 €",
       "Non éligible à la prime coup de pouce CEE",
       "Poids de 2 614 kg pénalisant l'efficience",
       "Consommation élevée de 20,6 kWh/100 km",
       "Gabarit imposant peu adapté à la ville",
     ],
     source: "https://www.kia.com/fr/modeles/ev9/decouvrir/",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BYD SEAL U ─────────────────────────────────────────────────
@@ -5729,7 +5735,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "BYD Seal U",
     marque: "BYD",
     marqueSlug: "byd",
-    prixBase: 37500,
+    prixBase: 43890,
     prixOccasion: null,
     autonomieWLTP: 500,
     autonomieReelle: 390,
@@ -5765,7 +5771,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Valeur de revente encore incertaine",
     ],
     source: "https://www.byd.com/fr/voitures-electriques/seal-u",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BYD HAN ────────────────────────────────────────────────────
@@ -5810,7 +5816,8 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Image de marque encore en construction en France",
     ],
     source: "https://www.byd.com/fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── LEXUS RZ 450e ──────────────────────────────────────────────
@@ -5821,12 +5828,12 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     marqueSlug: "lexus",
     prixBase: 61000,
     prixOccasion: 42000,
-    autonomieWLTP: 480,
-    autonomieReelle: 370,
+    autonomieWLTP: 559,
+    autonomieReelle: 430,
     batterieKwh: 71.4,
     conso: 16.8,
-    puissanceCh: 313,
-    puissanceKw: 230,
+    puissanceCh: 224,
+    puissanceKw: 165,
     chargeRapideKw: 150,
     tempsChargeRapide: "30 min (10-80 %)",
     tempsChargeAC: "9h30 (0-100 % sur 6,6 kW)",
@@ -5839,23 +5846,29 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     note: 7,
     tags: ["premium", "SUV", "confort"],
     annee: 2024,
-    description: `Le Lexus RZ 450e est le premier véhicule 100 % électrique dédié de Lexus. Construit sur la plateforme e-TNGA, ce SUV de 4,80 m propose une transmission intégrale avec deux moteurs (150 kW avant + 80 kW arrière) pour 313 ch. Sa batterie de 71,4 kWh offre jusqu'à 480 km d'autonomie WLTP. L'intérieur typiquement Lexus mise sur le confort et la qualité perçue avec des matériaux haut de gamme, un écran de 14 pouces et un système de direction steer-by-wire disponible en option. La finition et l'insonorisation sont au niveau attendu pour un véhicule premium japonais. Restylé en 2026, il gagne en puissance et en autonomie.`,
+    description: `Le Lexus RZ a été restylé et sa gamme française repose désormais sur trois versions : RZ 350e, RZ 500e et RZ 550e. L'ancienne appellation RZ 450e ne figure plus au catalogue. La version d'entrée RZ 350e, affichée à partir de 61 000 €, entraîne les roues avant et développe 224 ch DIN (165 kW). Elle annonce jusqu'à 559 km d'autonomie WLTP en cycle combiné et un 0 à 100 km/h en 7,5 secondes.
+
+Les RZ 500e et RZ 550e reçoivent la transmission intégrale Direct4, avec respectivement 380 ch (280 kW) et 408 ch (300 kW). Elles abattent le 0 à 100 km/h en 4,6 et 4,4 secondes, pour une autonomie WLTP de 458 et 462 km. Leurs tarifs débutent à 78 500 € et 80 500 €. La configuration RZ 500e affiche une batterie de 77 kWh.
+
+Lexus annonce une recharge de 10 à 80 % en 30 minutes environ, et un chargeur rapide CCS2 de 150 kW figure dans la liste des options du configurateur. L'habitacle reste fidèle à l'esprit de la marque, avec un éclairage d'ambiance réglable parmi 64 couleurs, dont 14 inspirées par la nature.
+
+Le RZ restylé s'adresse aux conducteurs qui privilégient le confort et la qualité de fabrication d'un SUV premium japonais. Son prix d'entrée le place au-dessus du plafond de la prime coup de pouce CEE, comme ses rivaux allemands du segment.`,
     pointsForts: [
-      "Qualité de fabrication et finition exemplaires",
-      "Confort de conduite et insonorisation remarquables",
-      "Transmission intégrale de série",
-      "Fiabilité et réseau Lexus reconnus",
-      "Direction steer-by-wire innovante en option",
+      "Jusqu'à 559 km d'autonomie WLTP en RZ 350e",
+      "Transmission intégrale Direct4 jusqu'à 408 ch sur RZ 550e",
+      "0 à 100 km/h en 4,4 secondes en RZ 550e",
+      "Recharge de 10 à 80 % en 30 minutes environ",
+      "Finition Lexus et éclairage d'ambiance de 64 couleurs",
     ],
     pointsFaibles: [
-      "Autonomie réelle en retrait (370 km)",
-      "Charge rapide limitée à 150 kW",
-      "Prix élevé pour la capacité de batterie proposée",
-      "Non éligible à la prime coup de pouce CEE",
-      "Interface multimédia moins intuitive que la concurrence",
+      "Prix d'entrée de 61 000 €, au-dessus du plafond de la prime coup de pouce CEE",
+      "RZ 350e limitée à deux roues motrices",
+      "Autonomie ramenée à 458-462 km sur les versions intégrales",
+      "Écart de 17 500 € entre la RZ 350e et la RZ 500e",
+      "Chargeur rapide CCS2 de 150 kW listé en option",
     ],
     source: "https://www.lexus.fr/modeles/rz",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── ABARTH 600e ────────────────────────────────────────────────
@@ -5864,43 +5877,43 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "Abarth 600e",
     marque: "Abarth",
     marqueSlug: "abarth",
-    prixBase: 42950,
+    prixBase: 46900,
     prixOccasion: null,
     autonomieWLTP: 334,
     autonomieReelle: 260,
     batterieKwh: 54,
     conso: 16.7,
-    puissanceCh: 240,
-    puissanceKw: 176,
+    puissanceCh: 280,
+    puissanceKw: 207,
     chargeRapideKw: 100,
-    tempsChargeRapide: "27 min (10-80 %)",
-    tempsChargeAC: "5h15 (0-100 % sur 11 kW)",
+    tempsChargeRapide: "27 min (20-80 %)",
+    tempsChargeAC: "5h45 (0-100 % sur 11 kW)",
     coffre: 360,
     poids: 1635,
-    longueur: 4171,
+    longueur: 4187,
     segment: "citadine-sportive",
     origine: "EU",
     aidesEligible: true,
     note: 7,
     tags: ["sportive", "compact", "fun"],
     annee: 2024,
-    description: `L'Abarth 600e est la déclinaison sportive électrique de la Fiat 600e. Disponible en version Turismo (240 ch) et Scorpionissima (280 ch), elle reprend la plateforme e-CMP de Stellantis avec une mise au point châssis spécifique Abarth. Le différentiel à glissement limité Torsen, les freins monoblocs de 380 mm et les pneus Michelin Pilot Sport EV assurent un comportement dynamique affûté. L'Abarth 600e revendique un 0-100 km/h en 5,9 secondes en version Scorpionissima. Un générateur de son Abarth Sound Generator reproduit une signature acoustique sportive. L'intérieur adopte des sièges sport Sabelt et des finitions spécifiques au scorpion.`,
+    description: `L'Abarth 600e est la déclinaison sportive électrique de la Fiat 600e. Proposée en une seule version, Competizione (280 ch), elle reprend la plateforme e-CMP de Stellantis avec une mise au point châssis spécifique Abarth. Le différentiel à glissement limité Torsen, les freins monoblocs de 380 mm et les pneus Michelin Pilot Sport EV assurent un comportement dynamique affûté. L'Abarth 600e Competizione revendique un 0-100 km/h en 5,85 secondes. Un générateur de son Abarth Sound Generator reproduit une signature acoustique sportive. L'intérieur adopte des sièges sport Sabelt et des finitions spécifiques au scorpion.`,
     pointsForts: [
       "Comportement dynamique affûté (Torsen, Michelin Pilot Sport EV)",
-      "Performances enthousiasmantes (240-280 ch, 0-100 en 5,9 s)",
+      "Performances enthousiasmantes (280 ch, 0-100 en 5,85 s)",
       "Design compact et sportif distinctif",
       "Freinage performant (disques 380 mm monoblocs)",
       "Éligible à la prime coup de pouce CEE",
     ],
     pointsFaibles: [
-      "Autonomie limitée à 334 km WLTP (260 km réels)",
-      "Prix élevé pour une citadine (42 950 €)",
+      "Autonomie limitée à 334 km WLTP (pneus Eco)",
+      "Prix élevé pour une citadine (46 900 €)",
       "Charge rapide plafonnée à 100 kW",
       "Coffre réduit de 360 litres",
       "Son artificiel pas au goût de tous",
     ],
     source: "https://www.abarth.com",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── MAZDA MX-30 ────────────────────────────────────────────────
@@ -5925,7 +5938,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     longueur: 4395,
     segment: "crossover",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 6,
     tags: ["compact", "design", "original"],
     annee: 2023,
@@ -5945,7 +5958,8 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Coffre réduit (366 L) à cause des portes spéciales",
     ],
     source: "https://www.mazda.fr",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── CITROËN ë-C5 AIRCROSS ─────────────────────────────────────
@@ -5955,10 +5969,10 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "Citroën ë-C5 Aircross",
     marque: "Citroën",
     marqueSlug: "citroen",
-    prixBase: 39200,
+    prixBase: 40990,
     prixOccasion: null,
-    autonomieWLTP: 520,
-    autonomieReelle: 400,
+    autonomieWLTP: 524,
+    autonomieReelle: 405,
     batterieKwh: 73,
     conso: 15.8,
     puissanceCh: 210,
@@ -5990,7 +6004,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Pas de version à transmission intégrale",
     ],
     source: "https://www.citroen.fr/vehicules/nouveau-ec5-aircross.html",
-    dateMAJ: "2026-12-10",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── HYUNDAI IONIQ 9 ───────────────────────────────────────────
@@ -6058,8 +6072,8 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     tempsChargeRapide: "charge DC jusqu'à 88 kW",
     tempsChargeAC: "sur chargeur embarqué de 11 kW",
     coffre: 441,
-    poids: 1500,
-    longueur: 4050,
+    poids: 1569,
+    longueur: 4053,
     segment: "citadine-compacte",
     origine: "EU",
     aidesEligible: true,
@@ -6079,7 +6093,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Concurrence déjà installée (Renault 5, Citroën ë-C3)",
     ],
     source: "https://www.volkswagen.fr/fr/modeles-et-configurateur/id-polo.html",
-    dateMAJ: "2026-12-10",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── SUZUKI eVITARA ─────────────────────────────────────────────
@@ -6174,7 +6188,8 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Autonomie réelle limitée à 360 km en hiver",
     ],
     source: "https://www.jaguar.fr/jaguar-range/i-pace/index.html",
-    dateMAJ: "2026-06-22",
+    statut: "arrete",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BMW iX3 ────────────────────────────────────────────────────
@@ -6183,43 +6198,43 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "BMW iX3",
     marque: "BMW",
     marqueSlug: "bmw",
-    prixBase: 69950,
+    prixBase: 64950,
     prixOccasion: 32000,
-    autonomieWLTP: 460,
-    autonomieReelle: 360,
-    batterieKwh: 80,
+    autonomieWLTP: 645,
+    autonomieReelle: 505,
+    batterieKwh: 82.6,
     conso: 18.5,
-    puissanceCh: 286,
-    puissanceKw: 210,
-    chargeRapideKw: 150,
-    tempsChargeRapide: "32 min (10-80 %)",
+    puissanceCh: 320,
+    puissanceKw: 235,
+    chargeRapideKw: 300,
+    tempsChargeRapide: "21 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
-    coffre: 510,
-    poids: 2185,
-    longueur: 4734,
+    coffre: 520,
+    poids: 2160,
+    longueur: 4782,
     segment: "SUV-compact-premium",
     origine: "EU",
     aidesEligible: false,
     note: 7,
     tags: ["premium", "SUV", "confort"],
     annee: 2024,
-    description: `Le BMW iX3 est le SUV compact électrique de BMW, basé sur le X3 mais avec une motorisation 100 % électrique. Son moteur arrière de 286 ch et 400 Nm offre des performances dynamiques avec un 0-100 km/h en 6,8 secondes. La batterie de 80 kWh permet 460 km d'autonomie WLTP. La charge rapide à 150 kW récupère 10 à 80 % en 32 minutes. L'intérieur BMW est soigné avec le système iDrive 8, un écran incurvé de 12,3 + 14,9 pouces et un niveau de finition premium. Le coffre de 510 litres et l'espace arrière généreux en font un SUV familial convaincant. Disponible à des prix attractifs en occasion.`,
+    description: `La BMW iX3 change complètement de génération : c'est le premier modèle de la Neue Klasse, la nouvelle plateforme électrique de BMW, ouverte à la commande en France depuis le 5 septembre 2025 et livrée depuis le 7 mars 2026. Elle est assemblée dans l'usine BMW de Debrecen, en Hongrie. La gamme démarre avec l'iX3 40 à propulsion, annoncée à partir de 64 950 € : 320 ch (235 kW), 0 à 100 km/h en 5,9 secondes et jusqu'à 645 km d'autonomie WLTP grâce à une batterie de 82,6 kWh utiles. Au-dessus, l'iX3 40 xDrive (374 ch) ajoute la transmission intégrale, et l'iX3 50 xDrive (469 ch, 4,9 s) atteint 805 km WLTP. L'architecture 800 volts de sixième génération change la donne à la borne : l'iX3 40 accepte jusqu'à 300 kW en courant continu et passe de 10 à 80 % en 21 minutes, la version 50 xDrive montant à 400 kW. En courant alternatif, 11 kW de série et 22 kW en option. À bord, BMW inaugure le Panoramic iDrive : un écran central de 17,9 pouces et le Panoramic Vision, qui affiche les informations sur toute la largeur du pare-brise, avec un affichage tête haute 3D en option. Le coffre va de 520 à 1 750 litres, complété par 58 litres sous le capot avant, pour 4,78 m de long. L'iX3 a obtenu cinq étoiles à l'Euro NCAP.`,
     pointsForts: [
-      "Comportement routier dynamique, ADN BMW préservé",
-      "Système iDrive 8 intuitif et complet",
-      "Coffre pratique de 510 litres",
-      "Finition et qualité perçue premium",
-      "Prix attractifs en occasion (à partir de 32 000 €)",
+      "Jusqu'à 645 km WLTP dès l'iX3 40 (805 km en 50 xDrive)",
+      "Recharge 800 V : 300 kW, 10-80 % en 21 minutes",
+      "Panoramic iDrive et affichage sur toute la largeur du pare-brise",
+      "Coffre de 520 à 1 750 litres plus 58 litres à l'avant",
+      "Cinq étoiles à l'Euro NCAP",
     ],
     pointsFaibles: [
-      "Propulsion uniquement, pas de transmission intégrale",
-      "Charge rapide limitée à 150 kW",
-      "Prix élevé en neuf (69 950 €)",
-      "Non éligible à la prime coup de pouce CEE",
-      "Design extérieur conservateur pour un VE",
+      "Prix élevé (à partir de 64 950 €)",
+      "Poids de 2 160 kg en iX3 40",
+      "Transmission intégrale réservée aux versions xDrive plus chères",
+      "Interface très numérique qui demande un temps d'adaptation",
+      "Recharge bidirectionnelle annoncée seulement pour plus tard",
     ],
     source: "https://www.bmw.fr",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── MERCEDES EQC ──────────────────────────────────────────────
@@ -6231,19 +6246,19 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "Porsche Taycan Cross Turismo",
     marque: "Porsche",
     marqueSlug: "porsche",
-    prixBase: 99540,
+    prixBase: 118900,
     prixOccasion: 62000,
-    autonomieWLTP: 490,
-    autonomieReelle: 380,
-    batterieKwh: 93.4,
+    autonomieWLTP: 614,
+    autonomieReelle: 475,
+    batterieKwh: 97,
     conso: 21.4,
-    puissanceCh: 408,
-    puissanceKw: 300,
-    chargeRapideKw: 270,
-    tempsChargeRapide: "22 min (5-80 %)",
+    puissanceCh: 435,
+    puissanceKw: 320,
+    chargeRapideKw: 320,
+    tempsChargeRapide: "18 min (10-80 %)",
     tempsChargeAC: "9h15 (0-100 % sur 11 kW)",
     coffre: 446,
-    poids: 2320,
+    poids: 2280,
     longueur: 4974,
     segment: "shooting-brake",
     origine: "EU",
@@ -6251,23 +6266,23 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     note: 9,
     tags: ["premium", "sportive", "break", "800V"],
     annee: 2024,
-    description: `Le Porsche Taycan Cross Turismo est la version break surélevée du Taycan, combinant le plaisir de conduite Porsche avec une polyvalence accrue. Son architecture 800V permet une charge ultra-rapide à 270 kW, de 5 à 80 % en seulement 22 minutes. La batterie Performance Plus de 93,4 kWh offre 490 km d'autonomie WLTP. Le moteur de 408 ch (jusqu'à 761 ch en Turbo S) procure des performances de supercar avec un châssis de référence. Le toit surélevé de 20 mm et la garde au sol rehaussée améliorent l'habitabilité arrière et le coffre par rapport à la berline Taycan. Un shooting brake unique sur le marché électrique.`,
+    description: `Le Porsche Taycan Cross Turismo est la version break surélevée du Taycan, combinant le plaisir de conduite Porsche avec une polyvalence accrue. Son architecture 800V permet une charge ultra-rapide à 320 kW, de 10 à 80 % en seulement 18 minutes. La batterie Performance Plus de 97 kWh nets offre jusqu'à 614 km d'autonomie WLTP. Le moteur de 435 ch (jusqu'à 952 ch en Turbo S) procure des performances de supercar avec un châssis de référence. Le toit surélevé de 20 mm et la garde au sol rehaussée améliorent l'habitabilité arrière et le coffre par rapport à la berline Taycan. Un shooting brake unique sur le marché électrique.`,
     pointsForts: [
-      "Architecture 800V : charge 270 kW, 5-80 % en 22 min",
+      "Architecture 800V : charge 320 kW, 10-80 % en 18 min",
       "Plaisir de conduite incomparable, châssis Porsche",
       "Format break pratique et élégant",
       "Garde au sol rehaussée et mode Gravel disponible",
-      "Autonomie correcte de 490 km WLTP",
+      "Autonomie de 614 km WLTP",
     ],
     pointsFaibles: [
-      "Prix très élevé (à partir de 99 540 €)",
+      "Prix très élevé (à partir de 118 900 €)",
       "Non éligible à la prime coup de pouce CEE",
       "Consommation élevée (21,4 kWh/100 km)",
-      "Poids de 2 320 kg",
+      "Poids de 2 280 kg (DIN)",
       "Coffre limité à 446 L malgré le format break",
     ],
     source: "https://www.porsche.com/france",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
   },
 
   // ─── BYD ATTO 2 ─────────────────────────────────────────────────
@@ -6276,7 +6291,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     modele: "BYD Atto 2",
     marque: "BYD",
     marqueSlug: "byd",
-    prixBase: 24990,
+    prixBase: 35990,
     prixOccasion: null,
     autonomieWLTP: 312,
     autonomieReelle: 240,
@@ -6312,7 +6327,1798 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
       "Valeur de revente incertaine, marque récente en France",
     ],
     source: "https://www.byd.com/fr/voitures-electriques/atto-2",
-    dateMAJ: "2026-06-22",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── NOUVEAUX MODÈLES AJOUTÉS LE 2026-12-11 (sources : sites constructeurs France, liste ADEME du 24/11/2026) ───
+  // ─── OPEL FRONTERA ELECTRIC ─────────────────────────────────────────
+  {
+    slug: "opel-frontera-electric",
+    modele: "Opel Frontera Electric",
+    marque: "Opel",
+    marqueSlug: "opel",
+    prixBase: 31490,
+    prixOccasion: null,
+    autonomieWLTP: 308,
+    autonomieReelle: 245,
+    batterieKwh: 44,
+    conso: 18,
+    puissanceCh: 113,
+    puissanceKw: 83,
+    chargeRapideKw: 100,
+    tempsChargeRapide: "26 min (20-80 %)",
+    tempsChargeAC: "4h10 (20-80 % sur 7,4 kW)",
+    coffre: 451,
+    poids: 1573,
+    longueur: 4385,
+    segment: "SUV-urbain",
+    origine: "EU",
+    aidesEligible: true,
+    note: 7,
+    tags: ["SUV", "pas-cher", "familiale", "made-in-europe"],
+    annee: 2025,
+    description: `L'Opel Frontera Electric reprend un nom connu des années 1990 pour un SUV de 4,39 m pensé avant tout pour le budget. Stellantis l'assemble en Slovaquie, à Trnava, et Opel le vend en France à partir de 31 490 € en finition Edition, avec la batterie de 44 kWh et un moteur de 113 ch (83 kW). La même carrosserie existe en hybride, ce qui permet de comparer directement les deux énergies chez le concessionnaire.
+
+Sur le papier, la version d'entrée annonce 308 km WLTP. Pour ceux qui roulent davantage, Opel propose une variante Autonomie Etendue de 54 kWh, donnée pour 396 km. La recharge rapide plafonne à 100 kW et le passage de 20 à 80 % demande environ 26 minutes. En courant alternatif, le chargeur de série travaille en 7,4 kW, le 11 kW triphasé restant une option.
+
+Face au Citroën ë-C3 Aircross, son cousin technique, le Frontera mise sur un style plus carré et sur la garantie Opel étendue à 8 ans ou 160 000 km. Il vise aussi le Renault 4 E-Tech et le BYD Atto 2, plus vifs mais plus chers à équipement comparable. Son coffre de 451 litres et sa banquette rabattable conviennent à une petite famille. L'Edition, la GS et l'Ultimate se succèdent entre 31 490 € et 34 390 €. C'est un choix rationnel pour des trajets périurbains, moins pour l'autoroute.`,
+    pointsForts: [
+      "Prix catalogue de 31 490 € pour un SUV de 4,39 m",
+      "Coffre de 451 litres, 1 600 litres banquette rabattue",
+      "Garantie jusqu'à 8 ans ou 160 000 km",
+      "Version 54 kWh disponible pour 396 km WLTP",
+      "Recharge 20-80 % en 26 minutes sur borne rapide",
+    ],
+    pointsFaibles: [
+      "Autonomie limitée à 308 km WLTP en 44 kWh",
+      "Moteur de 113 ch seulement, peu à l'aise sur autoroute",
+      "Charge rapide plafonnée à 100 kW",
+      "Chargeur 11 kW en option, 7,4 kW de série",
+      "Consommation élevée pour le gabarit, autour de 18 kWh/100 km",
+    ],
+    source: "https://www.opel.fr/vehicules/frontera/frontera-bev/overview.html",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── LANCIA YPSILON ÉLECTRIQUE ──────────────────────────────────────
+  {
+    slug: "lancia-ypsilon",
+    modele: "Lancia Ypsilon Elettrica",
+    marque: "Lancia",
+    marqueSlug: "lancia",
+    prixBase: 35300,
+    prixOccasion: null,
+    autonomieWLTP: 425,
+    autonomieReelle: 340,
+    batterieKwh: 54,
+    conso: 14.6,
+    puissanceCh: 156,
+    puissanceKw: 115,
+    chargeRapideKw: 100,
+    tempsChargeRapide: "24 min (20-80 %)",
+    tempsChargeAC: "7h33 (0-100 % sur 7,4 kW)",
+    coffre: 309,
+    poids: 1561,
+    longueur: 4080,
+    segment: "citadine",
+    origine: "EU",
+    aidesEligible: true,
+    note: 7,
+    tags: ["citadine", "petite-voiture", "made-in-europe"],
+    annee: 2024,
+    description: `La Lancia Ypsilon Elettrica marque le retour de la marque italienne en France après des années d'absence. Longue de 4,08 m, elle partage sa base technique avec la Peugeot e-208 et l'Opel Corsa Electric, mais habille l'ensemble d'un intérieur soigné, fait à 50 % de matériaux recyclés ou recyclables, et d'une face avant inspirée des anciennes Lancia.
+
+Le prix catalogue débute à 35 300 € pour l'Ypsilon Elettrica, puis 38 300 € pour les finitions LX et HF Line. Toutes reçoivent le moteur de 156 ch (115 kW) et la batterie de 54 kWh, qui annonce 425 km WLTP. Sur une borne rapide de 100 kW, Lancia indique 24 minutes de 20 à 80 % et jusqu'à 100 km récupérés en 10 minutes. À domicile, le chargeur embarqué de 7,4 kW demande environ 7h30 pour un plein.
+
+Sa consommation officielle de 14,3 à 14,6 kWh/100 km la place parmi les citadines sobres. Le coffre de 309 litres reste en retrait d'une Renault 5 E-Tech, et le prix la rapproche d'une Mini Cooper SE plutôt que d'une Peugeot e-208. Elle vise une clientèle qui cherche une petite voiture au caractère italien, avec régulateur adaptatif et conduite assistée de niveau 2 de série. Pour un usage urbain et des trajets réguliers de moins de 300 km, elle tient bien son rôle.`,
+    pointsForts: [
+      "425 km WLTP avec la batterie de 54 kWh",
+      "Consommation homologuée de 14,3 à 14,6 kWh/100 km",
+      "Recharge 20-80 % en 24 minutes sur borne 100 kW",
+      "Moteur de 156 ch sur toutes les finitions",
+      "Intérieur à 50 % de matériaux recyclés ou recyclables",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 35 300 €, élevé pour une citadine",
+      "Coffre de 309 litres seulement",
+      "Chargeur embarqué limité à 7,4 kW",
+      "Réseau Lancia encore restreint en France",
+      "Base technique identique à une e-208 moins chère",
+    ],
+    source: "https://www.lancia.fr/models/ypsilon-electric",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── ALFA ROMEO JUNIOR ELETTRICA ────────────────────────────────────
+  {
+    slug: "alfa-romeo-junior-elettrica",
+    modele: "Alfa Romeo Junior Elettrica",
+    marque: "Alfa Romeo",
+    marqueSlug: "alfa-romeo",
+    prixBase: 39250,
+    prixOccasion: null,
+    autonomieWLTP: 410,
+    autonomieReelle: 330,
+    batterieKwh: 54,
+    conso: 15.1,
+    puissanceCh: 156,
+    puissanceKw: 115,
+    chargeRapideKw: 100,
+    tempsChargeRapide: "27 min (20-80 %)",
+    tempsChargeAC: "7h30 (0-100 % sur 7,4 kW)",
+    coffre: 400,
+    poids: 1470,
+    longueur: 4173,
+    segment: "SUV-urbain",
+    origine: "EU",
+    aidesEligible: true,
+    note: 7,
+    tags: ["SUV", "premium", "made-in-europe"],
+    annee: 2024,
+    description: `L'Alfa Romeo Junior Elettrica est le premier modèle 100 % électrique de la marque milanaise. Ce SUV urbain de 4,17 m sort de l'usine Stellantis de Tychy, en Pologne, et partage son architecture avec la Jeep Avenger et la Fiat 600e. Alfa Romeo le distingue par sa calandre « Scudetto », ses jantes Fori Platino de 18 pouces et un réglage de châssis plus ferme.
+
+La version d'entrée, simplement nommée Elettrica, coûte 39 250 € (prix clés en main maximum conseillé). Elle associe le moteur de 156 ch (115 kW) à une batterie de 54 kWh et revendique environ 410 km WLTP. La Sprint démarre à 41 350 € et la Veloce de 280 ch dépasse 47 000 €. La charge rapide accepte 100 kW et couvre 20 à 80 % en 27 minutes. Le chargeur embarqué de série est un 7 kW, le 11 kW étant réservé aux finitions supérieures.
+
+Face à la Jeep Avenger, la Junior coûte nettement plus cher pour une fiche technique proche, et la Volvo EX30 ou la Smart #1 offrent davantage de puissance au même budget. Son coffre de 400 litres est en revanche l'un des plus grands de sa catégorie. Elle convient à un conducteur sensible au design italien et au comportement routier, qui roule surtout en ville et en périphérie.`,
+    pointsForts: [
+      "Coffre de 400 litres, généreux pour 4,17 m",
+      "Environ 410 km WLTP avec 54 kWh",
+      "Recharge 20-80 % en 27 minutes",
+      "Design soigné avec calandre Scudetto et jantes 18 pouces de série",
+      "Version Veloce de 280 ch pour les amateurs de sportivité",
+    ],
+    pointsFaibles: [
+      "Prix de 39 250 €, au-dessus d'une Jeep Avenger techniquement proche",
+      "Chargeur embarqué de 7 kW seulement sur l'entrée de gamme",
+      "Charge rapide limitée à 100 kW",
+      "Places arrière justes pour des adultes",
+      "Valeur de revente d'Alfa Romeo électrique encore inconnue",
+    ],
+    source: "https://www.alfaromeo.fr/modeles/junior-elettrica",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── JEEP COMPASS ÉLECTRIQUE ────────────────────────────────────────
+  {
+    slug: "jeep-compass-electric",
+    modele: "Jeep Compass électrique",
+    marque: "Jeep",
+    marqueSlug: "jeep",
+    prixBase: 43990,
+    prixOccasion: null,
+    autonomieWLTP: 500,
+    autonomieReelle: 400,
+    batterieKwh: 74,
+    conso: 17.5,
+    puissanceCh: 213,
+    puissanceKw: 157,
+    chargeRapideKw: 160,
+    tempsChargeRapide: "31 min (20-80 %)",
+    tempsChargeAC: "8h18 (0-100 % sur 11 kW)",
+    coffre: 550,
+    poids: 2198,
+    longueur: 4552,
+    segment: "SUV-compact",
+    origine: "EU",
+    aidesEligible: true,
+    note: 7.5,
+    tags: ["SUV", "familiale", "grande-autonomie", "made-in-europe"],
+    annee: 2025,
+    description: `La troisième génération de Jeep Compass adopte la plateforme STLA Medium de Stellantis et sort de l'usine de Melfi, en Italie, aux côtés des DS N°7 et N°8. En électrique, la version d'entrée Altitude affiche 43 990 € au tarif du 19 novembre 2026, avec un moteur de 213 ch (157 kW) en traction et une batterie de 74 kWh donnée pour 500 km WLTP.
+
+Le Compass garde des arguments propres à la marque : 200 mm de garde au sol, un passage de gué jusqu'à 470 mm et le sélecteur Selec-Terrain, même en deux roues motrices. Le coffre de 550 litres s'ajoute à 34 litres de rangements à l'avant. Une batterie de 96 kWh porte l'autonomie à 674 km, et une version 4xe de 375 ch à quatre roues motrices complète la gamme.
+
+La recharge rapide monte à 160 kW, soit 31 minutes de 20 à 80 % avec la batterie de 74 kWh. Le chargeur de 11 kW est de série, le 22 kW en option. Avec près de 2,2 tonnes, il consomme entre 17,5 et 18,9 kWh/100 km. Ses concurrents directs sont le Peugeot e-3008, le Skoda Elroq et le Volkswagen ID.4, souvent moins chers à autonomie égale. Le Compass s'adresse aux familles qui veulent un SUV électrique capable de quitter le bitume.`,
+    pointsForts: [
+      "500 km WLTP en 74 kWh, 674 km avec la batterie de 96 kWh",
+      "Coffre de 550 litres en traction",
+      "Recharge rapide jusqu'à 160 kW",
+      "Garde au sol de 200 mm et passage de gué de 470 mm",
+      "Chargeur 11 kW de série, 22 kW en option",
+    ],
+    pointsFaibles: [
+      "Masse proche de 2,2 tonnes",
+      "Consommation de 17,5 à 18,9 kWh/100 km",
+      "Prix catalogue de 43 990 € en entrée de gamme",
+      "Recharge 20-80 % en 31 minutes, plus lente que les modèles 800 V",
+      "Réseau Jeep moins dense que celui de Peugeot ou Volkswagen",
+    ],
+    source: "https://www.jeep.fr/modeles/nouvelle-jeep-compass/electrique",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── DS N°8 ─────────────────────────────────────────────────────────
+  {
+    slug: "ds-n8",
+    modele: "DS N°8",
+    marque: "DS",
+    marqueSlug: "ds",
+    prixBase: 46990,
+    prixOccasion: null,
+    autonomieWLTP: 557,
+    autonomieReelle: 445,
+    batterieKwh: 73.7,
+    conso: 15.5,
+    puissanceCh: 230,
+    puissanceKw: 169,
+    chargeRapideKw: 160,
+    tempsChargeRapide: "31 min (10-80 %)",
+    tempsChargeAC: "6h55 (0-100 % sur 7,4 kW)",
+    coffre: 620,
+    poids: 2132,
+    longueur: 4820,
+    segment: "SUV-coupé",
+    origine: "EU",
+    aidesEligible: true,
+    note: 7.5,
+    tags: ["premium", "grande-autonomie", "SUV", "made-in-europe"],
+    annee: 2025,
+    description: `La DS N°8 est le vaisseau amiral électrique de DS Automobiles, une grande berline surélevée de 4,82 m au profil de coupé. Premier modèle produit sur la plateforme STLA Medium à l'usine de Melfi, en Italie, elle n'existe qu'en électrique. Le DS Store l'affiche à partir de 46 990 € en version FWD 230 ch, avec la batterie de 73,7 kWh.
+
+Cette entrée de gamme annonce 557 km WLTP pour 15,5 kWh/100 km. La FWD Long Range de 245 ch et 97,2 kWh, proposée à 50 610 €, grimpe à 750 km WLTP, l'un des meilleurs chiffres du marché français. Une AWD de 350 ch complète l'offre. Le chargeur embarqué de série fait 7,4 kW, 11 kW à partir de la finition Pallas. Sur borne rapide, la fiche constructeur donne 31 minutes pour la batterie de 73,7 kWh.
+
+La N°8 soigne surtout l'habitacle : cuir Nappa à tannage végétal, coutures « Point Perle », DS Neck Warmer dans les appuie-tête. Le coffre de 620 litres dépasse celui d'une Tesla Model 3 ou d'une BMW i4. Elle affronte aussi la Peugeot e-5008 et la Mercedes EQE SUV, avec une approche plus confortable que sportive. Elle convient aux gros rouleurs qui veulent une routière française et un grand coffre.`,
+    pointsForts: [
+      "557 km WLTP en entrée de gamme, 750 km en Long Range",
+      "Coffre de 620 litres",
+      "Consommation homologuée de 15,5 kWh/100 km",
+      "Finition intérieure haut de gamme (cuir Nappa, Point Perle)",
+      "Recharge rapide jusqu'à 160 kW",
+    ],
+    pointsFaibles: [
+      "Chargeur embarqué de 7,4 kW sur la version d'entrée",
+      "Masse de 2 132 kg",
+      "Prix de 46 990 € avant options",
+      "Réseau DS restreint hors grandes villes",
+      "Pas de version 800 V pour accélérer la recharge",
+    ],
+    source: "https://www.dsautomobiles.fr/modeles-ds/dsn8.html",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── DS N°7 E-TENSE ─────────────────────────────────────────────────
+  {
+    slug: "ds-n7-e-tense",
+    modele: "DS N°7 E-Tense",
+    marque: "DS",
+    marqueSlug: "ds",
+    prixBase: 46990,
+    prixOccasion: null,
+    autonomieWLTP: 543,
+    autonomieReelle: 435,
+    batterieKwh: 73.7,
+    conso: 15.9,
+    puissanceCh: 230,
+    puissanceKw: 169,
+    chargeRapideKw: 160,
+    tempsChargeRapide: "27 min (20-80 %)",
+    tempsChargeAC: "6h55 (0-100 % sur 7,4 kW)",
+    coffre: 560,
+    poids: 2166,
+    longueur: 4660,
+    segment: "SUV-compact-premium",
+    origine: "EU",
+    aidesEligible: true,
+    note: 7.5,
+    tags: ["SUV", "premium", "grande-autonomie", "familiale", "made-in-europe"],
+    annee: 2026,
+    description: `La DS N°7 remplace le DS 7 et devient le SUV familial de la marque. Elle mesure 4,66 m, repose sur la base STLA Medium et sort de l'usine Stellantis de Melfi, en Italie. Contrairement à la N°8, elle existe aussi en hybride 145 ch, mais sa version 100 % électrique E-Tense est la plus intéressante.
+
+L'E-Tense FWD 230 ch s'affiche à 46 990 € sur le DS Store, juste sous le seuil de 47 000 € que DS met en avant pour garder l'éligibilité à la prime CEE avec les packs. Sa batterie de 73,7 kWh, fabriquée en France selon DS, donne 543 km WLTP. La FWD Long Range de 245 ch (97 kWh) atteint 740 km pour 50 610 €, l'AWD de 350 ch 679 km. Toutes rechargent de 20 à 80 % en 27 minutes sur borne rapide, selon la marque. L'entrée de gamme reçoit un chargeur triphasé de 7,4 kW.
+
+Le coffre de 560 litres et l'espace aux jambes arrière, présenté par DS comme une référence, la destinent aux familles. Elle se compare au Peugeot e-5008 en cinq places, au Skoda Enyaq et à l'Audi Q4 e-tron, avec un positionnement plus cossu que le premier et moins cher que le dernier. Sa masse de 2,17 tonnes reste élevée pour sa taille.`,
+    pointsForts: [
+      "543 km WLTP en 73,7 kWh, 740 km en Long Range",
+      "Recharge 20-80 % en 27 minutes",
+      "Coffre de 560 litres",
+      "Prix sous 47 000 € pour la version d'entrée",
+      "Batterie fabriquée en France selon DS",
+    ],
+    pointsFaibles: [
+      "Masse de 2 166 kg",
+      "Chargeur embarqué de 7,4 kW sur l'entrée de gamme",
+      "Prix nettement supérieur à un Peugeot e-3008",
+      "Consommation de 15,9 kWh/100 km, correcte sans plus",
+      "Réseau DS restreint en dehors des grandes agglomérations",
+    ],
+    source: "https://www.dsautomobiles.fr/modeles-ds/dsn7/electrique.html",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── TOYOTA C-HR+ ───────────────────────────────────────────────────
+  {
+    slug: "toyota-c-hr-plus",
+    modele: "Toyota C-HR+",
+    marque: "Toyota",
+    marqueSlug: "toyota",
+    prixBase: 39600,
+    prixOccasion: null,
+    autonomieWLTP: 458,
+    autonomieReelle: 365,
+    batterieKwh: 57.7,
+    conso: 13.4,
+    puissanceCh: 167,
+    puissanceKw: 123,
+    chargeRapideKw: 150,
+    tempsChargeRapide: "28 min (10-80 %)",
+    tempsChargeAC: "5h30 (10-100 % sur 11 kW)",
+    coffre: 416,
+    poids: 1885,
+    longueur: 4530,
+    segment: "SUV-compact",
+    origine: "EU",
+    aidesEligible: false,
+    note: 7.5,
+    tags: ["SUV", "familiale"],
+    annee: 2026,
+    description: `Le Toyota C-HR+ n'est pas une simple version électrique du C-HR hybride : il est plus long, à 4,53 m, avec un empattement de 2,75 m et un coffre de 416 litres. Toyota le produit au Japon, dans son usine de Takaoka, et le propose en France en trois versions : Design, Grande Autonomie et Collection Performance AWD.
+
+La version Design, d'entrée de gamme, combine un moteur avant de 167 ch (123 kW) et une batterie de 57,7 kWh bruts. Elle annonce 458 km WLTP et une consommation de 13,4 kWh/100 km, l'une des plus faibles de la catégorie. Toyota affiche un prix remisé de 35 600 € avec 4 000 € de remise jusqu'au 3 janvier 2027, soit 39 600 € avant remise. La Grande Autonomie de 77 kWh atteint 607 km, l'AWD de 343 ch abat le 0 à 100 km/h en 5,2 secondes.
+
+La recharge rapide accepte 150 kW et couvre 10 à 80 % en 28 minutes. En courant alternatif, le chargeur de 11 kW remplit la batterie en 5h30 ; l'AWD reçoit un 22 kW. Ses rivaux se nomment Kia EV3, Skoda Elroq et Volkswagen ID.4. Le C-HR+ séduira ceux qui veulent la fiabilité réputée de Toyota et un style de coupé, au prix d'une banquette arrière moins logeable qu'un Elroq.`,
+    pointsForts: [
+      "Consommation homologuée de 13,4 kWh/100 km",
+      "Recharge rapide 150 kW, 10-80 % en 28 minutes",
+      "Chargeur 11 kW de série, 22 kW sur l'AWD",
+      "Version 77 kWh annoncée pour 607 km WLTP",
+      "Version AWD de 343 ch, 0 à 100 km/h en 5,2 s",
+    ],
+    pointsFaibles: [
+      "Autonomie de 458 km seulement en version d'entrée",
+      "Coffre de 416 litres, en retrait d'un Skoda Elroq",
+      "Prix catalogue de 39 600 € avant remise",
+      "Vitesse maximale limitée à 140 km/h en Design",
+      "Fabrication au Japon, hors prime coup de pouce renforcée probable",
+    ],
+    source: "https://www.toyota.fr/vehicules-neufs/c-hr-plus-electrique",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── TOYOTA BZ4X TOURING ────────────────────────────────────────────
+  {
+    slug: "toyota-bz4x-touring",
+    modele: "Toyota bZ4X Touring",
+    marque: "Toyota",
+    marqueSlug: "toyota",
+    prixBase: 48400,
+    prixOccasion: null,
+    autonomieWLTP: 591,
+    autonomieReelle: 475,
+    batterieKwh: 74.7,
+    conso: 14,
+    puissanceCh: 224,
+    puissanceKw: 165,
+    chargeRapideKw: 150,
+    tempsChargeRapide: "28 min (10-80 %)",
+    tempsChargeAC: "7h (10-100 % sur 11 kW)",
+    coffre: 669,
+    poids: 1975,
+    longueur: 4830,
+    segment: "SUV-familial",
+    origine: "EU",
+    aidesEligible: false,
+    note: 7.5,
+    tags: ["SUV", "familiale", "grande-autonomie"],
+    annee: 2026,
+    description: `Le Toyota bZ4X Touring est la version allongée du bZ4X : 4,83 m de long, 1,68 m de haut et surtout un coffre de 669 litres, l'un des plus vastes parmi les SUV électriques vendus en France sous 50 000 €. Toyota l'a lancé au Japon en février 2026 avant de l'importer en Europe.
+
+La version Design Grande Autonomie en deux roues motrices ouvre la gamme. Son moteur de 224 ch (165 kW) s'appuie sur une batterie de 74,7 kWh et revendique 591 km WLTP pour 14 kWh/100 km. Toyota.fr affiche un prix remisé de 43 900 € avec 4 500 € de remise sur commande jusqu'au 3 janvier 2027, soit un tarif de 48 400 € hors remise. Une variante à quatre roues motrices de 380 ch existe aussi, capable de tracter 1 500 kg.
+
+La recharge rapide atteint 150 kW et ramène la batterie de 10 à 80 % en 28 minutes, avec préconditionnement de série. Le chargeur embarqué de 11 kW demande 7 heures de 10 à 100 %. Le bZ4X Touring se place face au Skoda Enyaq, au Volkswagen ID.4 et au Peugeot e-5008 en cinq places, avec un volume de chargement supérieur à tous. Il s'adresse aux familles qui partent souvent en vacances chargées et veulent rester sous les 2 tonnes.`,
+    pointsForts: [
+      "Coffre de 669 litres",
+      "591 km WLTP pour 14 kWh/100 km",
+      "Masse contenue à 1 975 kg pour 4,83 m",
+      "Recharge 10-80 % en 28 minutes avec préconditionnement",
+      "Version AWD de 380 ch capable de tracter 1 500 kg",
+    ],
+    pointsFaibles: [
+      "Prix catalogue de 48 400 € avant remise",
+      "Charge rapide limitée à 150 kW",
+      "Traction limitée à 750 kg en deux roues motrices",
+      "Recharge AC en 7 heures sur 11 kW",
+      "Fabrication hors Europe, prime coup de pouce renforcée improbable",
+    ],
+    source: "https://www.toyota.fr/vehicules-neufs/bz4x-touring",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── MAZDA 6e ───────────────────────────────────────────────────────
+  {
+    slug: "mazda-6e",
+    modele: "Mazda 6e",
+    marque: "Mazda",
+    marqueSlug: "mazda",
+    prixBase: 43900,
+    prixOccasion: null,
+    autonomieWLTP: 560,
+    autonomieReelle: 450,
+    batterieKwh: 78,
+    conso: 16.1,
+    puissanceCh: 258,
+    puissanceKw: 190,
+    chargeRapideKw: 200,
+    tempsChargeRapide: "15 min (+350 km depuis 10 %)",
+    tempsChargeAC: "7h45 (0-100 % sur 11 kW)",
+    coffre: 466,
+    poids: 2015,
+    longueur: 4921,
+    segment: "berline",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 8,
+    tags: ["berline", "grande-autonomie", "chinoise"],
+    annee: 2025,
+    description: `La Mazda 6e est une berline cinq portes de 4,92 m, conçue avec le partenaire chinois Changan et assemblée à Nanjing, en Chine. Elle dérive de l'EZ-6 vendue sur le marché chinois, mais ses suspensions et sa direction ont été retouchées par l'équipe européenne de Mazda. Elle a reçu le prix du design automobile mondial de l'année 2026.
+
+En France, la gamme démarre à 43 900 € en finition Takumi, tarif public conseillé du configurateur. Cette version reçoit la batterie de 78 kWh et un moteur arrière de 258 ch (190 kW) en propulsion. Mazda annonce 16,1 kWh/100 km et jusqu'à 703 km en cycle urbain WLTP ; en cycle mixte, les fiches techniques donnent environ 560 km. Sur une borne de 200 kW, elle récupère 350 km en 15 minutes en partant de 10 %.
+
+L'équipement de série est complet : affichage tête haute étendu, caméra 360°, toit panoramique, sièges chauffants et ventilés, système Sony à 14 haut-parleurs. Le coffre arrière de 466 litres s'ajoute à un coffre avant de 72 litres, et une barre d'attelage électrique permet de tracter 1 500 kg. Face à la Tesla Model 3 et à la BYD Seal, la 6e offre un habitacle plus feutré. Fabriquée en Chine, elle n'ouvre droit qu'à une prime CEE de 400 € selon Mazda.`,
+    pointsForts: [
+      "Équipement de série complet dès 43 900 €",
+      "Batterie de 78 kWh, environ 560 km WLTP mixte",
+      "350 km récupérés en 15 minutes sur borne de 200 kW",
+      "Coffre de 466 litres plus 72 litres à l'avant",
+      "Capacité de remorquage de 1 500 kg",
+    ],
+    pointsFaibles: [
+      "Fabrication en Chine, prime CEE limitée à 400 € selon Mazda",
+      "Masse supérieure à 2 tonnes",
+      "Consommation de 16,1 kWh/100 km, au-dessus d'une Model 3",
+      "Une seule finition d'entrée, peu de choix de motorisation",
+      "Réseau Mazda moins dense que celui des marques généralistes",
+    ],
+    source: "https://www.mazda.fr/showroom/mazda-6e/",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── MAZDA CX-6e ────────────────────────────────────────────────────
+  {
+    slug: "mazda-cx-6e",
+    modele: "Mazda CX-6e",
+    marque: "Mazda",
+    marqueSlug: "mazda",
+    prixBase: 46800,
+    prixOccasion: null,
+    autonomieWLTP: 484,
+    autonomieReelle: 385,
+    batterieKwh: 78,
+    conso: 18.9,
+    puissanceCh: 258,
+    puissanceKw: 190,
+    chargeRapideKw: 200,
+    tempsChargeRapide: "24 min (10-80 %)",
+    tempsChargeAC: "7h45 (0-100 % sur 11 kW)",
+    coffre: 468,
+    poids: 2130,
+    longueur: 4850,
+    segment: "SUV-familial",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "familiale", "chinoise"],
+    annee: 2026,
+    description: `Le Mazda CX-6e est le SUV électrique de Mazda, présenté au salon de Bruxelles en janvier 2026. Long de 4,85 m, il est produit à Nanjing par Changan Mazda et reprend l'architecture EPA1 du Deepal S07 de Changan. Il correspond à l'EZ-60 vendu en Chine.
+
+Le configurateur France l'affiche à partir de 46 800 € en finition Takumi, 49 800 € en Takumi Plus. Les deux reçoivent un moteur arrière de 258 ch (190 kW) et une batterie LFP de 78 kWh. La consommation homologuée va de 18,9 à 19,4 kWh/100 km et l'autonomie mixte WLTP atteint 484 km en jantes 19 pouces. Mazda met en avant 610 km en cycle urbain et 305 km récupérés en 15 minutes sur une borne de 200 kW.
+
+L'habitacle repose sur un écran central de 26,45 pouces qui s'étend sur toute la planche de bord, avec un système audio de 23 haut-parleurs et des enceintes dans les appuie-tête avant. Le coffre de 468 litres passe à 1 434 litres banquette rabattue, et le CX-6e tracte 1 500 kg. Ses concurrents s'appellent Tesla Model Y, Skoda Enyaq et Kia EV6. Il plaira à ceux qui veulent beaucoup d'équipement de série, moins à ceux qui surveillent la consommation sur autoroute.`,
+    pointsForts: [
+      "Écran central de 26,45 pouces et audio 23 haut-parleurs de série",
+      "Recharge rapide jusqu'à 200 kW",
+      "Coffre de 468 litres, 1 434 litres banquette rabattue",
+      "Capacité de remorquage de 1 500 kg",
+      "Batterie LFP de 78 kWh",
+    ],
+    pointsFaibles: [
+      "Consommation de 18,9 à 19,4 kWh/100 km",
+      "Autonomie mixte limitée à 484 km malgré 78 kWh",
+      "Fabrication en Chine, prime CEE limitée selon Mazda",
+      "Masse de 2 130 kg à vide",
+      "Prix de 46 800 € face à un Tesla Model Y",
+    ],
+    source: "https://www.mazda.fr/showroom/mazda-cx-6e/",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── NISSAN PIXO ────────────────────────────────────────────────────
+  {
+    slug: "nissan-pixo",
+    modele: "Nissan Pixo",
+    marque: "Nissan",
+    marqueSlug: "nissan",
+    prixBase: 19990,
+    prixOccasion: null,
+    autonomieWLTP: 259,
+    autonomieReelle: 205,
+    batterieKwh: 27.5,
+    conso: 10.6,
+    puissanceCh: 82,
+    puissanceKw: 60,
+    chargeRapideKw: 50,
+    tempsChargeRapide: "28 min (15-80 %)",
+    tempsChargeAC: "2h45 (0-100 % sur 11 kW)",
+    coffre: 356,
+    poids: 1300,
+    longueur: 3796,
+    segment: "mini-citadine",
+    origine: "EU",
+    aidesEligible: true,
+    note: 7.5,
+    tags: ["pas-cher", "petite-voiture", "citadine", "made-in-europe"],
+    annee: 2027,
+    description: `La Nissan Pixo est la petite citadine électrique de Nissan, sœur technique de la Renault Twingo E-Tech. Elle est assemblée dans l'usine Renault de Novo Mesto, en Slovénie, et mesure 3,80 m. Nissan a ouvert ses tarifs français au 1er décembre 2026 : 19 990 € en finition Engage (prix catalogue hors frais de livraison), 21 300 € en Advance et 22 700 € en Evolve.
+
+Son moteur de 82 ch (60 kW) est alimenté par une batterie LFP d'environ 27,5 kWh. Nissan annonce jusqu'à 259 km WLTP pour la version Advance. La charge rapide en courant continu de 50 kW est de série et ramène la batterie à 80 % en 28 minutes ; la version Engage reçoit aussi un chargeur alternatif de 11 kW, utile sur les bornes publiques.
+
+Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare à ce gabarit. Google intégré, la conduite à une pédale e-Pedal et les applications de recharge complètent l'équipement selon la finition. Face à la Dacia Spring, la Pixo offre plus de puissance et de place ; face à la Hyundai Inster et à la Citroën ë-C3, elle reste plus compacte. Elle vise les citadins et les ménages qui cherchent une seconde voiture électrique sous 20 000 €.`,
+    pointsForts: [
+      "Prix catalogue de 19 990 € en finition Engage",
+      "Charge rapide 50 kW et chargeur AC 11 kW de série",
+      "Coffre jusqu'à 356 litres avec banquette coulissante",
+      "Gabarit de 3,80 m adapté à la ville",
+      "Fabrication européenne (Novo Mesto, Slovénie)",
+    ],
+    pointsFaibles: [
+      "Autonomie limitée à 259 km WLTP",
+      "Charge rapide plafonnée à 50 kW",
+      "Moteur de 82 ch peu adapté aux voies rapides",
+      "Livraisons à partir de 2027 seulement",
+      "Batterie de 27,5 kWh, petite pour de longs trajets",
+    ],
+    source: "https://www.nissan.fr/cf/vehicules/neufs/pixo",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── MINI ACEMAN ───
+  {
+    // Relu le 11/12/2026 sur mini.fr (page données techniques Aceman) : prix, puissance, batterie, autonomie, charge, coffre, masse, longueur.
+    slug: "mini-aceman",
+    modele: "Mini Aceman",
+    marque: "Mini",
+    marqueSlug: "mini",
+    prixBase: 33600,
+    prixOccasion: null,
+    autonomieWLTP: 309,
+    autonomieReelle: 245,
+    batterieKwh: 38.5,
+    conso: 14.1,
+    puissanceCh: 184,
+    puissanceKw: 135,
+    chargeRapideKw: 75,
+    tempsChargeRapide: "29 min (10-80 %)",
+    tempsChargeAC: "4h15 (0-100 % sur 11 kW)",
+    coffre: 300,
+    poids: 1720,
+    longueur: 4079,
+    segment: "SUV-urbain",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "citadine", "premium", "chinoise", "petite-voiture"],
+    annee: 2024,
+    description: `Le Mini Aceman est le petit crossover 100 % électrique de Mini, placé entre la Cooper Electric et le Countryman Electric. Il est assemblé en Chine, un point qui pèse sur son score environnemental et donc sur l'accès à la prime coup de pouce. Mini.fr l'affiche à partir de 33 600 € en version Aceman E : 184 ch (135 kW), batterie de 38,5 kWh et 301 à 309 km d'autonomie WLTP pour 14,1 à 14,6 kWh/100 km. L'Aceman SE monte à 218 ch et 49,2 kWh, ce qui porte l'autonomie à 384 à 405 km WLTP. Côté recharge, la version E accepte 75 kW en courant continu et passe de 10 à 80 % en 29 minutes ; la SE accepte 95 kW et demande 31 minutes. Le chargeur embarqué de 11 kW remplit la petite batterie en 4h15. Long de 4,08 m pour 1 720 kg, l'Aceman se gare partout, mais son coffre de 300 litres (1 005 litres banquette rabattue) reste celui d'une citadine. Face au Smart #1, au Volvo EX30 ou au Jeep Avenger électrique, il se vend sur le style, la présentation intérieure et l'agrément de conduite plutôt que sur l'espace ou l'autonomie. Il vise le conducteur urbain qui recharge chez lui et dépasse rarement 250 km par jour ; pour l'autoroute fréquente, la SE se justifie davantage que la E.`,
+    pointsForts: [
+      "Gabarit compact : 4 079 mm de long",
+      "Consommation contenue de 14,1 kWh/100 km en version E",
+      "Charge AC complète en 4h15 sur 11 kW",
+      "Version SE à 218 ch et jusqu'à 405 km WLTP",
+      "0 à 100 km/h en 7,9 s dès la version d'entrée",
+    ],
+    pointsFaibles: [
+      "Autonomie de 309 km WLTP seulement en version E",
+      "Charge rapide plafonnée à 75 kW sur la version E",
+      "Coffre de 300 litres, petit pour un crossover",
+      "Fabrication chinoise, défavorable au score environnemental",
+      "Prix d'entrée de 33 600 € élevé pour 38,5 kWh de batterie",
+    ],
+    source: "https://www.mini.fr/fr_FR/home/range/all-electric-mini-aceman/technical-data.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── MERCEDES CLA ÉLECTRIQUE ───
+  {
+    // Relu le 11/12/2026 sur mercedes-benz.fr (page CLA électrique, tableau des caractéristiques) : prix TTC conseillé, CLA 200 électrique.
+    slug: "mercedes-cla-electrique",
+    modele: "Mercedes CLA électrique",
+    marque: "Mercedes",
+    marqueSlug: "mercedes",
+    prixBase: 49250,
+    prixOccasion: null,
+    autonomieWLTP: 541,
+    autonomieReelle: 435,
+    batterieKwh: 58,
+    conso: 12.3,
+    puissanceCh: 224,
+    puissanceKw: 165,
+    chargeRapideKw: 200,
+    tempsChargeRapide: "20 min (10-80 %)",
+    tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
+    coffre: 405,
+    poids: 2045,
+    longueur: 4723,
+    segment: "berline-premium",
+    origine: "EU",
+    aidesEligible: true,
+    note: 8,
+    tags: ["berline", "premium", "grande-autonomie", "800V", "made-in-europe"],
+    annee: 2025,
+    description: `La Mercedes CLA électrique inaugure l'architecture MMA de Mercedes et sort de l'usine de Rastatt, en Allemagne. Cette berline de 4,72 m démarre à 49 250 € TTC conseillés en CLA 200 électrique : 224 ch (165 kW), 58 kWh utiles, 541 km WLTP et une consommation de 12,3 kWh/100 km, un chiffre très bas pour une voiture de 2 045 kg. Les versions à 85 kWh poussent l'autonomie à 791 km WLTP avec 272 ch, ou 769 km avec 354 ch et quatre roues motrices. La recharge suit la même logique d'efficacité : 200 kW en courant continu et 10 à 80 % en 20 minutes sur la CLA 200, jusqu'à 320 kW et 22 minutes sur les grosses batteries. En courant alternatif, comptez 6h30 pour un plein sur 11 kW ; un système de charge pour bornes 400 V jusqu'à 100 kW figure dans les options. Le coffre arrière annonce 405 litres. Ses concurrentes directes s'appellent Tesla Model 3, BMW i4 et Polestar 2 : la CLA les devance sur la sobriété et la vitesse de recharge, moins sur l'habitabilité arrière d'une berline à pavillon fuyant. Elle s'adresse au gros rouleur qui veut une voiture premium capable d'enchaîner les étapes autoroutières avec des arrêts courts, et qui préfère la berline au SUV.`,
+    pointsForts: [
+      "Consommation de 12,3 kWh/100 km en CLA 200",
+      "Jusqu'à 791 km WLTP avec la batterie de 85 kWh",
+      "10 à 80 % en 20 minutes sur borne rapide",
+      "Charge DC jusqu'à 320 kW sur les versions 85 kWh",
+      "Fabrication allemande (usine de Rastatt)",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 49 250 €, au-delà du plafond de la prime coup de pouce",
+      "Coffre arrière limité à 405 litres",
+      "Masse de 2 045 kg pour une berline compacte",
+      "Charge DC limitée à 200 kW sur la version 58 kWh",
+      "Charge 400 V rapide proposée en option seulement",
+    ],
+    source: "https://www.mercedes-benz.fr/passengercars/models/saloon/cla-electric/overview.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── MERCEDES GLC ÉLECTRIQUE ───
+  {
+    // Relu le 11/12/2026 sur mercedes-benz.fr (page GLC électrique, tableau des caractéristiques) : prix TTC conseillé, GLC 250 électrique.
+    slug: "mercedes-glc-electrique",
+    modele: "Mercedes GLC électrique",
+    marque: "Mercedes",
+    marqueSlug: "mercedes",
+    prixBase: 64900,
+    prixOccasion: null,
+    autonomieWLTP: 646,
+    autonomieReelle: 515,
+    batterieKwh: 85,
+    conso: 15.1,
+    puissanceCh: 354,
+    puissanceKw: 260,
+    chargeRapideKw: 320,
+    tempsChargeRapide: "22 min (10-80 %)",
+    tempsChargeAC: "9h (0-100 % sur 11 kW)",
+    coffre: 570,
+    poids: 2370,
+    longueur: 4845,
+    segment: "SUV-premium",
+    origine: "EU",
+    aidesEligible: false,
+    note: 8,
+    tags: ["SUV", "premium", "grande-autonomie", "800V", "charge-ultra-rapide", "made-in-europe"],
+    annee: 2026,
+    description: `Le GLC électrique (GLC avec technologie EQ) est le premier modèle de Mercedes sur l'architecture MB.EA et il est produit à Brême, en Allemagne. Il ne remplace pas le GLC thermique : il le complète avec une carrosserie de 4,85 m, une calandre illuminée et une architecture 800 V. Le GLC 250 électrique ouvre la gamme à 64 900 € TTC conseillés avec 354 ch (260 kW) en propulsion, 85 kWh utiles et 646 km WLTP pour 15,1 kWh/100 km. Au-dessus, le GLC 300 4MATIC (421 ch, 613 km) puis le GLC 400 4MATIC (489 ch, 94 kWh, 673 km sur ce tableau, jusqu'à 715 km selon l'équipement) ajoutent la transmission intégrale. La recharge rapide atteint 320 kW et la fenêtre 10 à 80 % prend 22 minutes ; un plein en courant alternatif demande 9 heures sur 11 kW. Avec 570 litres de coffre et 2 370 kg sur la balance, il affronte directement le BMW iX3, l'Audi Q6 e-tron et le Porsche Macan électrique, et se distingue par l'autonomie de sa version d'entrée. Il convient aux familles qui avalent des longues distances et veulent un SUV premium de taille raisonnable, sans payer la transmission intégrale si elles n'en ont pas l'usage.`,
+    pointsForts: [
+      "646 km WLTP dès la version d'entrée en propulsion",
+      "Architecture 800 V et charge DC jusqu'à 320 kW",
+      "10 à 80 % en 22 minutes",
+      "Coffre de 570 litres",
+      "354 ch et 0 à 100 km/h en 5,9 s sur le GLC 250",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 64 900 €, hors prime coup de pouce",
+      "Masse de 2 370 kg",
+      "9 heures pour une charge complète sur 11 kW",
+      "Transmission intégrale réservée aux versions à 421 ch et plus",
+      "Consommation de 15,1 kWh/100 km, au-dessus d'une berline de même autonomie",
+    ],
+    source: "https://www.mercedes-benz.fr/passengercars/models/suv/glc-electric/overview.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── MERCEDES CLASSE C ÉLECTRIQUE ───
+  {
+    // Relu le 11/12/2026 sur mercedes-benz.fr (page Classe C Berline électrique, tableau des caractéristiques) : prix TTC conseillé, Classe C 200 électrique.
+    slug: "mercedes-classe-c-electrique",
+    modele: "Mercedes Classe C électrique",
+    marque: "Mercedes",
+    marqueSlug: "mercedes",
+    prixBase: 53799,
+    prixOccasion: null,
+    autonomieWLTP: 532,
+    autonomieReelle: 425,
+    batterieKwh: 65,
+    conso: 14,
+    puissanceCh: 313,
+    puissanceKw: 230,
+    chargeRapideKw: 250,
+    tempsChargeRapide: "20 min (10-80 %)",
+    tempsChargeAC: "7h (0-100 % sur 11 kW)",
+    coffre: 470,
+    poids: 2335,
+    longueur: 4883,
+    segment: "berline-premium",
+    origine: "EU",
+    aidesEligible: false,
+    note: 8,
+    tags: ["berline", "premium", "grande-autonomie", "800V", "made-in-europe"],
+    annee: 2026,
+    description: `La Classe C électrique est la version 100 % électrique de la berline Classe C, vendue à côté des Classe C thermiques. Elle est assemblée à Kecskemét, en Hongrie, et mesure 4,88 m, soit 16 cm de plus que la CLA électrique. L'entrée de gamme, la Classe C 200 électrique, est affichée à 53 799 € TTC conseillés : 313 ch (230 kW), 65 kWh utiles, 532 km WLTP et 14 kWh/100 km. Les deux versions supérieures passent à 85 puis 94 kWh, 421 et 489 ch, pour 682 et 753 km WLTP sur le tableau constructeur, jusqu'à 762 km selon l'équipement. La recharge rapide atteint 250 kW sur la 200 et 10 à 80 % prennent 20 minutes ; les grosses batteries acceptent 320 à 330 kW en 800 V. En courant alternatif, le plein demande 7 heures sur 11 kW. Le coffre de 470 litres et la longueur la placent face à la BMW i5 par le gabarit, mais son prix d'entrée la rapproche plutôt de la BMW i4 et de la Tesla Model 3 Grande Autonomie. Elle convient au cadre ou au professionnel qui roule beaucoup, veut une vraie berline tricorps à l'arrière spacieux, et accepte de payer plus que pour une CLA en échange d'un gabarit et d'une puissance supérieurs.`,
+    pointsForts: [
+      "313 ch dès la version d'entrée",
+      "10 à 80 % en 20 minutes, charge DC jusqu'à 250 kW",
+      "Jusqu'à 762 km WLTP avec la batterie de 94 kWh",
+      "Coffre de 470 litres",
+      "Architecture 800 V",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 53 799 €, hors prime coup de pouce",
+      "Masse de 2 335 kg",
+      "Autonomie d'entrée de 532 km, inférieure à la CLA 85 kWh moins chère",
+      "7 heures pour une charge complète sur 11 kW",
+      "Consommation de 14 kWh/100 km, au-dessus de la CLA (12,3)",
+    ],
+    source: "https://www.mercedes-benz.fr/passengercars/models/saloon/c-class-electric/overview.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── MERCEDES CLASSE G ÉLECTRIQUE ───
+  {
+    // Relu le 11/12/2026 sur mercedes-benz.fr (page Classe G électrique, tableau des caractéristiques) : prix TTC conseillé, G 580 avec technologie EQ.
+    slug: "mercedes-classe-g-electrique",
+    modele: "Mercedes G 580 EQ",
+    marque: "Mercedes",
+    marqueSlug: "mercedes",
+    prixBase: 186651,
+    prixOccasion: null,
+    autonomieWLTP: 467,
+    autonomieReelle: 375,
+    batterieKwh: 117,
+    conso: 28.7,
+    puissanceCh: 587,
+    puissanceKw: 432,
+    chargeRapideKw: 210,
+    tempsChargeRapide: "29 min (10-80 %)",
+    tempsChargeAC: "12h (0-100 % sur 11 kW)",
+    coffre: 555,
+    poids: 3085,
+    longueur: 4624,
+    segment: "SUV-premium",
+    origine: "EU",
+    aidesEligible: false,
+    note: 6,
+    tags: ["SUV", "luxe", "premium"],
+    annee: 2024,
+    description: `Le G 580 avec technologie EQ est la version 100 % électrique du Classe G, le tout-terrain historique de Mercedes. Il conserve la silhouette carrée de 4,62 m de long et 1,99 m de haut et développe 587 ch (432 kW) et 1 164 Nm. Mercedes.fr l'affiche à 186 651 € TTC conseillés en AMG Line. La batterie de 117 kWh utiles donne 467 km WLTP pour une consommation de 28,7 kWh/100 km, la plus élevée de ce guide : le Classe G pèse 3 085 kg et sa carrosserie verticale fend mal l'air. La recharge rapide plafonne à 210 kW et la fenêtre 10 à 80 % demande 29 minutes ; sur 11 kW, il faut 12 heures pour un plein. La fonction G-STEERING réduit le diamètre de braquage en tout-terrain jusqu'à 25 km/h, une capacité qu'aucun rival électrique ne reproduit. Face au BMW iX ou au Mercedes EQS SUV, il joue la carte de l'icône et du franchissement plutôt que celle de l'efficience. Il s'adresse à une clientèle aisée qui achète un Classe G pour ce qu'il représente et l'utilise surtout en ville ou pour des trajets courts, avec une borne à domicile.`,
+    pointsForts: [
+      "587 ch et 1 164 Nm",
+      "0 à 100 km/h en 4,7 s malgré 3 085 kg",
+      "Fonction G-STEERING qui réduit le braquage en tout-terrain",
+      "Batterie de 117 kWh utiles",
+      "Coffre de 555 litres",
+    ],
+    pointsFaibles: [
+      "Prix de 186 651 €",
+      "Consommation de 28,7 kWh/100 km",
+      "Autonomie de 467 km WLTP malgré 117 kWh",
+      "Masse de 3 085 kg",
+      "12 heures pour une charge complète sur 11 kW",
+    ],
+    source: "https://www.mercedes-benz.fr/passengercars/models/suv/g-class-electric/overview.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── AUDI A6 E-TRON ───
+  {
+    // Relu le 11/12/2026 dans le tarif Audi A6 Sportback e-tron / A6 Avant e-tron MY27 au 07.05.2026 (lien de audi.fr) : prix, batterie, autonomie, charge, coffre, masse, longueur.
+    slug: "audi-a6-e-tron",
+    modele: "Audi A6 e-tron",
+    marque: "Audi",
+    marqueSlug: "audi",
+    prixBase: 64950,
+    prixOccasion: null,
+    autonomieWLTP: 627,
+    autonomieReelle: 500,
+    batterieKwh: 75.8,
+    conso: 13.1,
+    puissanceCh: 285,
+    puissanceKw: 210,
+    chargeRapideKw: 225,
+    tempsChargeRapide: "21 min (10-80 %)",
+    tempsChargeAC: "8h (0-100 % sur 11 kW)",
+    coffre: 502,
+    poids: 2175,
+    longueur: 4928,
+    segment: "berline-premium",
+    origine: "EU",
+    aidesEligible: false,
+    note: 8,
+    tags: ["berline", "premium", "grande-autonomie", "800V", "made-in-europe"],
+    annee: 2024,
+    description: `L'Audi A6 e-tron est la grande routière électrique d'Audi, en architecture 800 V. Elle existe en Sportback (berline à hayon de 4,93 m) et en Avant (break), avec le même coffre de 502 litres banquette relevée, porté à 1 330 litres sur la Sportback et 1 422 litres sur l'Avant. Le tarif Audi au 7 mai 2026 place la Sportback à 64 950 € en version A6 e-tron de 285 ch (326 ch avec le boost) avec 75,8 kWh nets, l'Avant à 66 450 €. Cette version d'entrée annonce 556 à 627 km WLTP et 13,1 à 15,4 kWh/100 km ; l'A6 e-tron performance (367 ch, 94,9 kWh nets) monte jusqu'à 769 km. La recharge rapide atteint 225 kW et la fenêtre 10 à 80 % prend 21 minutes ; sur 11 kW, il faut 8 heures. Face à la BMW i5, à la Mercedes Classe C électrique et à la Tesla Model S, l'A6 e-tron se distingue par sa sobriété et la possibilité de choisir un vrai break, rare dans cette catégorie. Elle convient au gros rouleur qui veut une berline ou un break premium pour l'autoroute, et à qui la version de base en propulsion suffit largement.`,
+    pointsForts: [
+      "Jusqu'à 627 km WLTP dès la version d'entrée",
+      "Consommation de 13,1 kWh/100 km",
+      "10 à 80 % en 21 minutes grâce aux 800 V",
+      "Disponible en Sportback ou en break Avant",
+      "Coffre de 502 litres et jusqu'à 1 422 litres en Avant",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 64 950 €, hors prime coup de pouce",
+      "Charge DC limitée à 225 kW sur la batterie de 75,8 kWh",
+      "8 heures pour une charge complète sur 11 kW",
+      "Masse de 2 175 kg",
+      "Break Avant facturé 1 500 € de plus",
+    ],
+    source: "https://www.audi.fr/fr/gamme/a6-e-tron/a6-sportback-e-tron/",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── VOLKSWAGEN ID. CROSS ───
+  {
+    // Relu le 11/12/2026 dans le tarif Volkswagen Nouveau ID. Cross MY2027 au 15/07/2026, mise à jour au 26/11/2026 (volkswagen.fr) : prix, batterie, autonomie, charge, coffre, masse, longueur.
+    slug: "volkswagen-id-cross",
+    modele: "Volkswagen ID. Cross",
+    marque: "Volkswagen",
+    marqueSlug: "volkswagen",
+    prixBase: 27995,
+    prixOccasion: null,
+    autonomieWLTP: 324,
+    autonomieReelle: 260,
+    batterieKwh: 37,
+    conso: 13.8,
+    puissanceCh: 116,
+    puissanceKw: 85,
+    chargeRapideKw: 88,
+    tempsChargeRapide: "23 min (10-80 %)",
+    tempsChargeAC: "4h (0-100 % sur 11 kW)",
+    coffre: 475,
+    poids: 1616,
+    longueur: 4153,
+    segment: "SUV-urbain",
+    origine: "EU",
+    aidesEligible: true,
+    note: 8,
+    tags: ["SUV", "pas-cher", "made-in-europe", "familiale"],
+    annee: 2026,
+    description: `Le Volkswagen ID. Cross est le SUV urbain électrique de Volkswagen, proche du Skoda Epiq avec lequel il partage l'usine de Pampelune, en Espagne. C'est une traction avant de 4,15 m, avec un coffre de 475 litres (1 345 litres banquette rabattue), un compartiment de 25 litres à l'avant et un attelage jusqu'à 1 200 kg sur la grosse batterie. Le tarif au 26 novembre 2026 démarre à 27 995 € en finition Trend : 116 ch (85 kW), batterie LFP de 37 kWh nets, jusqu'à 324 km WLTP et 13,8 kWh/100 km. Les finitions Life, Style et R-Line passent à 135 ch, de 32 900 à 38 450 €, et la batterie NMC de 52 kWh (211 ch, 426 km WLTP) s'obtient à partir de 37 800 €. La version 37 kWh charge à 88 kW et passe de 10 à 80 % en 23 minutes ; le plein sur 11 kW prend 4 heures. Face au Renault 4 E-Tech, au Kia EV3 et à son cousin Skoda Epiq, l'ID. Cross se distingue par ses commandes physiques revenues au tableau de bord et la recharge V2L de série. Il convient à une famille qui roule surtout en périphérie et veut une seule voiture compacte ; ceux qui font souvent plus de 300 km d'une traite viseront la 52 kWh.`,
+    pointsForts: [
+      "Prix d'entrée de 27 995 €",
+      "Coffre de 475 litres et frunk de 25 litres",
+      "Consommation de 13,8 kWh/100 km",
+      "Fabrication espagnole (Pampelune)",
+      "Recharge V2L de série",
+    ],
+    pointsFaibles: [
+      "Autonomie de 324 km WLTP en version d'entrée",
+      "Charge rapide limitée à 88 kW sur la batterie 37 kWh",
+      "116 ch et 0 à 100 km/h en 10,6 s en Trend",
+      "Régulateur adaptatif seulement préparé sur la finition Trend",
+      "Batterie 52 kWh réservée aux finitions à partir de 37 800 €",
+    ],
+    source: "https://www.volkswagen.fr/fr/modeles-et-configurateur/id-cross.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── CUPRA RAVAL ───
+  {
+    // Relu le 11/12/2026 dans le récapitulatif des prix Cupra au 02/11/2026 et la brochure Raval (cupra.com/fr-fr) : prix, batterie, autonomie, charge, coffre, masse, longueur.
+    slug: "cupra-raval",
+    modele: "Cupra Raval",
+    marque: "Cupra",
+    marqueSlug: "cupra",
+    prixBase: 30300,
+    prixOccasion: null,
+    autonomieWLTP: 328,
+    autonomieReelle: 260,
+    batterieKwh: 37,
+    conso: 13.8,
+    puissanceCh: 136,
+    puissanceKw: 99,
+    chargeRapideKw: 88,
+    tempsChargeRapide: "23 min (10-80 %)",
+    tempsChargeAC: "4h (0-100 % sur 11 kW)",
+    coffre: 441,
+    poids: 1589,
+    longueur: 4046,
+    segment: "citadine",
+    origine: "EU",
+    aidesEligible: true,
+    note: 8,
+    tags: ["citadine", "petite-voiture", "made-in-europe", "sportive"],
+    annee: 2026,
+    description: `La Cupra Raval est la citadine électrique de Cupra, produite à Martorell, près de Barcelone, aux côtés de la Volkswagen ID. Polo. Longue de 4,05 m, elle se distingue par un style agressif et une gamme orientée vers la performance, jusqu'à la VZ de 226 ch. Le récapitulatif des prix Cupra au 2 novembre 2026 démarre à 30 300 € avec la Raval Plus : 136 ch (99 kW), batterie de 37 kWh nets, 324 à 328 km WLTP et 13,8 à 15 kWh/100 km. Les finitions Beyond (32 100 €) et ABT (33 100 €) gardent ce moteur ; l'Endurance de 211 ch et 52 kWh (446 km WLTP) coûte 36 600 €, la VZ 42 700 €. Sur la petite batterie, la recharge rapide atteint 88 kW et 10 à 80 % prennent 23 minutes ; la 52 kWh monte à 105 kW. Le plein en courant alternatif sur 11 kW demande 4 heures. Le coffre de 441 litres dépasse celui de la Renault 5 E-Tech et de la Peugeot e-208, ses rivales directes, et la masse reste contenue à 1 589 kg. Elle s'adresse au citadin qui veut une petite électrique au caractère sportif ; pour sortir souvent de la ville, l'Endurance offre un meilleur compromis.`,
+    pointsForts: [
+      "Coffre de 441 litres, grand pour une citadine",
+      "Masse contenue à 1 589 kg",
+      "Consommation de 13,8 kWh/100 km",
+      "Fabrication espagnole (Martorell)",
+      "Version Endurance à 446 km WLTP pour 36 600 €",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 30 300 €, au-dessus de l'ID. Cross Trend",
+      "Autonomie de 328 km WLTP sur la batterie 37 kWh",
+      "Charge rapide limitée à 88 kW sur la petite batterie",
+      "0 à 100 km/h en 9,5 s pour la Raval Plus",
+      "Version VZ à 42 700 €, chère pour une citadine",
+    ],
+    source: "https://www.cupra.com/fr-fr/voitures/raval/caracteristiques-techniques-raval-plus",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── SKODA PEAQ ───
+  {
+    // Relu le 11/12/2026 dans le tarif Nouveau Skoda Peaq MY2027 au 14/09/2026, mise à jour au 01/12/2026 (skoda.fr) : prix, batterie, puissance, charge, coffre, masse, longueur ; autonomie et conso sur skoda.fr.
+    slug: "skoda-peaq",
+    modele: "Skoda Peaq",
+    marque: "Skoda",
+    marqueSlug: "skoda",
+    prixBase: 56460,
+    prixOccasion: null,
+    autonomieWLTP: 644,
+    autonomieReelle: 515,
+    batterieKwh: 86,
+    conso: 15,
+    puissanceCh: 286,
+    puissanceKw: 210,
+    chargeRapideKw: 199,
+    tempsChargeRapide: "28 min (10-80 %)",
+    tempsChargeAC: "9h (0-100 % sur 11 kW)",
+    coffre: 890,
+    poids: 2309,
+    longueur: 4874,
+    segment: "SUV-7-places",
+    origine: "EU",
+    aidesEligible: false,
+    note: 8,
+    tags: ["SUV", "7-places", "familiale", "grande-autonomie"],
+    annee: 2026,
+    description: `Le Skoda Peaq est le plus grand modèle jamais produit par Skoda : un SUV électrique de 4,87 m livré de série en sept places, la configuration cinq places restant disponible. Il se place au sommet de la gamme électrique tchèque, au-dessus de l'Enyaq. Le tarif au 1er décembre 2026 le propose à partir de 56 460 € en Clever avec la Batterie 90 : 286 ch (210 kW) en propulsion, 91 kWh bruts et 86 kWh nets, jusqu'à 644 km WLTP et 15 kWh/100 km. La Batterie 90x à transmission intégrale (299 ch) coûte 59 310 € et annonce 611 km. La recharge rapide plafonne à 199 kW en architecture 400 V et la fenêtre 10 à 80 % prend environ 28 minutes ; sur une wallbox triphasée de 11 kW, le plein demande environ 9 heures. Le volume de chargement est son argument principal : 299 litres derrière la troisième rangée, 890 litres troisième rangée rabattue, 935 litres en cinq places et jusqu'à 2 150 litres. Face au Kia EV9, au Hyundai Ioniq 9 et au Peugeot e-5008, il coûte moins cher que les deux coréens et charge un peu moins vite qu'eux, faute de 800 V. Il convient aux familles nombreuses qui veulent sept vraies places, un grand coffre et plus de 600 km d'autonomie annoncée.`,
+    pointsForts: [
+      "Sept places de série à 56 460 €",
+      "Jusqu'à 644 km WLTP en propulsion",
+      "890 litres de coffre troisième rangée rabattue, 2 150 litres au maximum",
+      "286 ch et 545 Nm dès la version d'entrée",
+      "Consommation de 15 kWh/100 km pour un SUV de 4,87 m",
+    ],
+    pointsFaibles: [
+      "Architecture 400 V, charge DC limitée à 199 kW",
+      "28 minutes pour passer de 10 à 80 %",
+      "Masse de 2 309 kg à vide",
+      "299 litres de coffre seulement avec sept occupants",
+      "Prix au-delà du plafond de la prime coup de pouce",
+    ],
+    source: "https://www.skoda.fr/gamme/peaq/peaq",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── PORSCHE CAYENNE ELECTRIC ───
+  {
+    // Relu le 11/12/2026 sur porsche.com/france (page Cayenne Electric, données techniques) : prix, puissance, batterie brute, autonomie, charge, conso, coffre, masse, longueur.
+    slug: "porsche-cayenne-electric",
+    modele: "Porsche Cayenne Electric",
+    marque: "Porsche",
+    marqueSlug: "porsche",
+    prixBase: 107600,
+    prixOccasion: null,
+    autonomieWLTP: 641,
+    autonomieReelle: 515,
+    batterieKwh: 113,
+    conso: 19.7,
+    puissanceCh: 408,
+    puissanceKw: 300,
+    chargeRapideKw: 390,
+    tempsChargeRapide: "16 min (10-80 %)",
+    tempsChargeAC: "11h (0-100 % sur 11 kW)",
+    coffre: 781,
+    poids: 2600,
+    longueur: 4985,
+    segment: "SUV-premium",
+    origine: "EU",
+    aidesEligible: false,
+    note: 8,
+    tags: ["SUV", "luxe", "premium", "sportive", "grande-autonomie", "800V", "charge-ultra-rapide"],
+    annee: 2026,
+    description: `Le Cayenne Electric est la première version 100 % électrique du grand SUV de Porsche, assemblée à Bratislava, en Slovaquie, sur la même ligne que les Cayenne thermiques et hybrides. Il ne les remplace pas et s'ajoute à la gamme avec une carrosserie de 4,99 m et une batterie de 113 kWh bruts. Porsche France l'affiche à partir de 107 600 € TTC pour la version de base : 408 ch (300 kW), 442 ch en overboost avec Launch Control, 0 à 100 km/h en 4,8 s et 568 à 641 km WLTP pour 19,7 à 22 kWh/100 km. Le Cayenne S Electric (129 200 €) et le Cayenne Turbo Electric (167 200 €, jusqu'à 1 156 ch en overboost) complètent l'offre, avec des versions coupé. La recharge est son point le plus marquant : jusqu'à 390 kW en courant continu, 10 à 80 % en 16 minutes et 290 à 324 km récupérés en 10 minutes. En courant alternatif, il faut 11 heures sur 11 kW et 5,8 heures sur le chargeur optionnel de 22 kW. Avec 781 litres de coffre arrière et 90 litres à l'avant, il dépasse le BMW iX, le Mercedes EQE SUV et l'Audi Q8 e-tron en volume comme en vitesse de recharge. Il vise le client qui tracte (jusqu'à 3 500 kg freinés selon l'équipement) et voyage beaucoup, et pour qui le temps d'arrêt à la borne compte davantage que le prix.`,
+    pointsForts: [
+      "Charge DC jusqu'à 390 kW, 10 à 80 % en 16 minutes",
+      "Jusqu'à 641 km WLTP en version de base",
+      "Coffre de 781 litres plus 90 litres à l'avant",
+      "Capacité de remorquage élevée selon la version",
+      "Fabrication européenne (Bratislava)",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 107 600 €",
+      "Masse de 2 600 kg",
+      "Consommation de 19,7 à 22 kWh/100 km",
+      "11 heures pour une charge complète sur 11 kW",
+      "Chargeur 22 kW en option",
+    ],
+    source: "https://www.porsche.com/france/models/cayenne/cayenne-electric-models/cayenne-electric/",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── VOLVO ES90 ───
+  {
+    // Relu le 11/12/2026 sur volvocars.com/fr (page caractéristiques ES90) : prix, puissance, batterie, autonomie, conso, charge, coffre, masse, longueur.
+    slug: "volvo-es90",
+    modele: "Volvo ES90",
+    marque: "Volvo",
+    marqueSlug: "volvo",
+    prixBase: 74400,
+    prixOccasion: null,
+    autonomieWLTP: 664,
+    autonomieReelle: 530,
+    batterieKwh: 92,
+    conso: 15.6,
+    puissanceCh: 333,
+    puissanceKw: 245,
+    chargeRapideKw: 350,
+    tempsChargeRapide: "22 min (10-80 %)",
+    tempsChargeAC: "9h (0-100 % sur 11 kW)",
+    coffre: 442,
+    poids: 2410,
+    longueur: 5000,
+    segment: "berline-premium",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 7,
+    tags: ["berline", "premium", "grande-autonomie", "800V", "chinoise"],
+    annee: 2025,
+    description: `La Volvo ES90 est la grande berline électrique de Volvo : 5 m de long, 3,10 m d'empattement et un hayon qui en fait une routière à cinq portes plutôt qu'une berline tricorps. Toutes ses motorisations reçoivent de série une architecture 800 V. L'offre démarre à 74 400 € en Single Extended Range : propulsion, 333 ch (245 kW), batterie de 92 kWh, 664 km WLTP et 15,6 kWh/100 km. La Twin (92 200 €, 456 ch, 106 kWh) et la Twin Performance (97 800 €, 680 ch) passent à 692 km WLTP avec la transmission intégrale. Volvo annonce 10 à 80 % en 22 minutes sur une borne de 350 kW et jusqu'à 326 km récupérés en 10 minutes ; à domicile, une charge triphasée de 0 à 100 % prend 9 heures. Le coffre arrière offre 442 litres sous le cache et 1 445 litres sièges rabattus, avec 27 litres sous le capot avant. La version d'entrée pèse 2 410 kg. Face à la BMW i5, à la Mercedes EQE et à l'Audi A6 e-tron, l'ES90 mise sur l'espace aux places arrière et l'assistant Google Gemini intégré plus que sur la sportivité. Elle convient à un conducteur qui fait de longs trajets en famille et cherche le confort d'une Volvo sans passer au SUV.`,
+    pointsForts: [
+      "664 km WLTP en version d'entrée",
+      "Architecture 800 V, 10 à 80 % en 22 minutes",
+      "Empattement de 3,10 m pour les places arrière",
+      "Consommation de 15,6 kWh/100 km pour 5 m de long",
+      "1 445 litres de chargement sièges rabattus",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 74 400 €",
+      "Coffre de 442 litres sous le cache, modeste pour 5 m",
+      "Masse de 2 410 kg",
+      "9 heures pour une charge complète en triphasé",
+      "Chiffres d'autonomie encore préliminaires selon Volvo",
+    ],
+    source: "https://www.volvocars.com/fr/cars/es90-electric/specifications/",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── VOLVO EX60 ───
+  {
+    // Relu le 11/12/2026 sur volvocars.com/fr (page caractéristiques EX60) : prix, puissance, batterie, autonomie, conso, charge, coffre, masse, longueur.
+    slug: "volvo-ex60",
+    modele: "Volvo EX60",
+    marque: "Volvo",
+    marqueSlug: "volvo",
+    prixBase: 67500,
+    prixOccasion: null,
+    autonomieWLTP: 611,
+    autonomieReelle: 490,
+    batterieKwh: 83,
+    conso: 14.9,
+    puissanceCh: 374,
+    puissanceKw: 275,
+    chargeRapideKw: 350,
+    tempsChargeRapide: "16 min (10-80 %)",
+    tempsChargeAC: "8h (0-100 % sur 11 kW)",
+    coffre: 523,
+    poids: 2165,
+    longueur: 4803,
+    segment: "SUV-premium",
+    origine: "EU",
+    aidesEligible: false,
+    note: 9,
+    tags: ["SUV", "premium", "grande-autonomie", "800V", "charge-ultra-rapide", "made-in-europe", "familiale"],
+    annee: 2026,
+    description: `Le Volvo EX60 est le SUV électrique de taille moyenne de Volvo, premier modèle électrique de la marque conçu, développé et fabriqué en Suède, à l'usine de Torslanda près de Göteborg. Long de 4,80 m, il se glisse entre l'EX40 et l'EX90 dans la gamme électrique. Le P6 d'entrée est affiché à 67 500 € : propulsion, 374 ch (275 kW), batterie de 83 kWh, 611 km WLTP et 14,9 kWh/100 km. Le P10 AWD (72 300 €, 510 ch, 95 kWh) annonce 659 km et le P12 AWD (78 900 €, 693 ch, 117 kWh) jusqu'à 811 km WLTP. Toutes les versions sont en 800 V : Volvo annonce 10 à 80 % en 16 minutes sur une borne de 350 kW pour le P6, et une charge complète en 8 heures sur une prise triphasée. Avec 2 165 kg, 523 litres de coffre et 58 litres sous le capot avant, il affronte le Mercedes GLC électrique, le BMW iX3 et l'Audi Q6 e-tron en restant plus léger (2 165 kg contre 2 370 kg) et plus sobre que le GLC 250 électrique dans sa version d'entrée. Il s'adresse aux familles qui veulent un SUV premium pour les grands départs, avec des arrêts de recharge courts, sans aller jusqu'au gabarit d'un EX90.`,
+    pointsForts: [
+      "10 à 80 % en 16 minutes annoncés",
+      "611 km WLTP dès la version d'entrée en propulsion",
+      "Masse contenue à 2 165 kg",
+      "Consommation de 14,9 kWh/100 km",
+      "Fabrication suédoise (Torslanda)",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 67 500 €",
+      "Transmission intégrale réservée aux versions à partir de 72 300 €",
+      "8 heures pour une charge complète en triphasé",
+      "Coffre de 523 litres, en retrait du GLC électrique (570)",
+      "Autonomie maximale (811 km) réservée au P12 à 78 900 €",
+    ],
+    source: "https://www.volvocars.com/fr/cars/ex60-electric/specifications/",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── BMW I3 ───
+  {
+    // Relu le 11/12/2026 : prix dans le communiqué BMW France « Les nouvelles BMW i3 et BMW Série 3 » (press.bmwgroup.com/france), technique sur bmw.fr (caractéristiques techniques i3 Berline).
+    slug: "bmw-i3",
+    modele: "BMW i3",
+    marque: "BMW",
+    marqueSlug: "bmw",
+    prixBase: 59900,
+    prixOccasion: null,
+    autonomieWLTP: 710,
+    autonomieReelle: 570,
+    batterieKwh: 82.8,
+    conso: 14.3,
+    puissanceCh: 374,
+    puissanceKw: 275,
+    chargeRapideKw: 300,
+    tempsChargeRapide: "21 min (10-80 %)",
+    tempsChargeAC: "8h15 (0-100 % sur 11 kW)",
+    coffre: 420,
+    poids: 2165,
+    longueur: 4760,
+    segment: "berline-premium",
+    origine: "EU",
+    aidesEligible: false,
+    note: 9,
+    tags: ["berline", "premium", "grande-autonomie", "800V", "charge-ultra-rapide", "made-in-europe"],
+    annee: 2026,
+    description: `Le nom i3 désigne désormais la Série 3 100 % électrique, deuxième modèle de la Neue Klasse après l'iX3, produite à Munich. Longue de 4,76 m, elle partage l'identité visuelle des Série 3 thermiques mais repose sur la sixième génération de la technologie BMW eDrive, en 800 V. Le tarif BMW France démarre à 59 900 € en i3 40 xDrive : deux moteurs, 374 ch (275 kW), 82,8 kWh nets, 631 à 710 km WLTP et 14,3 à 16,1 kWh/100 km. L'i3 50 xDrive (65 400 €, 469 ch, 108,7 kWh) annonce jusqu'à 912 km WLTP. La version 40 charge à 300 kW, passe de 10 à 80 % en 21 minutes et récupère 251 à 337 km en 10 minutes ; en courant alternatif, comptez 8h15 sur 11 kW ou 4h15 sur le chargeur 22 kW. Elle accepte aussi la recharge bidirectionnelle (V2L, V2H et V2G avec la wallbox BMW). Le coffre arrière fait 420 litres, complété par 31 litres à l'avant, pour 2 165 kg. Face à la Tesla Model 3, à la Mercedes CLA électrique et à la Polestar 2, elle offre la transmission intégrale de série et jusqu'à 912 km WLTP en 50 xDrive. Elle convient au gros rouleur qui veut une berline sportive capable de traverser la France sur une seule charge.`,
+    pointsForts: [
+      "Jusqu'à 710 km WLTP en version d'entrée",
+      "Transmission intégrale et 374 ch de série",
+      "10 à 80 % en 21 minutes, charge DC 300 kW",
+      "Recharge bidirectionnelle V2L, V2H et V2G",
+      "Fabrication allemande (Munich)",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 59 900 €, hors prime coup de pouce",
+      "Coffre arrière de 420 litres",
+      "Masse de 2 165 kg",
+      "8h15 pour une charge complète sur 11 kW",
+      "Chargeur 22 kW et finitions M Sport facturés en plus",
+    ],
+    source: "https://www.bmw.fr/fr/tous-les-modeles/3-series/berline/bmw-i3-berline.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── BMW IX4 ───
+  {
+    // Relu le 11/12/2026 : prix et lancement dans le communiqué BMW France « Nouvelle BMW iX4 » (press.bmwgroup.com/france), technique sur bmw.fr (caractéristiques techniques iX4).
+    slug: "bmw-ix4",
+    modele: "BMW iX4",
+    marque: "BMW",
+    marqueSlug: "bmw",
+    prixBase: 73950,
+    prixOccasion: null,
+    autonomieWLTP: 638,
+    autonomieReelle: 510,
+    batterieKwh: 82.6,
+    conso: 15.9,
+    puissanceCh: 374,
+    puissanceKw: 275,
+    chargeRapideKw: 300,
+    tempsChargeRapide: "21 min (10-80 %)",
+    tempsChargeAC: "8h15 (0-100 % sur 11 kW)",
+    coffre: 490,
+    poids: 2260,
+    longueur: 4782,
+    segment: "SUV-coupé",
+    origine: "EU",
+    aidesEligible: false,
+    note: 8,
+    tags: ["SUV", "premium", "grande-autonomie", "800V", "charge-ultra-rapide", "made-in-europe"],
+    annee: 2027,
+    description: `Le BMW iX4 est la version SUV coupé de l'iX3 Neue Klasse, produite dans l'usine BMW de Debrecen, en Hongrie. Les commandes sont ouvertes en France et le lancement commercial est fixé à mars 2027. Long de 4,78 m, il abaisse la ligne de toit de l'iX3 sans sacrifier le coffre, qui annonce 490 à 1 600 litres, plus 58 litres sous le capot avant. Le communiqué BMW France fixe l'entrée de gamme à 73 950 € en iX4 40 xDrive (76 650 € en M Sport Pro) : deux moteurs, 374 ch (275 kW), 82,6 kWh nets, 568 à 638 km WLTP et 15,9 à 17,8 kWh/100 km. L'iX4 50 xDrive de 469 ch, de 79 450 à 82 150 €, monte jusqu'à 828 km WLTP, et une M60 xDrive de 612 ch s'ouvre à la commande en janvier 2027. En 800 V, la 40 xDrive charge à 300 kW, passe de 10 à 80 % en 21 minutes et récupère 234 à 301 km en 10 minutes ; il faut 8h15 sur 11 kW. Face au Mercedes GLC électrique, au Porsche Macan électrique et à l'Audi Q6 Sportback e-tron, il se distingue par la transmission intégrale de série et un coffre préservé. Il convient à qui veut un SUV au profil de coupé pour voyager, et peut attendre une livraison en 2027.`,
+    pointsForts: [
+      "Transmission intégrale et 374 ch de série",
+      "Jusqu'à 638 km WLTP en 40 xDrive, 828 km en 50 xDrive",
+      "10 à 80 % en 21 minutes, charge DC 300 kW",
+      "Coffre de 490 litres malgré la ligne coupé",
+      "Fabrication européenne (Debrecen)",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 73 950 €",
+      "Livraisons à partir de mars 2027 seulement",
+      "Masse de 2 260 kg",
+      "Consommation de 15,9 à 17,8 kWh/100 km, au-dessus de l'i3",
+      "8h15 pour une charge complète sur 11 kW",
+    ],
+    source: "https://www.bmw.fr/fr/tous-les-modeles/x-series/suv/bmw-ix4.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── BMW IX5 ───
+  {
+    // Relu le 11/12/2026 : prix et lancement dans le communiqué BMW France « Nouvelle BMW X5 » (press.bmwgroup.com/france), technique sur bmw.fr (caractéristiques techniques iX5).
+    slug: "bmw-ix5",
+    modele: "BMW iX5",
+    marque: "BMW",
+    marqueSlug: "bmw",
+    prixBase: 105950,
+    prixOccasion: null,
+    autonomieWLTP: 850,
+    autonomieReelle: 680,
+    batterieKwh: 141.2,
+    conso: 19.3,
+    puissanceCh: 578,
+    puissanceKw: 425,
+    chargeRapideKw: 460,
+    tempsChargeRapide: "22 min (10-80 %)",
+    tempsChargeAC: "14h15 (0-100 % sur 11 kW)",
+    coffre: 655,
+    poids: 2900,
+    longueur: 4994,
+    segment: "SUV-premium",
+    origine: "US",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "premium", "luxe", "grande-autonomie", "800V", "charge-ultra-rapide"],
+    annee: 2027,
+    description: `Le BMW iX5 est le premier X5 100 % électrique. Il est produit à Spartanburg, aux États-Unis, comme tous les X5 depuis 1999, et partage sa carrosserie de 4,99 m avec les X5 hybrides rechargeables lancés en même temps. Les commandes sont ouvertes en France ; BMW fixe le lancement commercial à mars 2027. Une seule version est proposée : l'iX5 60 xDrive, à 105 950 € (110 550 € en M Sport, 112 550 € en M Sport Pro), au même prix que le X5 50e xDrive hybride rechargeable. Ses deux moteurs développent 578 ch (425 kW) et sa batterie de 141,2 kWh nets, la plus grosse de ce guide, annonce 764 à 850 km WLTP pour 19,3 à 21,4 kWh/100 km. La recharge rapide monte à 460 kW et la fenêtre 10 à 80 % prend 22 minutes ; 298 à 363 km sont récupérés en 10 minutes. Le chargeur embarqué de 22 kW remplit la batterie en 7h30, contre 14h15 sur une wallbox de 11 kW. Le coffre offre 655 à 1 850 litres, plus 53 litres à l'avant, et l'iX5 pèse 2 900 kg. Face au Mercedes EQE SUV, à l'Audi Q8 e-tron et au Porsche Cayenne Electric, il aligne l'autonomie la plus longue. Il s'adresse aux familles aisées qui voyagent beaucoup, tractent jusqu'à 2 700 kg et disposent d'une borne de 22 kW.`,
+    pointsForts: [
+      "Jusqu'à 850 km WLTP",
+      "Charge DC jusqu'à 460 kW, 10 à 80 % en 22 minutes",
+      "Chargeur embarqué de 22 kW",
+      "Coffre de 655 litres, jusqu'à 1 850 litres",
+      "Même prix que le X5 hybride rechargeable équivalent",
+    ],
+    pointsFaibles: [
+      "Prix de 105 950 €",
+      "Masse de 2 900 kg",
+      "Consommation de 19,3 à 21,4 kWh/100 km",
+      "Livraisons à partir de mars 2027 seulement",
+      "Fabriqué aux États-Unis, 14h15 de charge sur 11 kW",
+    ],
+    source: "https://www.bmw.fr/fr/tous-les-modeles/x-series/suv/bmw-ix5.html",
+    dateMAJ: "2026-12-11",
+  },
+
+  // ─── KIA EV4 ───
+  {
+    slug: "kia-ev4",
+    modele: "Kia EV4",
+    marque: "Kia",
+    marqueSlug: "kia",
+    prixBase: 38690,
+    prixOccasion: null,
+    autonomieWLTP: 440,
+    autonomieReelle: 350,
+    batterieKwh: 58.3,
+    conso: 14.7,
+    puissanceCh: 204,
+    puissanceKw: 150,
+    chargeRapideKw: 108,
+    tempsChargeRapide: "29 min (10-80 %)",
+    tempsChargeAC: "5h20 (10-100 % sur 11 kW)",
+    coffre: 435,
+    poids: 1811,
+    longueur: 4430,
+    segment: "compacte",
+    origine: "EU",
+    aidesEligible: true,
+    note: 8,
+    tags: ["compacte", "made-in-europe", "grande-autonomie"],
+    annee: 2025,
+    description: `La Kia EV4 est la première voiture électrique que Kia assemble en Europe : la version cinq portes sort de l'usine de Žilina, en Slovaquie, depuis août 2025, alors que la variante Fastback vient de Corée. Longue de 4,43 m, elle vise directement la Volkswagen ID.3, la Renault Mégane E-Tech et la Peugeot e-308, avec un habitacle qui reprend l'écran panoramique des grands modèles de la marque (deux dalles de 12,3 pouces et un bandeau tactile de 5,3 pouces pour la climatisation). La gamme démarre à 38 690 € en finition Air avec la batterie de 58,3 kWh et un moteur de 204 ch : 440 km WLTP avec les jantes de 17 pouces, pour une consommation homologuée de 14,7 kWh/100 km. La batterie de 81,4 kWh, proposée dès 43 290 €, porte l'autonomie à 625 km, un chiffre que peu de compactes atteignent sous 50 000 €. Une version à quatre roues motrices de 265 ch complète l'offre à partir de 48 890 €. Sur borne rapide, la petite batterie accepte 108 kW et passe de 10 à 80 % en 29 minutes ; le chargeur embarqué de 11 kW est de série et un 22 kW est en option. Le coffre de 435 litres est un peu en retrait de la moyenne du segment. Assemblée en Europe, l'EV4 figure sur la liste ADEME des modèles éligibles à la prime coup de pouce. Elle convient aux ménages qui cherchent une compacte bien équipée capable d'enchaîner les longs trajets avec la grande batterie.`,
+    pointsForts: [
+      "625 km WLTP avec la batterie de 81,4 kWh dès 43 290 €",
+      "Assemblée à Žilina (Slovaquie), éligible à la prime coup de pouce",
+      "Consommation homologuée basse : 14,7 kWh/100 km en 58,3 kWh",
+      "Charge 10-80 % en 29 min et chargeur 22 kW en option",
+      "Écran panoramique 2 x 12,3 pouces et Harman Kardon disponible",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 38 690 €, au-dessus de l'ID.3 et de la Mégane",
+      "Puissance de charge plafonnée à 108 kW en batterie 58,3 kWh",
+      "Coffre de 435 litres seulement",
+      "Poids de 1 811 kg dès la version d'entrée",
+      "Version Fastback produite en Corée, non concernée par l'assemblage européen",
+    ],
+    source: "https://www.kia.com/fr/modeles/ev4/fiche-technique/",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── KIA EV5 ───
+  {
+    slug: "kia-ev5",
+    modele: "Kia EV5",
+    marque: "Kia",
+    marqueSlug: "kia",
+    prixBase: 44990,
+    prixOccasion: null,
+    autonomieWLTP: 530,
+    autonomieReelle: 425,
+    batterieKwh: 81.4,
+    conso: 16.9,
+    puissanceCh: 218,
+    puissanceKw: 160,
+    chargeRapideKw: 150,
+    tempsChargeRapide: "30 min (10-80 %)",
+    tempsChargeAC: "7h20 (10-100 % sur 11 kW)",
+    coffre: 566,
+    poids: 2069,
+    longueur: 4610,
+    segment: "SUV-familial",
+    origine: "EU",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "familiale", "grande-autonomie"],
+    annee: 2025,
+    description: `Le Kia EV5 est un SUV familial de 4,61 m au dessin carré, placé entre l'EV3 et l'EV9 dans la gamme électrique de Kia. Il vise les Skoda Enyaq, Volkswagen ID.4 et Tesla Model Y en misant sur l'espace : 566 litres de coffre, 44 litres de rangement sous le capot avant et une banquette qui se rabat à plat pour offrir une surface de chargement de 2 mètres. Toute la gamme française utilise la même batterie de 81,4 kWh. La version d'entrée Air, à 44 990 €, reçoit un moteur avant de 218 ch et annonce 530 km WLTP en jantes de 18 pouces pour 16,9 kWh/100 km. Les finitions Earth (46 990 €) et GT-Line (49 990 €) suivent, et une transmission intégrale est proposée de 49 990 € à 52 990 €. La recharge rapide plafonne à 150 kW, de quoi passer de 10 à 80 % en 30 minutes, et le chargeur embarqué triphasé de 11 kW refait le plein en 7h20. Le poids dépasse 2 tonnes (2 069 kg) dès la version d'entrée. L'EV5 est produit en Corée du Sud et n'apparaît pas sur la liste ADEME du score environnemental : il ne touche donc pas la prime coup de pouce, ce qui le pénalise face aux SUV assemblés en Europe. Il s'adresse aux familles qui veulent un grand coffre et une autonomie confortable sans passer au SUV 7 places.`,
+    pointsForts: [
+      "Coffre de 566 litres plus 44 litres sous le capot avant",
+      "Batterie de 81,4 kWh de série sur toute la gamme",
+      "530 km WLTP dès la finition Air",
+      "Banquette rabattable à plat, 2 mètres de longueur de chargement",
+      "Transmission intégrale disponible dès 49 990 €",
+    ],
+    pointsFaibles: [
+      "Non éligible à la prime coup de pouce (absent de la liste ADEME)",
+      "Recharge rapide limitée à 150 kW",
+      "Plus de 2 tonnes dès la version d'entrée (2 069 kg)",
+      "Chargeur 11 kW : 7h20 pour une charge complète",
+      "Prix d'entrée de 44 990 € proche du Tesla Model Y",
+    ],
+    source: "https://www.kia.com/fr/modeles/ev5/fiche-technique/",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── KIA EV2 ───
+  {
+    slug: "kia-ev2",
+    modele: "Kia EV2",
+    marque: "Kia",
+    marqueSlug: "kia",
+    prixBase: 27340,
+    prixOccasion: null,
+    autonomieWLTP: 317,
+    autonomieReelle: 255,
+    batterieKwh: 42.2,
+    conso: 13.3,
+    puissanceCh: 147,
+    puissanceKw: 108,
+    chargeRapideKw: 118,
+    tempsChargeRapide: "29 min (10-80 %)",
+    tempsChargeAC: "4h (0-100 % sur 11 kW)",
+    coffre: 362,
+    poids: 1620,
+    longueur: 4060,
+    segment: "SUV-urbain",
+    origine: "EU",
+    aidesEligible: true,
+    note: 8,
+    tags: ["SUV", "citadine", "petite-voiture", "made-in-europe", "pas-cher"],
+    annee: 2026,
+    description: `Le Kia EV2 est le plus petit SUV électrique de Kia, long de 4,06 m, et il est produit depuis mars 2026 à Žilina, en Slovaquie, sur la même chaîne que l'EV4. Il s'attaque aux Renault 4 E-Tech, Peugeot e-2008, Jeep Avenger et BYD Atto 2. Deux batteries sont proposées. La version d'entrée Light, à 27 340 €, associe 42,2 kWh à un moteur de 147 ch et annonce 317 km WLTP. Les finitions Air (29 490 €) et Earth (31 590 €) reprennent cette batterie, puis la batterie de 61 kWh, avec un moteur de 135 ch, monte à 453 km WLTP de 33 590 € à 37 590 € en GT-Line. La petite batterie accepte jusqu'à 118 kW en courant continu, ce qui permet un 10 à 80 % en 29 minutes environ, et le chargeur embarqué de 11 kW est de série, un 22 kW étant réservé aux finitions hautes avec la recharge bidirectionnelle V2G. L'habitacle joue la modularité : la banquette arrière coulisse pour arbitrer entre place aux jambes et volume de coffre (362 litres en position standard). Assemblé en Europe, l'EV2 figure sur la liste ADEME des modèles éligibles à la prime coup de pouce. Il vise les citadins et les ménages qui veulent un second véhicule compact, avec la grande batterie pour qui sort souvent de la ville.`,
+    pointsForts: [
+      "Prix d'entrée de 27 340 €, éligible à la prime coup de pouce",
+      "Assemblé à Žilina (Slovaquie)",
+      "Banquette arrière coulissante modulant coffre et place aux jambes",
+      "Batterie de 61 kWh et 453 km WLTP dès 33 590 €",
+      "Recharge bidirectionnelle V2G sur les finitions hautes",
+    ],
+    pointsFaibles: [
+      "317 km WLTP seulement avec la batterie de 42,2 kWh",
+      "Coffre de 362 litres en position standard",
+      "Chargeur 22 kW réservé aux finitions supérieures",
+      "Version 61 kWh moins puissante (135 ch contre 147 ch)",
+      "Poids de 1 620 kg élevé pour un gabarit de 4,06 m",
+    ],
+    source: "https://www.kia.com/fr/modeles/ev2/fiche-technique/",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── HYUNDAI IONIQ 3 ───
+  {
+    slug: "hyundai-ioniq-3",
+    modele: "Hyundai Ioniq 3",
+    marque: "Hyundai",
+    marqueSlug: "hyundai",
+    prixBase: 29995,
+    prixOccasion: null,
+    autonomieWLTP: 344,
+    autonomieReelle: 275,
+    batterieKwh: 42.2,
+    conso: 12.3,
+    puissanceCh: 147,
+    puissanceKw: 108,
+    chargeRapideKw: 119,
+    tempsChargeRapide: "29 min (10-80 %)",
+    tempsChargeAC: "4h05 (10-100 % sur 11 kW)",
+    coffre: 441,
+    poids: 1550,
+    longueur: 4155,
+    segment: "citadine-compacte",
+    origine: "EU",
+    aidesEligible: true,
+    note: 8,
+    tags: ["citadine", "compacte", "pas-cher"],
+    annee: 2026,
+    description: `La Hyundai Ioniq 3 est la première électrique de Hyundai sur le segment B. Conçue en Europe et produite dans l'usine d'İzmit, en Turquie, elle adopte une silhouette « Aero Hatch » de 4,155 m, plus basse qu'un SUV, qui la place face aux Renault 5 E-Tech, Peugeot e-208 et Volkswagen ID.3 d'entrée de gamme. Les commandes sont ouvertes en France depuis le 2 septembre 2026. La version d'entrée Select, à 29 995 €, associe une batterie LFP de 42,2 kWh à un moteur de 147 ch et 250 Nm : 344 km WLTP. La finition Trend reprend cette batterie à 32 300 €, puis la batterie de 61 kWh atteint 497 km WLTP, la meilleure autonomie de la marque dans le segment, de 33 995 € à 43 595 € en N Line Evo. La charge rapide monte à 119 kW pour un 10 à 80 % en 29 minutes, et un chargeur de 11 kW recharge la petite batterie en 4h05. Le coffre de 441 litres dépasse celui de bien des compactes, et la fonction V2L alimente des appareils jusqu'à 3,6 kW. L'Ioniq 3 inaugure aussi le système multimédia Pleos Connect sous Android Automotive, avec applications téléchargeables. Elle figure sur la liste ADEME des modèles éligibles à la prime coup de pouce. Elle convient aux conducteurs urbains et périurbains qui veulent une citadine spacieuse, avec la grande batterie pour les trajets réguliers sur autoroute.`,
+    pointsForts: [
+      "Coffre de 441 litres, rare pour 4,155 m",
+      "497 km WLTP avec la batterie de 61 kWh dès 33 995 €",
+      "Éligible à la prime coup de pouce (liste ADEME)",
+      "Charge rapide jusqu'à 119 kW, 10-80 % en 29 min",
+      "Système Pleos Connect sous Android Automotive avec applications",
+    ],
+    pointsFaibles: [
+      "344 km WLTP seulement en batterie 42,2 kWh",
+      "Produite en Turquie, hors Union européenne",
+      "Écart de prix important jusqu'à 43 595 € en N Line Evo",
+      "Moteur de 135 ch seulement avec la batterie de 61 kWh",
+      "Consommation WLTP non affichée sur le site France de Hyundai",
+    ],
+    source: "https://www.hyundai.com/fr/fr/modeles/ioniq3.html",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── TOYOTA C-HR+ ───
+  
+  // ─── SUBARU UNCHARTED ───
+  {
+    slug: "subaru-uncharted",
+    modele: "Subaru Uncharted",
+    marque: "Subaru",
+    marqueSlug: "subaru",
+    prixBase: 36990,
+    prixOccasion: null,
+    autonomieWLTP: 451,
+    autonomieReelle: 360,
+    batterieKwh: 57.7,
+    conso: 13.7,
+    puissanceCh: 169,
+    puissanceKw: 124,
+    chargeRapideKw: 150,
+    tempsChargeRapide: "28 min (10-80 %)",
+    tempsChargeAC: "3h (10-100 % sur 22 kW)",
+    coffre: 404,
+    poids: 1815,
+    longueur: 4535,
+    segment: "SUV-compact",
+    origine: "EU",
+    aidesEligible: false,
+    note: 8,
+    tags: ["SUV"],
+    annee: 2026,
+    description: `Le Subaru Uncharted est le deuxième SUV électrique de Subaru en France, plus court et moins cher que le Solterra. Avec 4,535 m de long et 211 mm de garde au sol, il joue la carte du baroudeur face aux Jeep Avenger, Skoda Elroq et Toyota C-HR+, avec les mêmes capacités de batterie de 57,7 et 77 kWh. La gamme commence à 36 990 € avec la version 2XStart à traction avant : 169 ch, 451 km WLTP et 13,7 kWh/100 km selon la fiche technique Subaru. La 2XPerience, à 41 990 €, passe à 227 ch et 588 km WLTP avec la grande batterie, et la 4XPerience à quatre roues motrices, à 47 990 €, cumule 338 ch, un 0 à 100 km/h en 5 secondes et le X-Mode pour les chemins. Point rare dans cette gamme de prix : le chargeur embarqué triphasé de 22 kW est de série sur toutes les versions, et la recharge rapide jusqu'à 150 kW permet un 10 à 80 % en 28 minutes environ, avec un préconditionnement actif jusqu'à -10 °C. Le coffre de 404 litres est en revanche modeste. L'Uncharted n'est pas sur la liste ADEME du score environnemental et ne bénéficie donc pas de la prime coup de pouce. Il s'adresse aux conducteurs de zones rurales ou montagneuses qui veulent une transmission intégrale électrique sans dépasser 48 000 €.`,
+    pointsForts: [
+      "Chargeur embarqué 22 kW de série sur toute la gamme",
+      "Consommation de 13,7 kWh/100 km en 2XStart",
+      "588 km WLTP en 2XPerience à 41 990 €",
+      "Version AWD de 338 ch avec X-Mode à 47 990 €",
+      "Garde au sol de 211 mm",
+    ],
+    pointsFaibles: [
+      "Coffre de 404 litres seulement",
+      "Non éligible à la prime coup de pouce (absent de la liste ADEME)",
+      "169 ch seulement en version d'entrée",
+      "4XPerience AWD à 47 990 €",
+      "Recharge rapide plafonnée à 150 kW",
+    ],
+    source: "https://www.subaru.fr/modeles/uncharted",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── SUBARU SOLTERRA ───
+  {
+    slug: "subaru-solterra",
+    modele: "Subaru Solterra",
+    marque: "Subaru",
+    marqueSlug: "subaru",
+    prixBase: 48990,
+    prixOccasion: null,
+    autonomieWLTP: 509,
+    autonomieReelle: 405,
+    batterieKwh: 73.1,
+    conso: 14.7,
+    puissanceCh: 342,
+    puissanceKw: 252,
+    chargeRapideKw: 150,
+    tempsChargeRapide: "28 min (10-80 %)",
+    tempsChargeAC: "3h45 (10-100 % sur 22 kW)",
+    coffre: 452,
+    poids: 2025,
+    longueur: 4690,
+    segment: "SUV-compact",
+    origine: "EU",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "grande-autonomie"],
+    annee: 2026,
+    description: `Le Subaru Solterra, millésime 2026, est le SUV électrique le plus long de Subaru en France. Long de 4,69 m pour 2,85 m d'empattement, il reste vendu uniquement en transmission intégrale, ce qui le distingue des Toyota bZ4X, Skoda Enyaq et Volkswagen ID.4 proposés d'abord en deux roues motrices. La batterie de 73,1 kWh et les deux moteurs de 342 ch au total portent l'autonomie à 509 km WLTP en finition 4XPerience, vendue 48 990 €, contre 471 km pour la 4XPerience+ à 52 990 €, plus lourde et mieux équipée. La consommation homologuée s'établit à 14,7 kWh/100 km selon la fiche technique Subaru. Côté recharge : 150 kW en courant continu pour un 10 à 80 % en 28 minutes environ, et un chargeur triphasé de 22 kW de série. Le coffre annonce 452 litres banquette en place, avec une banquette rabattable et un double espace de chargement. Subaru met en avant la note de cinq étoiles Euro NCAP et l'aide Subaru Safety Sense. Son prix supérieur à 47 000 € l'exclut de la prime coup de pouce, et il ne figure pas non plus sur la liste ADEME du score environnemental. Il vise les familles qui roulent souvent sur neige ou chemins et veulent un SUV électrique à quatre roues motrices dès la version d'entrée.`,
+    pointsForts: [
+      "Transmission intégrale et 342 ch dès la version d'entrée",
+      "509 km WLTP avec la batterie de 73,1 kWh",
+      "Chargeur 22 kW de série",
+      "Charge 10-80 % en 28 min environ",
+      "Coffre de 452 litres banquette en place",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 48 990 €, sans version deux roues motrices",
+      "Non éligible à la prime coup de pouce",
+      "2 025 kg à vide",
+      "471 km WLTP seulement en 4XPerience+",
+      "Recharge rapide limitée à 150 kW",
+    ],
+    source: "https://www.subaru.fr/modeles/solterra",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── MG4 URBAN ───
+  {
+    slug: "mg4-urban",
+    modele: "MG4 Urban",
+    marque: "MG",
+    marqueSlug: "mg",
+    prixBase: 24995,
+    prixOccasion: null,
+    autonomieWLTP: 325,
+    autonomieReelle: 260,
+    batterieKwh: 43,
+    conso: 15.5,
+    puissanceCh: 149,
+    puissanceKw: 110,
+    chargeRapideKw: 82,
+    tempsChargeRapide: "28 min (10-80 %)",
+    tempsChargeAC: "4h15 (0-100 % sur 11 kW)",
+    coffre: 480,
+    poids: 1460,
+    longueur: 4395,
+    segment: "compacte",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 7,
+    tags: ["compacte", "pas-cher", "chinoise"],
+    annee: 2026,
+    description: `La MG4 Urban est la compacte électrique d'entrée de gamme de MG, vendue à côté de la MG4 classique mais avec une conception différente : traction avant, batteries LFP et une carrosserie de 4,395 m qui privilégie l'habitabilité. Elle s'attaque aux Leapmotor B05, BYD Dolphin et Citroën ë-C4 d'entrée de gamme. Au tarif MG du 20 avril 2026, la finition Comfort 43 kWh coûte 24 995 € : 149 ch, 325 km WLTP et 15,5 kWh/100 km. La batterie de 54 kWh, avec 160 ch, monte à 416 km WLTP en Comfort et 405 km en Premium, vendue 30 495 €. Le site de MG affiche aussi un prix d'appel de 19 990 € lié à une offre en cours. Le coffre de 480 litres (1 364 litres banquette rabattue) se place parmi les plus grands de la catégorie, et le poids de 1 460 kg est contenu. La recharge rapide reste le point faible : 82 kW au maximum sur la petite batterie, 87 kW sur la grande, pour un 10 à 80 % en 28 à 30 minutes. Le chargeur embarqué est de 11 kW. La MG4 Urban n'est pas éligible à la prime coup de pouce. Elle convient aux ménages qui cherchent une compacte spacieuse au prix d'une citadine, pour des trajets surtout quotidiens.`,
+    pointsForts: [
+      "Prix catalogue de 24 995 € pour une compacte de 4,395 m",
+      "Coffre de 480 litres, 1 364 litres banquette rabattue",
+      "Poids contenu de 1 460 kg",
+      "Batteries LFP de 43 et 54 kWh",
+      "416 km WLTP avec la batterie de 54 kWh",
+    ],
+    pointsFaibles: [
+      "Recharge rapide plafonnée à 82 kW",
+      "325 km WLTP seulement en 43 kWh",
+      "Non éligible à la prime coup de pouce",
+      "0 à 100 km/h en 9,6 s",
+      "Écart entre prix catalogue et prix d'appel affiché sur le site",
+    ],
+    source: "https://www.mgmotor.fr/model/mg4-ev-urban",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── JAECOO 5 ÉLECTRIQUE ───
+  {
+    slug: "jaecoo-5-electrique",
+    modele: "Jaecoo 5 électrique",
+    marque: "Jaecoo",
+    marqueSlug: "jaecoo",
+    prixBase: 32490,
+    prixOccasion: null,
+    autonomieWLTP: 402,
+    autonomieReelle: 320,
+    batterieKwh: 61,
+    conso: 16.5,
+    puissanceCh: 211,
+    puissanceKw: 155,
+    chargeRapideKw: 130,
+    tempsChargeRapide: "34 min (10-80 %)",
+    tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
+    coffre: 480,
+    poids: 1785,
+    longueur: 4380,
+    segment: "SUV-urbain",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "chinoise"],
+    annee: 2026,
+    description: `Le Jaecoo 5 électrique est le seul modèle 100 % électrique de la marque Jaecoo en France, les Omoda et les autres Jaecoo étant hybrides. Ce SUV urbain de 4,38 m, décliné aussi en hybride, vise les BYD Atto 2, MG ZS EV, Jeep Avenger et Peugeot e-2008. Une seule finition, Exclusive, est proposée à 32 490 € au tarif du 1er décembre 2026, avec un équipement complet. Sous le plancher, une batterie LFP de 61 kWh alimente un moteur de 211 ch et 288 Nm : 402 km WLTP en cycle mixte et 583 km en cycle urbain, pour 16,5 kWh/100 km. La recharge rapide atteint 130 kW et demande 34 minutes de 10 à 80 % ; le chargeur de 11 kW remplit la batterie en 6h30. Le coffre de 480 litres, 1 284 litres banquette rabattue, dépasse celui de la plupart des SUV urbains, et la capacité de remorquage monte à 1 250 kg. La fonction V2L délivre 3,3 kW pour alimenter des appareils extérieurs. Le Jaecoo 5 électrique ne figure pas sur la liste ADEME du score environnemental et ne touche donc pas la prime coup de pouce. Il convient à ceux qui veulent un SUV compact au coffre généreux et à l'autonomie suffisante pour la semaine, sans multiplier les options.`,
+    pointsForts: [
+      "Finition unique Exclusive très équipée à 32 490 €",
+      "Coffre de 480 litres, 1 284 litres banquette rabattue",
+      "Batterie LFP de 61 kWh, 402 km WLTP",
+      "Remorquage jusqu'à 1 250 kg",
+      "V2L de 3,3 kW",
+    ],
+    pointsFaibles: [
+      "Non éligible à la prime coup de pouce",
+      "Charge 10-80 % en 34 min, lente pour 61 kWh",
+      "Consommation de 16,5 kWh/100 km",
+      "1 785 kg en ordre de marche",
+      "Marque récente, réseau en construction",
+    ],
+    source: "https://omoda-jaecoo.fr/jaecoo/jaecoo-5-electrique",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── LYNK & CO 02 ───
+  {
+    slug: "lynk-co-02",
+    modele: "Lynk & Co 02",
+    marque: "Lynk & Co",
+    marqueSlug: "lynk-co",
+    prixBase: 35995,
+    prixOccasion: null,
+    autonomieWLTP: 435,
+    autonomieReelle: 350,
+    batterieKwh: 66,
+    conso: 17.6,
+    puissanceCh: 272,
+    puissanceKw: 200,
+    chargeRapideKw: 150,
+    tempsChargeRapide: "30 min (10-80 %)",
+    tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
+    coffre: 410,
+    poids: 1820,
+    longueur: 4460,
+    segment: "SUV-compact",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "chinoise"],
+    annee: 2026,
+    description: `La Lynk & Co 02 est le crossover électrique de Lynk & Co. Ce crossover coupé de 4,46 m repose sur la plateforme SEA et a été conçu en Suède ; il se mesure aux Volvo EX30, Smart #3, Cupra Born et Kia EV3. Deux finitions existent. La 02 Core, à 35 995 €, réunit un moteur arrière de 272 ch, une batterie NCM de 66 kWh, 435 km WLTP et 17,6 kWh/100 km, des jantes de 19 pouces et un chargeur de 11 kW. La 02 More ajoute les jantes de 20 pouces, le chargeur de 22 kW, le système audio Harman Kardon à 14 haut-parleurs, la caméra à 360° et les sièges électriques à mémoire, pour 445 km WLTP. Les performances tranchent dans cette gamme de prix : 0 à 100 km/h en 5,5 secondes. La recharge rapide accepte 150 kW, soit 30 minutes de 10 à 80 %, et la charge complète sur 11 kW prend 7h30. Le coffre de 410 litres, complété par un petit coffre avant de 15 litres, reste dans la moyenne. Lynk & Co affiche aussi un loyer à partir de 499 € TTC par mois. La 02 n'est pas sur la liste ADEME du score environnemental et ne touche pas la prime coup de pouce. Elle convient aux conducteurs qui veulent un crossover vif et bien fini à prix contenu.`,
+    pointsForts: [
+      "272 ch et 0 à 100 km/h en 5,5 s pour 35 995 €",
+      "Batterie NCM de 66 kWh, 435 km WLTP",
+      "Propulsion arrière",
+      "Finition More avec chargeur 22 kW et Harman Kardon",
+      "Remorquage jusqu'à 1 600 kg",
+    ],
+    pointsFaibles: [
+      "Non éligible à la prime coup de pouce",
+      "Consommation de 17,6 kWh/100 km",
+      "Coffre de 410 litres",
+      "Chargeur 11 kW seulement en finition Core (7h30)",
+      "Réseau de distribution restreint en France",
+    ],
+    source: "https://www.lynkco.com/fr-fr/cars/02",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── XPENG P7+ ───
+  {
+    slug: "xpeng-p7-plus",
+    modele: "Xpeng P7+",
+    marque: "Xpeng",
+    marqueSlug: "xpeng",
+    prixBase: 45990,
+    prixOccasion: null,
+    autonomieWLTP: 455,
+    autonomieReelle: 365,
+    batterieKwh: 61.7,
+    conso: 15.2,
+    puissanceCh: 245,
+    puissanceKw: 180,
+    chargeRapideKw: 350,
+    tempsChargeRapide: "12 min (10-80 %)",
+    tempsChargeAC: "7h30 (5-100 % sur 11 kW)",
+    coffre: 573,
+    poids: 1999,
+    longueur: 5071,
+    segment: "berline",
+    origine: "EU",
+    aidesEligible: false,
+    note: 8,
+    tags: ["berline", "800V", "charge-ultra-rapide", "familiale"],
+    annee: 2026,
+    description: `La Xpeng P7+ est une grande berline à hayon de 5,07 m, vendue en France depuis 2026 et assemblée en Europe à Graz, en Autriche. Elle vise d'abord la Tesla Model 3, la BYD Seal et la Volkswagen ID.7, avec un argument que peu de rivales offrent à ce prix : une architecture 800 V capable de passer de 10 à 80 % en 12 minutes sur une borne de 350 kW et plus. La version Autonomie Standard, à 45 990 €, associe une batterie LFP de 61,7 kWh à un moteur arrière de 245 ch : 455 km WLTP et 15,2 kWh/100 km. L'Autonomie Étendue, à 49 990 €, atteint 530 km, et la Performance à quatre roues motrices, à 53 990 €, annonce 500 km. Les sièges premium sont de série partout, les jantes de 20 pouces à partir de l'Autonomie Étendue ; l'attelage électrique coûte 1 190 € et la peinture métallisée 800 €. Le coffre est la vraie surprise : 573 litres, 1 931 litres sièges rabattus. Le poids frôle les 2 tonnes (1 999 kg) et le chargeur embarqué se limite à 11 kW, soit 7h30 pour une charge complète. La garantie atteint 7 ans ou 160 000 km, et 8 ans pour la batterie. La P7+ n'est pas sur la liste ADEME du score environnemental. Elle s'adresse aux gros rouleurs qui veulent une berline spacieuse dont les arrêts recharge restent très courts.`,
+    pointsForts: [
+      "Charge 10-80 % en 12 min grâce à l'architecture 800 V",
+      "Coffre de 573 litres, 1 931 litres sièges rabattus",
+      "Berline de 5,07 m à partir de 45 990 €",
+      "Garantie 7 ans ou 160 000 km, batterie 8 ans",
+      "Assemblée en Europe (Graz, Autriche)",
+    ],
+    pointsFaibles: [
+      "455 km WLTP seulement en Autonomie Standard",
+      "Non éligible à la prime coup de pouce",
+      "Près de 2 tonnes à vide (1 999 kg)",
+      "Chargeur embarqué limité à 11 kW",
+      "Gabarit de 5,07 m peu pratique en ville",
+    ],
+    source: "https://www.xpeng.com/fr/model/p7plus",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── LEAPMOTOR B05 ───
+  {
+    slug: "leapmotor-b05",
+    modele: "Leapmotor B05",
+    marque: "Leapmotor",
+    marqueSlug: "leapmotor",
+    prixBase: 26400,
+    prixOccasion: null,
+    autonomieWLTP: 401,
+    autonomieReelle: 320,
+    batterieKwh: 56.2,
+    conso: 15.8,
+    puissanceCh: 218,
+    puissanceKw: 160,
+    chargeRapideKw: 140,
+    tempsChargeRapide: "24 min (10-80 %)",
+    tempsChargeAC: "5h20 (0-100 % sur 11 kW)",
+    coffre: 345,
+    poids: 1749,
+    longueur: 4430,
+    segment: "compacte",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 8,
+    tags: ["compacte", "pas-cher", "chinoise", "sportive"],
+    annee: 2026,
+    description: `La Leapmotor B05 est une compacte électrique au style de coupé, vendue en France par le réseau Stellantis depuis l'ouverture des commandes le 13 mai 2026. Longue de 4,43 m et large de 1,88 m, avec des portes sans encadrement, elle vise les MG4, Volkswagen ID.3, Renault Mégane E-Tech et Cupra Born. Son architecture se distingue dans cette gamme de prix : propulsion arrière, répartition des masses 50/50 et 218 ch, pour un 0 à 100 km/h en 6,7 secondes. Le site Leapmotor France affiche aujourd'hui la version d'entrée Look Pro, batterie de 56,2 kWh, à 26 400 € : 401 km WLTP et 15,8 kWh/100 km. La batterie ProMax de 67,1 kWh porte l'autonomie à 482 km. En recharge rapide, la B05 accepte 140 kW avec la petite batterie et 168 kW avec la grande, pour un 10 à 80 % en 24 et 27 minutes. L'équipement comprend un écran central de 14,6 pouces, un combiné de 8,8 pouces, un toit panoramique avec store électrique et des sièges arrière inclinables jusqu'à 27 degrés. Le coffre de 345 litres reste en retrait, mais il monte à 1 400 litres banquette rabattue. La B05 n'est pas sur la liste ADEME du score environnemental et ne touche donc pas la prime coup de pouce. Elle s'adresse aux conducteurs qui cherchent une compacte dynamique, rapide à recharger, pour moins de 30 000 €.`,
+    pointsForts: [
+      "218 ch et propulsion arrière à partir de 26 400 €",
+      "Charge 10-80 % en 24 min jusqu'à 140 kW",
+      "482 km WLTP avec la batterie ProMax de 67,1 kWh",
+      "Toit panoramique et écran de 14,6 pouces de série",
+      "Distribuée en France par Stellantis",
+    ],
+    pointsFaibles: [
+      "Coffre de 345 litres seulement",
+      "Non éligible à la prime coup de pouce",
+      "1 749 kg pour une compacte",
+      "Consommation de 15,8 kWh/100 km",
+      "Chargeur embarqué limité à 11 kW",
+    ],
+    source: "https://www.leapmotor.net/fr-fr/models/b05",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── SMART #5 ───
+  {
+    slug: "smart-5",
+    modele: "Smart #5",
+    marque: "Smart",
+    marqueSlug: "smart",
+    prixBase: 52105,
+    prixOccasion: null,
+    autonomieWLTP: 465,
+    autonomieReelle: 370,
+    batterieKwh: 76,
+    conso: 18.5,
+    puissanceCh: 340,
+    puissanceKw: 250,
+    chargeRapideKw: 150,
+    tempsChargeRapide: "30 min (10-80 %)",
+    tempsChargeAC: "8h30 (10-100 % sur 11 kW)",
+    coffre: 630,
+    poids: 2200,
+    longueur: 4695,
+    segment: "SUV-familial",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "familiale", "chinoise"],
+    annee: 2025,
+    description: `Le Smart #5 est le plus grand modèle de Smart, un SUV familial de 4,695 m aux formes carrées, loin des citadines qui ont fait la marque. Il se mesure aux Tesla Model Y, Kia EV5, Skoda Enyaq et Volvo EX40. Le prix catalogue d'entrée est de 52 105 €, frais de transport et plaques inclus ; Smart y retranche une remise de 6 000 € jusqu'au 15 décembre 2026. Cette version Pro reçoit la batterie de 76 kWh et 340 ch : 465 km WLTP pour 18,5 kWh/100 km, avec une recharge rapide de 150 kW (10 à 80 % en 30 minutes) et un chargeur de 11 kW qui demande 8h30 de 10 à 100 %. Les versions supérieures changent de catégorie : batterie de 100 kWh acceptant 400 kW pour un 10 à 80 % en 18 minutes, chargeur de 22 kW et jusqu'à 590 km WLTP en Pro+ et Premium, puis 588 ch en Premium AWD et 646 ch en Brabus. Le volume intérieur est l'atout principal : 630 litres de coffre, 1 530 litres banquette rabattue, plus un coffre avant de 72 litres. Le poids dépasse 2,2 tonnes et le prix d'entrée excède 47 000 € : le #5 n'est pas éligible à la prime coup de pouce et ne figure pas sur la liste ADEME. Il convient aux familles qui veulent un très grand coffre et une recharge rapide, en visant de préférence les versions 100 kWh.`,
+    pointsForts: [
+      "Coffre de 630 litres plus 72 litres à l'avant",
+      "Versions 100 kWh : 400 kW et 10-80 % en 18 min",
+      "Jusqu'à 590 km WLTP en Pro+ et Premium",
+      "340 ch dès la version d'entrée",
+      "Gabarit familial de 4,695 m",
+    ],
+    pointsFaibles: [
+      "Prix d'entrée de 52 105 €, non éligible à la prime coup de pouce",
+      "Version Pro limitée à 150 kW et 11 kW",
+      "Consommation de 18,5 kWh/100 km",
+      "Plus de 2,2 tonnes",
+      "8h30 pour une charge complète en Pro",
+    ],
+    source: "https://fr.smart.com/fr/models/hashtag-five/",
+    dateMAJ: "2026-12-11",
+  },
+  // ─── GEELY E5 ───
+  {
+    slug: "geely-e5",
+    modele: "Geely E5",
+    marque: "Geely",
+    marqueSlug: "geely",
+    prixBase: 37990,
+    prixOccasion: null,
+    autonomieWLTP: 430,
+    autonomieReelle: 345,
+    batterieKwh: 60.2,
+    conso: 15.8,
+    puissanceCh: 218,
+    puissanceKw: 160,
+    chargeRapideKw: 120,
+    tempsChargeRapide: "34 min (10-80 %)",
+    tempsChargeAC: "6h05 (10-100 % sur 11 kW)",
+    coffre: 461,
+    poids: 1790,
+    longueur: 4620,
+    segment: "SUV-familial",
+    origine: "Chine",
+    aidesEligible: false,
+    note: 7,
+    tags: ["SUV", "familiale", "chinoise"],
+    annee: 2026,
+    description: `Le Geely E5, appelé EX5 sur d'autres marchés, est le SUV familial électrique de Geely en France. Long de 4,62 m, il vise les Kia EV5, Skoda Enyaq, BYD Sealion 7 et Volkswagen ID.4 à un prix nettement inférieur. Les tarifs publics du 28 avril 2026 placent la finition Pro à 37 990 €, la Pro+ à 39 990 € et la Max+ à 41 990 €, la peinture métallisée coûtant 750 €. La version Pro associe une batterie LFP de 60,2 kWh à un moteur avant de 160 kW (218 ch) : 430 km WLTP et 15,8 kWh/100 km, pour un 0 à 100 km/h en 6,9 secondes. La Pro+ passe à 68,4 kWh et 475 km WLTP, la meilleure autonomie de la gamme. En recharge rapide, la Pro accepte 120 kW et passe de 30 à 80 % en 20 minutes selon Geely, soit environ 34 minutes de 10 à 80 % ; le chargeur de 11 kW demande un peu plus de 6 heures. Le coffre de 461 litres reste correct sans égaler celui du Kia EV5. L'habitacle mise sur le toit panoramique avec store et un équipement fourni dès la version d'entrée. Le E5 n'est pas sur la liste ADEME du score environnemental et ne touche donc pas la prime coup de pouce. Il convient aux familles qui veulent un SUV électrique de 4,6 m sous 40 000 €.`,
+    pointsForts: [
+      "SUV familial de 4,62 m à 37 990 €",
+      "475 km WLTP en Pro+ pour 39 990 €",
+      "Consommation de 15,8 kWh/100 km en Pro",
+      "0 à 100 km/h en 6,9 s",
+      "Écart de prix réduit entre finitions (4 000 € de Pro à Max+)",
+    ],
+    pointsFaibles: [
+      "Non éligible à la prime coup de pouce",
+      "Recharge rapide limitée à 120 kW en Pro",
+      "Coffre de 461 litres",
+      "Marque nouvelle en France, valeur de revente inconnue",
+      "1 790 kg à vide",
+    ],
+    source: "https://www.geelyauto.fr/models/geely-e5-electric-suv",
+    dateMAJ: "2026-12-11",
   },
 ];
 
@@ -6341,7 +8147,7 @@ export function getModelesByTag(tag: string): Modele[] {
 
 export function getAlternatives(modele: Modele, count = 4): Modele[] {
   return modeles
-    .filter((m) => m.slug !== modele.slug && m.segment === modele.segment)
+    .filter((m) => m.slug !== modele.slug && m.segment === modele.segment && m.statut !== "arrete")
     .sort((a, b) => Math.abs(a.prixBase - modele.prixBase) - Math.abs(b.prixBase - modele.prixBase))
     .slice(0, count);
 }

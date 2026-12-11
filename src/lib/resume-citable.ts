@@ -10,8 +10,8 @@ const euro = (n: number) => `${n.toLocaleString("fr-FR")} €`;
 
 export function resumeModele(m: Modele): string {
   const conso100 = m.conso.toLocaleString("fr-FR");
-  const coutRecharge = Math.round((m.batterieKwh * 0.2519) * 100) / 100;
-  const coutAuxCent = Math.round(m.conso * 0.2519 * 100) / 100;
+  const coutRecharge = Math.round((m.batterieKwh * 0.2001) * 100) / 100;
+  const coutAuxCent = Math.round(m.conso * 0.2001 * 100) / 100;
   const ecart = Math.round(((m.autonomieWLTP - m.autonomieReelle) / m.autonomieWLTP) * 100);
   const occasion = m.prixOccasion
     ? ` D'occasion, elle se négocie autour de ${euro(m.prixOccasion)}.`
@@ -29,7 +29,10 @@ export function resumeModele(m: Modele): string {
     `tarif réglementé à environ ${coutAuxCent.toLocaleString("fr-FR")} € aux 100 km, et ` +
     `${coutRecharge.toLocaleString("fr-FR")} € pour une charge complète à domicile. ` +
     `Sur borne rapide, elle accepte ${m.chargeRapideKw} kW, ce qui donne ${m.tempsChargeRapide} ; ` +
-    `sur une prise murale, ${m.tempsChargeAC}. Le prix neuf démarre à ${euro(m.prixBase)} hors options.` +
+    `sur une prise murale, ${m.tempsChargeAC}. ` +
+    (m.statut === "arrete"
+      ? `Elle n'est plus vendue neuve ; son dernier prix catalogue était de ${euro(m.prixBase)} hors options.`
+      : `Le prix neuf démarre à ${euro(m.prixBase)} hors options.`) +
     occasion + aides
   );
 }
@@ -61,8 +64,8 @@ export function resumeComparatif(a: Modele, b: Modele): string {
   const ecartAuto = Math.abs(a.autonomieReelle - b.autonomieReelle);
   const plusSobre = a.conso <= b.conso ? a : b;
   const plusRapide = a.chargeRapideKw >= b.chargeRapideKw ? a : b;
-  const coutA = Math.round(a.conso * 0.2519 * 100) / 100;
-  const coutB = Math.round(b.conso * 0.2519 * 100) / 100;
+  const coutA = Math.round(a.conso * 0.2001 * 100) / 100;
+  const coutB = Math.round(b.conso * 0.2001 * 100) / 100;
   return (
     `La ${a.modele} démarre à ${euro(a.prixBase)} et la ${b.modele} à ` +
     `${euro(b.prixBase)}, soit ${euro(ecartPrix)} d'écart en faveur de la ${moinsCher.modele}. ` +

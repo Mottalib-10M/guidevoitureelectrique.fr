@@ -12,13 +12,13 @@ const euro = (n: number) =>
 export default function CarteModele({ modele }: { modele: Modele }) {
   return (
     <Link href={`/modeles/${modele.slug}/`} className="carte-modele">
-      {modele.statut === "a-venir" && (
+      {(modele.statut === "a-venir" || modele.statut === "arrete") && (
         <div
           style={{
             position: "absolute",
             top: 10,
             left: 10,
-            background: "var(--warn, #d98a1f)",
+            background: modele.statut === "arrete" ? "#5f6368" : "var(--warn, #d98a1f)",
             color: "#fff",
             fontSize: 11,
             fontWeight: 700,
@@ -29,7 +29,7 @@ export default function CarteModele({ modele }: { modele: Modele }) {
             zIndex: 1,
           }}
         >
-          À venir
+          {modele.statut === "arrete" ? "Arrêté" : "À venir"}
         </div>
       )}
       <div className="carte-modele-badge">{modele.note}/10</div>

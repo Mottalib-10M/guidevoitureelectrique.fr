@@ -2,5 +2,10 @@
   {"page": "/outils/simulateur-cout-recharge/", "chiffre": "Tarif réglementé de l'électricité au 1er février 2027 (prix du kWh Base et heures creuses)", "source": "délibération de la CRE, Journal officiel", "relireLe": "2027-01-20"},
   {"page": "/", "chiffre": "Fiscalité automobile 2027 (malus, taxes) : loi de finances pour 2027", "source": "Journal officiel, legifrance.gouv.fr", "relireLe": "2027-01-05"},
   {"page": "/acheter/aides-et-bonus/", "chiffre": "Leasing social, édition 2027 : annonce ou non", "source": "service-public.gouv.fr F39280, ecologie.gouv.fr", "relireLe": "2027-01-15"},
-  {"page": "/modeles/ferrari-luce/", "chiffre": "Prix et caractéristiques de série", "source": "ferrari.com", "relireLe": "2027-03-01"}
+  {"page": "/modeles/ferrari-luce/", "chiffre": "Prix et caractéristiques de série", "source": "ferrari.com", "relireLe": "2027-03-01"},
+  {"page": "/modeles/nissan-pixo/", "chiffre": "Début des livraisons (annoncé début 2027) et prix catalogue au lancement", "source": "nissan.fr", "relireLe": "2027-02-01"},
+  {"page": "/modeles/bmw-ix4/", "chiffre": "Lancement commercial (annoncé en mars 2027) et tarif définitif", "source": "bmw.fr, communiqué BMW France", "relireLe": "2027-03-15"},
+  {"page": "/modeles/bmw-ix5/", "chiffre": "Lancement commercial (annoncé en mars 2027) et tarif définitif", "source": "bmw.fr, communiqué BMW France", "relireLe": "2027-03-15"},
+  {"page": "/modeles/", "chiffre": "Tarifs constructeurs de janvier 2027 et nouvelle version de la liste ADEME du score environnemental (prime coup de pouce)", "source": "sites constructeurs France, data.ademe.fr (bonus-ecologique-score-environnemental)", "relireLe": "2027-01-20"},
+  {"page": "/acheter/leasing-social-100-euros/", "chiffre": "Liste des modèles éligibles au leasing social pour 2027", "source": "ecologie.gouv.fr/leasing-social", "relireLe": "2027-01-15"}
 ]

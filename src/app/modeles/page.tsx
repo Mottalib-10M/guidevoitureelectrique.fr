@@ -11,7 +11,7 @@ import AuteurBio from "@/components/AuteurBio";
 export const metadata: Metadata = buildMetadata({
   title: "Voitures électriques 2026 : tous les modèles en France",
   description:
-    modeles.length +
+    modeles.filter((m) => m.statut !== "arrete").length +
     " modèles de voitures électriques vendus en France : prix, autonomie réelle, recharge rapide et aides. Fiches techniques et comparatif gratuit en 2026.",
   path: "/modeles/",
 });

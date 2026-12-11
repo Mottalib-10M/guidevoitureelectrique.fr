@@ -661,7 +661,7 @@ export const pagesGuides: PageGuide[] = [
 
 <h3>La voiture électrique à moins de 20 000 euros</h3>
 
-<p>L'enjeu majeur pour 2026-2027 est l'arrivée de véhicules électriques à moins de 20 000 euros au prix catalogue. La Renault Twingo E-Tech (attendue pour 2026 à environ 20 000 euros), la Volkswagen ID.1 et la Citroën ë-C3 en version allégée ciblent ce segment crucial pour la démocratisation de l'électrique. Diminués de la prime coup de pouce CEE, ces véhicules pourraient devenir compétitifs avec les citadines thermiques d'occasion.</p>
+<p>L'enjeu majeur pour 2026-2027 est l'arrivée de véhicules électriques à moins de 20 000 euros au prix catalogue. La Renault Twingo E-Tech (vendue depuis 2026 à 19 490 euros avant prime), la Volkswagen ID.1 et la Citroën ë-C3 en version allégée ciblent ce segment crucial pour la démocratisation de l'électrique. Diminués de la prime coup de pouce CEE, ces véhicules pourraient devenir compétitifs avec les citadines thermiques d'occasion.</p>
 
 <h3>Le marché de l'occasion se structure</h3>
 

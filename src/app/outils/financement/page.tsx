@@ -63,12 +63,12 @@ export default function PageFinancement() {
             style={{
               width: "100%",
               maxWidth: 480,
-              padding: "12px 16px",
+              padding: "12px 10px",
               borderRadius: 12,
               border: "1.5px solid var(--line)",
               background: "var(--field)",
               color: "var(--ink)",
-              fontSize: 15,
+              fontSize: 14, // « Porsche Taycan Cross Turismo, 118 900 € » tient à 390 px
               fontWeight: 600,
               fontFamily: "inherit",
               cursor: "pointer",

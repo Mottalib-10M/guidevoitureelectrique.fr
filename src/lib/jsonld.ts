@@ -29,10 +29,12 @@ export function vehicleJsonLd(modele: Modele) {
       price: modele.prixBase,
       availability: modele.statut === "a-venir"
         ? "https://schema.org/PreOrder"
-        : "https://schema.org/InStock",
+        : modele.statut === "arrete"
+          ? "https://schema.org/Discontinued"
+          : "https://schema.org/InStock",
       url: `https://guidevoitureelectrique.fr/modeles/${modele.slug}/`,
     },
-    image: `https://guidevoitureelectrique.fr/images/modeles/${modele.slug}.jpg`,
+    image: "https://guidevoitureelectrique.fr/og-default.jpg",
     description: modele.description.slice(0, 300),
     url: `https://guidevoitureelectrique.fr/modeles/${modele.slug}/`,
   };

@@ -13,6 +13,9 @@ import CarteModele from "@/components/CarteModele";
 import AuteurBio from "@/components/AuteurBio";
 import { dec } from "@/lib/format";
 import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, eur } from "@/data/aides-2026";
+// Règle de l'éditeur : on ne retitre jamais une page existante. Titres servis au 2026-12-11, figés ;
+// une fiche ajoutée ensuite prend le titre calculé.
+import TITRES_FIGES from "@/data/titres-modeles.json";
 
 function formatChargeTime(hours: number): string {
   if (hours < 1) {
@@ -43,7 +46,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const isAVenir = m.statut === "a-venir";
 
   const km = `${m.autonomieReelle} km`;
-  const title = isAVenir
+  const titreFige = (TITRES_FIGES as Record<string, string>)[m.slug];
+  const title = titreFige ?? (isAVenir
     ? fit(`${m.modele} ${m.sortiePrevue ?? m.annee}`, [
         ` : prix estimé ${euro}, date de sortie et fiche`,
         ` : prix estimé ${euro}, sortie et fiche`,
@@ -62,8 +66,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ` 2026 : prix dès ${euro}`,
         ` 2026 : prix et autonomie`,
         ` : prix et avis 2026`,
-      ], TITLE_RANGE, "titre");
-  const description = isAVenir
+      ], TITLE_RANGE, "titre"));
+  const description = m.statut === "arrete"
+    ? fit(`${m.modele}, plus vendue neuve : dernier prix ${euro}, ${km} réels, batterie ${dec(m.batterieKwh)} kWh.`, [
+        ` Fiche technique complète, points à vérifier en occasion et modèles qui la remplacent.`,
+        ` Fiche technique, points à vérifier en occasion et modèles qui la remplacent.`,
+        ` Fiche technique, points à vérifier en occasion et modèles de remplacement.`,
+        ` Fiche technique, contrôles avant achat d'occasion et remplaçantes.`,
+        ` Fiche technique, achat en occasion et modèles qui la remplacent.`,
+        ` Fiche technique, achat d'occasion et modèles de remplacement.`,
+        ` Fiche technique, occasion et modèles qui la remplacent.`,
+        ` Fiche technique, occasion et modèles de remplacement.`,
+        ` Fiche technique et modèles qui la remplacent.`,
+        ` Fiche technique, occasion et remplaçantes.`,
+        ` Fiche technique et remplaçantes.`,
+        ` Fiche et remplaçantes.`,
+      ], DESC_RANGE, "description")
+    : isAVenir
     ? fit(`${m.modele} : prix estimé ${euro}, ${km} d'autonomie réelle, sortie ${m.sortiePrevue ?? m.annee}.`, [
         ` Fiche technique, alternatives déjà disponibles et financement en LOA ou LLD.`,
         ` Fiche technique, alternatives disponibles et financement LOA ou LLD.`,
@@ -106,6 +125,8 @@ function getFaqs(m: ReturnType<typeof getModeleBySlug>) {
       question: `Quel est le prix de la ${m.modele} ?`,
       answer: isAVenir
         ? `Le prix de la ${m.modele} est estimé à environ ${euro(m.prixBase)}. Ce tarif reste provisoire et sera confirmé à l'approche du lancement commercial${m.sortiePrevue ? `, prévu en ${m.sortiePrevue}` : ""} ; les grilles définitives s'écartent souvent de quelques centaines d'euros des annonces initiales. ${m.aidesEligible ? `Ce modèle devrait entrer dans le champ de la prime coup de pouce CEE, dont le montant n'est pas fixé par l'État : il dépend de l'offre de l'entreprise qui la verse et de vos revenus.` : "Ce modèle ne devrait pas ouvrir droit à la prime coup de pouce CEE, compte tenu de son score environnemental ou de son prix."} S'y ajouteront l'assurance, la carte grise et, le cas échéant, l'installation d'une wallbox.`
+        : m.statut === "arrete"
+        ? `La ${m.modele} n'est plus vendue neuve en France ; son dernier prix catalogue était de ${euro(m.prixBase)}.${m.prixOccasion ? ` En occasion, comptez à partir de ${euro(m.prixOccasion)}.` : ""} Les exemplaires encore en stock chez les concessionnaires se négocient au cas par cas. Avant un achat d'occasion, demandez le certificat d'état de santé de la batterie (SOH) et vérifiez la garantie constructeur restante, souvent 8 ans ou 160 000 km sur la batterie.`
         : `La ${m.modele} est disponible à partir de ${euro(m.prixBase)} en neuf.${m.prixOccasion ? ` En occasion, comptez à partir de ${euro(m.prixOccasion)}, soit environ ${Math.round((1 - m.prixOccasion / m.prixBase) * 100)}\u00a0% de moins.` : ""} ${m.aidesEligible ? `La prime coup de pouce CEE, qui a remplacé le bonus écologique le ${COUP_DE_POUCE.depuis}, peut venir en déduction : son montant dépend de l'offre de l'entreprise qui la verse et de vos revenus.` : "Ce modèle n'ouvre pas droit à la prime coup de pouce CEE, son score environnemental ou son prix l'en excluant."} À ce montant s'ajoutent l'assurance, la carte grise, gratuite pour un véhicule électrique dans la plupart des régions, et l'éventuelle installation d'une wallbox, entre 1\u00a0200 et 1\u00a0800\u00a0€ posée.`,
     },
     {
@@ -250,13 +271,34 @@ export default async function PageModele({ params }: Props) {
           </div>
         )}
 
+        {/* ─── BANDEAU "ARRÊTÉ" ──────────────────────────────────── */}
+        {m.statut === "arrete" && (
+          <div
+            style={{
+              background: "#f3f4f6",
+              border: "1.5px solid #c7cbd1",
+              borderRadius: 12,
+              padding: "16px 20px",
+              marginBottom: 24,
+            }}
+          >
+            <strong style={{ color: "#1f2937", fontSize: 15 }}>
+              Modèle arrêté : plus vendu neuf en France
+            </strong>
+            <p style={{ margin: "4px 0 0", fontSize: 13, color: "#374151", lineHeight: 1.45 }}>
+              {m.marque} ne le propose plus à la commande. Le prix indiqué est le dernier prix catalogue ;
+              la fiche reste utile pour un achat d&apos;occasion. Les alternatives plus bas sont en vente.
+            </p>
+          </div>
+        )}
+
         {/* ─── ENCADRÉ VERDICT ──────────────────────────────────── */}
         <div className="encadre-verdict">
           <h2>Fiche en bref</h2>
           <div className="encadre-verdict-grid">
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">{euro(m.prixBase)}</div>
-              <div className="encadre-verdict-lbl">Prix neuf</div>
+              <div className="encadre-verdict-lbl">{m.statut === "arrete" ? "Dernier prix neuf" : "Prix neuf"}</div>
             </div>
             {m.prixOccasion && (
               <div className="encadre-verdict-item">
@@ -304,8 +346,13 @@ export default async function PageModele({ params }: Props) {
 
           <h2>Prix neuf et occasion</h2>
           <p>
-            La {m.modele} est disponible à partir de <strong>{euro(m.prixBase)}</strong> en
-            neuf (tarif constructeur, hors options).
+            {m.statut === "arrete" ? (
+              <>La {m.modele} n&apos;est plus vendue neuve ; son dernier prix catalogue était
+                de <strong>{euro(m.prixBase)}</strong> (hors options).</>
+            ) : (
+              <>La {m.modele} est disponible à partir de <strong>{euro(m.prixBase)}</strong> en
+                neuf (tarif constructeur, hors options).</>
+            )}
             {m.aidesEligible && (
               <>{" "}La prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue,
                 vient en déduction.</>

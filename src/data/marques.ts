@@ -462,7 +462,7 @@ export const marques: Marque[] = [
 
 <h3>Positionnement sur le marché français</h3>
 <p>Tesla est le troisième constructeur de véhicules électriques en France derrière Renault et Peugeot, mais le premier en termes de notoriété et de désirabilité. Le Model Y et le Model 3 figurent systématiquement dans le top 5 des véhicules électriques les plus vendus en France. La marque bénéficie d'une communauté de fans engagée et d'une couverture médiatique abondante.</p>
-<p>Cependant, Tesla fait face à des vents contraires en France et en Europe depuis 2024, avec une baisse de ses ventes liée à la concurrence croissante (Hyundai, Kia, BYD), à la polémique autour d'Elon Musk et à la pression tarifaire des constructeurs chinois. Le Model Y Juniper (restyling 2025) est attendu pour relancer les ventes.</p>
+<p>Cependant, Tesla fait face à des vents contraires en France et en Europe depuis 2024, avec une baisse de ses ventes liée à la concurrence croissante (Hyundai, Kia, BYD), à la polémique autour d'Elon Musk et à la pression tarifaire des constructeurs chinois. Le Model Y restylé (Juniper), vendu depuis 2025 à partir de 40 990 € en propulsion, porte désormais l'essentiel des ventes de la marque.</p>
 
 <h3>Perspectives et modèles à venir</h3>
 <ul>
@@ -1142,7 +1142,7 @@ export const marques: Marque[] = [
 <ul>
 <li><strong>Leapmotor T03</strong> : micro-citadine électrique de 3,62 m, équivalent de la Fiat 500e ou de la Dacia Spring. Équipée d'une batterie LFP de 37,3 kWh offrant une autonomie d'environ 265 km WLTP. Malgré ses dimensions compactes, la T03 surprend par son niveau d'équipement : écran tactile 10,1 pouces, toit panoramique, radar de recul et sièges chauffants. Prix à partir d'environ 18 900 €, ce qui en fait l'une des voitures électriques les plus abordables du marché français. Assemblée en Pologne.</li>
 <li><strong>Leapmotor C10</strong> : SUV familial de taille moyenne (4,74 m), concurrent des Hyundai Kona, Volkswagen ID.4 et Skoda Enyaq. Batterie de 69,9 kWh offrant une autonomie d'environ 420 km WLTP. Motorisation de 231 ch en propulsion arrière. Intérieur spacieux avec un coffre de 435 litres. Équipement de série généreux comprenant un écran central de 14,6 pouces, sièges en similicuir, caméra 360° et de nombreuses aides à la conduite. Prix à partir d'environ 36 400 €. Assemblé en Pologne.</li>
-<li><strong>Leapmotor B10</strong> : SUV compact attendu en 2025, positionné sous le C10. Ce modèle de 4,46 m ciblera le cœur du marché des SUV électriques compacts, avec un prix d'attaque qui devrait se situer autour de 28 000 à 30 000 €.</li>
+<li><strong>Leapmotor B10</strong> : SUV compact vendu depuis 2025, positionné sous le C10. Long de 4,51 m, il vise le cœur du marché des SUV électriques compacts, à partir de 29 900 € en Life Pro, et il est désormais produit en Europe.</li>
 <li><strong>Leapmotor C16</strong> : grand SUV 7 places, prévu pour une commercialisation européenne en 2025-2026. Ce modèle viendra compléter la gamme par le haut avec un gabarit familial et un prix qui devrait rester très compétitif.</li>
 </ul>
 
@@ -1190,7 +1190,7 @@ export const marques: Marque[] = [
 <h3>Perspectives et modèles à venir</h3>
 <p>Leapmotor prépare une offensive produit ambitieuse pour les prochaines années :</p>
 <ul>
-<li><strong>Leapmotor B10 (2025)</strong> : SUV compact qui viendra combler le segment stratégique entre la T03 et le C10.</li>
+<li><strong>Leapmotor B10</strong> : SUV compact vendu en France à partir de 29 900 €, placé entre la T03 et le C10.</li>
 <li><strong>Leapmotor C16 (2025-2026)</strong> : grand SUV 7 places pour les familles nombreuses.</li>
 <li><strong>Élargissement de la production européenne</strong> : Stellantis envisage d'assembler des modèles Leapmotor dans d'autres usines européennes du groupe pour augmenter les volumes et réduire les coûts logistiques.</li>
 <li><strong>Développement de la gamme B</strong> : une nouvelle famille de véhicules compacts et abordables est en préparation pour répondre à la demande européenne de véhicules électriques accessibles.</li>
@@ -1227,7 +1227,7 @@ export const marques: Marque[] = [
 <ul>
 <li><strong>Xpeng G6</strong> : SUV coupé de 4,75 m, concurrent direct du Tesla Model Y. Équipé d'une batterie LFP de 66 kWh (Standard Range) ou NMC de 87,5 kWh (Long Range). Autonomie jusqu'à 570 km WLTP en version Long Range. Architecture 800V avec recharge ultra-rapide jusqu'à 280 kW, permettant un passage de 10 à 80 % en environ 20 minutes. Moteur arrière de 296 ch (version Standard) ou bi-moteur de 487 ch (version Performance). Prix à partir d'environ 42 000 € en France.</li>
 <li><strong>Xpeng G9</strong> : grand SUV premium de 4,89 m, positionné face au BMW iX et au Mercedes EQE SUV. Batterie NMC de 98 kWh, autonomie jusqu'à 570 km WLTP. Architecture 800V avec charge jusqu'à 300 kW. Moteur de 313 ch en propulsion ou bi-moteur de 551 ch en transmission intégrale. Suspension pneumatique adaptative et intérieur premium. Prix à partir d'environ 57 000 € en France.</li>
-<li><strong>Xpeng P7+</strong> : berline fastback mise à jour, rivale de la Tesla Model 3. Design épuré, Cx aérodynamique exceptionnel et autonomie parmi les meilleures de sa catégorie. Attendue en Europe courant 2025-2026.</li>
+<li><strong>Xpeng P7+</strong> : berline fastback mise à jour, rivale de la Tesla Model 3. Design épuré, Cx aérodynamique exceptionnel et autonomie parmi les meilleures de sa catégorie. Vendue en France à partir de 45 990 €.</li>
 <li><strong>Xpeng Mona M03</strong> : berline compacte abordable développée par la sous-marque Mona. Positionnée à un prix d'attaque très compétitif, elle pourrait être le premier véhicule Xpeng véritablement accessible en Europe.</li>
 </ul>
 
@@ -1327,7 +1327,7 @@ export const marques: Marque[] = [
 <li><strong>Zeekr 001</strong> : le modèle fondateur de la marque. Format shooting brake (break de chasse) de 4,97 m, un gabarit original qui se démarque radicalement de la concurrence. Motorisation bi-moteur de 544 ch (version Performance) ou mono-moteur de 310 ch (version Long Range). Batterie CATL Qilin de 100 kWh avec technologie CTP 3.0 (Cell-to-Pack de 3e génération), offrant une autonomie allant jusqu'à 620 km WLTP. Charge ultra-rapide 800V jusqu'à 360 kW, permettant de passer de 10 à 80 % en environ 15 minutes. Suspension pneumatique adaptative de série. Prix à partir d'environ 49 000 € en France.</li>
 <li><strong>Zeekr 007</strong> : berline sportive de 4,87 m, rivale des Tesla Model 3, BMW i4 et Polestar 2. Design épuré et aérodynamique (Cx 0,228), intérieur minimaliste avec un grand écran flottant de 15,05 pouces. Batterie de 75 à 100 kWh, autonomie jusqu'à 688 km WLTP. Charge 800V ultra-rapide. Prix attendu à partir de 45 000 € environ en Europe.</li>
 <li><strong>Zeekr X</strong> : SUV urbain compact de 4,43 m, positionné face au Volvo EX30 et au Smart #1. Format plus accessible et plus urbain que le 001. Batterie de 64 à 69 kWh, autonomie jusqu'à 440 km WLTP. Mono-moteur de 272 ch ou bi-moteur de 428 ch. Prix à partir d'environ 38 000 € en France.</li>
-<li><strong>Zeekr MIX</strong> : monospace/MPV compact innovant avec des portes coulissantes et un habitacle ultra-modulable. Un format original qui n'a pas d'équivalent direct sur le marché européen. Attendu en Europe courant 2025-2026.</li>
+<li><strong>Zeekr MIX</strong> : monospace/MPV compact innovant avec des portes coulissantes et un habitacle ultra-modulable. Un format original qui n'a pas d'équivalent direct sur le marché européen ; il n'est pas au catalogue français de Zeekr en décembre 2026.</li>
 </ul>
 
 <h3>Batteries CATL Qilin : la technologie de pointe</h3>
