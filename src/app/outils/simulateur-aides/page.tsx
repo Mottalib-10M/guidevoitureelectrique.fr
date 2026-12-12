@@ -209,7 +209,7 @@ export default function SimulateurAides() {
               </div>
               {calc.coupDePouce && calc.prime && (
                 <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 12, lineHeight: 1.5 }}>
-                  {`L'État ne fixe pas le montant : il dépend du vendeur. ${eur(calc.prime.montant)} est le montant ${calc.prime.detail}. D'autres vendeurs ou fournisseurs d'énergie peuvent proposer un autre montant : comparez avant de signer.`}
+                  {`L'État ne fixe pas le montant : il dépend du vendeur. La prime de ${eur(calc.prime.montant)} est celle ${calc.prime.detail}. D'autres vendeurs ou fournisseurs d'énergie peuvent proposer un autre montant : comparez avant de signer.`}
                 </p>
               )}
               {calc.coupDePouce && !calc.prime && (

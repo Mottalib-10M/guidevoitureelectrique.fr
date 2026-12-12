@@ -508,7 +508,12 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
       </div>
 
       {/* ─── GRILLE ────────────────────────────────────────────────── */}
-      {filtered.length > 0 ? (
+      {filtered.length === 1 && (
+        <p style={{ margin: "0 0 12px" }}>
+          <a href={`/modeles/${filtered[0].slug}/`} className="btn-primary">{`Voir la fiche ${filtered[0].modele} →`}</a>
+        </p>
+      )}
+      {filtered.length > 0 ? (
         <div className="grid-modeles">
           {filtered.map((m) => (
             <CarteModele key={m.slug} modele={m} />

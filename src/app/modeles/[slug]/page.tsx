@@ -324,7 +324,7 @@ export default async function PageModele({ params }: Props) {
           <h2>Fiche en bref</h2>
           <div className="encadre-verdict-grid">
             <div className="encadre-verdict-item">
-              <div className="encadre-verdict-val">{euro(m.prixBase)}</div>
+              <div className="encadre-verdict-val" style={m.statut === "arrete" ? { fontSize: "0.6em", color: "var(--muted)" } : undefined}>{euro(m.prixBase)}</div>
               <div className="encadre-verdict-lbl">{m.statut === "arrete" ? "Dernier prix neuf (pas un prix d'occasion)" : "Prix neuf"}</div>
             </div>
             {m.prixOccasion && (
@@ -343,7 +343,7 @@ export default async function PageModele({ params }: Props) {
               <div className="encadre-verdict-val">≈ {Math.round(m.autonomieReelle * 0.7)} km</div>
               <div className="encadre-verdict-lbl">Sur autoroute à 130 km/h</div>
             </div>
-            {m.chargeRapideKw > 0 && minutes10a80(m) !== null && (() => {
+            {m.statut !== "arrete" && m.chargeRapideKw > 0 && minutes10a80(m) !== null && (() => {
               // 600 km d'autoroute : départ plein (90 % utilisés), puis arrêts de 10 à 80 % (70 % de l'autonomie).
               const auto = m.autonomieReelle * 0.7;
               const arrets = (km: number) => Math.max(0, Math.ceil((km - auto * 0.9) / (auto * 0.7)));
