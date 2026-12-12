@@ -130,7 +130,8 @@ export default function SimulateurAides() {
           </h1>
           <p style={{ fontSize: 16, color: "var(--muted)", maxWidth: 640, lineHeight: 1.5 }}>
             Vérifiez à quelles aides vous avez droit en 2026 pour une voiture électrique : prime « coup de pouce » CEE
-            (qui remplace le bonus écologique) et leasing social.
+            (qui remplace le bonus écologique) et leasing social. Ces aides ne concernent que les voitures
+            neuves : pour une voiture d&apos;occasion, il n&apos;y a pas de prime nationale.
           </p>
         </header>
 

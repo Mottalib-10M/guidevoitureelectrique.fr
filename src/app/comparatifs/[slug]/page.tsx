@@ -94,6 +94,15 @@ function getFaqs(
   ];
 }
 
+/** Arrêts de recharge rapide (10→80 %) pour 700 km d'autoroute, départ batterie pleine : même calcul que la fiche. */
+function arrets700(m: Modele): string {
+  const t = minutes10a80(m);
+  if (m.chargeRapideKw <= 0 || t === null) return "non comparable";
+  const auto = m.autonomieReelle * 0.7;
+  const n = Math.max(0, Math.ceil((700 - auto * 0.9) / (auto * 0.7)));
+  return `${n} de ${t} min`;
+}
+
 /** Verdicts tirés des seuls chiffres du tableau : à égalité, « Égalité », jamais un gagnant arbitraire. */
 function verdicts(a: Modele, b: Modele) {
   // Le chiffre du gagnant vient en premier (testeurs du 2026-12-12 : « 38 min contre 26 min » sous l'Enyaq se lisait à l'envers).
@@ -141,6 +150,16 @@ export default async function PageComparatif({ params }: Props) {
       label: "Autonomie réelle",
       v1: `${m1.autonomieReelle} km`,
       v2: `${m2.autonomieReelle} km`,
+    },
+    {
+      label: "Sur autoroute à 130 km/h",
+      v1: `≈ ${Math.round(m1.autonomieReelle * 0.7)} km`,
+      v2: `≈ ${Math.round(m2.autonomieReelle * 0.7)} km`,
+    },
+    {
+      label: "Arrêts pour 700 km d'autoroute",
+      v1: arrets700(m1),
+      v2: arrets700(m2),
     },
     {
       label: "Batterie (énergie stockée)",

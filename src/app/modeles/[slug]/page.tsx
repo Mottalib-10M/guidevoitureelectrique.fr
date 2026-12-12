@@ -231,8 +231,10 @@ export default async function PageModele({ params }: Props) {
               lineHeight: 1.5,
             }}
           >
-            {m.modele} : {m.statut === "arrete" ? "dernier prix neuf" : "à partir de"} <strong>{euro(m.prixBase)}</strong>, {m.autonomieReelle} km
-            d&apos;autonomie réelle, batterie {dec(m.batterieKwh)} kWh, note{" "}
+            {m.statut === "arrete"
+              ? `${m.modele} : plus vendue neuve, elle se trouve d'occasion (dernier prix neuf ${euro(m.prixBase)}) ;`
+              : <>{m.modele} : à partir de <strong>{euro(m.prixBase)}</strong>,</>}{" "}
+            {`${m.autonomieReelle} km d'autonomie réelle, batterie ${dec(m.batterieKwh)} kWh, note`}{" "}
             <strong>{m.note}/10</strong>
           </p>
           </div>
@@ -323,7 +325,7 @@ export default async function PageModele({ params }: Props) {
           <div className="encadre-verdict-grid">
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">{euro(m.prixBase)}</div>
-              <div className="encadre-verdict-lbl">{m.statut === "arrete" ? "Dernier prix neuf" : "Prix neuf"}</div>
+              <div className="encadre-verdict-lbl">{m.statut === "arrete" ? "Dernier prix neuf (pas un prix d'occasion)" : "Prix neuf"}</div>
             </div>
             {m.prixOccasion && (
               <div className="encadre-verdict-item">
@@ -345,11 +347,11 @@ export default async function PageModele({ params }: Props) {
               // 600 km d'autoroute : départ plein (90 % utilisés), puis arrêts de 10 à 80 % (70 % de l'autonomie).
               const auto = m.autonomieReelle * 0.7;
               const arrets = (km: number) => Math.max(0, Math.ceil((km - auto * 0.9) / (auto * 0.7)));
-              const a6 = arrets(600), a8 = arrets(800);
+              const a6 = arrets(600), a7 = arrets(700), a8 = arrets(800);
               return (
                 <div className="encadre-verdict-item">
                   <div className="encadre-verdict-val">{a6} arrêt{a6 > 1 ? "s" : ""}</div>
-                  <div className="encadre-verdict-lbl">{`pour 600 km d'autoroute (${a8} pour 800 km), de ${minutes10a80(m)} min chacun`}</div>
+                  <div className="encadre-verdict-lbl">{`pour 600 km d'autoroute (${a7} pour 700 km, ${a8} pour 800 km), de ${minutes10a80(m)} min chacun`}</div>
                 </div>
               );
             })()}
@@ -413,7 +415,7 @@ export default async function PageModele({ params }: Props) {
               </li>
             </ol>
             <p style={{ marginTop: 14 }}>
-              <Link href="/guides/voiture-electrique-occasion-guide/" className="btn-primary">
+              <Link href="/guides/voiture-electrique-occasion-guide/#prix-occasion" className="btn-primary">
                 Voir les prix d&apos;occasion et le guide complet
               </Link>
             </p>

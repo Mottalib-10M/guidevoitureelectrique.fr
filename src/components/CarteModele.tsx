@@ -60,8 +60,8 @@ export default function CarteModele({ modele }: { modele: Modele }) {
       <h3 className="carte-modele-nom">{modele.modele}</h3>
       <div className="carte-modele-stats">
         <div>
-          <span className="carte-modele-val">{euro(modele.prixBase)}</span>
-          <span className="carte-modele-lbl">{modele.statut === "arrete" ? "dernier prix neuf" : "à partir de"}</span>
+          <span className="carte-modele-val">{modele.statut === "arrete" ? "Occasion" : euro(modele.prixBase)}</span>
+          <span className="carte-modele-lbl">{modele.statut === "arrete" ? `dernier prix neuf ${euro(modele.prixBase)}` : "à partir de"}</span>
         </div>
         <div>
           <span className="carte-modele-val">{modele.autonomieReelle} km</span>
@@ -94,7 +94,10 @@ export default function CarteModele({ modele }: { modele: Modele }) {
         )}
         <div>
           <span className="carte-modele-val">{modele.tempsChargeAC.split("(")[0].trim()}</span>
-          <span className="carte-modele-lbl">charge domicile</span>
+          <span className="carte-modele-lbl">{(() => {
+            const kw = modele.tempsChargeAC.match(/sur ([\d,]+) ?kW/);
+            return kw ? `charge maison (borne ${kw[1]} kW)` : "charge maison";
+          })()}</span>
         </div>
       </div>
       {modele.tags.length > 0 && (

@@ -2,7 +2,7 @@
 export const SIGLES = {
   WLTP: "l'autonomie du test officiel d'homologation, plus optimiste que la route",
   kWh: "la quantité d'énergie que stocke la batterie, comme la taille d'un réservoir",
-  kW: "la puissance de charge : plus elle est haute, plus la recharge va vite",
+  kW: "la puissance de charge maximale ; le temps réel dépend aussi de la batterie, comparez plutôt les minutes",
   DC: "courant continu, celui des bornes rapides (autoroute, supermarché)",
   AC: "courant alternatif, celui de la prise ou de la borne à la maison",
   CEE: "certificats d'économies d'énergie : la prime à l'achat qui remplace le bonus écologique, versée par un vendeur ou un fournisseur d'énergie",

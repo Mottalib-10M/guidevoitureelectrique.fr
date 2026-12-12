@@ -373,7 +373,7 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
               style={searchStyle}
               id="filtre-recherche"
               aria-label="Rechercher un modèle ou une marque"
-              placeholder="Rechercher un modèle ou une marque…"
+              placeholder="Modèle ou marque"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               onFocus={() => setSearchFocused(true)}

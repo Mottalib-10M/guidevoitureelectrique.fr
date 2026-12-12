@@ -515,9 +515,10 @@ body {
 @media (max-width: 600px) {
   .table-recharge td,
   .table-recharge th {
-    padding: 8px 10px;
-    font-size: 13px;
-    overflow-wrap: anywhere;
+    padding: 8px 8px;
+    font-size: 12.5px;
+    hyphens: auto;
+    overflow-wrap: break-word;
   }
 }
 
