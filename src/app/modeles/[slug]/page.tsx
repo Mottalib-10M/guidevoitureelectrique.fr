@@ -374,7 +374,7 @@ export default async function PageModele({ params }: Props) {
           /* Modèle arrêté : un financement calculé sur le dernier prix neuf n'a pas de sens. */
           <section className="encadre-verdict" style={{ marginBottom: 48 }}>
             <h2>À vérifier avant d&apos;acheter une {m.modele} d&apos;occasion</h2>
-            <ol style={{ margin: "8px 0 0 20px", lineHeight: 1.6, fontSize: 15 }}>
+            <ol style={{ margin: "8px 0 0", paddingLeft: 22, lineHeight: 1.6, fontSize: 15, listStyle: "decimal", textAlign: "left", display: "grid", gap: 8 }}>
               <li>
                 <strong>La batterie est-elle achetée ou louée ?</strong>{" "}Certains modèles ont été vendus batterie
                 en location : le loyer mensuel s&apos;ajoute alors au prix. Demandez le contrat.
