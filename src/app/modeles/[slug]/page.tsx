@@ -368,7 +368,7 @@ export default async function PageModele({ params }: Props) {
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">
                 {m.statut === "arrete"
-                  ? <span style={{ color: "var(--muted)", fontSize: "0.8em" }}>Aucune en occasion</span>
+                  ? <span style={{ color: "var(--muted)", fontSize: "0.8em" }}>Pas de prime pour l&apos;occasion</span>
                   : m.aidesEligible
                     ? (primeMarque(m.slug, "autre") ? `dès ${eur(primeMarque(m.slug, "autre")!.montant)}` : "Oui")
                     : "Non"}
@@ -577,6 +577,7 @@ export default async function PageModele({ params }: Props) {
             </table>
           </div>
           <p style={{ fontSize: 13, color: "var(--faint)", marginTop: 8 }}>
+            {`Temps théoriques (capacité de la batterie divisée par la puissance de la borne). Le temps annoncé par ${m.marque} pour la recharge à la maison, ${m.tempsChargeAC}, est souvent plus long : la charge ralentit en fin de batterie et la voiture n'accepte pas toujours toute la puissance de la borne.`}{" "}
             Temps estimés dans des conditions optimales (température 20-25 °C, batterie préchauffée).
             En hiver, les temps peuvent augmenter de 20 à 40 %. La puissance réelle dépend
             de la borne, de la température et de l&apos;état de charge.

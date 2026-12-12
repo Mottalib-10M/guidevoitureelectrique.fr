@@ -559,10 +559,10 @@ export default function SimulateurCoutRecharge() {
                   marginBottom: 4,
                 }}
               >
-                {euroCents(calc.pleinRapide)}
+                {euroCents(calc.pleinRapide * 0.7)}
               </div>
               <p style={{ fontSize: 13, color: "var(--muted)", margin: 0 }}>
-                {`pour une charge complète, soit ≈ ${Math.round(autonomieReelle * 0.7)} km sur autoroute à 130 km/h`}
+                {`par arrêt sur l'autoroute (de 10 à 80 %), soit ≈ ${Math.round(autonomieReelle * 0.7 * 0.7)} km de plus à 130 km/h ; ${euroCents(calc.pleinRapide)} de 0 à 100 %`}
               </p>
               <p style={{ fontSize: 12, color: "var(--faint)", marginTop: 4 }}>
                 Borne rapide DC à {prixRapideDC.toFixed(2).replace('.', ',')} €/kWh

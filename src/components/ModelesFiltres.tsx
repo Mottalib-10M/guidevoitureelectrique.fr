@@ -250,6 +250,7 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
   // Voiturettes sans permis (45 km/h) à part par défaut : elles noyaient la liste « < 25 000 € »
   // sous six écrans avant la première vraie voiture (testeurs du 2026-12-12).
   const [avecSansPermis, setAvecSansPermis] = useState(false);
+  const [filtresOuverts, setFiltresOuverts] = useState(false);
 
   // Recherche et budget venus de la page d'accueil : /modeles/?q=zoe ou ?prix=<25000
   useEffect(() => {
@@ -382,7 +383,13 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
         </div>
 
         {/* ── Filtres (zone blanche) ── */}
-        <div style={s.barBottom}>
+        {/* Une recherche par nom replie les filtres : « zoe » tapé, le résultat était deux écrans plus bas (testeurs du 2026-12-12). */}
+        {search !== "" && !filtresOuverts && (
+          <button style={{ ...s.reset, margin: "10px 16px" }} onClick={() => setFiltresOuverts(true)}>
+            Afficher les filtres (type, budget, autonomie, tri)
+          </button>
+        )}
+        <div style={{ ...s.barBottom, ...(search !== "" && !filtresOuverts ? { display: "none" } : {}) }}>
           {/* Type, pleine largeur */}
           <div style={s.filterBlock}>
             <span style={s.label}>Type de véhicule</span>

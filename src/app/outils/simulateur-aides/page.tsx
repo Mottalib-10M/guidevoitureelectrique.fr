@@ -206,7 +206,12 @@ export default function SimulateurAides() {
                   <div className="encadre-verdict-lbl">{calc.leasingSocial ? "Leasing social : vous y avez droit. Vous louez une électrique neuve 200 € par mois au plus, sans apport, pendant 3 ans ; l'État paie ce montant à votre place (déduit du 1er loyer)" : "Leasing social 2026"}</div>
                 </div>
               </div>
-              {calc.coupDePouce && (
+              {calc.coupDePouce && calc.prime && (
+                <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 12, lineHeight: 1.5 }}>
+                  {`L'État ne fixe pas le montant : il dépend du vendeur. ${eur(calc.prime.montant)} est le montant ${calc.prime.detail}. D'autres vendeurs ou fournisseurs d'énergie peuvent proposer un autre montant : comparez avant de signer.`}
+                </p>
+              )}
+              {calc.coupDePouce && !calc.prime && (
                 <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 12, lineHeight: 1.5 }}>
                   {`L'État ne fixe pas le montant : il dépend du vendeur. Exemple publié par Renault (${EXEMPLE_PRIME_RENAULT.validite}) pour votre profil : ${eur(calc.exemple.europe)} pour une voiture fabriquée en Europe (Renault 5, Twingo, Renault 4), ${eur(calc.exemple.batterieEurope)} si la batterie l'est aussi (Mégane, Scénic). D'autres vendeurs proposent d'autres montants : comparez avant de signer.`}
                 </p>
@@ -230,7 +235,7 @@ export default function SimulateurAides() {
                 <div style={ligne}>
                   <span>Prime coup de pouce CEE (certificats d&apos;économies d&apos;énergie)</span>
                   <strong style={valeur(calc.coupDePouce)}>
-                    {calc.coupDePouce ? `Exemple Renault : ${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}` : prixVehicule > COUP_DE_POUCE.prixMaxTTC ? `Prix au-dessus de ${euro(COUP_DE_POUCE.prixMaxTTC)}` : "Non éligible"}
+                    {calc.coupDePouce ? (calc.prime ? eur(calc.prime.montant) : `Exemple Renault : ${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`) : prixVehicule > COUP_DE_POUCE.prixMaxTTC ? `Prix au-dessus de ${euro(COUP_DE_POUCE.prixMaxTTC)}` : "Non éligible"}
                   </strong>
                 </div>
                 <div style={ligne}>
@@ -263,7 +268,7 @@ export default function SimulateurAides() {
                 service-public.gouv.fr (leasing social)
               </a>.
             </p>
-            <BarreResultat cible={resultat} label="Prime à l'achat (exemple Renault)" valeur={calc.coupDePouce ? `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}` : "Non éligible"} />
+            <BarreResultat cible={resultat} label={calc.prime && modeleChoisi ? `Prime à l'achat, ${modeleChoisi.modele}` : "Prime à l'achat (exemple Renault)"} valeur={calc.coupDePouce ? (calc.prime ? eur(calc.prime.montant) : `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`) : "Non éligible"} />
           </div>
         </div>
 
