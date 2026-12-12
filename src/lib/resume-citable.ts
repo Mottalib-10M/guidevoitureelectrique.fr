@@ -25,12 +25,12 @@ export function resumeModele(m: Modele): string {
     : " Elle n'ouvre pas droit à la prime coup de pouce CEE, qui remplace le bonus écologique, son score environnemental ou son prix l'en excluant.";
 
   return (
-    `La ${m.modele} est une ${m.segment.toLowerCase()} électrique de ${m.puissanceCh} ch ` +
+    `La ${m.modele} (${m.segment.replace(/-/g, " ").replace(/^suv\b/i, "SUV")}) est une voiture électrique de ${m.puissanceCh} ch ` +
     `annoncée à ${m.autonomieWLTP} km d'autonomie WLTP (le test officiel d'homologation). En usage réel, comptez plutôt ` +
     `${m.autonomieReelle} km, soit ${ecart} % de moins que l'homologation : l'écart vient du ` +
     `chauffage, de l'autoroute et du froid, que le cycle WLTP ne reproduit pas. Sa batterie de ` +
     `${m.batterieKwh} kWh (l'énergie qu'elle stocke, l'équivalent d'un réservoir) et sa consommation de ${conso100} kWh aux 100 km situent le coût au ` +
-    `tarif réglementé à environ ${coutAuxCent.toLocaleString("fr-FR")} € aux 100 km, et ` +
+    `tarif réglementé (option Base) à environ ${coutAuxCent.toLocaleString("fr-FR")} € aux 100 km, et ` +
     `${coutRecharge.toLocaleString("fr-FR")} € pour une charge complète à domicile. ` +
     (m.chargeRapideKw > 0
       ? `Sur borne rapide (courant continu, dit DC), elle accepte ${m.chargeRapideKw} kW, ce qui donne ${m.tempsChargeRapide} ; `

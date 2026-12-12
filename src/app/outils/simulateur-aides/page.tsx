@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useRef } from "react";
+import { useState, useMemo, useRef, useEffect } from "react";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
@@ -43,9 +43,14 @@ export default function SimulateurAides() {
   const [partsTxt, setPartsTxt] = useState("1");
   const [eligible, setEligible] = useState(true); // score environnemental >= 60
   const [trajet, setTrajet] = useState(true); // condition de trajet du leasing social
-  const [europe, setEurope] = useState(true); // véhicule et batterie produits en Europe
+  const [europe, setEurope] = useState(false); // véhicule et batterie produits en Europe : non par défaut (on ne le sait pas pour le visiteur)
   const [grosRouleur, setGrosRouleur] = useState(false); // plus de 12 000 km par an pour le travail
   const resultat = useRef<HTMLDivElement>(null);
+  // Prix venu d'une fiche : /outils/simulateur-aides/?prix=17900
+  useEffect(() => {
+    const prix = new URLSearchParams(window.location.search).get("prix");
+    if (prix && /^\d{4,6}$/.test(prix)) setPrixTxt(prix);
+  }, []);
 
   const prixVehicule = safeParseNumber(prixTxt, 0);
   const rfr = safeParseNumber(rfrTxt, 0);
@@ -153,7 +158,7 @@ export default function SimulateurAides() {
             <div style={{ marginTop: 12 }}>
               <label style={caseStyle}>
                 <input type="checkbox" checked={europe} onChange={(e) => setEurope(e.target.checked)} style={{ width: 18, height: 18 }} />
-                Véhicule et batterie produits en Europe
+                Véhicule et batterie produits en Europe (l&apos;origine figure dans la fiche de chaque modèle)
               </label>
             </div>
             <div style={{ marginTop: 12 }}>
@@ -171,14 +176,14 @@ export default function SimulateurAides() {
               <div className="encadre-verdict-grid" style={{ gridTemplateColumns: "1fr 1fr" }}>
                 <div className="encadre-verdict-item">
                   <div className="encadre-verdict-val">
-                    {calc.coupDePouce ? `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}` : "Non éligible"}
+                    {calc.coupDePouce ? `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}` : <span style={{ color: "var(--muted)" }}>Non éligible</span>}
                   </div>
                   <div className="encadre-verdict-lbl">
                     {calc.coupDePouce ? "Prime à l'achat pour votre profil (exemple d'offre Renault)" : "Prime à l'achat (coup de pouce CEE)"}
                   </div>
                 </div>
                 <div className="encadre-verdict-item">
-                  <div className="encadre-verdict-val">{calc.leasingSocial ? `jusqu'à ${eur(calc.aideLeasing)}` : "Non éligible"}</div>
+                  <div className="encadre-verdict-val" style={calc.leasingSocial ? undefined : { color: "var(--muted)" }}>{calc.leasingSocial ? `jusqu'à ${eur(calc.aideLeasing)}` : "Non éligible"}</div>
                   <div className="encadre-verdict-lbl">{calc.leasingSocial ? "Aide de l'État au leasing social (loyer de 200 € par mois au plus)" : "Leasing social 2026"}</div>
                 </div>
               </div>
@@ -200,8 +205,8 @@ export default function SimulateurAides() {
               </h3>
               <div style={{ display: "grid", gap: 12, fontSize: 14, fontWeight: 500 }}>
                 <div style={ligne}>
-                  <span>Vos revenus (décile {calc.decile} sur 10)</span>
-                  <strong style={valeur(true)}>{LIBELLE_CATEGORIE[calc.categorie]}</strong>
+                  <span>Vos revenus</span>
+                  <strong style={{ color: "var(--ink)", textAlign: "right" }}>{LIBELLE_CATEGORIE[calc.categorie]}</strong>
                 </div>
                 <div style={ligne}>
                   <span>Prime coup de pouce CEE (certificats d&apos;économies d&apos;énergie)</span>

@@ -103,7 +103,7 @@ export default function AcheterIndexPage() {
             La question de la recharge est déterminante dans le choix de votre véhicule. Si vous avez la possibilité d&apos;installer une borne à domicile (maison individuelle ou parking de copropriété), vous bénéficierez du confort ultime : brancher votre voiture en rentrant le soir et la retrouver chargée le matin. La recharge nocturne en heures creuses est aussi la solution la plus économique, avec un coût de 2 à 3 euros pour 100 km.
           </p>
           <p>
-            Si la recharge a domicile n&apos;est pas possible, évaluez les alternatives : borne au travail, bornes publiques de proximité, stations de supermarché (de plus en plus nombreuses et souvent gratuites ou a bas coût). Certaines habitudes de recharge s&apos;avèrent très compatibles avec le quotidien : par exemple, recharger pendant vos courses hebdomadaires sur la borne du supermarché suffit largement pour de nombreux conducteurs a faible kilométrage.
+            Si la recharge à domicile n&apos;est pas possible, évaluez les alternatives : borne au travail, bornes publiques de proximité, stations de supermarché (de plus en plus nombreuses et souvent gratuites ou a bas coût). Certaines habitudes de recharge s&apos;avèrent très compatibles avec le quotidien : par exemple, recharger pendant vos courses hebdomadaires sur la borne du supermarché suffit largement pour de nombreux conducteurs a faible kilométrage.
           </p>
 
           <h3>Neuf ou occasion : que choisir ?</h3>
@@ -111,7 +111,7 @@ export default function AcheterIndexPage() {
             Le marché de l&apos;occasion électrique s&apos;est considérablement structure depuis 2024. On trouve désormais de très bonnes affaires sur des modèles de 2 à 4 ans, avec des batteries en excellent état et des prix 30 à 50 % inférieurs au neuf. Les Renault Zoe, Peugeot e-208, Tesla Model 3, Hyundai Kona Electric et Volkswagen ID.3 constituent les meilleures opportunités sur le marché de la seconde main.
           </p>
           <p>
-            L&apos;achat d&apos;occasion nécessité toutefois quelques précautions spécifiques. La vérification de l&apos;état de santé de la batterie (SoH, State of Health) est indispensable. La plupart des constructeurs proposent un diagnostic batterie officiel, et des outils tiers comme les dongles OBD permettent également d&apos;obtenir cette information. Un SoH supérieur a 85 % après 50 000 à 80 000 km est tout a fait normal et ne doit pas vous inquiéter. En dessous de 75 %, négociez le prix en conséquence.
+            L&apos;achat d&apos;occasion nécessité toutefois quelques précautions spécifiques. La vérification de l&apos;état de santé de la batterie (SOH, State of Health) est indispensable. La plupart des constructeurs proposent un diagnostic batterie officiel, et des outils tiers comme les dongles OBD permettent également d&apos;obtenir cette information. Un SOH supérieur a 85 % après 50 000 à 80 000 km est tout a fait normal et ne doit pas vous inquiéter. En dessous de 75 %, négociez le prix en conséquence.
           </p>
           <p>
             Attention également à la transférabilité de la garantie batterie : vérifiez qu&apos;elle est bien attachée au véhicule et non au premier propriétaire. Enfin, renseignez-vous sur la disponibilité des mises à jour logicielles pour le modèle envisage, car elles peuvent significativement améliorer les performances et l&apos;autonomie.
@@ -139,7 +139,7 @@ export default function AcheterIndexPage() {
             La LLD est similaire à la LOA mais sans option d&apos;achat en fin de contrat. Vous louez le véhicule pour une durée et un kilométrage déterminés, puis vous le rendez. C&apos;est la formule préférée des professionnels et des conducteurs qui souhaitent un budget automobile parfaitement maîtrise (le loyer peut inclure entretien, assurance et assistance). Pour les véhicules électriques, la LLD offre l&apos;avantage de ne pas s&apos;engager sur la valeur future du véhicule, un paramètre encore incertain sur certains modèles récents.
           </p>
 
-          <h2>Maximiser les aides a l&apos;achat en 2026</h2>
+          <h2>Maximiser les aides à l&apos;achat en 2026</h2>
 
           <h3>La prime coup de pouce CEE, qui remplace le bonus écologique</h3>
           <p>

@@ -199,7 +199,7 @@ La MG4 affiche un caractère plus routier. Son moteur de 170 chevaux dans la ver
 
 La question de la fabrication est centrale dans le duel entre ces deux modèles. La Renault 5 E-Tech sort de l'usine de Douai dans les Hauts-de-France, un argument patriotique fort qui permet de prétendre à la prime coup de pouce CEE. Son montant, qui dépend de l'offre retenue et des revenus du foyer, réduit l'écart de prix avec la MG4. Les foyers modestes qui roulent pour leur travail peuvent aussi la louer via le leasing social 2026, à ${eur(LEASING_SOCIAL.loyerMaxMois)} par mois au plus.
 
-La MG4 est fabriquée en Chine, dans l'usine SAIC de Shanghai. Cette origine chinoise a des implications directes sur les aides à l'achat : en fonction du score environnemental calculé par le gouvernement français, la MG4 peut se voir privée de la prime coup de pouce CEE ou n'y être éligible que partiellement. Les droits de douane européens supplémentaires imposés sur les véhicules électriques chinois depuis 2024 peuvent également renchérir le prix final. MG tente de contourner ces obstacles en envisageant une production européenne future, mais en 2026, l'avantage réglementaire reste clairement du côté de la Renault 5.
+La MG4 est fabriquée en Chine, dans l'usine SAIC de Shanghai. Cette origine chinoise à des implications directes sur les aides à l'achat : en fonction du score environnemental calculé par le gouvernement français, la MG4 peut se voir privée de la prime coup de pouce CEE ou n'y être éligible que partiellement. Les droits de douane européens supplémentaires imposés sur les véhicules électriques chinois depuis 2024 peuvent également renchérir le prix final. MG tente de contourner ces obstacles en envisageant une production européenne future, mais en 2026, l'avantage réglementaire reste clairement du côté de la Renault 5.
 
 ## Verdict : pour qui ?
 
@@ -4208,7 +4208,7 @@ Les conducteurs sportifs préféreront la Tesla, tandis que ceux qui privilégie
 
 ## Fabrication et aides à l'achat
 
-La Tesla Model 3 est fabriquée à l'usine de Shanghai pour le marché européen. Cette provenance chinoise a des implications sur les aides à l'achat en France. En 2026, les véhicules produits en Chine sont exclus de la prime coup de pouce CEE en raison du score environnemental insuffisant. La Model 3 n'ouvre donc pas droit à la prime coup de pouce CEE, ce qui augmente son coût effectif pour les acheteurs français. La prime à la conversion, elle, a été supprimée le ${PRIME_CONVERSION.supprimeeLe}.
+La Tesla Model 3 est fabriquée à l'usine de Shanghai pour le marché européen. Cette provenance chinoise à des implications sur les aides à l'achat en France. En 2026, les véhicules produits en Chine sont exclus de la prime coup de pouce CEE en raison du score environnemental insuffisant. La Model 3 n'ouvre donc pas droit à la prime coup de pouce CEE, ce qui augmente son coût effectif pour les acheteurs français. La prime à la conversion, elle, a été supprimée le ${PRIME_CONVERSION.supprimeeLe}.
 
 La Hyundai Ioniq 6 est assemblée à l'usine d'Asan en Corée du Sud. Elle est éligible à la prime coup de pouce CEE en France en 2026, ce qui réduit significativement le prix d'achat. Cette éligibilité constitue un avantage financier concret qui rend la comparaison tarifaire plus favorable à la coréenne. La Ioniq 6 bénéficie également de la garantie 5 ans kilométrage illimité de Hyundai, contre 4 ans chez Tesla, et d'une garantie batterie de 8 ans ou 160 000 km.
 

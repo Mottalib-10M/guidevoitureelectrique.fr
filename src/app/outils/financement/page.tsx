@@ -97,14 +97,14 @@ export default function PageFinancement() {
         {/* Contenu rédactionnel */}
         <div className="prose" style={{ marginTop: 48 }}>
           <h2>Guide complet du financement d&apos;une voiture électrique en France en 2026</h2>
-          <p>L&apos;achat d&apos;une voiture électrique représente un investissement significatif, avec des prix neufs allant de 18 900 euros pour une citadine comme la Leapmotor T03 a plus de 90 000 euros pour un SUV premium comme le Tesla Model X. Face a cette dépense, le choix du mode de financement devient une décision stratégique qui peut faire varier le coût total de plusieurs milliers d&apos;euros. Ce guide vous accompagne pas a pas dans votre réflexion, en comparant les quatre grandes formules disponibles sur le marché français : achat comptant, crédit auto, LOA et LLD. Le marché français du financement automobile a considérablement évolué en 2025-2026. Les taux d&apos;intérêt, après la hausse de 2023-2024, se stabilisent autour de 4,5 à 5,5 % pour un crédit auto classique. Parallèlement, de nombreuses banques et organismes de crédit ont lancé des offres spécialement conçues pour les véhicules électriques, avec des taux préférentiels pouvant descendre a 2,5 % : ce sont les fameux <strong>prêts verts</strong>. Cette tendance reflète la volonté des établissements financiers de soutenir la transition énergétique, encouragée par la réglementation européenne sur la finance durable.</p>
+          <p>L&apos;achat d&apos;une voiture électrique représente un investissement significatif, avec des prix neufs allant de 18 900 euros pour une citadine comme la Leapmotor T03 a plus de 90 000 euros pour un SUV premium comme le Tesla Model X. Face à cette dépense, le choix du mode de financement devient une décision stratégique qui peut faire varier le coût total de plusieurs milliers d&apos;euros. Ce guide vous accompagne pas a pas dans votre réflexion, en comparant les quatre grandes formules disponibles sur le marché français : achat comptant, crédit auto, LOA et LLD. Le marché français du financement automobile a considérablement évolué en 2025-2026. Les taux d&apos;intérêt, après la hausse de 2023-2024, se stabilisent autour de 4,5 à 5,5 % pour un crédit auto classique. Parallèlement, de nombreuses banques et organismes de crédit ont lancé des offres spécialement conçues pour les véhicules électriques, avec des taux préférentiels pouvant descendre à 2,5 % : ce sont les fameux <strong>prêts verts</strong>. Cette tendance reflète la volonté des établissements financiers de soutenir la transition énergétique, encouragée par la réglementation européenne sur la finance durable.</p>
 
           <h2>L&apos;arbre de décision : quelle formule pour votre profil ?</h2>
           <p>
             Avant de plonger dans les détails de chaque formule, posez-vous ces quatre questions fondamentales qui orienteront naturellement votre choix :
           </p>
           <ul>
-            <li><strong>Disposez-vous de la trésorerie nécessaire ?</strong> Si vous avez les fonds, l&apos;achat comptant est mathématiquement le moins coûteux. Mais immobiliser 25 000 à 40 000 euros a un coût d&apos;opportunité : cet argent pourrait être place et générer des rendements.</li>
+            <li><strong>Disposez-vous de la trésorerie nécessaire ?</strong> Si vous avez les fonds, l&apos;achat comptant est mathématiquement le moins coûteux. Mais immobiliser 25 000 à 40 000 euros à un coût d&apos;opportunité : cet argent pourrait être place et générer des rendements.</li>
             <li><strong>Souhaitez-vous être propriétaire du véhicule ?</strong> Si oui, orientez-vous vers l&apos;achat comptant ou le crédit. Si non, la LOA ou la LLD vous permettent de changer régulièrement de véhicule sans vous soucier de la revente.</li>
             <li><strong>Combien de kilomètres parcourez-vous par an ?</strong> Les contrats de location (LOA/LLD) fixent un forfait kilométrique. Au-delà, chaque kilomètre supplémentaire est facture entre 5 et 15 centimes. Les gros rouleurs (plus de 20 000 km/an) ont donc intérêt a devenir propriétaires.</li>
             <li><strong>Quelle est votre sensibilité au risque de décote ?</strong> Les véhicules électriques décotent actuellement plus vite que les thermiques (environ 48 % sur 4 ans contre 40 % pour un thermique). En LOA ou LLD, ce risque est transféré au loueur.</li>
@@ -115,10 +115,10 @@ export default function PageFinancement() {
             L&apos;achat au comptant reste la solution la moins coûteuse sur le papier : vous payez le prix du véhicule en une seule fois, sans aucun intérêt ni frais de dossier. Vous êtes immédiatement propriétaire et libre de revendre le véhicule quand vous le souhaitez, sans pénalité. C&apos;est aussi la formule la plus simple administrativement : pas de mensualités a suivre, pas de contrat à gérer, pas de conditions sur le kilométrage ou l&apos;état du véhicule.
           </p>
           <p>
-            <strong>Scénario concret :</strong>{" "}Prenons l&apos;exemple d&apos;une Renault 5 E-Tech a 25 000 euros, sans aide à l&apos;achat (la prime coup de pouce CEE, qui a remplacé le bonus écologique, n&apos;a pas de montant fixe : déduisez celle de l&apos;offre que vous recevez). Vous débourserez 25 000 euros en une seule fois. Sur 4 ans, avec une décote estimée a 48 %, la valeur résiduelle sera d&apos;environ 13 000 euros. Votre coût net de possession (hors recharge, assurance et entretien) sera donc de 12 000 euros sur 4 ans, soit 250 euros par mois. C&apos;est le scénario le plus favorable.
+            <strong>Scénario concret :</strong>{" "}Prenons l&apos;exemple d&apos;une Renault 5 E-Tech a 25 000 euros, sans aide à l&apos;achat (la prime coup de pouce CEE, qui a remplacé le bonus écologique, n&apos;a pas de montant fixe : déduisez celle de l&apos;offre que vous recevez). Vous débourserez 25 000 euros en une seule fois. Sur 4 ans, avec une décote estimée à 48 %, la valeur résiduelle sera d&apos;environ 13 000 euros. Votre coût net de possession (hors recharge, assurance et entretien) sera donc de 12 000 euros sur 4 ans, soit 250 euros par mois. C&apos;est le scénario le plus favorable.
           </p>
           <p>
-            Cependant, l&apos;achat comptant a un coût d&apos;opportunité souvent négligé. Si vous placez ces 25 000 euros a 2 % net, vous gagnerez 500 euros par an, soit 2 000 euros sur 4 ans. En intégrant ce manque à gagner, l&apos;écart avec un crédit a taux bas se réduit considérablement. C&apos;est pourquoi certains experts financiers recommandent le crédit même quand on dispose de la trésorerie, a condition de trouver un taux inférieur au rendement de son épargne.
+            Cependant, l&apos;achat comptant à un coût d&apos;opportunité souvent négligé. Si vous placez ces 25 000 euros à 2 % net, vous gagnerez 500 euros par an, soit 2 000 euros sur 4 ans. En intégrant ce manque à gagner, l&apos;écart avec un crédit a taux bas se réduit considérablement. C&apos;est pourquoi certains experts financiers recommandent le crédit même quand on dispose de la trésorerie, a condition de trouver un taux inférieur au rendement de son épargne.
           </p>
 
           <h2>Crédit auto : devenir propriétaire a crédit, une stratégie parfois gagnante</h2>
@@ -136,15 +136,15 @@ export default function PageFinancement() {
             <li><strong>Boursorama - Prêt Personnel (sans affectation) :</strong> à partir de 2,5 % TAEG, utilisable pour un VE</li>
           </ul>
           <p>
-            <strong>Scénario concret :</strong>{" "}Pour une Peugeot e-308 à 37 000 euros, avec un apport de 5 000 euros et sans aide à l&apos;achat, vous empruntez 32 000 euros. A un taux vert de 3,0 % sur 48 mois, vos mensualités seront de 708 euros et le coût total du crédit s&apos;élèvera a 33 998 euros, soit 1 998 euros d&apos;intérêts. Sur la même période, le véhicule vaudra encore environ 19 240 euros (décote de 48 %). Votre coût net de possession : 37 000 + 1 998 - 19 240 = 19 758 euros sur 4 ans, soit 412 euros par mois.
+            <strong>Scénario concret :</strong>{" "}Pour une Peugeot e-308 à 37 000 euros, avec un apport de 5 000 euros et sans aide à l&apos;achat, vous empruntez 32 000 euros. A un taux vert de 3,0 % sur 48 mois, vos mensualités seront de 708 euros et le coût total du crédit s&apos;élèvera à 33 998 euros, soit 1 998 euros d&apos;intérêts. Sur la même période, le véhicule vaudra encore environ 19 240 euros (décote de 48 %). Votre coût net de possession : 37 000 + 1 998 - 19 240 = 19 758 euros sur 4 ans, soit 412 euros par mois.
           </p>
 
           <h3>Les pièges à éviter avec le crédit auto</h3>
           <p>
-            Méfiez-vous des crédits a <strong>mensualités majorées en fin de contrat</strong> (crédit ballon ou crédit avec valeur résiduelle garantie). Ces formules hybrides entre crédit et LOA proposent des mensualités réduites mais imposent un gros versement final si vous souhaitez conserver le véhicule. Vérifiez aussi les <strong>frais de remboursement anticipe</strong> : la loi les plafonné a 1 % du capital restant du (ou 0,5 % si le crédit restant est inférieur a 12 mois), mais certains contrats prévoient des indemnités supplémentaires.
+            Méfiez-vous des crédits a <strong>mensualités majorées en fin de contrat</strong> (crédit ballon ou crédit avec valeur résiduelle garantie). Ces formules hybrides entre crédit et LOA proposent des mensualités réduites mais imposent un gros versement final si vous souhaitez conserver le véhicule. Vérifiez aussi les <strong>frais de remboursement anticipe</strong> : la loi les plafonné à 1 % du capital restant du (ou 0,5 % si le crédit restant est inférieur à 12 mois), mais certains contrats prévoient des indemnités supplémentaires.
           </p>
 
-          <h2>LOA (Location avec Option d&apos;Achat) : la flexibilité a un prix</h2>
+          <h2>LOA (Location avec Option d&apos;Achat) : la flexibilité à un prix</h2>
           <p>
             La LOA, parfois appelée leasing, est devenue le mode de financement préféré des Français pour les véhicules neufs. Le principe : vous versez un premier loyer majore (généralement entre 10 % et 30 % du prix du véhicule), puis des mensualités fixés pendant 24 à 60 mois. En fin de contrat, vous avez trois options :
           </p>
@@ -192,13 +192,13 @@ export default function PageFinancement() {
 
           <h2>Implications fiscales spécifiques aux véhicules électriques</h2>
           <p>
-            Le choix du financement a des implications fiscales non négligeables, particulièrement pour les professionnels et les entreprises. Voici les principaux avantages fiscaux lies aux VE en France en 2026 :
+            Le choix du financement à des implications fiscales non négligeables, particulièrement pour les professionnels et les entreprises. Voici les principaux avantages fiscaux lies aux VE en France en 2026 :
           </p>
           <ul>
-            <li><strong>Exonération de la taxe sur les véhicules de société (TVS)</strong> pour les véhicules électriques dont les émissions sont inférieures a 20 g/km de CO2. Cela représente une économie de 1 000 à 5 000 euros par an selon le véhicule.</li>
+            <li><strong>Exonération de la taxe sur les véhicules de société (TVS)</strong> pour les véhicules électriques dont les émissions sont inférieures à 20 g/km de CO2. Cela représente une économie de 1 000 à 5 000 euros par an selon le véhicule.</li>
             <li><strong>Amortissement fiscal majore</strong> : le plafond d&apos;amortissement est de 30 000 euros pour un VE, contre 18 300 euros pour un véhicule thermique peu émetteur. Sur 5 ans, cela peut représenter un avantage fiscal de 2 000 à 4 000 euros (selon le taux d&apos;IS).</li>
             <li><strong>Avantage en nature réduit</strong> pour les salariés disposant d&apos;un véhicule de fonction électrique : la valeur de l&apos;avantage en nature est réduite de 50 % (dans la limite de 1 800 euros par an), et la prise en charge de la recharge par l&apos;employeur est exonérée d&apos;impôt sur le revenu et de cotisations sociales.</li>
-            <li><strong>Récupération de la TVA sur l&apos;électricité</strong> : contrairement au carburant (TVA récupérable a 80 % pour le gazole, 0 % pour l&apos;essence), l&apos;électricité utilisée pour la recharge bénéficie d&apos;une TVA intégralement récupérable pour les professionnels.</li>
+            <li><strong>Récupération de la TVA sur l&apos;électricité</strong> : contrairement au carburant (TVA récupérable à 80 % pour le gazole, 0 % pour l&apos;essence), l&apos;électricité utilisée pour la recharge bénéficie d&apos;une TVA intégralement récupérable pour les professionnels.</li>
           </ul>
 
           <h2>Le leasing social : une option pour les ménages modestes</h2>

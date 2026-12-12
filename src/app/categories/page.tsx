@@ -114,7 +114,7 @@ export default function CategoriesIndexPage() {
 
           <h3>Pour qui ?</h3>
           <p>
-            La catégorie grande autonomie (plus de 500 km WLTP) s&apos;adresse aux conducteurs qui parcourent régulièrement de longues distances, qui n&apos;ont pas accès à la recharge à domicile et doivent espacer les sessions de recharge, ou qui souhaitent simplement éliminer toute anxiété liée a l&apos;autonomie. C&apos;est aussi le segment privilégie des représentants commerciaux, des VTC et de tous les professionnels de la route.
+            La catégorie grande autonomie (plus de 500 km WLTP) s&apos;adresse aux conducteurs qui parcourent régulièrement de longues distances, qui n&apos;ont pas accès à la recharge à domicile et doivent espacer les sessions de recharge, ou qui souhaitent simplement éliminer toute anxiété liée à l&apos;autonomie. C&apos;est aussi le segment privilégie des représentants commerciaux, des VTC et de tous les professionnels de la route.
           </p>
 
           <h3>Les modèles et la technologie</h3>
@@ -122,7 +122,7 @@ export default function CategoriesIndexPage() {
             En 2026, une dizaine de modèles franchissent la barre des 500 km d&apos;autonomie WLTP. Les champions du segment incluent le Peugeot e-3008 (jusqu&apos;a 700 km), la Tesla Model S (680 km), la Mercedes EQS (770 km), le BMW iX (630 km) et la Hyundai Ioniq 6 (614 km). Ces chiffres impressionnants sont rendus possibles par des batteries de grande capacité (de 82 à 120 kWh) et une excellente efficience aérodynamique.
           </p>
           <p>
-            L&apos;autonomie réelle de ces modèles en conditions mixtes se situe généralement entre 400 et 600 km, ce qui reste très confortable pour la quasi-totalite des usages. Sur autoroute a 130 km/h, comptez une réduction de 25 à 35 % par rapport au chiffre WLTP. Même dans ces conditions, un trajet de 350 à 450 km est réalisable sans arrêt de recharge, rendant la grande majorité des liaisons interurbaines françaises possibles en un seul tenant.
+            L&apos;autonomie réelle de ces modèles en conditions mixtes se situe généralement entre 400 et 600 km, ce qui reste très confortable pour la quasi-totalite des usages. Sur autoroute à 130 km/h, comptez une réduction de 25 à 35 % par rapport au chiffre WLTP. Même dans ces conditions, un trajet de 350 à 450 km est réalisable sans arrêt de recharge, rendant la grande majorité des liaisons interurbaines françaises possibles en un seul tenant.
           </p>
 
           <h2>Les petites voitures électriques : citadines et compactes</h2>
@@ -160,7 +160,7 @@ export default function CategoriesIndexPage() {
             Pour vous aider à identifier la catégorie qui correspond à votre profil, voici un guide de décision simple :
           </p>
           <ul>
-            <li><strong>Votre budget est inférieur a 25 000 euros ?</strong> Orientez-vous vers les voitures électriques pas chères ou d&apos;occasion récente.</li>
+            <li><strong>Votre budget est inférieur à 25 000 euros ?</strong> Orientez-vous vers les voitures électriques pas chères ou d&apos;occasion récente.</li>
             <li><strong>Vous roulez principalement en ville ?</strong> Les petites voitures et les sans permis sont vos meilleures options.</li>
             <li><strong>Vous avez une famille avec enfants ?</strong> Privilégiez les SUV familiaux et les compactes spacieuses.</li>
             <li><strong>Vous faites régulièrement de longs trajets ?</strong> Visez la catégorie grande autonomie.</li>

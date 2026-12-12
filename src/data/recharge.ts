@@ -276,7 +276,7 @@ export const pagesRecharge: PageRecharge[] = [
 <p>Certaines collectivités locales (métropoles, régions, villes) proposent des aides complémentaires pour l'installation d'une borne, notamment en copropriété. Leurs montants et conditions changent souvent : renseignez-vous auprès de votre mairie, conseil départemental et conseil régional pour connaître les dispositifs en vigueur dans votre territoire.</p>
 
 <h3>Calcul du reste à charge</h3>
-<p>Prenons l'exemple d'une installation en maison individuelle à 1 800 euros (borne Wallbox Pulsar Plus + installation IRVE) payée en 2026 : sans crédit d'impôt, le reste à charge est de 1 800 euros, la TVA à 5,5 % s'appliquant déjà si le logement a plus de deux ans. En copropriété, une installation à 2 000 euros peut bénéficier de la prime ADVENIR (50 %, soit 1 000 euros), ramenant le reste à charge à 1 000 euros.</p>
+<p>Prenons l'exemple d'une installation en maison individuelle à 1 800 euros (borne Wallbox Pulsar Plus + installation IRVE) payée en 2026 : sans crédit d'impôt, le reste à charge est de 1 800 euros, la TVA à 5,5 % s'appliquant déjà si le logement à plus de deux ans. En copropriété, une installation à 2 000 euros peut bénéficier de la prime ADVENIR (50 %, soit 1 000 euros), ramenant le reste à charge à 1 000 euros.</p>
 
 <h2>L'installation en copropriété : droit à la prise et infrastructure collective</h2>
 <p>Pour les copropriétés, deux approches coexistent, chacune avec ses avantages et ses limites.</p>

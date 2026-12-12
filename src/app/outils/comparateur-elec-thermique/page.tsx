@@ -222,7 +222,7 @@ export default function ComparateurElecThermique() {
             Le débat entre voiture électrique et voiture thermique se cristallise souvent autour du prix d&apos;achat. C&apos;est le mauvais chiffre : ce qui décide, c&apos;est le coût total de possession sur la durée de détention, qui additionne l&apos;achat (déduction faite d&apos;une éventuelle prime), l&apos;énergie, l&apos;entretien, l&apos;assurance et la valeur de revente. À l&apos;usage, une électrique consomme environ quinze kWh aux 100 km, soit moins de quatre euros au tarif réglementé, contre sept à neuf euros de carburant pour une thermique équivalente ; l&apos;entretien est allégé d&apos;un tiers à la moitié, faute de vidange, de courroie et d&apos;embrayage. La revente reste le poste le plus incertain. &quot;C&apos;est trop cher&quot;, entend-on fréquemment. Mais ce raisonnement est incomplet et parfois trompeur. Le prix d&apos;achat ne représente qu&apos;une fraction du coût total de possession (TCO, Total Cost of Ownership), qui englobe l&apos;ensemble des dépenses sur toute la durée de vie du véhicule : acquisition, énergie, entretien, assurance, décote et même les éventuels avantages fiscaux. Notre comparateur ci-dessus vous permet de visualiser ces coûts en détail, mais ce guide approfondi va démystifier chaque poste de dépense et combattre les idées reçues avec des données concrètes.
           </p>
 
-          <h2>Mythe n°1 : &quot;L&apos;électrique coûte beaucoup plus cher a l&apos;achat&quot;</h2>
+          <h2>Mythe n°1 : &quot;L&apos;électrique coûte beaucoup plus cher à l&apos;achat&quot;</h2>
           <p>
             <strong>Verdict : De moins en moins vrai.</strong> En 2020, l&apos;écart de prix entre un VE et son équivalent thermique était en moyenne de 10 000 à 15 000 euros. En 2026, cet écart s&apos;est considérablement réduit grâce à la baisse du coût des batteries (qui est passé de 150 euros/kWh en 2020 a environ 100 euros/kWh en 2026), et à l&apos;arrivée de modèles d&apos;entrée de gamme abordables. Le bonus écologique a laissé place le {COUP_DE_POUCE.depuis}{" "}à la prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue : les écarts ci-dessous sont donc donnés au prix catalogue, avant toute prime.
           </p>
@@ -259,7 +259,7 @@ export default function ComparateurElecThermique() {
 
           <h2>Mythe n°3 : &quot;L&apos;entretien d&apos;un VE coûte aussi cher qu&apos;un thermique&quot;</h2>
           <p>
-            <strong>Verdict : Totalement faux.</strong>{" "}Le moteur électrique est un concentré de simplicité mécanique : il comporte environ 20 pièces mobiles, contre plus de 2 000 pour un moteur thermique. Pas de vidange d&apos;huile, pas de filtre a huile, pas de courroie de distribution, pas de bougies d&apos;allumage, pas d&apos;embrayage, pas de pot d&apos;échappement, pas de turbo, pas de vanne EGR. La boîte de vitesses est absente ou réduite a un simple réducteur mono-rapport.
+            <strong>Verdict : Totalement faux.</strong>{" "}Le moteur électrique est un concentré de simplicité mécanique : il comporte environ 20 pièces mobiles, contre plus de 2 000 pour un moteur thermique. Pas de vidange d&apos;huile, pas de filtre a huile, pas de courroie de distribution, pas de bougies d&apos;allumage, pas d&apos;embrayage, pas de pot d&apos;échappement, pas de turbo, pas de vanne EGR. La boîte de vitesses est absente ou réduite à un simple réducteur mono-rapport.
           </p>
           <p>
             Voici une comparaison détaillée des coûts d&apos;entretien annuels moyens constatés en France en 2026 :
@@ -273,7 +273,7 @@ export default function ComparateurElecThermique() {
             Les freins d&apos;un véhicule électrique s&apos;usent beaucoup moins vite grâce au <strong>freinage régénératif</strong> : le moteur électrique ralentit le véhicule en récupérant l&apos;énergie cinétique, sollicitant rarement les plaquettes de frein. De nombreux conducteurs de VE rapportent ne pas avoir changé leurs plaquettes après 100 000 km.
           </p>
           <p>
-            <strong>Économie sur 5 ans :</strong> en moyenne 400 à 550 euros/an, soit <strong>2 000 à 2 750 euros sur 5 ans</strong>. C&apos;est un poste d&apos;économie souvent sous-estimé qui contribue significativement a l&apos;avantage du TCO électrique.
+            <strong>Économie sur 5 ans :</strong> en moyenne 400 à 550 euros/an, soit <strong>2 000 à 2 750 euros sur 5 ans</strong>. C&apos;est un poste d&apos;économie souvent sous-estimé qui contribue significativement à l&apos;avantage du TCO électrique.
           </p>
 
           <h2>Mythe n°4 : &quot;L&apos;assurance d&apos;un VE est plus chère&quot;</h2>

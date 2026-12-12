@@ -44,7 +44,7 @@ const TYPES = ["Citadine", "Compacte", "Berline", "SUV", "Autres"] as const;
 
 type PrixRange = "" | "<25000" | "25000-35000" | "35000-50000" | ">50000";
 type AutoRange = "" | "200" | "300" | "400" | "500";
-type Tri = "prix-asc" | "prix-desc" | "autonomie-desc" | "note-desc";
+type Tri = "prix-asc" | "prix-desc" | "autonomie-desc" | "coffre-desc" | "note-desc";
 
 const PRIX_OPTIONS: { value: PrixRange; label: string }[] = [
   { value: "<25000", label: "< 25 000 €" },
@@ -64,6 +64,7 @@ const TRI_OPTIONS: { value: Tri; label: string }[] = [
   { value: "prix-asc", label: "Prix croissant" },
   { value: "prix-desc", label: "Prix décroissant" },
   { value: "autonomie-desc", label: "Plus grande autonomie" },
+  { value: "coffre-desc", label: "Plus grand coffre" },
   { value: "note-desc", label: "Meilleure note" },
 ];
 
@@ -324,6 +325,9 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
         break;
       case "autonomie-desc":
         result.sort((a, b) => b.autonomieReelle - a.autonomieReelle);
+        break;
+      case "coffre-desc":
+        result.sort((a, b) => b.coffre - a.coffre);
         break;
       case "note-desc":
         result.sort((a, b) => b.note - a.note || a.prixBase - b.prixBase);

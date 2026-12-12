@@ -562,7 +562,7 @@ export default function SimulateurCoutRecharge() {
                 {euroCents(calc.pleinRapide)}
               </div>
               <p style={{ fontSize: 13, color: "var(--muted)", margin: 0 }}>
-                pour {autonomieReelle} km d&apos;autonomie
+                {`pour une charge complète, soit ≈ ${Math.round(autonomieReelle * 0.7)} km sur autoroute à 130 km/h`}
               </p>
               <p style={{ fontSize: 12, color: "var(--faint)", marginTop: 4 }}>
                 Borne rapide DC à {prixRapideDC.toFixed(2).replace('.', ',')} €/kWh
@@ -746,11 +746,11 @@ export default function SimulateurCoutRecharge() {
           {/* Contenu redactionnel */}
           <div className="prose" style={{ marginTop: 48 }}>
             <h2>Comprendre le coût de la recharge électrique en France en 2026</h2>
-            <p>Le coût de la recharge est la question numéro un des futurs propriétaires de véhicules électriques. Et pour cause : c&apos;est l&apos;un des principaux arguments en faveur de l&apos;électrique face au thermique. Mais derrière le chiffre souvent cité de &quot;2 euros pour 100 km&quot;, la réalité est plus nuancée. Le coût réel dépend de trois facteurs fondamentaux : <strong>ou</strong> vous rechargez (domicile, travail, bornes publiques), <strong>quand</strong> vous rechargez (heures pleines, heures creuses, option Tempo), et <strong>combien</strong> vous consommez (qui varie selon le véhicule, la saison, votre style de conduite et le type de trajet). Ce guide vous explique en détail les différents tarifs, les stratégies pour minimiser votre facture, et les calculs concrets pour chaque profil d&apos;utilisateur. Notre simulateur ci-dessus vous donne une estimation personnalisée, mais la lecture de ce guide vous permettra de comprendre les mécanismes sous-jacents et d&apos;optimiser vos habitudes de recharge.</p>
+            <p>Le coût de la recharge est la question numéro un des futurs propriétaires de véhicules électriques. Et pour cause : c&apos;est l&apos;un des principaux arguments en faveur de l&apos;électrique face au thermique. Mais derrière le chiffre souvent cité de &quot;2 euros pour 100 km&quot;, la réalité est plus nuancée. Le coût réel dépend de trois facteurs fondamentaux : <strong>où</strong> vous rechargez (domicile, travail, bornes publiques), <strong>quand</strong> vous rechargez (heures pleines, heures creuses, option Tempo), et <strong>combien</strong> vous consommez (qui varie selon le véhicule, la saison, votre style de conduite et le type de trajet). Ce guide vous explique en détail les différents tarifs, les stratégies pour minimiser votre facture, et les calculs concrets pour chaque profil d&apos;utilisateur. Notre simulateur ci-dessus vous donne une estimation personnalisée, mais la lecture de ce guide vous permettra de comprendre les mécanismes sous-jacents et d&apos;optimiser vos habitudes de recharge.</p>
 
             <h2>Les tarifs de l&apos;électricité à domicile : un panorama complet</h2>
             <p>
-              La recharge a domicile est de loin la solution la plus économique. En France, le prix de l&apos;électricité est encadré par les tarifs réglementés de vente (TRV) fixés par la CRE (Commission de régulation de l&apos;énergie). En 2026, les tarifs réguliers se présentent ainsi :
+              La recharge à domicile est de loin la solution la plus économique. En France, le prix de l&apos;électricité est encadré par les tarifs réglementés de vente (TRV) fixés par la CRE (Commission de régulation de l&apos;énergie). En 2026, les tarifs réguliers se présentent ainsi :
             </p>
 
             <h3>Option Base : le tarif unique</h3>
@@ -758,7 +758,7 @@ export default function SimulateurCoutRecharge() {
               Avec l&apos;option Base, vous payez le même prix du kWh quelle que soit l&apos;heure de la journée. Depuis le 1er août 2026, le Tarif Bleu d&apos;EDF est de <strong>0,2001 euro/kWh TTC</strong>{" "}pour un compteur de 6 kVA (le plus courant). Ce tarif est simple mais pas le plus avantageux pour la recharge d&apos;un VE, car vous ne pouvez pas bénéficier de tarifs réduits la nuit.
             </p>
             <p>
-              Pour un véhicule consommant 15 kWh/100 km et parcourant 15 000 km/an, le coût annuel en tarif Base serait de : (15 000 / 100) x 15 x 0,2001 = <strong>450 euros par an</strong>, soit environ 38 euros par mois. A comparer aux 1 838 euros de carburant pour un véhicule essence équivalent (7 L/100 km a 1,75 euro/L).
+              Pour un véhicule consommant 15 kWh/100 km et parcourant 15 000 km/an, le coût annuel en tarif Base serait de : (15 000 / 100) x 15 x 0,2001 = <strong>450 euros par an</strong>, soit environ 38 euros par mois. À comparer aux 1 838 euros de carburant pour un véhicule essence équivalent (7 L/100 km à 1,75 euro/L).
             </p>
 
             <h3>Option Heures Pleines / Heures Creuses : le choix optimal</h3>
@@ -801,7 +801,7 @@ export default function SimulateurCoutRecharge() {
               Pour recharger à domicile dans les meilleures conditions, l&apos;installation d&apos;une wallbox (borne de recharge domestique) est fortement recommandée. Contrairement à la prise domestique standard (qui limite la charge a 2,3 kW et peut présenter des risques de surchauffe), la wallbox délivre entre 7 et 22 kW en toute sécurité.
             </p>
             <p>
-              Le coût d&apos;une wallbox installée varie entre <strong>1 200 et 2 500 euros</strong> selon le modèle, la puissance et la complexité de l&apos;installation. Le crédit d&apos;impôt borne ({Math.round(CREDIT_IMPOT_BORNE.taux * 100)} %, au plus {eur(CREDIT_IMPOT_BORNE.plafond)}) ne concerne plus que les dépenses payées jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses} ; pour des travaux payés en 2026, reste le taux de TVA réduit à 5,5 % si votre logement a plus de 2 ans.
+              Le coût d&apos;une wallbox installée varie entre <strong>1 200 et 2 500 euros</strong> selon le modèle, la puissance et la complexité de l&apos;installation. Le crédit d&apos;impôt borne ({Math.round(CREDIT_IMPOT_BORNE.taux * 100)} %, au plus {eur(CREDIT_IMPOT_BORNE.plafond)}) ne concerne plus que les dépenses payées jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses} ; pour des travaux payés en 2026, reste le taux de TVA réduit à 5,5 % si votre logement à plus de 2 ans.
             </p>
             <p>
               L&apos;investissement dans une wallbox est généralement amorti en 1 à 2 ans grâce aux économies réalisées par rapport à la recharge exclusivement sur bornes publiques. En effet, la différence de prix entre une recharge à domicile en heures creuses (0,1589 euro/kWh) et une borne publique (0,35 à 0,45 euro/kWh) représente une économie de 200 à 500 euros par an pour un conducteur moyen.
@@ -839,8 +839,8 @@ export default function SimulateurCoutRecharge() {
               Pour éviter de jongler entre les applications de chaque opérateur, les cartes de roaming multi-réseaux donnent accès à la quasi-totalité des bornes en France et en Europe avec un badge unique. Les principales en 2026 :
             </p>
             <ul>
-              <li><strong>Chargemap Pass :</strong> le leader français, accès a plus de 600 000 bornes en Europe. Pas d&apos;abonnement, tarifs transparents.</li>
-              <li><strong>Shell Recharge :</strong> accès a un large réseau, intégration avec l&apos;application Shell pour le suivi des dépenses.</li>
+              <li><strong>Chargemap Pass :</strong> le leader français, accès à plus de 600 000 bornes en Europe. Pas d&apos;abonnement, tarifs transparents.</li>
+              <li><strong>Shell Recharge :</strong> accès à un large réseau, intégration avec l&apos;application Shell pour le suivi des dépenses.</li>
               <li><strong>Electroverse (Octopus Energy) :</strong> tarifs très compétitifs, facturation mensuelle unifiée.</li>
               <li><strong>Freshmile :</strong> badge sans abonnement, tarifs variés selon les réseaux.</li>
             </ul>
@@ -852,7 +852,7 @@ export default function SimulateurCoutRecharge() {
 
             <h3>Profil 1 : Le conducteur urbain (8 000 km/an)</h3>
             <p>
-              Ce profil correspond a un usage principalement urbain et périurbain : trajets domicile-travail courts, courses, activités de loisirs locales. Avec la possibilité de recharger à domicile en heures creuses :
+              Ce profil correspond à un usage principalement urbain et périurbain : trajets domicile-travail courts, courses, activités de loisirs locales. Avec la possibilité de recharger à domicile en heures creuses :
             </p>
             <ul>
               <li>Consommation annuelle : (8 000 / 100) x 15 = 1 200 kWh</li>
@@ -893,7 +893,7 @@ export default function SimulateurCoutRecharge() {
               Un facteur souvent sous-estimé est l&apos;impact de la température sur la consommation d&apos;un véhicule électrique. En hiver, la consommation peut augmenter de <strong>20 à 40 %</strong>{" "}par rapport à l&apos;été, principalement en raison du chauffage de l&apos;habitacle et de la moindre efficacité de la batterie par temps froid.
             </p>
             <p>
-              Concrètement, un véhicule qui consomme 15 kWh/100 km en été pourra consommer 18 à 21 kWh/100 km en hiver. L&apos;autonomie réelle est proportionnellement réduite : un véhicule affichant 350 km d&apos;autonomie en été pourra ne parcourir que 220 à 280 km en hiver. Les véhicules équipés d&apos;une pompe a chaleur (Renault, Hyundai, Kia, Tesla) sont moins affectés, avec une surconsommation hivernale limitée a 15-25 %.
+              Concrètement, un véhicule qui consomme 15 kWh/100 km en été pourra consommer 18 à 21 kWh/100 km en hiver. L&apos;autonomie réelle est proportionnellement réduite : un véhicule affichant 350 km d&apos;autonomie en été pourra ne parcourir que 220 à 280 km en hiver. Les véhicules équipés d&apos;une pompe a chaleur (Renault, Hyundai, Kia, Tesla) sont moins affectés, avec une surconsommation hivernale limitée à 15-25 %.
             </p>
             <p>
               Pour votre budget, cela signifie que vos factures de recharge seront plus élevées de novembre a mars. Sur une année complète, la surconsommation hivernale représente en moyenne un surcoût de 10 à 15 % par rapport aux estimations basées sur la consommation WLTP. Notre simulateur intégré cette moyenne dans ses calculs.

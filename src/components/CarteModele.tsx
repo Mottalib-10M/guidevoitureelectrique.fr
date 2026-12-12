@@ -9,6 +9,16 @@ const euro = (n: number) =>
     maximumFractionDigits: 0,
   }).format(n);
 
+// Étiquettes en français lisible (« made in france », « rapport qualite prix » relevés par les testeurs).
+const ETIQUETTES: Record<string, string> = {
+  "made-in-france": "fabriquée en France",
+  "made-in-europe": "fabriquée en Europe",
+  "rapport-qualite-prix": "bon rapport qualité-prix",
+  "800V": "recharge 800 V",
+  "charge-AC-22kW": "charge 22 kW à la maison",
+  "V2L": "prise 230 V sortante",
+};
+
 export default function CarteModele({ modele }: { modele: Modele }) {
   return (
     <Link href={`/modeles/${modele.slug}/`} className="carte-modele">
@@ -29,7 +39,7 @@ export default function CarteModele({ modele }: { modele: Modele }) {
             zIndex: 1,
           }}
         >
-          {modele.statut === "arrete" ? "Arrêté" : "À venir"}
+          {modele.statut === "arrete" ? "Plus vendue neuve" : "À venir"}
         </div>
       )}
       {modele.photo ? (
@@ -45,21 +55,21 @@ export default function CarteModele({ modele }: { modele: Modele }) {
       ) : (
         <div className="carte-modele-photo" aria-hidden="true" />
       )}
-      <div className="carte-modele-badge">{modele.note}/10</div>
+      <div className="carte-modele-badge" title="Notre note sur 10">{dec(modele.note, 1)}/10</div>
       <div className="carte-modele-marque">{modele.marque}</div>
       <h3 className="carte-modele-nom">{modele.modele}</h3>
       <div className="carte-modele-stats">
         <div>
           <span className="carte-modele-val">{euro(modele.prixBase)}</span>
-          <span className="carte-modele-lbl">à partir de</span>
+          <span className="carte-modele-lbl">{modele.statut === "arrete" ? "dernier prix neuf" : "à partir de"}</span>
         </div>
         <div>
           <span className="carte-modele-val">{modele.autonomieReelle} km</span>
           <span className="carte-modele-lbl">autonomie réelle</span>
         </div>
         <div>
-          <span className="carte-modele-val">{dec(modele.batterieKwh)} kWh</span>
-          <span className="carte-modele-lbl">batterie</span>
+          <span className="carte-modele-val">{modele.coffre} L</span>
+          <span className="carte-modele-lbl">coffre</span>
         </div>
       </div>
       <div className="carte-modele-stats" style={{ marginTop: 8 }}>
@@ -67,7 +77,7 @@ export default function CarteModele({ modele }: { modele: Modele }) {
           <>
             <div>
               <span className="carte-modele-val">{dec(modele.chargeRapideKw)} kW</span>
-              <span className="carte-modele-lbl">puissance borne rapide</span>
+              <span className="carte-modele-lbl">{/option/.test(modele.tempsChargeRapide) ? "borne rapide (en option)" : "puissance borne rapide"}</span>
             </div>
             <div>
               <span className="carte-modele-val">
@@ -94,7 +104,7 @@ export default function CarteModele({ modele }: { modele: Modele }) {
             .slice(0, 3)
             .map((t) => (
               <span key={t} className="carte-modele-tag">
-                {t.replace(/-/g, " ")}
+                {ETIQUETTES[t] ?? t.replace(/-/g, " ")}
               </span>
             ))}
         </div>

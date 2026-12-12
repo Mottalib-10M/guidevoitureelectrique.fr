@@ -120,7 +120,6 @@ export default function FinancementVE({
         : (capLoa - VR) / n;
     const totalLoaVerse = apport + mLoa * n;
     const netLoaRestit = totalLoaVerse + usageTotal;
-    const netLoaRachat = totalLoaVerse + VR - revente + usageTotal;
 
     // LLD
     const mLld = mLoa * 1.06;
@@ -160,7 +159,6 @@ export default function FinancementVE({
         revente: 0,
         net: netLoaRestit,
         note: "Vous louez et rendez le véhicule en fin de contrat. Pas de risque de décote.",
-        sub: `Si rachat + revente : ${euro(netLoaRachat)} net`,
       },
       {
         key: "lld",

@@ -158,7 +158,7 @@ export default function ComparateurModeles() {
           </p>
 
           <h2>La capacité de la batterie (kWh) : le &quot;réservoir&quot; électrique</h2>
-          <p>La capacité de la batterie, exprimée en <strong>kilowattheures (kWh)</strong>, est l&apos;équivalent du volume du réservoir d&apos;une voiture thermique. Plus la batterie est grande, plus le véhicule peut stocker d&apos;énergie et donc parcourir de kilomètres. Les batteries des VE vendus en France en 2026 varient de 27 kWh (Dacia Spring) a plus de 100 kWh (Mercedes EQS, BMW iX). Mais attention : une batterie plus grande ne signifie pas forcement une meilleure voiture. Elle implique un véhicule plus lourd (environ 6 à 7 kg par kWh supplémentaire), plus cher a l&apos;achat, et plus long à recharger complètement. L&apos;idéal est une batterie dimensionnée pour votre usage réel. Pour un usage urbain et périurbain (moins de 100 km/jour), une batterie de 40 à 52 kWh suffit amplement. Pour des longs trajets réguliers, visez plutôt 60 à 80 kWh.</p>
+          <p>La capacité de la batterie, exprimée en <strong>kilowattheures (kWh)</strong>, est l&apos;équivalent du volume du réservoir d&apos;une voiture thermique. Plus la batterie est grande, plus le véhicule peut stocker d&apos;énergie et donc parcourir de kilomètres. Les batteries des VE vendus en France en 2026 varient de 27 kWh (Dacia Spring) a plus de 100 kWh (Mercedes EQS, BMW iX). Mais attention : une batterie plus grande ne signifie pas forcement une meilleure voiture. Elle implique un véhicule plus lourd (environ 6 à 7 kg par kWh supplémentaire), plus cher à l&apos;achat, et plus long à recharger complètement. L&apos;idéal est une batterie dimensionnée pour votre usage réel. Pour un usage urbain et périurbain (moins de 100 km/jour), une batterie de 40 à 52 kWh suffit amplement. Pour des longs trajets réguliers, visez plutôt 60 à 80 kWh.</p>
           <p>
             Il faut aussi distinguer la <strong>capacité brute</strong> (totale de la batterie) de la <strong>capacité nette</strong>{" "}(effectivement utilisable). Les constructeurs réservent généralement 5 à 10 % de la capacité totale comme &quot;tampon&quot; pour protéger la batterie et prolonger sa durée de vie. C&apos;est la capacité nette qui détermine l&apos;autonomie réelle.
           </p>
@@ -172,7 +172,7 @@ export default function ComparateurModeles() {
           </p>
           <ul>
             <li><strong>La température :</strong> en hiver (0 à 5°C), l&apos;autonomie chute de 20 à 35 % par rapport au test WLTP. En été très chaud, la climatisation réduit l&apos;autonomie de 10 à 15 %.</li>
-            <li><strong>La vitesse :</strong> le cycle WLTP inclut une phase autoroutière a 131 km/h maximum, mais la vitesse moyenne du test est d&apos;environ 46 km/h. Sur autoroute a 130 km/h constants, la consommation peut doubler par rapport à la ville.</li>
+            <li><strong>La vitesse :</strong> le cycle WLTP inclut une phase autoroutière à 131 km/h maximum, mais la vitesse moyenne du test est d&apos;environ 46 km/h. Sur autoroute à 130 km/h constants, la consommation peut doubler par rapport à la ville.</li>
             <li><strong>Le style de conduite :</strong> accélérations vives, freinage tardif, vitesse élevée augmentent la consommation de 15 à 30 %.</li>
             <li><strong>Le chargement :</strong> le test WLTP est effectue avec une charge de 100 kg. Un véhicule charge de 4 passagers et de bagages consommera davantage.</li>
             <li><strong>Le relief :</strong> les parcours montagneux augmentent significativement la consommation. La récupération en descente ne compense que partiellement l&apos;énergie dépensée en montée.</li>
@@ -189,7 +189,7 @@ export default function ComparateurModeles() {
             Les véhicules les plus efficients du marché consomment entre 12 et 14 kWh/100 km (Tesla Model 3, Hyundai Ioniq 6, Fiat 500e). Les SUV et les véhicules lourds peuvent atteindre 20 à 25 kWh/100 km (Mercedes EQS SUV, BMW iX xDrive50). La moyenne du marché se situe autour de 16 kWh/100 km en 2026.
           </p>
           <p>
-            <strong>Pourquoi c&apos;est crucial :</strong> sur 15 000 km/an avec une recharge à domicile a 0,21 euro/kWh, la différence entre un véhicule consommant 13 kWh/100 km et un autre a 20 kWh/100 km représente un écart de <strong>220 euros par an</strong>. Sur 5 ans, c&apos;est plus de 1 100 euros d&apos;économie en faveur du véhicule le plus efficient.
+            <strong>Pourquoi c&apos;est crucial :</strong> sur 15 000 km/an avec une recharge à domicile à 0,21 euro/kWh, la différence entre un véhicule consommant 13 kWh/100 km et un autre a 20 kWh/100 km représente un écart de <strong>220 euros par an</strong>. Sur 5 ans, c&apos;est plus de 1 100 euros d&apos;économie en faveur du véhicule le plus efficient.
           </p>
 
           <h2>La charge rapide : puissance maximale et courbe de charge</h2>
@@ -197,7 +197,7 @@ export default function ComparateurModeles() {
             La <strong>puissance de charge rapide</strong>{" "}(exprimée en kW) est le critère déterminant pour les longs trajets. Elle indique la vitesse maximale a laquelle le véhicule peut se recharger sur une borne DC (courant continu). Les valeurs varient énormément : de 30 kW (Dacia Spring) a 350 kW (Porsche Taycan, Hyundai Ioniq 5 avec batterie 800V).
           </p>
           <p>
-            Mais la puissance maximale ne raconte pas toute l&apos;histoire. Ce qui compte vraiment, c&apos;est la <strong>courbe de charge</strong> : comment la puissance evolue au fil de la recharge. Un véhicule qui accepte 200 kW en pointe mais chute a 50 kW des que la batterie atteint 30 % sera moins rapide à recharger qu&apos;un véhicule qui maintient 150 kW constants jusqu&apos;a 80 %. C&apos;est pourquoi nous indiquons le <strong>temps de charge de 10 à 80 %</strong>, qui est le meilleur indicateur de la performance de charge en conditions réelles.
+            Mais la puissance maximale ne raconte pas toute l&apos;histoire. Ce qui compte vraiment, c&apos;est la <strong>courbe de charge</strong> : comment la puissance evolue au fil de la recharge. Un véhicule qui accepte 200 kW en pointe mais chute à 50 kW des que la batterie atteint 30 % sera moins rapide à recharger qu&apos;un véhicule qui maintient 150 kW constants jusqu&apos;a 80 %. C&apos;est pourquoi nous indiquons le <strong>temps de charge de 10 à 80 %</strong>, qui est le meilleur indicateur de la performance de charge en conditions réelles.
           </p>
           <p>
             Les véhicules équipes d&apos;une <strong>architecture 800 V</strong>{" "}(Hyundai Ioniq 5/6, Kia EV6, Porsche Taycan, Audi e-tron GT) se distinguent par des temps de charge exceptionnels : 18 à 25 minutes pour passer de 10 à 80 %. Les véhicules en 400 V (la majorité du marché) mettent généralement 25 à 40 minutes. C&apos;est un critère à considérer si vous faites régulièrement des trajets dépassant l&apos;autonomie du véhicule.
@@ -221,10 +221,10 @@ export default function ComparateurModeles() {
 
           <h2>Le poids : l&apos;ennemi silencieux de l&apos;efficacité</h2>
           <p>
-            Les véhicules électriques sont significativement plus lourds que leurs équivalents thermiques : une batterie de 60 kWh pèse environ 400 kg. Ce surpoids a des conséquences directes sur la consommation (plus le véhicule est lourd, plus il consomme d&apos;énergie, surtout en ville avec les accélérations et freinages fréquents), sur le confort de conduite (un centre de gravité plus bas améliore la tenue de route mais les suspensions doivent gérer une masse supérieure), et sur l&apos;usure des pneumatiques (les pneus de VE s&apos;usent 20 à 30 % plus vite que ceux d&apos;un thermique).
+            Les véhicules électriques sont significativement plus lourds que leurs équivalents thermiques : une batterie de 60 kWh pèse environ 400 kg. Ce surpoids à des conséquences directes sur la consommation (plus le véhicule est lourd, plus il consomme d&apos;énergie, surtout en ville avec les accélérations et freinages fréquents), sur le confort de conduite (un centre de gravité plus bas améliore la tenue de route mais les suspensions doivent gérer une masse supérieure), et sur l&apos;usure des pneumatiques (les pneus de VE s&apos;usent 20 à 30 % plus vite que ceux d&apos;un thermique).
           </p>
           <p>
-            Le poids est aussi un critère réglementaire. Depuis 2025, les véhicules de plus de 1 800 kg sont soumis a un <strong>malus au poids</strong>{" "}en France (10 euros par kg supplémentaire au-delà du seuil). Ce malus concerne principalement les SUV électriques lourds (Tesla Model X, Mercedes EQS SUV, BMW iX). Les véhicules 100 % électriques bénéficient cependant d&apos;un abattement de 200 kg sur le seuil.
+            Le poids est aussi un critère réglementaire. Depuis 2025, les véhicules de plus de 1 800 kg sont soumis à un <strong>malus au poids</strong>{" "}en France (10 euros par kg supplémentaire au-delà du seuil). Ce malus concerne principalement les SUV électriques lourds (Tesla Model X, Mercedes EQS SUV, BMW iX). Les véhicules 100 % électriques bénéficient cependant d&apos;un abattement de 200 kg sur le seuil.
           </p>
 
           <h2>Le coffre : un critère souvent sous-estime</h2>

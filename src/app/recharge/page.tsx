@@ -123,14 +123,14 @@ export default function RechargeIndexPage() {
           <h2>Tout comprendre à la recharge de voiture électrique en France en 2026</h2>
 
           <p>
-            La recharge est au véhicule électrique ce que la pompe a essence est au véhicule thermique, mais avec une différence fondamentale : la majorité des recharges se font à domicile, pendant que vous dormez. Cette réalité transforme radicalement le rapport a l&apos;automobile. Plus besoin de détours par la station-service, plus d&apos;attente devant une pompe : vous partez chaque matin avec un plein. Pourtant, la recharge reste le sujet qui génère le plus d&apos;interrogations chez les futurs propriétaires de véhicules électriques. Ce guide complet vous explique tout ce que vous devez savoir pour recharger en toute sérénité, que ce soit chez vous, au travail ou sur la route.
+            La recharge est au véhicule électrique ce que la pompe a essence est au véhicule thermique, mais avec une différence fondamentale : la majorité des recharges se font à domicile, pendant que vous dormez. Cette réalité transforme radicalement le rapport à l&apos;automobile. Plus besoin de détours par la station-service, plus d&apos;attente devant une pompe : vous partez chaque matin avec un plein. Pourtant, la recharge reste le sujet qui génère le plus d&apos;interrogations chez les futurs propriétaires de véhicules électriques. Ce guide complet vous explique tout ce que vous devez savoir pour recharger en toute sérénité, que ce soit chez vous, au travail ou sur la route.
           </p>
 
-          <h2>La recharge a domicile : la solution numéro un</h2>
+          <h2>La recharge à domicile : la solution numéro un</h2>
 
           <h3>La prise domestique : un dépannage, pas une solution</h3>
           <p>
-            Techniquement, toute voiture électrique peut être rechargée sur une prise domestique standard (230V, 10A ou 16A). Cependant, cette solution ne devrait être envisagée qu&apos;en dépannage ou pour des véhicules a petite batterie (moins de 30 kWh). La puissance délivrée est limitée a 2,3 kW (prise 10A) ou 3,7 kW (prise 16A renforcée), ce qui signifie qu&apos;une recharge complète peut prendre 15 à 25 heures pour une batterie de 50-60 kWh. De plus, une utilisation prolongée d&apos;une prise domestique pour la recharge peut entraîner une surchauffe du circuit électrique si l&apos;installation n&apos;est pas en parfait état.
+            Techniquement, toute voiture électrique peut être rechargée sur une prise domestique standard (230V, 10A ou 16A). Cependant, cette solution ne devrait être envisagée qu&apos;en dépannage ou pour des véhicules a petite batterie (moins de 30 kWh). La puissance délivrée est limitée à 2,3 kW (prise 10A) ou 3,7 kW (prise 16A renforcée), ce qui signifie qu&apos;une recharge complète peut prendre 15 à 25 heures pour une batterie de 50-60 kWh. De plus, une utilisation prolongée d&apos;une prise domestique pour la recharge peut entraîner une surchauffe du circuit électrique si l&apos;installation n&apos;est pas en parfait état.
           </p>
 
           <h3>La borne murale (wallbox) : le standard recommande</h3>
@@ -212,12 +212,12 @@ export default function RechargeIndexPage() {
             Le coût de la recharge varie considérablement selon le lieu et la méthode. Voici un panorama des coûts moyens pour 100 km parcourus (base : consommation de 17 kWh/100 km) :
           </p>
           <ul>
-            <li><strong>Recharge a domicile (heures creuses) :</strong> environ 2,50 euros pour 100 km (tarif EDF heures creuses a 0,15 euros/kWh).</li>
-            <li><strong>Recharge a domicile (heures pleines) :</strong> environ 4,25 euros pour 100 km (tarif EDF heures pleines a 0,25 euros/kWh).</li>
+            <li><strong>Recharge à domicile (heures creuses) :</strong> environ 2,50 euros pour 100 km (tarif EDF heures creuses a 0,15 euros/kWh).</li>
+            <li><strong>Recharge à domicile (heures pleines) :</strong> environ 4,25 euros pour 100 km (tarif EDF heures pleines a 0,25 euros/kWh).</li>
             <li><strong>Borne publique AC (7-22 kW) :</strong> environ 5,50 euros pour 100 km (tarif moyen 0,35 euros/kWh).</li>
             <li><strong>Borne rapide DC (50-150 kW) :</strong> environ 7,50 euros pour 100 km (tarif moyen 0,45 euros/kWh).</li>
             <li><strong>Borne ultra-rapide DC (150-350 kW) :</strong> environ 9,50 euros pour 100 km (tarif moyen 0,55 euros/kWh).</li>
-            <li><strong>Essence SP95 (référence) :</strong> environ 11 euros pour 100 km (7 L/100 km a 1,60 euros/L).</li>
+            <li><strong>Essence SP95 (référence) :</strong> environ 11 euros pour 100 km (7 L/100 km à 1,60 euros/L).</li>
           </ul>
           <p>
             Même dans le scénario le plus coûteux (recharge ultra-rapide), le coût énergétique d&apos;un véhicule électrique reste inférieur a celui de l&apos;essence. Et pour les 80 % de recharges effectuées à domicile, l&apos;économie est considérable : un facteur 4 par rapport au carburant fossile.

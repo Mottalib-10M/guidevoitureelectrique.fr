@@ -96,19 +96,27 @@ function getFaqs(
 
 /** Verdicts tirés des seuls chiffres du tableau : à égalité, « Égalité », jamais un gagnant arbitraire. */
 function verdicts(a: Modele, b: Modele) {
-  const gagnant = (va: number, vb: number, plusPetit: boolean) =>
-    va === vb ? "Égalité" : (plusPetit ? va < vb : va > vb) ? a.modele : b.modele;
+  // Le chiffre du gagnant vient en premier (testeurs du 2026-12-12 : « 38 min contre 26 min » sous l'Enyaq se lisait à l'envers).
+  const ligne = (lbl: string, va: number, vb: number, plusPetit: boolean, f: (v: number) => string) => {
+    if (va === vb) return { lbl, val: "Égalité", detail: `${f(va)} chacune` };
+    const aGagne = plusPetit ? va < vb : va > vb;
+    return { lbl, val: aGagne ? a.modele : b.modele, detail: `${f(aGagne ? va : vb)} contre ${f(aGagne ? vb : va)}` };
+  };
   const rapide = plusRapideACharger(a, b);
   const ta = minutes10a80(a), tb = minutes10a80(b);
+  const gagnantCharge = rapide ?? a;
+  const autre = gagnantCharge === a ? b : a;
   return [
-    { lbl: "La moins chère", val: gagnant(a.prixBase, b.prixBase, true), detail: `${euro(a.prixBase)} contre ${euro(b.prixBase)}` },
-    { lbl: "La plus autonome", val: gagnant(a.autonomieReelle, b.autonomieReelle, false), detail: `${a.autonomieReelle} km contre ${b.autonomieReelle} km réels` },
+    ligne("La moins chère", a.prixBase, b.prixBase, true, euro),
+    ligne("La plus autonome", a.autonomieReelle, b.autonomieReelle, false, (v) => `${v} km réels`),
     {
       lbl: "Charge la plus rapide",
       val: rapide ? rapide.modele : "Égalité",
-      detail: ta !== null && tb !== null ? `${ta} min contre ${tb} min de 10 à 80 %` : `${a.tempsChargeRapide} contre ${b.tempsChargeRapide}`,
+      detail: ta !== null && tb !== null
+        ? `${minutes10a80(gagnantCharge)} min contre ${minutes10a80(autre)} min de 10 à 80 %`
+        : `${gagnantCharge.tempsChargeRapide} contre ${autre.tempsChargeRapide}`,
     },
-    { lbl: "Le plus grand coffre", val: gagnant(a.coffre, b.coffre, false), detail: `${a.coffre} L contre ${b.coffre} L` },
+    ligne("Le plus grand coffre", a.coffre, b.coffre, false, (v) => `${v} L`),
   ];
 }
 
@@ -237,8 +245,8 @@ export default async function PageComparatif({ params }: Props) {
             }}
           >
             {m1.modele} ({euro(m1.prixBase)}, {m1.autonomieReelle} km réels) vs{" "}
-            {m2.modele} ({euro(m2.prixBase)}, {m2.autonomieReelle} km réels),
-            Comparaison complète des prix, autonomie, recharge et coût de possession.
+            {m2.modele} ({euro(m2.prixBase)}, {m2.autonomieReelle} km réels) :
+            comparaison complète des prix, autonomie, recharge et coût de possession.
           </p>
           <div className="duel">
             {[m1, m2].map((m, i) => (

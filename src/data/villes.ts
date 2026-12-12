@@ -62,7 +62,7 @@ Pour une éventuelle aide locale à l'achat d'un véhicule électrique, en compl
 
 Pour les visiteurs, le parking du parc de Billancourt constitue un bon point de recharge, avec une dizaine de bornes et un cadre agréable pour patienter pendant la charge. Les bords de Seine offrent une promenade plaisante à quelques pas des stations de recharge du quartier Rives de Seine.
 
-Historiquement liée à l'industrie automobile avec les usines Renault, Boulogne-Billancourt poursuit son lien avec le secteur en embrassant la mobilité du futur. Le groupe Renault, pionnier de l'électrique avec la Zoé, a laissé une empreinte durable dans l'identité de la ville. Aujourd'hui, cette tradition se perpétue à travers un réseau de recharge performant et une population sensibilisée aux enjeux de la transition énergétique.
+Historiquement liée à l'industrie automobile avec les usines Renault, Boulogne-Billancourt poursuit son lien avec le secteur en embrassant la mobilité du futur. Le groupe Renault, pionnier de l'électrique avec la Zoe, a laissé une empreinte durable dans l'identité de la ville. Aujourd'hui, cette tradition se perpétue à travers un réseau de recharge performant et une population sensibilisée aux enjeux de la transition énergétique.
 
 Les conducteurs résidant à Boulogne-Billancourt bénéficient d'un accès privilégié aux autoroutes A13 et au périphérique parisien, où des stations de recharge rapide jalonnent les itinéraires. Cette position stratégique facilite les déplacements en véhicule électrique tant pour les trajets quotidiens que pour les escapades du week-end.`,
     dateMAJ: "2026-06-22"

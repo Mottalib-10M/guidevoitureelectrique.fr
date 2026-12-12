@@ -3,7 +3,7 @@ import { resumeModele } from "@/lib/resume-citable";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { modeles, getModeleBySlug, getAlternatives, ORIGINE_LIBELLE, aUnMarcheOccasion } from "@/data/modeles";
+import { modeles, getModeleBySlug, getAlternatives, ORIGINE_LIBELLE, aUnMarcheOccasion, minutes10a80 } from "@/data/modeles";
 import Lexique from "@/components/Lexique";
 import { getMarqueBySlug } from "@/data/marques";
 import { vehicleJsonLd, faqJsonLd } from "@/lib/jsonld";
@@ -341,6 +341,17 @@ export default async function PageModele({ params }: Props) {
               <div className="encadre-verdict-val">≈ {Math.round(m.autonomieReelle * 0.7)} km</div>
               <div className="encadre-verdict-lbl">Sur autoroute à 130 km/h</div>
             </div>
+            {m.chargeRapideKw > 0 && minutes10a80(m) !== null && (() => {
+              // 600 km d'autoroute : départ plein (90 % utilisés), puis arrêts de 10 à 80 % (70 % de l'autonomie).
+              const auto = m.autonomieReelle * 0.7;
+              const arrets = Math.max(0, Math.ceil((600 - auto * 0.9) / (auto * 0.7)));
+              return (
+                <div className="encadre-verdict-item">
+                  <div className="encadre-verdict-val">{arrets} arrêt{arrets > 1 ? "s" : ""}</div>
+                  <div className="encadre-verdict-lbl">{`pour 600 km d'autoroute, de ${minutes10a80(m)} min chacun`}</div>
+                </div>
+              );
+            })()}
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">{dec(m.chargeRapideKw)} kW</div>
               <div className="encadre-verdict-lbl">{m.chargeRapideKw > 0 ? "Puissance max sur borne rapide" : "Pas de borne rapide"}</div>
@@ -355,7 +366,7 @@ export default async function PageModele({ params }: Props) {
             </div>
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">
-                {m.statut === "arrete" ? "Non (neuf seulement)" : m.aidesEligible ? "Oui" : "Non"}
+                {m.statut === "arrete" ? <span style={{ color: "var(--muted)", fontSize: "0.8em" }}>Aucune en occasion</span> : m.aidesEligible ? "Oui" : "Non"}
               </div>
               <div className="encadre-verdict-lbl">Prime à l&apos;achat (CEE)</div>
             </div>
@@ -364,7 +375,7 @@ export default async function PageModele({ params }: Props) {
           {m.aidesEligible && m.statut !== "arrete" && (
             <p className="lexique">
               Le montant de la prime dépend de vos revenus et du vendeur :{" "}
-              <Link href="/outils/simulateur-aides/">calculez le vôtre avec le simulateur d&apos;aides</Link>.
+              <Link href={`/outils/simulateur-aides/?prix=${m.prixBase}`}>calculez le vôtre avec le simulateur d&apos;aides</Link>.
             </p>
           )}
         </div>
@@ -380,8 +391,9 @@ export default async function PageModele({ params }: Props) {
                 en location : le loyer mensuel s&apos;ajoute alors au prix. Demandez le contrat.
               </li>
               <li>
-                <strong>Le certificat d&apos;état de la batterie (SOH, en %).</strong>{" "}Au-dessus de 85 %, c&apos;est
-                bon ; sous 70 %, l&apos;autonomie a beaucoup baissé. Sans ce papier, n&apos;achetez pas.
+                <strong>Le certificat d&apos;état de la batterie</strong>{" "}(appelé SOH : le pourcentage de capacité
+                qui reste). Au-dessus de 85 %, c&apos;est bon ; entre 75 et 85 %, l&apos;autonomie a un peu baissé et le
+                prix doit en tenir compte ; sous 70 %, la batterie est usée. Sans ce papier, n&apos;achetez pas.
               </li>
               <li>
                 <strong>La prise de charge rapide.</strong>{" "}
@@ -390,8 +402,9 @@ export default async function PageModele({ params }: Props) {
                   : "Ce modèle ne se recharge pas sur les bornes rapides : il se recharge à la maison ou sur borne lente."}
               </li>
               <li>
-                <strong>L&apos;année, le kilométrage et la garantie batterie restante</strong>{" "}(souvent 8 ans ou
-                160 000 km) : ce sont eux qui font le prix.
+                <strong>L&apos;année, la batterie et le kilométrage.</strong>{" "}Les chiffres de cette fiche sont ceux
+                de la dernière version : une voiture plus ancienne a souvent une batterie plus petite, donc moins
+                d&apos;autonomie. Regardez aussi la garantie batterie restante (souvent 8 ans ou 160 000 km).
               </li>
             </ol>
           </section>
@@ -414,8 +427,15 @@ export default async function PageModele({ params }: Props) {
           <h2>Prix neuf et occasion</h2>
           <p>
             {m.statut === "arrete" ? (
-              <>{`La ${m.modele} n'est plus vendue neuve`} ; son dernier prix catalogue était
-                de <strong>{euro(m.prixBase)}</strong> (hors options).</>
+              <>{`La ${m.modele} n'est plus vendue neuve`} ; son dernier prix catalogue était
+                de <strong>{euro(m.prixBase)}</strong> (hors options).{" "}
+                {m.prixOccasion ? null : (
+                  <>Ce n&apos;est pas son prix d&apos;occasion : faute de cote officielle, comparez plusieurs annonces de même
+                  année, même batterie et même kilométrage, et exigez le certificat de batterie (voir la liste
+                  « À vérifier » plus haut). Notre{" "}
+                  <Link href="/guides/voiture-electrique-occasion-guide/">guide de l&apos;occasion</Link>{" "}
+                  donne des ordres de prix par modèle.</>
+                )}</>
             ) : (
               <>La {m.modele} est disponible à partir de <strong>{euro(m.prixBase)}</strong>{" "}en
                 neuf (tarif constructeur, hors options).</>
