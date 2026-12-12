@@ -491,7 +491,7 @@ export const pagesRecharge: PageRecharge[] = [
 <ul>
 <li><strong>Peugeot e-208</strong> : puissance max 100 kW, 10-80 % en 30 minutes (batterie plus petite)</li>
 <li><strong>Citroën e-C4</strong> : puissance max 100 kW, 10-80 % en 30 minutes</li>
-<li><strong>Dacia Spring</strong> : puissance max 30 kW, 10-80 % en 45 minutes (batterie de 27 kWh)</li>
+<li><strong>Dacia Spring</strong> : puissance max 50 kW (pack recharge rapide en option), 15-80 % en 28 minutes (batterie de 27,5 kWh)</li>
 </ul>
 
 <h2>L'impact de la température sur le temps de recharge</h2>

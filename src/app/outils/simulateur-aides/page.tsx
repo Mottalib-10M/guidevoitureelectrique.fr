@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, useMemo, useRef, useEffect } from "react";
+import { useState, useMemo, useRef } from "react";
+import { useParamUrl } from "@/lib/param-url";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
@@ -40,28 +41,22 @@ const LIBELLE_CATEGORIE: Record<CategorieMenage, string> = {
 export default function SimulateurAides() {
   // Les champs gardent le texte saisi : un champ vidé reste vide (on ne revient pas à la
   // valeur précédente, qui collait le dernier chiffre devant la nouvelle saisie).
-  const [prixTxt, setPrixTxt] = useState("25000");
+  const [prixSaisi, setPrixTxt] = useState<string | null>(null);
   const [rfrTxt, setRfrTxt] = useState("30000"); // revenu fiscal de référence
   const [partsTxt, setPartsTxt] = useState("1");
   const [eligible, setEligible] = useState(true); // score environnemental >= 60
   const [trajet, setTrajet] = useState(true); // condition de trajet du leasing social
-  const [europe, setEurope] = useState(false); // véhicule et batterie produits en Europe : non par défaut (on ne le sait pas pour le visiteur)
+  // véhicule et batterie produits en Europe : non par défaut (on ne le sait pas pour le visiteur), sauf modèle venu d'une fiche
+  const [europeChoisi, setEurope] = useState<boolean | null>(null);
   const [grosRouleur, setGrosRouleur] = useState(false); // plus de 12 000 km par an pour le travail
   const resultat = useRef<HTMLDivElement>(null);
-  // Modèle venu d'une fiche : /outils/simulateur-aides/?modele=dacia-spring (prix et origine repris)
-  const [slugModele, setSlugModele] = useState("");
-  useEffect(() => {
-    const p = new URLSearchParams(window.location.search);
-    const m = getModeleBySlug(p.get("modele") || "");
-    if (m) {
-      setSlugModele(m.slug);
-      setPrixTxt(String(m.prixBase));
-      setEurope(m.origine === "FR" || m.origine === "EU");
-      return;
-    }
-    const prix = p.get("prix");
-    if (prix && /^\d{4,6}$/.test(prix)) setPrixTxt(prix);
-  }, []);
+  // Modèle venu d'une fiche : /outils/simulateur-aides/?modele=dacia-spring (prix et origine repris),
+  // ou prix seul (?prix=17900) ; ce que la personne tape l'emporte.
+  const modeleUrl = getModeleBySlug(useParamUrl("modele") || "");
+  const prixUrl = useParamUrl("prix");
+  const slugModele = modeleUrl?.slug ?? "";
+  const prixTxt = prixSaisi ?? (modeleUrl ? String(modeleUrl.prixBase) : prixUrl && /^\d{4,6}$/.test(prixUrl) ? prixUrl : "25000");
+  const europe = europeChoisi ?? (modeleUrl ? modeleUrl.origine === "FR" || modeleUrl.origine === "EU" : false);
   const modeleChoisi = slugModele ? getModeleBySlug(slugModele) : undefined;
 
   const prixVehicule = safeParseNumber(prixTxt, 0);

@@ -485,7 +485,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     // Nouvelle Spring (2026, fabriquée à Novo Mesto, Slovénie) : dacia.fr (relu le 11/12/2026) affiche
     // « commandes ouvertes » et l'Expression à 14 280 € prime de 3 620 € déduite, soit 17 900 € hors prime
     // (tarif du 01/10/2026 relayé par la presse ; Journey 19 400 €) ; 27,5 kWh, 60 kW / 80 ch, 250 km WLTP,
-    // AC 6,6 kW, DC 50 kW en option (pack recharge rapide, avec AC 11 kW), 15-80 % en 28 min : dossier de
+    // AC 6,6 kW, DC 50 kW en option ; temps relus sur dacia.fr/…/spring/recharge.html le 12/12/2026 : DC 50 kW 28 min, wallbox 7,4 kW 2 h 55 (15-80 %) (pack recharge rapide, avec AC 11 kW), 15-80 % en 28 min : dossier de
     // presse Dacia du 07/09/2026 ; 337 L, 3,85 m : dacia.fr ; masse, consommation : fiches-auto.fr.
     prixBase: 17900,
     prixOccasion: 10000,
@@ -497,10 +497,10 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     puissanceKw: 59,
     chargeRapideKw: 50,
     tempsChargeRapide: "28 min (15-80 %, charge DC en option)",
-    tempsChargeAC: "3h35 (0-80 % sur 6,6 kW)",
+    tempsChargeAC: "2h55 (15-80 % sur wallbox 7,4 kW)",
     coffre: 337,
     poids: 1287,
-    longueur: 3855,
+    longueur: 3850,
     segment: "mini-citadine",
     origine: "EU",
     aidesEligible: true,
@@ -541,9 +541,9 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     chargeRapideKw: 175,
     tempsChargeRapide: "25 min (10-80 %)",
     tempsChargeAC: "7h30 (0-100 % sur 11 kW)",
-    coffre: 854,
+    coffre: 835, // tesla.com, manuel du Model Y (Dimensions, lu le 12/12/2026) : derrière la 2e rangée, sous-coffre compris ; coffre avant 114 L
     poids: 1906,
-    longueur: 4790,
+    longueur: 4794,
     segment: "SUV-compact",
     origine: "EU",
     aidesEligible: true,
@@ -554,7 +554,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     pointsForts: [
       "SUV électrique le plus vendu au monde",
       "Charge rapide 175 kW (Supercharger)",
-      "Coffre très généreux (854 L)",
+      "Coffre très généreux (835 L sous-coffre compris, plus 114 L à l'avant)",
       "Autopilot de série, mises à jour OTA",
     ],
     pointsFaibles: [

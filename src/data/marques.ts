@@ -307,7 +307,7 @@ export const marques: Marque[] = [
 <p>La recette Dacia repose sur des principes simples : réutilisation de composants éprouvés du groupe Renault, design fonctionnel sans fioritures, équipements limités à l'essentiel, production dans des pays à coûts de main-d'œuvre compétitifs (Roumanie, Maroc, Inde) et marketing minimaliste. Cette philosophie a séduit des millions de clients européens et fait de Dacia la marque à la plus forte croissance en Europe ces dernières années.</p>
 
 <h3>La Spring : première voiture électrique de Dacia</h3>
-<p>La Dacia Spring, lancée en 2021, est l'incarnation de la philosophie Dacia appliquée à l'électrique. Mini-SUV compact de 3,73 m, la Spring est la voiture électrique la moins chère du marché européen :</p>
+<p>La Dacia Spring, lancée en 2021, est l'incarnation de la philosophie Dacia appliquée à l'électrique. Mini-SUV compact de 3,85 m, la Spring est la voiture électrique la moins chère du marché européen :</p>
 <ul>
 <li><strong>Motorisation</strong> : moteur électrique de 45 ch (65 ch sur la version Extreme), suffisant pour un usage strictement urbain et périurbain.</li>
 <li><strong>Batterie</strong> : pack LFP de 26,8 kWh, offrant une autonomie de 225 km WLTP (version 65 ch). L'autonomie réelle en conditions mixtes se situe généralement entre 150 et 200 km.</li>

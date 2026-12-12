@@ -100,7 +100,7 @@ function arrets700(m: Modele): string {
   if (m.chargeRapideKw <= 0 || t === null) return "non comparable";
   const auto = m.autonomieReelle * 0.7;
   const n = Math.max(0, Math.ceil((700 - auto * 0.9) / (auto * 0.7)));
-  return `${n} de ${t} min`;
+  return `${n} de ≈ ${t} min`;
 }
 
 /** Verdicts tirés des seuls chiffres du tableau : à égalité, « Égalité », jamais un gagnant arbitraire. */
@@ -122,7 +122,7 @@ function verdicts(a: Modele, b: Modele) {
       lbl: "Charge la plus rapide",
       val: rapide ? rapide.modele : "Égalité",
       detail: ta !== null && tb !== null
-        ? `${minutes10a80(gagnantCharge)} min contre ${minutes10a80(autre)} min de 10 à 80 %`
+        ? `≈ ${minutes10a80(gagnantCharge)} min contre ≈ ${minutes10a80(autre)} min, ramenés de 10 à 80 %`
         : `${gagnantCharge.tempsChargeRapide} contre ${autre.tempsChargeRapide}`,
     },
     ligne("Le plus grand coffre", a.coffre, b.coffre, false, (v) => `${v} L`),

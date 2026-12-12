@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, useMemo, useRef, useEffect } from "react";
+import { useState, useMemo, useRef } from "react";
+import { useParamUrl } from "@/lib/param-url";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
@@ -38,12 +39,10 @@ const profiles = [
 ];
 
 export default function SimulateurCoutRecharge() {
-  const [selectedSlug, setSelectedSlug] = useState("renault-5-e-tech");
-  // Modèle venu d'une fiche : /outils/simulateur-cout-recharge/?modele=skoda-elroq
-  useEffect(() => {
-    const slug = new URLSearchParams(window.location.search).get("modele");
-    if (slug && modeles.some((m) => m.slug === slug)) setSelectedSlug(slug);
-  }, []);
+  // Modèle venu d'une fiche : /outils/simulateur-cout-recharge/?modele=skoda-elroq ; un choix dans la liste l'emporte.
+  const slugUrl = useParamUrl("modele");
+  const [choixSlug, setSelectedSlug] = useState<string | null>(null);
+  const selectedSlug = choixSlug ?? (slugUrl && modeles.some((m) => m.slug === slugUrl) ? slugUrl : "renault-5-e-tech");
   const [kmJour, setKmJour] = useState(40);
   const [hasHomeCharging, setHasHomeCharging] = useState(true);
   const resultat = useRef<HTMLDivElement>(null);
@@ -363,7 +362,7 @@ export default function SimulateurCoutRecharge() {
               <h2 style={{ fontSize: 20 }}>Votre budget recharge</h2>
               {vehicule && (
                 <p style={{ fontSize: 13, color: "var(--muted)", margin: "-4px 0 12px" }}>
-                  {`Calcul pour : ${vehicule.modele}. Pour votre voiture, changez de modèle à l'étape 1.`}
+                  {`Calcul pour : ${vehicule.modele}, ${kmJour} km par jour, soit ${(kmJour * 365).toLocaleString("fr-FR")} km par an. Pour votre voiture ou vos kilomètres, changez les étapes 1 et 2.`}
                 </p>
               )}
               <div className="encadre-verdict-grid" style={{ gridTemplateColumns: "1fr 1fr 1fr" }}>

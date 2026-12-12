@@ -18,15 +18,6 @@ import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, eur, primeMarque } fro
 // une fiche ajoutée ensuite prend le titre calculé.
 import TITRES_FIGES from "@/data/titres-modeles.json";
 
-function formatChargeTime(hours: number): string {
-  if (hours < 1) {
-    return `${Math.round(hours * 60)} min`;
-  }
-  const h = Math.floor(hours);
-  const min = Math.round((hours - h) * 60);
-  if (min === 0) return `${h}h`;
-  return `${h}h${min.toString().padStart(2, "0")}`;
-}
 
 export function generateStaticParams() {
   return modeles.map((m) => ({ slug: m.slug }));
@@ -350,8 +341,8 @@ export default async function PageModele({ params }: Props) {
               const a6 = arrets(600), a7 = arrets(700), a8 = arrets(800);
               return (
                 <div className="encadre-verdict-item">
-                  <div className="encadre-verdict-val">{a6} arrêt{a6 > 1 ? "s" : ""}</div>
-                  <div className="encadre-verdict-lbl">{`pour 600 km d'autoroute (${a7} pour 700 km, ${a8} pour 800 km), de ${minutes10a80(m)} min chacun`}</div>
+                  <div className="encadre-verdict-val">{`${a7} arrêt${a7 > 1 ? "s" : ""}`}</div>
+                  <div className="encadre-verdict-lbl">{`pour 700 km d'autoroute (${a6} pour 600 km, ${a8} pour 800 km), d'environ ${minutes10a80(m)} min chacun`}</div>
                 </div>
               );
             })()}
@@ -487,7 +478,7 @@ export default async function PageModele({ params }: Props) {
             ou wallbox) : <strong>{m.tempsChargeAC}</strong>.
           </p>
           <p>
-            Coût de recharge estimé pour 12 000 km/an à domicile (0,20 €/kWh) :{" "}
+            Coût de recharge estimé pour 12 000 km par an (la base de tous les coûts de cette page), à domicile (0,20 €/kWh) :{" "}
             <strong>{euro(Math.round((12000 / 100) * m.conso * 0.2))}/an</strong>, soit
             environ {euro(Math.round(((12000 / 100) * m.conso * 0.2) / 12))}/mois.
             Sur borne rapide publique (~0,45 €/kWh), ce coût monte à environ{" "}
@@ -498,91 +489,31 @@ export default async function PageModele({ params }: Props) {
           </p>
 
           <h3>Temps de recharge estimé : {m.modele}</h3>
+          {/* Temps annoncés par le constructeur seulement : les temps « théoriques » (batterie ÷ puissance)
+              contredisaient la fiche (Enyaq 7h30 contre 5h16, Spring 27, 28 et 30 min ; testeurs du 2026-12-12). */}
           <div className="table-wrap table-recharge">
             <table>
               <thead>
                 <tr>
-                  <th>Type de charge</th>
-                  <th>Puissance</th>
-                  <th>Temps estimé</th>
-                  <th>Usage</th>
+                  <th>Où</th>
+                  <th>Temps annoncé par {m.marque}</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td colSpan={4} className="table-section-header">Recharge à domicile (AC), 0 à 100 %</td>
+                  <td>À la maison ou sur borne lente (courant alternatif, AC)</td>
+                  <td><strong>{m.tempsChargeAC}</strong></td>
                 </tr>
                 <tr>
-                  <td>Prise domestique</td>
-                  <td>2,3 kW</td>
-                  <td><strong>{formatChargeTime(m.batterieKwh / 2.3)}</strong></td>
-                  <td>Dépannage uniquement</td>
+                  <td>{m.chargeRapideKw > 0 ? `Sur borne rapide (courant continu, DC, jusqu'à ${dec(m.chargeRapideKw)} kW)` : "Sur borne rapide (courant continu, DC)"}</td>
+                  <td><strong>{m.chargeRapideKw > 0 ? m.tempsChargeRapide : "Non compatible"}</strong></td>
                 </tr>
-                <tr>
-                  <td>Prise renforcée</td>
-                  <td>3,7 kW</td>
-                  <td><strong>{formatChargeTime(m.batterieKwh / 3.7)}</strong></td>
-                  <td>Charge nocturne (lente)</td>
-                </tr>
-                <tr>
-                  <td>Wallbox monophasé</td>
-                  <td>7,4 kW</td>
-                  <td><strong>{formatChargeTime(m.batterieKwh / 7.4)}</strong></td>
-                  <td>Installation standard</td>
-                </tr>
-                <tr>
-                  <td>Wallbox triphasé</td>
-                  <td>11 kW</td>
-                  <td><strong>{formatChargeTime(m.batterieKwh / 11)}</strong></td>
-                  <td>Installation recommandée</td>
-                </tr>
-                <tr>
-                  <td>Wallbox triphasé</td>
-                  <td>22 kW</td>
-                  <td><strong>{formatChargeTime(m.batterieKwh / 22)}</strong></td>
-                  <td>Si le véhicule accepte 22 kW AC</td>
-                </tr>
-                <tr>
-                  <td colSpan={4} className="table-section-header">Charge rapide (DC), 10 à 80 %</td>
-                </tr>
-                <tr>
-                  <td>Borne publique</td>
-                  <td>50 kW</td>
-                  <td><strong>{formatChargeTime((m.batterieKwh * 0.7) / (Math.min(50, m.chargeRapideKw) * 0.85))}</strong></td>
-                  <td>Centres commerciaux</td>
-                </tr>
-                {m.chargeRapideKw >= 100 && (
-                  <tr>
-                    <td>Borne rapide</td>
-                    <td>100 kW</td>
-                    <td><strong>{formatChargeTime((m.batterieKwh * 0.7) / (Math.min(100, m.chargeRapideKw) * 0.85))}</strong></td>
-                    <td>Autoroute / réseau Ionity</td>
-                  </tr>
-                )}
-                {m.chargeRapideKw >= 150 && (
-                  <tr>
-                    <td>Borne ultra-rapide</td>
-                    <td>150 kW</td>
-                    <td><strong>{formatChargeTime((m.batterieKwh * 0.7) / (150 * 0.85))}</strong></td>
-                    <td>Supercharger / Ionity</td>
-                  </tr>
-                )}
-                {m.chargeRapideKw > 150 && (
-                  <tr>
-                    <td>Borne max</td>
-                    <td>{dec(m.chargeRapideKw)} kW</td>
-                    <td><strong>{formatChargeTime((m.batterieKwh * 0.7) / (m.chargeRapideKw * 0.85))}</strong></td>
-                    <td>Puissance maximale du véhicule</td>
-                  </tr>
-                )}
               </tbody>
             </table>
           </div>
           <p style={{ fontSize: 13, color: "var(--faint)", marginTop: 8 }}>
-            {`Temps théoriques (capacité de la batterie divisée par la puissance de la borne). Le temps annoncé par ${m.marque} pour la recharge à la maison, ${m.tempsChargeAC}, est souvent plus long : la charge ralentit en fin de batterie et la voiture n'accepte pas toujours toute la puissance de la borne.`}{" "}
-            Temps estimés dans des conditions optimales (température 20-25 °C, batterie préchauffée).
-            En hiver, les temps peuvent augmenter de 20 à 40 %. La puissance réelle dépend
-            de la borne, de la température et de l&apos;état de charge.
+            Temps annoncés dans de bonnes conditions (batterie tiède). En hiver, ils peuvent augmenter de 20 à
+            40 %. Sur une prise de maison ordinaire, sans borne, la recharge est bien plus lente : comptez une nuit ou plus.
           </p>
 
           <h2>Batterie et technologie</h2>
@@ -613,8 +544,8 @@ export default async function PageModele({ params }: Props) {
             Au quotidien, la {m.modele} offre une autonomie réelle de {m.autonomieReelle} km,
             ce qui couvre largement les besoins d&apos;un conducteur français moyen qui parcourt
             environ 37 km par jour. Avec sa batterie de {dec(m.batterieKwh)} kWh et sa consommation
-            de {dec(m.conso)} kWh/100 km, une charge complète à domicile sur wallbox 7,4 kW prend{" "}
-            {formatChargeTime(m.batterieKwh / 7.4)}, idéalement programmée en heures creuses
+            de {dec(m.conso)} kWh/100 km, la recharge à domicile prend{" "}
+            {`${m.tempsChargeAC} selon ${m.marque}`}, idéalement programmée en heures creuses
             (entre 22h et 6h) pour bénéficier d&apos;un tarif réduit d&apos;environ 0,15 €/kWh.
           </p>
           <p>

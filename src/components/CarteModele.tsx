@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { minutes10a80, type Modele } from "@/data/modeles";
+import type { Modele } from "@/data/modeles";
 import { dec } from "@/lib/format";
 
 const euro = (n: number) =>
@@ -80,10 +80,12 @@ export default function CarteModele({ modele }: { modele: Modele }) {
               <span className="carte-modele-lbl">{/option/.test(modele.tempsChargeRapide) ? "borne rapide (en option)" : "puissance borne rapide"}</span>
             </div>
             <div>
-              <span className="carte-modele-val">
-                {minutes10a80(modele) !== null ? `${minutes10a80(modele)} min` : modele.tempsChargeRapide.split("(")[0].trim()}
-              </span>
-              <span className="carte-modele-lbl">{minutes10a80(modele) !== null ? "borne rapide, 10→80 %" : "borne rapide"}</span>
+              {/* Temps annoncé par la marque, avec sa propre plage (pas d'estimation ramenée à 10→80 %). */}
+              <span className="carte-modele-val">{modele.tempsChargeRapide.split("(")[0].trim()}</span>
+              <span className="carte-modele-lbl">{(() => {
+                const plage = modele.tempsChargeRapide.match(/\((\d+)\s*-\s*(\d+)/);
+                return plage ? `borne rapide, ${plage[1]}→${plage[2]} %` : "borne rapide";
+              })()}</span>
             </div>
           </>
         ) : (
