@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Modele } from "@/data/modeles";
+import { minutes10a80, type Modele } from "@/data/modeles";
 import { dec } from "@/lib/format";
 
 const euro = (n: number) =>
@@ -63,14 +63,25 @@ export default function CarteModele({ modele }: { modele: Modele }) {
         </div>
       </div>
       <div className="carte-modele-stats" style={{ marginTop: 8 }}>
-        <div>
-          <span className="carte-modele-val">{dec(modele.chargeRapideKw)} kW</span>
-          <span className="carte-modele-lbl">charge rapide max</span>
-        </div>
-        <div>
-          <span className="carte-modele-val">{modele.tempsChargeRapide.split("(")[0].trim()}</span>
-          <span className="carte-modele-lbl">10→80 % rapide</span>
-        </div>
+        {modele.chargeRapideKw > 0 ? (
+          <>
+            <div>
+              <span className="carte-modele-val">{dec(modele.chargeRapideKw)} kW</span>
+              <span className="carte-modele-lbl">puissance borne rapide</span>
+            </div>
+            <div>
+              <span className="carte-modele-val">
+                {minutes10a80(modele) !== null ? `${minutes10a80(modele)} min` : modele.tempsChargeRapide.split("(")[0].trim()}
+              </span>
+              <span className="carte-modele-lbl">{minutes10a80(modele) !== null ? "borne rapide, 10→80 %" : "borne rapide"}</span>
+            </div>
+          </>
+        ) : (
+          <div style={{ gridColumn: "span 2" }}>
+            <span className="carte-modele-val">Non</span>
+            <span className="carte-modele-lbl">pas de recharge sur borne rapide</span>
+          </div>
+        )}
         <div>
           <span className="carte-modele-val">{modele.tempsChargeAC.split("(")[0].trim()}</span>
           <span className="carte-modele-lbl">charge domicile</span>
@@ -78,11 +89,14 @@ export default function CarteModele({ modele }: { modele: Modele }) {
       </div>
       {modele.tags.length > 0 && (
         <div className="carte-modele-tags">
-          {modele.tags.slice(0, 3).map((t) => (
-            <span key={t} className="carte-modele-tag">
-              {t}
-            </span>
-          ))}
+          {modele.tags
+            .filter((t) => t !== "pas-cher" || modele.prixBase <= 25000)
+            .slice(0, 3)
+            .map((t) => (
+              <span key={t} className="carte-modele-tag">
+                {t.replace(/-/g, " ")}
+              </span>
+            ))}
         </div>
       )}
     </Link>

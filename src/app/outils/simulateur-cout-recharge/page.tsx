@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useRef } from "react";
+import { useState, useMemo, useRef, useEffect } from "react";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
@@ -39,6 +39,11 @@ const profiles = [
 
 export default function SimulateurCoutRecharge() {
   const [selectedSlug, setSelectedSlug] = useState("renault-5-e-tech");
+  // Modèle venu d'une fiche : /outils/simulateur-cout-recharge/?modele=skoda-elroq
+  useEffect(() => {
+    const slug = new URLSearchParams(window.location.search).get("modele");
+    if (slug && modeles.some((m) => m.slug === slug)) setSelectedSlug(slug);
+  }, []);
   const [kmJour, setKmJour] = useState(40);
   const [hasHomeCharging, setHasHomeCharging] = useState(true);
   const resultat = useRef<HTMLDivElement>(null);
@@ -356,6 +361,11 @@ export default function SimulateurCoutRecharge() {
             {/* Budget mensuel principal */}
             <div className="encadre-verdict" style={{ marginBottom: 20 }}>
               <h2 style={{ fontSize: 20 }}>Votre budget recharge</h2>
+              {vehicule && (
+                <p style={{ fontSize: 13, color: "var(--muted)", margin: "-4px 0 12px" }}>
+                  {`Calcul pour : ${vehicule.modele}. Pour votre voiture, changez de modèle à l'étape 1.`}
+                </p>
+              )}
               <div className="encadre-verdict-grid" style={{ gridTemplateColumns: "1fr 1fr 1fr" }}>
                 <div className="encadre-verdict-item">
                   <div className="encadre-verdict-val">{euro(calc.coutElecMois)}</div>
@@ -745,7 +755,7 @@ export default function SimulateurCoutRecharge() {
 
             <h3>Option Base : le tarif unique</h3>
             <p>
-              Avec l&apos;option Base, vous payez le même prix du kWh quelle que soit l&apos;heure de la journée. Depuis le 1er août 2026, le Tarif Bleu d&apos;EDF est de <strong>0,2001 euro/kWh TTC</strong> pour un compteur de 6 kVA (le plus courant). Ce tarif est simple mais pas le plus avantageux pour la recharge d&apos;un VE, car vous ne pouvez pas bénéficier de tarifs réduits la nuit.
+              Avec l&apos;option Base, vous payez le même prix du kWh quelle que soit l&apos;heure de la journée. Depuis le 1er août 2026, le Tarif Bleu d&apos;EDF est de <strong>0,2001 euro/kWh TTC</strong>{" "}pour un compteur de 6 kVA (le plus courant). Ce tarif est simple mais pas le plus avantageux pour la recharge d&apos;un VE, car vous ne pouvez pas bénéficier de tarifs réduits la nuit.
             </p>
             <p>
               Pour un véhicule consommant 15 kWh/100 km et parcourant 15 000 km/an, le coût annuel en tarif Base serait de : (15 000 / 100) x 15 x 0,2001 = <strong>450 euros par an</strong>, soit environ 38 euros par mois. A comparer aux 1 838 euros de carburant pour un véhicule essence équivalent (7 L/100 km a 1,75 euro/L).
@@ -788,21 +798,21 @@ export default function SimulateurCoutRecharge() {
 
             <h2>Le coût de la wallbox : un investissement vite amorti</h2>
             <p>
-              Pour recharger a domicile dans les meilleures conditions, l&apos;installation d&apos;une wallbox (borne de recharge domestique) est fortement recommandée. Contrairement à la prise domestique standard (qui limite la charge a 2,3 kW et peut présenter des risques de surchauffe), la wallbox délivre entre 7 et 22 kW en toute sécurité.
+              Pour recharger à domicile dans les meilleures conditions, l&apos;installation d&apos;une wallbox (borne de recharge domestique) est fortement recommandée. Contrairement à la prise domestique standard (qui limite la charge a 2,3 kW et peut présenter des risques de surchauffe), la wallbox délivre entre 7 et 22 kW en toute sécurité.
             </p>
             <p>
               Le coût d&apos;une wallbox installée varie entre <strong>1 200 et 2 500 euros</strong> selon le modèle, la puissance et la complexité de l&apos;installation. Le crédit d&apos;impôt borne ({Math.round(CREDIT_IMPOT_BORNE.taux * 100)} %, au plus {eur(CREDIT_IMPOT_BORNE.plafond)}) ne concerne plus que les dépenses payées jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses} ; pour des travaux payés en 2026, reste le taux de TVA réduit à 5,5 % si votre logement a plus de 2 ans.
             </p>
             <p>
-              L&apos;investissement dans une wallbox est généralement amorti en 1 a 2 ans grâce aux économies réalisées par rapport à la recharge exclusivement sur bornes publiques. En effet, la différence de prix entre une recharge à domicile en heures creuses (0,1589 euro/kWh) et une borne publique (0,35 a 0,45 euro/kWh) représente une économie de 200 a 500 euros par an pour un conducteur moyen.
+              L&apos;investissement dans une wallbox est généralement amorti en 1 à 2 ans grâce aux économies réalisées par rapport à la recharge exclusivement sur bornes publiques. En effet, la différence de prix entre une recharge à domicile en heures creuses (0,1589 euro/kWh) et une borne publique (0,35 à 0,45 euro/kWh) représente une économie de 200 à 500 euros par an pour un conducteur moyen.
             </p>
 
             <h2>Les réseaux de recharge publique : comprendre les tarifs</h2>
             <p>
-              Lorsque vous ne pouvez pas recharger à domicile ou lors de vos déplacements, vous utiliserez les bornes de recharge publiques. Le réseau français compte désormais plus de <strong>150 000 points de charge publics</strong> en 2026, mais les tarifs varient considérablement selon le réseau, la puissance et le mode de paiement.
+              Lorsque vous ne pouvez pas recharger à domicile ou lors de vos déplacements, vous utiliserez les bornes de recharge publiques. Le réseau français compte désormais plus de <strong>150 000 points de charge publics</strong>{" "}en 2026, mais les tarifs varient considérablement selon le réseau, la puissance et le mode de paiement.
             </p>
 
-            <h3>Recharge AC (courant alternatif) : 7 a 22 kW</h3>
+            <h3>Recharge AC (courant alternatif) : 7 à 22 kW</h3>
             <p>
               Les bornes AC, les plus répandues, sont adaptées à la recharge &quot;de destination&quot; : parking de supermarché, parking relais, lieu de travail. Comptez généralement :
             </p>
@@ -812,16 +822,16 @@ export default function SimulateurCoutRecharge() {
               <li><strong>Tarif moyen constate :</strong> environ 0,35 euro/kWh en 2026</li>
             </ul>
 
-            <h3>Recharge rapide DC (courant continu) : 50 a 350 kW</h3>
+            <h3>Recharge rapide DC (courant continu) : 50 à 350 kW</h3>
             <p>
-              Les bornes rapides DC sont destinées aux longs trajets : aires d&apos;autoroute, stations-service, hubs de recharge. Elles permettent de récupérer 80 % de la batterie en 20 a 40 minutes selon le véhicule. Les tarifs sont sensiblement plus élevés :
+              Les bornes rapides DC sont destinées aux longs trajets : aires d&apos;autoroute, stations-service, hubs de recharge. Elles permettent de récupérer 80 % de la batterie en 20 à 40 minutes selon le véhicule. Les tarifs sont sensiblement plus élevés :
             </p>
             <ul>
               <li><strong>Ionity :</strong> 0,39 euro/kWh avec un abonnement Ionity Passport (12,99 euros/mois), 0,79 euro/kWh sans abonnement</li>
-              <li><strong>TotalEnergies :</strong> 0,40 a 0,55 euro/kWh selon la puissance et l&apos;abonnement</li>
+              <li><strong>TotalEnergies :</strong> 0,40 à 0,55 euro/kWh selon la puissance et l&apos;abonnement</li>
               <li><strong>Fastned :</strong> 0,59 euro/kWh (tarif standard), 0,45 euro/kWh (avec Gold Member a 12,99 euros/mois)</li>
-              <li><strong>Tesla Superchargers :</strong> 0,36 a 0,44 euro/kWh pour les Tesla, 0,48 a 0,55 euro/kWh pour les autres marques</li>
-              <li><strong>Réseaux autoroute (Engie, VINCI) :</strong> 0,45 a 0,65 euro/kWh, souvent les plus chers</li>
+              <li><strong>Tesla Superchargers :</strong> 0,36 à 0,44 euro/kWh pour les Tesla, 0,48 à 0,55 euro/kWh pour les autres marques</li>
+              <li><strong>Réseaux autoroute (Engie, VINCI) :</strong> 0,45 à 0,65 euro/kWh, souvent les plus chers</li>
             </ul>
 
             <h3>Les cartes et abonnements de recharge multi-réseaux</h3>
@@ -854,7 +864,7 @@ export default function SimulateurCoutRecharge() {
 
             <h3>Profil 2 : Le pendulaire (15 000 km/an)</h3>
             <p>
-              Le profil le plus courant en France : trajets domicile-travail de 30 a 40 km quotidiens, avec quelques longs trajets ponctuels. Recharge principalement à domicile :
+              Le profil le plus courant en France : trajets domicile-travail de 30 à 40 km quotidiens, avec quelques longs trajets ponctuels. Recharge principalement à domicile :
             </p>
             <ul>
               <li>Consommation annuelle : (15 000 / 100) x 15 = 2 250 kWh</li>
@@ -880,13 +890,13 @@ export default function SimulateurCoutRecharge() {
 
             <h2>L&apos;impact de la saison sur la consommation et le coût</h2>
             <p>
-              Un facteur souvent sous-estimé est l&apos;impact de la température sur la consommation d&apos;un véhicule électrique. En hiver, la consommation peut augmenter de <strong>20 a 40 %</strong> par rapport à l&apos;été, principalement en raison du chauffage de l&apos;habitacle et de la moindre efficacité de la batterie par temps froid.
+              Un facteur souvent sous-estimé est l&apos;impact de la température sur la consommation d&apos;un véhicule électrique. En hiver, la consommation peut augmenter de <strong>20 à 40 %</strong>{" "}par rapport à l&apos;été, principalement en raison du chauffage de l&apos;habitacle et de la moindre efficacité de la batterie par temps froid.
             </p>
             <p>
-              Concrètement, un véhicule qui consomme 15 kWh/100 km en été pourra consommer 18 a 21 kWh/100 km en hiver. L&apos;autonomie réelle est proportionnellement réduite : un véhicule affichant 350 km d&apos;autonomie en été pourra ne parcourir que 220 a 280 km en hiver. Les véhicules équipés d&apos;une pompe a chaleur (Renault, Hyundai, Kia, Tesla) sont moins affectés, avec une surconsommation hivernale limitée a 15-25 %.
+              Concrètement, un véhicule qui consomme 15 kWh/100 km en été pourra consommer 18 à 21 kWh/100 km en hiver. L&apos;autonomie réelle est proportionnellement réduite : un véhicule affichant 350 km d&apos;autonomie en été pourra ne parcourir que 220 à 280 km en hiver. Les véhicules équipés d&apos;une pompe a chaleur (Renault, Hyundai, Kia, Tesla) sont moins affectés, avec une surconsommation hivernale limitée a 15-25 %.
             </p>
             <p>
-              Pour votre budget, cela signifie que vos factures de recharge seront plus élevées de novembre a mars. Sur une année complète, la surconsommation hivernale représente en moyenne un surcoût de 10 a 15 % par rapport aux estimations basées sur la consommation WLTP. Notre simulateur intégré cette moyenne dans ses calculs.
+              Pour votre budget, cela signifie que vos factures de recharge seront plus élevées de novembre a mars. Sur une année complète, la surconsommation hivernale représente en moyenne un surcoût de 10 à 15 % par rapport aux estimations basées sur la consommation WLTP. Notre simulateur intégré cette moyenne dans ses calculs.
             </p>
 
             <h2>Stratégies pour minimiser votre coût de recharge</h2>
@@ -897,7 +907,7 @@ export default function SimulateurCoutRecharge() {
               <li><strong>Programmez la recharge en heures creuses :</strong> c&apos;est le levier numéro un. La quasi-totalité des véhicules électriques permettent de programmer le début de la charge via l&apos;application constructeur.</li>
               <li><strong>Explorez l&apos;option Tempo d&apos;EDF :</strong> si votre consommation électrique globale (maison + voiture) le justifie, le tarif Tempo peut faire chuter le coût de la recharge en dessous de 0,16 euro/kWh.</li>
               <li><strong>Profitez des bornes gratuites :</strong> certains employeurs, centres commerciaux et municipalités offrent encore la recharge gratuite. Identifiez ces points sur Chargemap et intégrez-les dans vos routines.</li>
-              <li><strong>Adoptez l&apos;eco-conduite :</strong> une conduite souple et anticipée peut réduire la consommation de 15 a 25 %. Utilisez le mode de régénération forte, anticipez les freinages, et limitez la vitesse sur autoroute (130 km/h consomme environ 30 % de plus que 110 km/h).</li>
+              <li><strong>Adoptez l&apos;eco-conduite :</strong> une conduite souple et anticipée peut réduire la consommation de 15 à 25 %. Utilisez le mode de régénération forte, anticipez les freinages, et limitez la vitesse sur autoroute (130 km/h consomme environ 30 % de plus que 110 km/h).</li>
               <li><strong>Préconditionnez votre véhicule :</strong> en hiver, lancez le préchauffage de l&apos;habitacle pendant que le véhicule est encore branché. Cela consomme l&apos;électricité du réseau plutôt que la batterie.</li>
               <li><strong>Installez des panneaux solaires :</strong> si vous êtes propriétaire, l&apos;autoconsommation solaire peut rendre la recharge quasi gratuite. Un système de 6 kWc produit environ 6 000 kWh/an, largement suffisant pour couvrir vos besoins de recharge et une partie de votre consommation domestique.</li>
             </ul>
@@ -907,7 +917,7 @@ export default function SimulateurCoutRecharge() {
               Si vous habitez en appartement avec un parking en copropriété, la situation est différente mais pas insurmontable. Le <strong>droit à la prise</strong>, inscrit dans la loi depuis 2014, vous permet d&apos;installer une borne de recharge individuelle dans votre place de parking, a vos frais, même si la copropriété s&apos;y oppose. La procédure est simplifiée : vous notifiez le syndic par lettre recommandée, et il dispose de 6 mois pour s&apos;opposer (uniquement pour des motifs techniques légitimes).
             </p>
             <p>
-              Le coût d&apos;installation en copropriété est généralement plus élevé qu&apos;en maison individuelle (2 000 a 4 000 euros) en raison du tirage de câble et de la mise en place d&apos;un compteur dédié. Pour des travaux payés en 2026, les aides sont la prime Advenir (50 % du coût, plafonnée à {eur(ADVENIR.plafondIndividuel)} HT pour une solution individuelle), la TVA à 5,5 % dans un logement de plus de 2 ans, et parfois des aides locales ; le crédit d&apos;impôt borne a pris fin pour les dépenses payées après le {CREDIT_IMPOT_BORNE.finDepenses}.
+              Le coût d&apos;installation en copropriété est généralement plus élevé qu&apos;en maison individuelle (2 000 à 4 000 euros) en raison du tirage de câble et de la mise en place d&apos;un compteur dédié. Pour des travaux payés en 2026, les aides sont la prime Advenir (50 % du coût, plafonnée à {eur(ADVENIR.plafondIndividuel)} HT pour une solution individuelle), la TVA à 5,5 % dans un logement de plus de 2 ans, et parfois des aides locales ; le crédit d&apos;impôt borne a pris fin pour les dépenses payées après le {CREDIT_IMPOT_BORNE.finDepenses}.
             </p>
             <p>
               L&apos;alternative pour les copropriétés est la mise en place d&apos;une <strong>infrastructure collective</strong>, ou chaque résident peut brancher une borne individuelle sur un réseau électrique partagé. Les opérateurs comme Zeplug ou Waat proposent des solutions clé en main avec un modèle d&apos;abonnement mensuel, sans investissement initial pour la copropriété.

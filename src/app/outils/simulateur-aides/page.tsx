@@ -16,6 +16,8 @@ import {
   categorieCoupDePouce,
   decileCoupDePouce,
   aideLeasingSocial,
+  EXEMPLE_PRIME_RENAULT,
+  profilPrime,
   eur,
   type CategorieMenage,
 } from "@/data/aides-2026";
@@ -28,9 +30,9 @@ const euro = (n: number) =>
   }).format(Math.round(n));
 
 const LIBELLE_CATEGORIE: Record<CategorieMenage, string> = {
-  precarite: "Ménage modeste en précarité énergétique",
-  modeste: "Ménage modeste",
-  autre: "Autre ménage",
+  precarite: "Revenus modestes (précarité énergétique)",
+  modeste: "Revenus modestes",
+  autre: `Revenus au-dessus de ${eur(COUP_DE_POUCE.plafondModeste)} par part`,
 };
 
 export default function SimulateurAides() {
@@ -42,6 +44,7 @@ export default function SimulateurAides() {
   const [eligible, setEligible] = useState(true); // score environnemental >= 60
   const [trajet, setTrajet] = useState(true); // condition de trajet du leasing social
   const [europe, setEurope] = useState(true); // véhicule et batterie produits en Europe
+  const [grosRouleur, setGrosRouleur] = useState(false); // plus de 12 000 km par an pour le travail
   const resultat = useRef<HTMLDivElement>(null);
 
   const prixVehicule = safeParseNumber(prixTxt, 0);
@@ -58,8 +61,16 @@ export default function SimulateurAides() {
       eligible && trajet && prixVehicule > 0 &&
       prixVehicule <= LEASING_SOCIAL.prixMaxTTC && rfrParPart <= LEASING_SOCIAL.rfrParPartMax;
     const aideLeasing = leasingSocial ? aideLeasingSocial(prixVehicule, europe) : 0;
-    return { rfrParPart, coupDePouce, categorie, decile, leasingSocial, aideLeasing };
-  }, [prixVehicule, rfr, nbParts, eligible, trajet, europe]);
+    // Raisons du refus du leasing social, en clair (testeurs du 2026-12-12).
+    const refusLeasing: string[] = [];
+    if (!eligible) refusLeasing.push("la voiture doit être neuve, 100 % électrique, avec un score environnemental suffisant");
+    if (prixVehicule > LEASING_SOCIAL.prixMaxTTC) refusLeasing.push(`le prix dépasse ${eur(LEASING_SOCIAL.prixMaxTTC)}`);
+    if (rfrParPart > LEASING_SOCIAL.rfrParPartMax) refusLeasing.push(`votre revenu par part (${eur(Math.round(rfrParPart))}) dépasse le plafond de ${eur(LEASING_SOCIAL.rfrParPartMax)}`);
+    if (!trajet) refusLeasing.push("il faut plus de 10 km de trajet domicile-travail ou 8 000 km par an pour le travail");
+    const profil = profilPrime(rfrParPart, grosRouleur);
+    const exemple = EXEMPLE_PRIME_RENAULT.montants[profil];
+    return { rfrParPart, coupDePouce, categorie, decile, leasingSocial, aideLeasing, refusLeasing, profil, exemple };
+  }, [prixVehicule, rfr, nbParts, eligible, trajet, europe, grosRouleur]);
 
   const inputStyle = {
     width: "100%",
@@ -142,7 +153,13 @@ export default function SimulateurAides() {
             <div style={{ marginTop: 12 }}>
               <label style={caseStyle}>
                 <input type="checkbox" checked={europe} onChange={(e) => setEurope(e.target.checked)} style={{ width: 18, height: 18 }} />
-                Véhicule et batterie produits en Europe (EEE)
+                Véhicule et batterie produits en Europe
+              </label>
+            </div>
+            <div style={{ marginTop: 12 }}>
+              <label style={caseStyle}>
+                <input type="checkbox" checked={grosRouleur} onChange={(e) => setGrosRouleur(e.target.checked)} style={{ width: 18, height: 18 }} />
+                Plus de {EXEMPLE_PRIME_RENAULT.grosRouleurKmAn.toLocaleString("fr-FR")} km par an pour le travail (bonus « gros rouleur »)
               </label>
             </div>
           </div>
@@ -153,14 +170,28 @@ export default function SimulateurAides() {
               <h2 style={{ fontSize: 20 }}>Vos aides en 2026</h2>
               <div className="encadre-verdict-grid" style={{ gridTemplateColumns: "1fr 1fr" }}>
                 <div className="encadre-verdict-item">
-                  <div className="encadre-verdict-val">{calc.coupDePouce ? "Éligible" : "Non éligible"}</div>
-                  <div className="encadre-verdict-lbl">Prime coup de pouce CEE</div>
+                  <div className="encadre-verdict-val">
+                    {calc.coupDePouce ? `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}` : "Non éligible"}
+                  </div>
+                  <div className="encadre-verdict-lbl">
+                    {calc.coupDePouce ? "Prime à l'achat pour votre profil (exemple d'offre Renault)" : "Prime à l'achat (coup de pouce CEE)"}
+                  </div>
                 </div>
                 <div className="encadre-verdict-item">
-                  <div className="encadre-verdict-val">{calc.leasingSocial ? "Éligible" : "Non éligible"}</div>
-                  <div className="encadre-verdict-lbl">Leasing social 2026</div>
+                  <div className="encadre-verdict-val">{calc.leasingSocial ? `jusqu'à ${eur(calc.aideLeasing)}` : "Non éligible"}</div>
+                  <div className="encadre-verdict-lbl">{calc.leasingSocial ? "Aide de l'État au leasing social (loyer de 200 € par mois au plus)" : "Leasing social 2026"}</div>
                 </div>
               </div>
+              {calc.coupDePouce && (
+                <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 12, lineHeight: 1.5 }}>
+                  {`L'État ne fixe pas le montant : il dépend du vendeur. Exemple publié par Renault (${EXEMPLE_PRIME_RENAULT.validite}) pour votre profil : ${eur(calc.exemple.europe)} pour une voiture fabriquée en Europe (Renault 5, Twingo, Renault 4), ${eur(calc.exemple.batterieEurope)} si la batterie l'est aussi (Mégane, Scénic). D'autres vendeurs proposent d'autres montants : comparez avant de signer.`}
+                </p>
+              )}
+              {!calc.leasingSocial && calc.refusLeasing.length > 0 && (
+                <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 8, lineHeight: 1.5 }}>
+                  {`Leasing social non accessible : ${calc.refusLeasing.join(" ; ")}.`}
+                </p>
+              )}
             </div>
 
             <div style={{ marginTop: 20, padding: 20, border: "1.5px solid var(--line)", borderRadius: 16, background: "var(--wash)" }}>
@@ -169,13 +200,13 @@ export default function SimulateurAides() {
               </h3>
               <div style={{ display: "grid", gap: 12, fontSize: 14, fontWeight: 500 }}>
                 <div style={ligne}>
-                  <span>Catégorie de ménage (décile {calc.decile})</span>
+                  <span>Vos revenus (décile {calc.decile} sur 10)</span>
                   <strong style={valeur(true)}>{LIBELLE_CATEGORIE[calc.categorie]}</strong>
                 </div>
                 <div style={ligne}>
-                  <span>Prime coup de pouce CEE</span>
+                  <span>Prime coup de pouce CEE (certificats d&apos;économies d&apos;énergie)</span>
                   <strong style={valeur(calc.coupDePouce)}>
-                    {calc.coupDePouce ? "Montant selon l'offre du fournisseur" : prixVehicule > COUP_DE_POUCE.prixMaxTTC ? `Prix au-dessus de ${euro(COUP_DE_POUCE.prixMaxTTC)}` : "Non éligible"}
+                    {calc.coupDePouce ? `Exemple Renault : ${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}` : prixVehicule > COUP_DE_POUCE.prixMaxTTC ? `Prix au-dessus de ${euro(COUP_DE_POUCE.prixMaxTTC)}` : "Non éligible"}
                   </strong>
                 </div>
                 <div style={ligne}>
@@ -208,7 +239,7 @@ export default function SimulateurAides() {
                 service-public.gouv.fr (leasing social)
               </a>.
             </p>
-            <BarreResultat cible={resultat} label="Prime coup de pouce CEE" valeur={calc.coupDePouce ? "Éligible" : "Non éligible"} />
+            <BarreResultat cible={resultat} label="Prime à l'achat (exemple Renault)" valeur={calc.coupDePouce ? `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}` : "Non éligible"} />
           </div>
         </div>
 
@@ -305,7 +336,7 @@ export default function SimulateurAides() {
           <ul style={{ fontSize: 13, color: "var(--muted)", lineHeight: 1.8, margin: 0, paddingLeft: 18 }}>
             <li>Service-Public.gouv.fr, fiche F39188 : prime « coup de pouce Véhicules particuliers électriques » (vérifiée le 9 octobre 2026)</li>
             <li>Service-Public.gouv.fr, fiche F39280 : location sociale de voitures électriques, leasing social 2026 (vérifiée le 31 juillet 2026)</li>
-            <li>Economie.gouv.fr : « Qu&apos;est-ce que la prime à la conversion ? » ({PRIME_CONVERSION.decret})</li>
+            <li>Économie.gouv.fr : « Qu&apos;est-ce que la prime à la conversion ? » ({PRIME_CONVERSION.decret})</li>
             <li>Service-Public.gouv.fr, fiche F35578 : crédit d&apos;impôt pour l&apos;installation d&apos;une borne de recharge (vérifiée le 15 avril 2026)</li>
           </ul>
         </div>

@@ -38,7 +38,7 @@ export default function CreditsPhotosPage() {
             sans photo libre de droits pour sa génération reste sans photo.
           </p>
           <p>
-            {avecPhoto.length} fiches sur {modeles.length} ont une photo. Le crédit figure aussi sous
+            {avecPhoto.length} fiches sur {`${modeles.length} ont une photo`}. Le crédit figure aussi sous
             chaque photo. Pour signaler une erreur d&apos;attribution, voir la{" "}
             <Link href="/methodologie/">méthodologie</Link>.
           </p>

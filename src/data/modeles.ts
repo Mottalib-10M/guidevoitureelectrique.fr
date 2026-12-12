@@ -13693,3 +13693,23 @@ export function getAlternatives(modele: Modele, count = 4): Modele[] {
     .sort((a, b) => Math.abs(a.prixBase - modele.prixBase) - Math.abs(b.prixBase - modele.prixBase))
     .slice(0, count);
 }
+
+/** Un marché de l'occasion existe : modèle arrêté, ou vendu depuis au moins quatre ans
+ *  (la Zoe, vendue de 2012 à 2024, n'est pas « trop récente »). */
+export function aUnMarcheOccasion(m: Modele): boolean {
+  return m.statut === "arrete" || m.annee <= new Date().getFullYear() - 4;
+}
+
+/** Temps de charge rapide ramené à la même plage 10→80 %, en minutes ; null si la donnée ne
+ *  se compare pas (pas de charge rapide, plage absente). « 30 min (15-80 %) » → 32. */
+export function minutes10a80(m: Modele): number | null {
+  const t = m.tempsChargeRapide.replace(/ | /g, " ");
+  const r = t.match(/(?:(\d+)h)?(\d+(?:,\d+)?)\s*(?:min)?\s*\((\d+)\s*-\s*(\d+)\s*%/);
+  if (!r || !/min|\dh\d/.test(t)) return null;
+  const minutes = Number(r[1] || 0) * 60 + Number(r[2].replace(",", "."));
+  const plage = Number(r[4]) - Number(r[3]);
+  return plage > 0 ? Math.round((minutes * 70) / plage) : null;
+}
+
+/** Voiturette sans permis (45 km/h) : à part dans les listes de voitures. */
+export const estSansPermis = (m: Modele) => m.segment === "sans-permis" || m.tags.includes("sans-permis");

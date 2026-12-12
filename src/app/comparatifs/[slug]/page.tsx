@@ -1,11 +1,12 @@
 import { Fragment } from "react";
 import { fit, TITLE_RANGE, DESC_RANGE } from "@/lib/snippet";
-import { resumeComparatif } from "@/lib/resume-citable";
+import { resumeComparatif, plusRapideACharger } from "@/lib/resume-citable";
+import Lexique from "@/components/Lexique";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { comparatifs, getComparatifBySlug } from "@/data/comparatifs";
-import { getModeleBySlug, ORIGINE_LIBELLE } from "@/data/modeles";
+import { getModeleBySlug, ORIGINE_LIBELLE, minutes10a80, type Modele } from "@/data/modeles";
 import { faqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -66,8 +67,7 @@ function getFaqs(
   const moinsCher = m1.prixBase <= m2.prixBase ? m1 : m2;
   const plusAutonome =
     m1.autonomieReelle >= m2.autonomieReelle ? m1 : m2;
-  const chargeRapide =
-    m1.chargeRapideKw >= m2.chargeRapideKw ? m1 : m2;
+  const chargeRapide = plusRapideACharger(m1, m2);
   const plusGrandCoffre = m1.coffre >= m2.coffre ? m1 : m2;
 
   return [
@@ -81,7 +81,7 @@ function getFaqs(
     },
     {
       question: `${m1.modele} ou ${m2.modele} : laquelle se recharge le plus vite ?`,
-      answer: `La ${chargeRapide.modele} accepte la puissance de charge la plus élevée, ${dec(chargeRapide.chargeRapideKw)} kW, contre ${dec(chargeRapide === m1 ? m2.chargeRapideKw : m1.chargeRapideKw)} kW pour l'autre. En pratique : ${m1.modele}, ${m1.tempsChargeRapide} ; ${m2.modele}, ${m2.tempsChargeRapide}. Sur un trajet de 600 km, cet écart se traduit surtout par la durée des pauses, pas par leur nombre, car les deux voitures repartent autour de 80 % de charge.`,
+      answer: `${chargeRapide ? `La ${chargeRapide.modele} se recharge le plus vite sur borne rapide` : "Sur borne rapide, les deux se valent"} : ${m1.modele}, ${m1.tempsChargeRapide} (${dec(m1.chargeRapideKw)} kW au plus) ; ${m2.modele}, ${m2.tempsChargeRapide} (${dec(m2.chargeRapideKw)} kW au plus). Le temps compte plus que la puissance de pointe, que la voiture ne tient que quelques minutes. Sur un trajet de 600 km, cet écart se traduit surtout par la durée des pauses, pas par leur nombre, car les deux voitures repartent autour de 80 % de charge.`,
     },
     {
       question: `${m1.modele} ou ${m2.modele} : laquelle a le plus grand coffre ?`,
@@ -91,6 +91,24 @@ function getFaqs(
       question: `${m1.modele} vs ${m2.modele} : laquelle choisir ?`,
       answer: `Le choix dépend de vos priorités. La ${moinsCher.modele} est plus abordable (${euro(moinsCher.prixBase)}), tandis que la ${plusAutonome.modele} offre une meilleure autonomie (${plusAutonome.autonomieReelle} km réels). Pour un usage urbain et périurbain, l'écart d'autonomie ne se ressent presque jamais et le prix décide ; pour des trajets autoroutiers réguliers, l'autonomie et la puissance de charge priment. Le comparatif détaillé ci-dessus reprend ces critères poste par poste.`,
     },
+  ];
+}
+
+/** Verdicts tirés des seuls chiffres du tableau : à égalité, « Égalité », jamais un gagnant arbitraire. */
+function verdicts(a: Modele, b: Modele) {
+  const gagnant = (va: number, vb: number, plusPetit: boolean) =>
+    va === vb ? "Égalité" : (plusPetit ? va < vb : va > vb) ? a.modele : b.modele;
+  const rapide = plusRapideACharger(a, b);
+  const ta = minutes10a80(a), tb = minutes10a80(b);
+  return [
+    { lbl: "La moins chère", val: gagnant(a.prixBase, b.prixBase, true), detail: `${euro(a.prixBase)} contre ${euro(b.prixBase)}` },
+    { lbl: "La plus autonome", val: gagnant(a.autonomieReelle, b.autonomieReelle, false), detail: `${a.autonomieReelle} km contre ${b.autonomieReelle} km réels` },
+    {
+      lbl: "Charge la plus rapide",
+      val: rapide ? rapide.modele : "Égalité",
+      detail: ta !== null && tb !== null ? `${ta} min contre ${tb} min de 10 à 80 %` : `${a.tempsChargeRapide} contre ${b.tempsChargeRapide}`,
+    },
+    { lbl: "Le plus grand coffre", val: gagnant(a.coffre, b.coffre, false), detail: `${a.coffre} L contre ${b.coffre} L` },
   ];
 }
 
@@ -106,8 +124,8 @@ export default async function PageComparatif({ params }: Props) {
   const faqs = getFaqs(m1, m2);
 
   const specs: { label: string; v1: string; v2: string }[] = [
-    { label: "Prix neuf", v1: euro(m1.prixBase), v2: euro(m2.prixBase) },{
-      label: "Autonomie WLTP",
+    { label: "Prix neuf", v1: `${euro(m1.prixBase)}${m1.statut === "arrete" ? " (dernier prix, arrêtée)" : ""}`, v2: `${euro(m2.prixBase)}${m2.statut === "arrete" ? " (dernier prix, arrêtée)" : ""}` },{
+      label: "Autonomie annoncée (WLTP)",
       v1: `${m1.autonomieWLTP} km`,
       v2: `${m2.autonomieWLTP} km`,
     },
@@ -117,7 +135,7 @@ export default async function PageComparatif({ params }: Props) {
       v2: `${m2.autonomieReelle} km`,
     },
     {
-      label: "Batterie",
+      label: "Batterie (énergie stockée)",
       v1: `${dec(m1.batterieKwh)} kWh`,
       v2: `${dec(m2.batterieKwh)} kWh`,
     },
@@ -127,17 +145,22 @@ export default async function PageComparatif({ params }: Props) {
       v2: `${dec(m2.conso)} kWh/100 km`,
     },
     {
-      label: "Charge rapide DC",
+      label: "Puissance max sur borne rapide",
       v1: `${dec(m1.chargeRapideKw)} kW`,
       v2: `${dec(m2.chargeRapideKw)} kW`,
     },
     {
-      label: "Temps charge rapide",
+      label: "Temps sur borne rapide",
       v1: m1.tempsChargeRapide,
       v2: m2.tempsChargeRapide,
     },
     {
-      label: "Charge AC",
+      label: "Même plage 10→80 %",
+      v1: minutes10a80(m1) !== null ? `≈ ${minutes10a80(m1)} min` : "non comparable",
+      v2: minutes10a80(m2) !== null ? `≈ ${minutes10a80(m2)} min` : "non comparable",
+    },
+    {
+      label: "Charge à la maison (AC)",
       v1: m1.tempsChargeAC,
       v2: m2.tempsChargeAC,
     },
@@ -155,9 +178,9 @@ export default async function PageComparatif({ params }: Props) {
     },
     { label: "Segment", v1: m1.segment, v2: m2.segment },
     { label: "Origine", v1: ORIGINE_LIBELLE[m1.origine], v2: ORIGINE_LIBELLE[m2.origine] },
-    {      label: "Prime coup de pouce CEE",
-      v1: m1.aidesEligible ? "Éligible (montant selon l'offre)" : "Non éligible",
-      v2: m2.aidesEligible ? "Éligible (montant selon l'offre)" : "Non éligible",
+    {      label: "Prime à l'achat (coup de pouce CEE)",
+      v1: m1.aidesEligible ? "Oui (montant selon le vendeur)" : "Non",
+      v2: m2.aidesEligible ? "Oui (montant selon le vendeur)" : "Non",
     },
     { label: "Note", v1: `${m1.note}/10`, v2: `${m2.note}/10` },
   ];
@@ -267,7 +290,7 @@ export default async function PageComparatif({ params }: Props) {
           >
             Tableau comparatif complet
           </h2>
-          <div className="table-wrap">
+          <div className="table-wrap table-duel">
             <table>
               <thead>
                 <tr>
@@ -284,10 +307,10 @@ export default async function PageComparatif({ params }: Props) {
                 {specs.map((s) => (
                   <tr key={s.label}>
                     <td>{s.label}</td>
-                    <td>
+                    <td data-modele={m1.modele}>
                       <strong>{s.v1}</strong>
                     </td>
-                    <td>
+                    <td data-modele={m2.modele}>
                       <strong>{s.v2}</strong>
                     </td>
                   </tr>
@@ -295,45 +318,31 @@ export default async function PageComparatif({ params }: Props) {
               </tbody>
             </table>
           </div>
+          <Lexique termes={["WLTP", "kWh", "kW", "DC", "AC", "CEE"]} />
         </section>
 
         {/* ─── ENCADRÉ VERDICT ────────────────────────────────── */}
         <div className="encadre-verdict" style={{ marginBottom: 48 }}>
           <h2>Verdict rapide</h2>
           <div className="encadre-verdict-grid">
-            <div className="encadre-verdict-item">
-              <div className="encadre-verdict-val">
-                {m1.prixBase <= m2.prixBase ? m1.modele : m2.modele}
+            {verdicts(m1, m2).map((v) => (
+              <div key={v.lbl} className="encadre-verdict-item">
+                <div className="encadre-verdict-val">{v.val}</div>
+                <div className="encadre-verdict-lbl">{v.lbl}</div>
+                <div className="encadre-verdict-lbl" style={{ fontWeight: 500 }}>{v.detail}</div>
               </div>
-              <div className="encadre-verdict-lbl">La moins chère</div>
-            </div>
-            <div className="encadre-verdict-item">
-              <div className="encadre-verdict-val">
-                {m1.autonomieReelle >= m2.autonomieReelle
-                  ? m1.modele
-                  : m2.modele}
-              </div>
-              <div className="encadre-verdict-lbl">La plus autonome</div>
-            </div>
-            <div className="encadre-verdict-item">
-              <div className="encadre-verdict-val">
-                {m1.chargeRapideKw >= m2.chargeRapideKw
-                  ? m1.modele
-                  : m2.modele}
-              </div>
-              <div className="encadre-verdict-lbl">Charge la plus rapide</div>
-            </div>
-            <div className="encadre-verdict-item">
-              <div className="encadre-verdict-val">
-                {m1.coffre >= m2.coffre ? m1.modele : m2.modele}
-              </div>
-              <div className="encadre-verdict-lbl">Le plus grand coffre</div>
-            </div>
+            ))}
           </div>
+          <p style={{ fontSize: 14, color: "var(--muted)", marginTop: 14, lineHeight: 1.5 }}>
+            {m1.note === m2.note
+              ? `Même note globale pour les deux : ${m1.note}/10.`
+              : `Meilleure note globale : ${(m1.note > m2.note ? m1 : m2).modele} (${Math.max(m1.note, m2.note)}/10 contre ${Math.min(m1.note, m2.note)}/10).`}{" "}
+            {`La note pèse aussi l'habitabilité, l'équipement et l'agrément de conduite, que les quatre chiffres ci-dessus ne mesurent pas : elle peut donc préférer la voiture qui en gagne moins.`}
+          </p>
         </div>
 
         {/* ─── CALCULATEURS DE FINANCEMENT ─────────────────────── */}
-        <section style={{ marginBottom: 48 }}>
+        {m1.statut !== "arrete" && (<section style={{ marginBottom: 48 }}>
           <h2
             style={{
               fontFamily: "var(--font-display)",
@@ -345,9 +354,9 @@ export default async function PageComparatif({ params }: Props) {
             Financement : {m1.modele}
           </h2>
           <FinancementVE modele={m1.modele} prixBase={m1.prixBase} />
-        </section>
+        </section>)}
 
-        <section style={{ marginBottom: 48 }}>
+        {m2.statut !== "arrete" && (<section style={{ marginBottom: 48 }}>
           <h2
             style={{
               fontFamily: "var(--font-display)",
@@ -359,7 +368,7 @@ export default async function PageComparatif({ params }: Props) {
             Financement : {m2.modele}
           </h2>
           <FinancementVE modele={m2.modele} prixBase={m2.prixBase} />
-        </section>
+        </section>)}
 
         {/* ─── CONTENU RÉDACTIONNEL ───────────────────────────── */}
         <div className="prose">

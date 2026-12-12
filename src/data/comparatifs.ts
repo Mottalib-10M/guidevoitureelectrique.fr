@@ -102,7 +102,7 @@ La Peugeot e-208, quant à elle, adopte un design plus conventionnel mais non mo
 
 Le positionnement tarifaire constitue l'un des critères les plus déterminants dans le choix entre ces deux citadines électriques françaises. La Renault 5 E-Tech démarre à environ 25 000 euros dans sa version d'entrée de gamme équipée de la batterie de 40 kWh, ce qui en fait une proposition particulièrement agressive sur le marché. La prime coup de pouce CEE, dont le montant dépend de l'offre retenue et des revenus du ménage, vient en déduction pour les acheteurs éligibles. La finition intermédiaire Techno, recommandée pour son rapport équipement-prix, se situe autour de 28 000 euros avec la batterie de 52 kWh.
 
-La Peugeot e-208 affiche un tarif de départ légèrement supérieur, aux alentours de 27 500 euros en finition Active, au prix catalogue. Pour accéder à une dotation comparable à la R5 Techno, il faut opter pour la finition Allure ou GT, ce qui pousse le budget entre 30 000 et 35 000 euros. Malgré cet écart, la e-208 justifie en partie cette différence par un coffre plus généreux, une plateforme éprouvée et un réseau après-vente Peugeot extrêmement dense. Le coût total de possession sur cinq ans, incluant l'assurance, l'entretien et la consommation électrique, reste néanmoins assez comparable entre les deux modèles.
+La Peugeot e-208 affiche un tarif de départ légèrement supérieur, aux alentours de 27 500 euros en finition Active, au prix catalogue. Pour accéder à une dotation comparable à la R5 Techno, il faut opter pour la finition Allure ou GT, ce qui pousse le budget entre 30 000 et 35 000 euros. Malgré cet écart, la e-208 justifie en partie cette différence par une plateforme éprouvée et un réseau après-vente Peugeot extrêmement dense. Le coût total de possession sur cinq ans, incluant l'assurance, l'entretien et la consommation électrique, reste néanmoins assez comparable entre les deux modèles.
 
 ## Autonomie et batterie
 
@@ -2901,7 +2901,7 @@ La prime à la conversion, elle, a été supprimée le ${PRIME_CONVERSION.suppri
 
 ## Verdict : MG4 ou Nissan Leaf ?
 
-La MG4 l'emporte sur la majorité des critères objectifs : prix facial plus bas, meilleure autonomie, recharge plus rapide et plus compatible avec le réseau actuel, design plus moderne, conduite plus dynamique et technologie plus récente. La Nissan Leaf conserve des atouts comme un coffre plus spacieux, le système e-Pedal apprécié des utilisateurs, une fabrication européenne favorable aux aides, et une fiabilité démontrée par des années de commercialisation.
+La MG4 l'emporte sur la majorité des critères objectifs : prix facial plus bas, autonomie quasi identique, recharge plus rapide et plus compatible avec le réseau actuel, design plus moderne, conduite plus dynamique et technologie plus récente. La Nissan Leaf conserve des atouts comme un coffre plus spacieux, le système e-Pedal apprécié des utilisateurs, une fabrication européenne favorable aux aides, et une fiabilité démontrée par des années de commercialisation.
 
 Pour un acheteur pragmatique en 2026, la MG4 représente le meilleur rapport qualité-prix du segment électrique. Sa modernité technique et son agrément de conduite en font un choix difficile à contester. La Leaf reste une option valable pour ceux qui privilégient la fiabilité éprouvée, le coffre généreux et l'éligibilité à la prime coup de pouce CEE, mais elle montre son âge face à la concurrence et attend impatiemment sa remplaçante.`,
   },
@@ -2940,7 +2940,7 @@ La Peugeot e-308 accepte la recharge rapide DC jusqu'à 100 kW. Un passage de 20
 
 La Mégane E-Tech 60 kWh monte à 130 kW en recharge rapide DC, soit 30 kW de plus que la e-308. Le temps de charge de 15 à 80 pour cent est d'environ 30 minutes. En option, la Mégane peut être équipée d'un chargeur embarqué de 22 kW en AC, un avantage significatif pour ceux qui rechargent régulièrement sur des bornes publiques AC de forte puissance ou qui disposent d'une installation triphasée à domicile.
 
-L'avantage en recharge est partagé : la e-308 est légèrement plus rapide en valeur absolue grâce à sa plus petite batterie, mais la Mégane offre une puissance crête supérieure et surtout l'option du chargeur 22 kW AC qui fait la différence au quotidien.
+L'avantage en recharge revient à la Mégane : ramenée à la même plage de 10 à 80 %, sa charge rapide est un peu plus courte que celle de la e-308, sa puissance crête est supérieure et l'option du chargeur 22 kW AC fait la différence au quotidien.
 
 ## Habitabilité et coffre
 
@@ -3132,7 +3132,7 @@ L'éligibilité aux aides est un facteur déterminant dans ce comparatif. Une fo
 
 ## Verdict : BYD Dolphin Surf ou Cupra Born ?
 
-Ce duel oppose deux compactes électriques aux tempéraments bien différents. La Cupra Born séduit les amateurs de conduite par son dynamisme exceptionnel, sa propulsion arrière, ses performances relevées et son design émotionnel. Elle offre aussi la meilleure autonomie maximale avec sa version 77 kWh et la recharge la plus rapide. La BYD Dolphin Surf répond avec un prix d'achat plus bas, un coffre plus grand, une technologie de batterie LFP plus durable et un confort de roulement supérieur.
+Ce duel oppose deux compactes électriques aux tempéraments bien différents. La Cupra Born séduit les amateurs de conduite par son dynamisme exceptionnel, sa propulsion arrière, ses performances relevées et son design émotionnel. Elle offre aussi la meilleure autonomie maximale avec sa version 77 kWh et la recharge la plus rapide. La BYD Dolphin Surf répond avec un prix d'achat plus bas, une technologie de batterie LFP plus durable et un confort de roulement supérieur.
 
 Pour le conducteur passionné qui cherche l'émotion au volant d'une compacte électrique, la Cupra Born est une évidence. Pour l'automobiliste pragmatique qui veut une voiture électrique fiable, confortable et bien équipée au meilleur prix, la BYD Dolphin Surf est un choix rationnel. N'oubliez pas de vérifier l'éligibilité aux aides au moment de l'achat, car elle peut inverser le rapport de force financier entre ces deux modèles.`,
   },

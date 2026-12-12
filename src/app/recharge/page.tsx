@@ -130,11 +130,11 @@ export default function RechargeIndexPage() {
 
           <h3>La prise domestique : un dépannage, pas une solution</h3>
           <p>
-            Techniquement, toute voiture électrique peut être rechargée sur une prise domestique standard (230V, 10A ou 16A). Cependant, cette solution ne devrait être envisagée qu&apos;en dépannage ou pour des véhicules a petite batterie (moins de 30 kWh). La puissance délivrée est limitée a 2,3 kW (prise 10A) ou 3,7 kW (prise 16A renforcée), ce qui signifie qu&apos;une recharge complète peut prendre 15 a 25 heures pour une batterie de 50-60 kWh. De plus, une utilisation prolongée d&apos;une prise domestique pour la recharge peut entraîner une surchauffe du circuit électrique si l&apos;installation n&apos;est pas en parfait état.
+            Techniquement, toute voiture électrique peut être rechargée sur une prise domestique standard (230V, 10A ou 16A). Cependant, cette solution ne devrait être envisagée qu&apos;en dépannage ou pour des véhicules a petite batterie (moins de 30 kWh). La puissance délivrée est limitée a 2,3 kW (prise 10A) ou 3,7 kW (prise 16A renforcée), ce qui signifie qu&apos;une recharge complète peut prendre 15 à 25 heures pour une batterie de 50-60 kWh. De plus, une utilisation prolongée d&apos;une prise domestique pour la recharge peut entraîner une surchauffe du circuit électrique si l&apos;installation n&apos;est pas en parfait état.
           </p>
 
           <h3>La borne murale (wallbox) : le standard recommande</h3>
-          <p>L&apos;installation d&apos;une borne murale, communément appelée wallbox, est la solution recommandée pour la recharge à domicile. Disponibles en puissances de 7,4 kW (monophase) ou 11 kW et 22 kW (triphasé), ces bornes permettent de recharger complètement la majorité des batteries en 4 a 8 heures, soit une nuit. Une wallbox de 7,4 kW suffit pour la plupart des usages quotidiens : en heures creuses (environ 8 heures de nuit), elle restaure entre 250 et 300 km d&apos;autonomie, bien au-delà du besoin quotidien moyen. Le coût d&apos;une wallbox varie entre 500 et 1 500 euros pour le matériel, auxquels s&apos;ajoutent 300 a 800 euros d&apos;installation par un électricien agréé IRVE (Infrastructure de Recharge pour Véhicules Électriques). Avec la TVA réduite à 5,5 % pour les logements de plus de 2 ans, l&apos;investissement total se situe donc généralement entre 800 et 2 300 euros ; le crédit d&apos;impôt borne, lui, ne concerne plus que les dépenses payées jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses}. C&apos;est un investissement rapidement amorti par les économies d&apos;énergie réalisées par rapport au carburant fossile.</p>
+          <p>L&apos;installation d&apos;une borne murale, communément appelée wallbox, est la solution recommandée pour la recharge à domicile. Disponibles en puissances de 7,4 kW (monophasé) ou 11 kW et 22 kW (triphasé), ces bornes permettent de recharger complètement la majorité des batteries en 4 à 8 heures, soit une nuit. Une wallbox de 7,4 kW suffit pour la plupart des usages quotidiens : en heures creuses (environ 8 heures de nuit), elle restaure entre 250 et 300 km d&apos;autonomie, bien au-delà du besoin quotidien moyen. Le coût d&apos;une wallbox varie entre 500 et 1 500 euros pour le matériel, auxquels s&apos;ajoutent 300 à 800 euros d&apos;installation par un électricien agréé IRVE (Infrastructure de Recharge pour Véhicules Électriques). Avec la TVA réduite à 5,5 % pour les logements de plus de 2 ans, l&apos;investissement total se situe donc généralement entre 800 et 2 300 euros ; le crédit d&apos;impôt borne, lui, ne concerne plus que les dépenses payées jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses}. C&apos;est un investissement rapidement amorti par les économies d&apos;énergie réalisées par rapport au carburant fossile.</p>
           <p>
             Conseil important : faites vérifier votre installation électrique avant l&apos;installation de la wallbox. Un tableau électrique aux normes, un disjoncteur différentiel 30 mA dédié et un câblage adéquat sont indispensables. L&apos;installateur IRVE procede a ces vérifications et peut vous conseiller sur d&apos;éventuelles mises a niveau nécessaires.
           </p>
@@ -151,7 +151,7 @@ export default function RechargeIndexPage() {
 
           <h3>État du réseau en France en 2026</h3>
           <p>
-            Le réseau de bornes publiques français a connu une croissance spectaculaire au cours des dernières années. Fin 2026, la France compte plus de 180 000 points de charge accessibles au public, répartis sur l&apos;ensemble du territoire national. Ce chiffre place la France au deuxième rang européen en termes de densité de bornes pour 100 km de routes, derrière les Pays-Bas. L&apos;objectif gouvernemental de 400 000 bornes d&apos;ici 2030 parait désormais a portée de main.
+            Le réseau de bornes publiques français a connu une croissance spectaculaire au cours des dernières années. Fin 2026, la France compte plus de 180 000 points de charge accessibles au public, répartis sur l&apos;ensemble du territoire national. Ce chiffre place la France au deuxième rang européen en termes de densité de bornes pour 100 km de routes, derrière les Pays-Bas. L&apos;objectif gouvernemental de 400 000 bornes d&apos;ici 2030 paraît désormais a portée de main.
           </p>
           <p>
             La répartition géographique des bornes s&apos;est considérablement améliorée. Si les zones urbaines denses étaient logiquement les premières équipées, les territoires ruraux rattrapent progressivement leur retard grâce aux programmes d&apos;investissement des syndicats d&apos;énergie départementaux et aux obligations réglementaires imposées aux grandes surfaces et aux parkings publics. Les autoroutes et voies rapides sont désormais quasi intégralement couvertes, avec des stations de recharge rapide sur la quasi-totalité des aires de service.
@@ -162,9 +162,9 @@ export default function RechargeIndexPage() {
             Les bornes publiques se répartissent en trois grandes catégories selon leur puissance :
           </p>
           <ul>
-            <li><strong>Bornes de recharge normale (AC 3,7 a 22 kW) :</strong> les plus répandues, elles sont adaptées aux stationnements de longue durée (parkings, centres commerciaux, hôtels). Comptez 2 a 8 heures pour une charge complète selon la puissance. Tarif moyen : 0,30 a 0,45 euros par kWh.</li>
-            <li><strong>Bornes de recharge accéléree (AC 22 kW ou DC 50 kW) :</strong> une solution intermédiaire permettant de récupérer environ 100 km d&apos;autonomie en 30 a 45 minutes. On les trouve souvent sur les parkings de supermarchés ou les stations de recharge urbaines.</li>
-            <li><strong>Bornes de recharge rapide et ultra-rapide (DC 100 a 350 kW) :</strong> situées principalement le long des axes routiers et sur les hubs de recharge, elles permettent de récupérer 200 a 300 km d&apos;autonomie en 15 a 25 minutes. Tarif moyen : 0,39 a 0,69 euros par kWh.</li>
+            <li><strong>Bornes de recharge normale (AC 3,7 à 22 kW) :</strong> les plus répandues, elles sont adaptées aux stationnements de longue durée (parkings, centres commerciaux, hôtels). Comptez 2 à 8 heures pour une charge complète selon la puissance. Tarif moyen : 0,30 à 0,45 euros par kWh.</li>
+            <li><strong>Bornes de recharge accéléree (AC 22 kW ou DC 50 kW) :</strong> une solution intermédiaire permettant de récupérer environ 100 km d&apos;autonomie en 30 à 45 minutes. On les trouve souvent sur les parkings de supermarchés ou les stations de recharge urbaines.</li>
+            <li><strong>Bornes de recharge rapide et ultra-rapide (DC 100 à 350 kW) :</strong> situées principalement le long des axes routiers et sur les hubs de recharge, elles permettent de récupérer 200 à 300 km d&apos;autonomie en 15 à 25 minutes. Tarif moyen : 0,39 à 0,69 euros par kWh.</li>
           </ul>
 
           <h3>Les opérateurs et réseaux de recharge</h3>
@@ -172,19 +172,19 @@ export default function RechargeIndexPage() {
             Le paysage des opérateurs de recharge en France est de plus en plus structure. Voici les principaux acteurs et leurs caractéristiques :
           </p>
           <ul>
-            <li><strong>TotalEnergies :</strong> le plus grand réseau multi-énergies en France, déploie massivement des bornes de 50 a 300 kW sur ses stations-service, avec des tarifs compétitifs pour les abonnes.</li>
+            <li><strong>TotalEnergies :</strong> le plus grand réseau multi-énergies en France, déploie massivement des bornes de 50 à 300 kW sur ses stations-service, avec des tarifs compétitifs pour les abonnes.</li>
             <li><strong>Ionity :</strong> le réseau premium des constructeurs européens (BMW, Mercedes, Volkswagen, Ford, Hyundai), propose des stations ultra-rapides de 350 kW le long des autoroutes européennes. Tarifs élevés a l&apos;usage ponctuel, mais très compétitifs avec l&apos;abonnement Ionity Passport.</li>
-            <li><strong>Electra :</strong> la startup française qui monte en puissance, déploie des hubs de recharge urbains et périurbains avec des bornes de 150 a 400 kW. Points forts : fiabilité élevée et interface utilisateur soignée.</li>
-            <li><strong>Tesla Supercharger :</strong> le réseau le plus fiable du marché, désormais ouvert a toutes les marques de véhicules électriques. Plus de 1 200 bornes en France avec des puissances de 150 a 250 kW.</li>
+            <li><strong>Electra :</strong> la startup française qui monte en puissance, déploie des hubs de recharge urbains et périurbains avec des bornes de 150 à 400 kW. Points forts : fiabilité élevée et interface utilisateur soignée.</li>
+            <li><strong>Tesla Supercharger :</strong> le réseau le plus fiable du marché, désormais ouvert a toutes les marques de véhicules électriques. Plus de 1 200 bornes en France avec des puissances de 150 à 250 kW.</li>
             <li><strong>Fastned :</strong> opérateur néerlandais en expansion en France, stations reconnaissables à leur toit jaune, bornes de 300 kW avec alimentation 100 % énergies renouvelables.</li>
           </ul>
 
           <h3>Cartes de recharge et abonnements : comment s&apos;y retrouver</h3>
           <p>
-            L&apos;un des aspects les plus déroutants de la recharge publique pour les débutants est la multiplicité des cartes et abonnements de recharge. Chaque opérateur propose sa propre application et son propre système de paiement, mais des cartes d&apos;itinerance (ou roaming) permettent d&apos;accéder a plusieurs réseaux avec un seul badge. Les plus populaires en France sont Chargemap Pass, Freshmile, Shell Recharge, et les cartes constructeurs (Renault Mobilize, Peugeot Free2Move).
+            L&apos;un des aspects les plus déroutants de la recharge publique pour les débutants est la multiplicité des cartes et abonnements de recharge. Chaque opérateur propose sa propre application et son propre système de paiement, mais des cartes d&apos;itinérance (ou roaming) permettent d&apos;accéder a plusieurs réseaux avec un seul badge. Les plus populaires en France sont Chargemap Pass, Freshmile, Shell Recharge, et les cartes constructeurs (Renault Mobilize, Peugeot Free2Move).
           </p>
           <p>
-            Notre recommandation : équipez-vous d&apos;une carte d&apos;itinerance principale couvrant le maximum de bornes, et complétez avec l&apos;application Chargemap qui répertorie la quasi-totalité des bornes publiques en France avec les tarifs, la disponibilité en temps réel et les avis des utilisateurs. En voyage, privilégiez les réseaux dont vous êtes membre pour bénéficier des meilleurs tarifs.
+            Notre recommandation : équipez-vous d&apos;une carte d&apos;itinérance principale couvrant le maximum de bornes, et complétez avec l&apos;application Chargemap qui répertorie la quasi-totalité des bornes publiques en France avec les tarifs, la disponibilité en temps réel et les avis des utilisateurs. En voyage, privilégiez les réseaux dont vous êtes membre pour bénéficier des meilleurs tarifs.
           </p>
 
           <h2>La recharge en voyage : planifier ses longs trajets</h2>
@@ -205,7 +205,7 @@ export default function RechargeIndexPage() {
             La température est un facteur souvent sous-estimé. Par temps froid (en dessous de 5 degrés), la batterie doit être préchauffée pour accepter la recharge rapide a pleine puissance. Les véhicules modernes sont équipés de systèmes de préconditionnement qui chauffent la batterie automatiquement lorsque vous programmez un arrêt de recharge rapide dans le GPS. Ce mécanisme est crucial pour obtenir les meilleurs temps de recharge en hiver.
           </p>
 
-          <h2>Combien coute la recharge en 2026 ?</h2>
+          <h2>Combien coûte la recharge en 2026 ?</h2>
 
           <h3>Comparatif des coûts par mode de recharge</h3>
           <p>
@@ -235,12 +235,12 @@ export default function RechargeIndexPage() {
             La recharge bidirectionnelle représente une révolution dans la manière dont nous concevons la batterie d&apos;un véhicule électrique. Le V2H (Vehicle-to-Home) permet d&apos;utiliser la batterie de votre voiture pour alimenter votre domicile en cas de coupure de courant ou pour optimiser votre autoconsommation solaire. Le V2G (Vehicle-to-Grid) va plus loin en permettant de revendre l&apos;électricité stockée dans votre batterie au réseau, générant un revenu complémentaire.
           </p>
           <p>
-            En 2026, plusieurs modèles commercialises en France supportent la recharge bidirectionnelle, et les premiers programmes pilotes de V2G sont en cours avec des fournisseurs d&apos;électricité français. C&apos;est une fonctionnalité à considérer sérieusement si vous disposez de panneaux solaires ou si vous souhaitez maximiser la valeur économique de votre batterie.
+            En 2026, plusieurs modèles commercialisés en France supportent la recharge bidirectionnelle, et les premiers programmes pilotes de V2G sont en cours avec des fournisseurs d&apos;électricité français. C&apos;est une fonctionnalité à considérer sérieusement si vous disposez de panneaux solaires ou si vous souhaitez maximiser la valeur économique de votre batterie.
           </p>
 
           <h3>La recharge solaire : vers l&apos;autonomie énergétique</h3>
           <p>
-            Coupler une installation photovoltaique avec une borne de recharge intelligente permet de recharger sa voiture a coût quasi nul grâce a l&apos;énergie solaire. En France, une installation de 6 kWc produit en moyenne 7 000 a 8 000 kWh par an, largement suffisant pour couvrir les besoins de recharge annuels d&apos;un véhicule électrique parcourant 15 000 km (environ 2 500 kWh). Les bornes intelligentes peuvent être programmées pour maximiser l&apos;utilisation de la production solaire, rechargeant le véhicule lorsque le soleil brille et minimisant le recours au réseau.
+            Coupler une installation photovoltaïque avec une borne de recharge intelligente permet de recharger sa voiture a coût quasi nul grâce à l&apos;énergie solaire. En France, une installation de 6 kWc produit en moyenne 7 000 à 8 000 kWh par an, largement suffisant pour couvrir les besoins de recharge annuels d&apos;un véhicule électrique parcourant 15 000 km (environ 2 500 kWh). Les bornes intelligentes peuvent être programmées pour maximiser l&apos;utilisation de la production solaire, rechargeant le véhicule lorsque le soleil brille et minimisant le recours au réseau.
           </p>
           <p>
             Nos guides détaillés sur la recharge couvrent chacun de ces sujets en profondeur. Que vous soyez un futur acheteur cherchant a comprendre les basés ou un propriétaire experimente souhaitant optimiser son expérience de recharge, vous trouverez dans nos articles toutes les informations pratiques et a jour pour recharger efficacement votre voiture électrique en France.

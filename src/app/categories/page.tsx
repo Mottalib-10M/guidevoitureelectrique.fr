@@ -77,13 +77,13 @@ export default function CategoriesIndexPage() {
 
           <h3>Pour qui ?</h3>
           <p>
-            La catégorie des voitures électriques pas chères (moins de 25 000 euros au prix catalogue) s&apos;adresse aux conducteurs qui souhaitent accéder à la mobilité électrique sans grever leur budget. C&apos;est le segment qui connaît la plus forte croissance en 2026, porte par l&apos;arrivée de modèles concurrentiels des constructeurs français et chinois. Les acheteurs typiques sont les urbains et periurbains, les menages avec un budget automobile modere, les jeunes conducteurs ou les familles cherchant un deuxième véhicule pour les trajets quotidiens.
+            La catégorie des voitures électriques pas chères (moins de 25 000 euros au prix catalogue) s&apos;adresse aux conducteurs qui souhaitent accéder à la mobilité électrique sans grever leur budget. C&apos;est le segment qui connaît la plus forte croissance en 2026, porte par l&apos;arrivée de modèles concurrentiels des constructeurs français et chinois. Les acheteurs typiques sont les urbains et périurbains, les ménages avec un budget automobile modéré, les jeunes conducteurs ou les familles cherchant un deuxième véhicule pour les trajets quotidiens.
           </p>
 
           <h3>Ce qu&apos;il faut savoir</h3>
-          <p>Les voitures électriques d&apos;entrée de gamme offrent généralement une autonomie de 200 a 320 km WLTP, suffisante pour une utilisation quotidienne mais pouvant nécessitér des arrêts de recharge plus fréquents sur les longs trajets. La vitesse de recharge rapide est souvent limitée (30 a 80 kW), ce qui allonge les temps d&apos;arrêt en voyage. En revanche, leur faible consommation énergétique (13 a 16 kWh/100 km) garantit un coût de recharge minimal au quotidien. Les modèles stars de cette catégorie en 2026 sont la Dacia Spring (la moins chère du marche), la Citroen e-C3 (meilleur compromis habitabilite/prix), la Leapmotor T03 (micro-citadine ludique), la Fiat 500e (design italien emblématique) et la Renault Twingo E-Tech (citadine urbaine par excellence). Chacun de ces modèles représente une interprétation différente de la mobilité électrique accessible, et merite d&apos;être evalue en fonction de vos critères prioritaires.</p>
+          <p>Les voitures électriques d&apos;entrée de gamme offrent généralement une autonomie de 200 à 320 km WLTP, suffisante pour une utilisation quotidienne mais pouvant nécessitér des arrêts de recharge plus fréquents sur les longs trajets. La vitesse de recharge rapide est souvent limitée (30 à 80 kW), ce qui allonge les temps d&apos;arrêt en voyage. En revanche, leur faible consommation énergétique (13 à 16 kWh/100 km) garantit un coût de recharge minimal au quotidien. Les modèles stars de cette catégorie en 2026 sont la Dacia Spring (la moins chère du marché), la Citroën e-C3 (meilleur compromis habitabilite/prix), la Leapmotor T03 (micro-citadine ludique), la Fiat 500e (design italien emblématique) et la Renault Twingo E-Tech (citadine urbaine par excellence). Chacun de ces modèles représente une interprétation différente de la mobilité électrique accessible, et mérite d&apos;être évalue en fonction de vos critères prioritaires.</p>
 
-          <h2>Les voitures électriques chinoises : le rapport qualité-prix reinvente</h2>
+          <h2>Les voitures électriques chinoises : le rapport qualité-prix réinvente</h2>
 
           <h3>Pour qui ?</h3>
           <p>
@@ -92,7 +92,7 @@ export default function CategoriesIndexPage() {
 
           <h3>Les avantages et les points de vigilance</h3>
           <p>
-            Les constructeurs chinois comme BYD, MG, Leapmotor ou Xpeng proposent souvent des véhicules généreusement équipes (écrans grands formats, systèmes d&apos;aide à la conduite avances, sellerie de qualité) a des prix 15 a 25 % inférieurs a ceux des constructeurs européens pour des spécifications comparables. La qualité de fabrication s&apos;est considérablement améliorée et rivalise désormais avec les standards européens sur les modèles récents.
+            Les constructeurs chinois comme BYD, MG, Leapmotor ou Xpeng proposent souvent des véhicules généreusement équipes (écrans grands formats, systèmes d&apos;aide à la conduite avances, sellerie de qualité) a des prix 15 à 25 % inférieurs a ceux des constructeurs européens pour des spécifications comparables. La qualité de fabrication s&apos;est considérablement améliorée et rivalise désormais avec les standards européens sur les modèles récents.
           </p>
           <p>
             Les points de vigilance concernent principalement le réseau de service après-vente (encore en phase de déploiement pour certaines marques), l&apos;éligibilité à la prime coup de pouce CEE (variable selon les modèles et leur lieu de fabrication), et la valeur de revente (encore difficile à estimer pour des marques récemment arrivées sur le marché français). Nos fiches détaillées par marque chinoise abordent chacun de ces aspects pour vous permettre d&apos;acheter en toute connaissance de cause.
@@ -107,29 +107,29 @@ export default function CategoriesIndexPage() {
 
           <h3>Les spécificités a connaître</h3>
           <p>
-            Les voitures sans permis électriques sont limitées par la réglementation a 45 km/h et a une puissance de 6 kW. Leur autonomie, généralement comprise entre 50 et 150 km, est adaptée a un usage urbain et periurbain. Les modèles les plus populaires en 2026 sont la Citroen Ami (la plus abordable), la Mobilize Duo (design moderne), la Fiat Topolino (version découverte) et l&apos;Aixam e-City (confort et équipement). Les coûts de possession sont particulièrement bas : pas d&apos;assurance auto obligatoire (une simple assurance responsabilité civile suffit), pas de controle technique, et un coût de recharge quasi négligeable.
+            Les voitures sans permis électriques sont limitées par la réglementation a 45 km/h et a une puissance de 6 kW. Leur autonomie, généralement comprise entre 50 et 150 km, est adaptée à un usage urbain et périurbain. Les modèles les plus populaires en 2026 sont la Citroën Ami (la plus abordable), la Mobilize Duo (design moderne), la Fiat Topolino (version découverte) et l&apos;Aixam e-City (confort et équipement). Les coûts de possession sont particulièrement bas : pas d&apos;assurance auto obligatoire (une simple assurance responsabilité civile suffit), pas de contrôle technique, et un coût de recharge quasi négligeable.
           </p>
 
           <h2>Les voitures électriques grande autonomie : plus de 500 km sans recharger</h2>
 
           <h3>Pour qui ?</h3>
           <p>
-            La catégorie grande autonomie (plus de 500 km WLTP) s&apos;adresse aux conducteurs qui parcourent régulièrement de longues distances, qui n&apos;ont pas accès à la recharge à domicile et doivent espacer les sessions de recharge, ou qui souhaitent simplement éliminer toute anxiété liée a l&apos;autonomie. C&apos;est aussi le segment privilegie des représentants commerciaux, des VTC et de tous les professionnels de la route.
+            La catégorie grande autonomie (plus de 500 km WLTP) s&apos;adresse aux conducteurs qui parcourent régulièrement de longues distances, qui n&apos;ont pas accès à la recharge à domicile et doivent espacer les sessions de recharge, ou qui souhaitent simplement éliminer toute anxiété liée a l&apos;autonomie. C&apos;est aussi le segment privilégie des représentants commerciaux, des VTC et de tous les professionnels de la route.
           </p>
 
           <h3>Les modèles et la technologie</h3>
           <p>
-            En 2026, une dizaine de modèles franchissent la barre des 500 km d&apos;autonomie WLTP. Les champions du segment incluent le Peugeot e-3008 (jusqu&apos;a 700 km), la Tesla Model S (680 km), la Mercedes EQS (770 km), le BMW iX (630 km) et la Hyundai Ioniq 6 (614 km). Ces chiffres impressionnants sont rendus possibles par des batteries de grande capacité (de 82 a 120 kWh) et une excellente efficience aérodynamique.
+            En 2026, une dizaine de modèles franchissent la barre des 500 km d&apos;autonomie WLTP. Les champions du segment incluent le Peugeot e-3008 (jusqu&apos;a 700 km), la Tesla Model S (680 km), la Mercedes EQS (770 km), le BMW iX (630 km) et la Hyundai Ioniq 6 (614 km). Ces chiffres impressionnants sont rendus possibles par des batteries de grande capacité (de 82 à 120 kWh) et une excellente efficience aérodynamique.
           </p>
           <p>
-            L&apos;autonomie réelle de ces modèles en conditions mixtes se situe généralement entre 400 et 600 km, ce qui reste très confortable pour la quasi-totalite des usages. Sur autoroute a 130 km/h, comptez une réduction de 25 a 35 % par rapport au chiffre WLTP. Même dans ces conditions, un trajet de 350 a 450 km est réalisable sans arrêt de recharge, rendant la grande majorité des liaisons interurbaines françaises possibles en un seul tenant.
+            L&apos;autonomie réelle de ces modèles en conditions mixtes se situe généralement entre 400 et 600 km, ce qui reste très confortable pour la quasi-totalite des usages. Sur autoroute a 130 km/h, comptez une réduction de 25 à 35 % par rapport au chiffre WLTP. Même dans ces conditions, un trajet de 350 à 450 km est réalisable sans arrêt de recharge, rendant la grande majorité des liaisons interurbaines françaises possibles en un seul tenant.
           </p>
 
           <h2>Les petites voitures électriques : citadines et compactes</h2>
 
           <h3>Pour qui ?</h3>
           <p>
-            Les citadines et compactes électriques sont le segment le plus populaire en France, et pour cause : elles correspondent parfaitement au profil de conduite de la majorité des automobilistes français : trajets domicile-travail courts, stationnement en ville, déplacements periurbains réguliers. Leur encombrement réduit facilite le stationnement, leur consommation modérée minimise le coût d&apos;utilisation, et leur agilité en ville est un plaisir quotidien.
+            Les citadines et compactes électriques sont le segment le plus populaire en France, et pour cause : elles correspondent parfaitement au profil de conduite de la majorité des automobilistes français : trajets domicile-travail courts, stationnement en ville, déplacements périurbains réguliers. Leur encombrement réduit facilite le stationnement, leur consommation modérée minimise le coût d&apos;utilisation, et leur agilité en ville est un plaisir quotidien.
           </p>
 
           <h3>Le dynamisme du segment en 2026</h3>
@@ -137,7 +137,7 @@ export default function CategoriesIndexPage() {
             C&apos;est dans le segment des petites voitures électriques que la concurrence est la plus vive en 2026. La Renault 5 E-Tech a provoque une véritable révolution en combinant un design neo-retro séduisant, une plateforme performante et un prix compétitif. Elle affronte la Peugeot e-208, référence du segment depuis plusieurs années, ainsi que de nouveaux entrants comme la MG4 (plus spacieuse, plus accessible) ou la BYD Dolphin (équipement généreux). La Volkswagen ID.3, la Opel Corsa Electric et la Mini Cooper SE complètent une offre particulièrement riche.
           </p>
           <p>
-            Le choix dans ce segment est une question de priorités : design (Renault 5, Fiat 500e, Mini), rapport qualité-prix (MG4, BYD Dolphin), performances de recharge (Hyundai Ioniq 5 pour ceux qui considérent le segment des compactes hautes), ou habitabilité (Volkswagen ID.3, Citroen e-C4). Nos comparatifs détaillés vous aident à trancher entre ces modèles qui se valent souvent sur le papier mais offrent des expériences de conduite et de possession bien différentes.
+            Le choix dans ce segment est une question de priorités : design (Renault 5, Fiat 500e, Mini), rapport qualité-prix (MG4, BYD Dolphin), performances de recharge (Hyundai Ioniq 5 pour ceux qui considérent le segment des compactes hautes), ou habitabilité (Volkswagen ID.3, Citroën e-C4). Nos comparatifs détaillés vous aident à trancher entre ces modèles qui se valent souvent sur le papier mais offrent des expériences de conduite et de possession bien différentes.
           </p>
 
           <h2>Les voitures électriques familiales : SUV et monospaces</h2>

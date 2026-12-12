@@ -42,7 +42,7 @@ export default function MentionsLegalesPage() {
 
           <h2>1. Éditeur du site</h2>
           <p>
-            Le site <strong>guidevoitureelectrique.fr</strong> est édité par :
+            Le site <strong>guidevoitureelectrique.fr</strong>{" "}est édité par :
           </p>
           <ul>
             <li><strong>Responsable de la publication</strong> : Radif Partners</li>

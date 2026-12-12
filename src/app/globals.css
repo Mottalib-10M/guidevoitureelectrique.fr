@@ -52,8 +52,8 @@ body {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(12px);
+  /* Pas de backdrop-filter : il fait de l'en-tête le bloc conteneur du menu ☰ (position fixed), qui s'ouvrait à hauteur nulle. */
+  background: rgba(255, 255, 255, 0.98);
   border-bottom: 1px solid var(--line);
 }
 
@@ -458,6 +458,54 @@ body {
   overflow-x: auto;
   border: 1px solid var(--line);
   border-radius: 16px;
+  /* Ombre au bord quand le tableau dépasse : on voit qu'il se fait glisser (testeurs du 2026-12-12). */
+  background:
+    linear-gradient(to right, #fff 30%, rgba(255, 255, 255, 0)),
+    linear-gradient(to right, rgba(255, 255, 255, 0), #fff 70%) 100% 0,
+    radial-gradient(farthest-side at 0 50%, rgba(11, 29, 42, 0.2), transparent),
+    radial-gradient(farthest-side at 100% 50%, rgba(11, 29, 42, 0.2), transparent) 100% 0;
+  background-repeat: no-repeat;
+  background-size: 40px 100%, 40px 100%, 14px 100%, 14px 100%;
+  background-attachment: local, local, scroll, scroll;
+}
+
+/* Comparatif de deux modèles sur téléphone : le libellé passe au-dessus des deux valeurs,
+   le tableau tient dans l'écran sans défilement de côté. */
+@media (max-width: 600px) {
+  .table-duel thead tr,
+  .table-duel tbody tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .table-duel thead th:first-child {
+    display: none;
+  }
+  .table-duel tbody tr {
+    border-bottom: 1px solid var(--line);
+  }
+  .table-duel tbody tr:last-child {
+    border-bottom: none;
+  }
+  .table-duel td,
+  .table-duel th {
+    border-bottom: none !important;
+    padding: 8px 12px;
+    overflow-wrap: anywhere;
+  }
+  .table-duel tbody td:first-child {
+    grid-column: 1 / -1;
+    padding-bottom: 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+}
+
+.lexique {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 12px 0 0;
 }
 
 .table-wrap table {

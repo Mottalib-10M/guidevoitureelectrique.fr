@@ -222,15 +222,15 @@ export default function ComparateurElecThermique() {
             Le débat entre voiture électrique et voiture thermique se cristallise souvent autour du prix d&apos;achat. C&apos;est le mauvais chiffre : ce qui décide, c&apos;est le coût total de possession sur la durée de détention, qui additionne l&apos;achat (déduction faite d&apos;une éventuelle prime), l&apos;énergie, l&apos;entretien, l&apos;assurance et la valeur de revente. À l&apos;usage, une électrique consomme environ quinze kWh aux 100 km, soit moins de quatre euros au tarif réglementé, contre sept à neuf euros de carburant pour une thermique équivalente ; l&apos;entretien est allégé d&apos;un tiers à la moitié, faute de vidange, de courroie et d&apos;embrayage. La revente reste le poste le plus incertain. &quot;C&apos;est trop cher&quot;, entend-on fréquemment. Mais ce raisonnement est incomplet et parfois trompeur. Le prix d&apos;achat ne représente qu&apos;une fraction du coût total de possession (TCO, Total Cost of Ownership), qui englobe l&apos;ensemble des dépenses sur toute la durée de vie du véhicule : acquisition, énergie, entretien, assurance, décote et même les éventuels avantages fiscaux. Notre comparateur ci-dessus vous permet de visualiser ces coûts en détail, mais ce guide approfondi va démystifier chaque poste de dépense et combattre les idées reçues avec des données concrètes.
           </p>
 
-          <h2>Mythe n°1 : &quot;L&apos;électrique coute beaucoup plus cher a l&apos;achat&quot;</h2>
+          <h2>Mythe n°1 : &quot;L&apos;électrique coûte beaucoup plus cher a l&apos;achat&quot;</h2>
           <p>
-            <strong>Verdict : De moins en moins vrai.</strong> En 2020, l&apos;écart de prix entre un VE et son équivalent thermique était en moyenne de 10 000 a 15 000 euros. En 2026, cet écart s&apos;est considérablement réduit grâce à la baisse du coût des batteries (qui est passé de 150 euros/kWh en 2020 a environ 100 euros/kWh en 2026), et à l&apos;arrivée de modèles d&apos;entrée de gamme abordables. Le bonus écologique a laissé place le {COUP_DE_POUCE.depuis}{" "}à la prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue : les écarts ci-dessous sont donc donnés au prix catalogue, avant toute prime.
+            <strong>Verdict : De moins en moins vrai.</strong> En 2020, l&apos;écart de prix entre un VE et son équivalent thermique était en moyenne de 10 000 à 15 000 euros. En 2026, cet écart s&apos;est considérablement réduit grâce à la baisse du coût des batteries (qui est passé de 150 euros/kWh en 2020 a environ 100 euros/kWh en 2026), et à l&apos;arrivée de modèles d&apos;entrée de gamme abordables. Le bonus écologique a laissé place le {COUP_DE_POUCE.depuis}{" "}à la prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue : les écarts ci-dessous sont donc donnés au prix catalogue, avant toute prime.
           </p>
           <p>
             Prenons des exemples concrets de paires comparables en 2026 :
           </p>
           <ul>
-            <li><strong>Citroen C3 thermique (17 400 euros) vs Citroen e-C3 (23 300 euros) :</strong> écart de <strong>5 900 euros</strong>.</li>
+            <li><strong>Citroën C3 thermique (17 400 euros) vs Citroën e-C3 (23 300 euros) :</strong> écart de <strong>5 900 euros</strong>.</li>
             <li><strong>Renault Clio TCe (19 500 euros) vs Renault 5 E-Tech (25 000 euros) :</strong> écart de <strong>5 500 euros</strong>.</li>
             <li><strong>Peugeot 308 PureTech (28 500 euros) vs Peugeot e-308 (37 000 euros) :</strong> écart de <strong>8 500 euros</strong>. L&apos;écart reste significatif dans les segments supérieurs.</li>
             <li><strong>Volkswagen Golf 1.5 TSI (30 000 euros) vs Volkswagen ID.3 (35 000 euros) :</strong> écart de <strong>5 000 euros</strong>.</li>
@@ -239,9 +239,9 @@ export default function ComparateurElecThermique() {
             Dans les segments des citadines et compactes, l&apos;écart à l&apos;achat se chiffre en quelques milliers d&apos;euros, que la prime CEE réduit selon l&apos;offre obtenue et que les économies d&apos;usage (énergie, entretien) comblent ensuite en quelques années selon le kilométrage.
           </p>
 
-          <h2>Mythe n°2 : &quot;L&apos;électricité coute presque autant que l&apos;essence&quot;</h2>
+          <h2>Mythe n°2 : &quot;L&apos;électricité coûte presque autant que l&apos;essence&quot;</h2>
           <p>
-            <strong>Verdict : Complètement faux.</strong> C&apos;est peut-être le mythe le plus tenace et le plus facilement réfutable par les chiffres. Comparons le coût énergétique au kilomètre en 2026 :
+            <strong>Verdict : Complètement faux.</strong>{" "}C&apos;est peut-être le mythe le plus tenace et le plus facilement réfutable par les chiffres. Comparons le coût énergétique au kilomètre en 2026 :
           </p>
           <ul>
             <li><strong>Voiture thermique essence :</strong> 7 L/100 km x 1,75 euro/L = <strong>12,25 centimes/km</strong></li>
@@ -254,51 +254,51 @@ export default function ComparateurElecThermique() {
             Même dans le pire scénario (recharge exclusive sur bornes publiques), l&apos;électrique reste <strong>deux fois moins cher</strong> que l&apos;essence au kilomètre. Et dans le meilleur cas (recharge à domicile en heures creuses), c&apos;est <strong>quatre fois moins cher</strong>.
           </p>
           <p>
-            Sur 15 000 km/an, cela représente une économie de <strong>1 200 a 1 400 euros par an</strong> par rapport à l&apos;essence. Sur 5 ans, c&apos;est 6 000 a 7 000 euros d&apos;économie rien que sur l&apos;énergie. De quoi largement compenser le surplix d&apos;achat initial.
+            Sur 15 000 km/an, cela représente une économie de <strong>1 200 à 1 400 euros par an</strong>{" "}par rapport à l&apos;essence. Sur 5 ans, c&apos;est 6 000 à 7 000 euros d&apos;économie rien que sur l&apos;énergie. De quoi largement compenser le surplix d&apos;achat initial.
           </p>
 
-          <h2>Mythe n°3 : &quot;L&apos;entretien d&apos;un VE coute aussi cher qu&apos;un thermique&quot;</h2>
+          <h2>Mythe n°3 : &quot;L&apos;entretien d&apos;un VE coûte aussi cher qu&apos;un thermique&quot;</h2>
           <p>
-            <strong>Verdict : Totalement faux.</strong> Le moteur électrique est un concentré de simplicité mécanique : il comporte environ 20 pièces mobiles, contre plus de 2 000 pour un moteur thermique. Pas de vidange d&apos;huile, pas de filtre a huile, pas de courroie de distribution, pas de bougies d&apos;allumage, pas d&apos;embrayage, pas de pot d&apos;échappement, pas de turbo, pas de vanne EGR. La boite de vitesses est absente ou réduite a un simple réducteur mono-rapport.
+            <strong>Verdict : Totalement faux.</strong>{" "}Le moteur électrique est un concentré de simplicité mécanique : il comporte environ 20 pièces mobiles, contre plus de 2 000 pour un moteur thermique. Pas de vidange d&apos;huile, pas de filtre a huile, pas de courroie de distribution, pas de bougies d&apos;allumage, pas d&apos;embrayage, pas de pot d&apos;échappement, pas de turbo, pas de vanne EGR. La boîte de vitesses est absente ou réduite a un simple réducteur mono-rapport.
           </p>
           <p>
             Voici une comparaison détaillée des coûts d&apos;entretien annuels moyens constatés en France en 2026 :
           </p>
           <ul>
-            <li><strong>Voiture essence :</strong> 600 a 900 euros/an (vidange, filtres, courroie, bougies, freins, échappement)</li>
-            <li><strong>Voiture diesel :</strong> 700 a 1 100 euros/an (idem + AdBlue, filtre a particules, injecteurs)</li>
-            <li><strong>Voiture électrique :</strong> 200 a 350 euros/an (pneus, freins, liquide de refroidissement, vérification batterie)</li>
+            <li><strong>Voiture essence :</strong> 600 à 900 euros/an (vidange, filtres, courroie, bougies, freins, échappement)</li>
+            <li><strong>Voiture diesel :</strong> 700 à 1 100 euros/an (idem + AdBlue, filtre a particules, injecteurs)</li>
+            <li><strong>Voiture électrique :</strong> 200 à 350 euros/an (pneus, freins, liquide de refroidissement, vérification batterie)</li>
           </ul>
           <p>
             Les freins d&apos;un véhicule électrique s&apos;usent beaucoup moins vite grâce au <strong>freinage régénératif</strong> : le moteur électrique ralentit le véhicule en récupérant l&apos;énergie cinétique, sollicitant rarement les plaquettes de frein. De nombreux conducteurs de VE rapportent ne pas avoir changé leurs plaquettes après 100 000 km.
           </p>
           <p>
-            <strong>Économie sur 5 ans :</strong> en moyenne 400 a 550 euros/an, soit <strong>2 000 a 2 750 euros sur 5 ans</strong>. C&apos;est un poste d&apos;économie souvent sous-estimé qui contribue significativement a l&apos;avantage du TCO électrique.
+            <strong>Économie sur 5 ans :</strong> en moyenne 400 à 550 euros/an, soit <strong>2 000 à 2 750 euros sur 5 ans</strong>. C&apos;est un poste d&apos;économie souvent sous-estimé qui contribue significativement a l&apos;avantage du TCO électrique.
           </p>
 
           <h2>Mythe n°4 : &quot;L&apos;assurance d&apos;un VE est plus chère&quot;</h2>
           <p>
-            <strong>Verdict : Partiellement vrai, mais en évolution rapide.</strong> Historiquement, l&apos;assurance des véhicules électriques était plus coûteuse en raison du coût élevé de réparation des batteries en cas de sinistre. En 2026, la situation s&apos;est largement normalisée :
+            <strong>Verdict : Partiellement vrai, mais en évolution rapide.</strong>{" "}Historiquement, l&apos;assurance des véhicules électriques était plus coûteuse en raison du coût élevé de réparation des batteries en cas de sinistre. En 2026, la situation s&apos;est largement normalisée :
           </p>
           <ul>
-            <li>De nombreux assureurs offrent des <strong>réductions de 5 a 15 %</strong> pour les véhicules électriques (Maif, MACIF, Matmut, Groupama).</li>
+            <li>De nombreux assureurs offrent des <strong>réductions de 5 à 15 %</strong> pour les véhicules électriques (Maif, MACIF, Matmut, Groupama).</li>
             <li>Le profil de risque des conducteurs de VE est statistiquement plus favorable : conduite plus calme, moins de sinistres corporels.</li>
             <li>Les coûts de réparation des batteries ont baissé avec la généralisation des <strong>batteries modulaires</strong> qui permettent de remplacer un module endommagé plutôt que la batterie entière.</li>
           </ul>
           <p>
-            En moyenne en 2026, l&apos;assurance tous risques d&apos;un VE de segment B (type Renault 5 E-Tech) revient a environ <strong>600 a 750 euros/an</strong>, contre 650 a 800 euros pour un équivalent thermique. L&apos;écart, quand il existe, est minime et tend a se résorber chaque année.
+            En moyenne en 2026, l&apos;assurance tous risques d&apos;un VE de segment B (type Renault 5 E-Tech) revient a environ <strong>600 à 750 euros/an</strong>, contre 650 à 800 euros pour un équivalent thermique. L&apos;écart, quand il existe, est minime et tend a se résorber chaque année.
           </p>
 
-          <h2>Mythe n°5 : &quot;Les VE decotent trop vite, on perd tout à la revente&quot;</h2>
+          <h2>Mythe n°5 : &quot;Les VE décotent trop vite, on perd tout à la revente&quot;</h2>
           <p>
-            <strong>Verdict : En partie vrai, mais le marché se stabilise.</strong> C&apos;est le point le plus complexe du débat TCO. Les véhicules électriques ont effectivement connu une décote plus rapide que les thermiques entre 2022 et 2024, principalement a cause de la baisse des prix du neuf (effet Tesla) et de l&apos;évolution rapide de la technologie (un VE de 2022 offre moins d&apos;autonomie qu&apos;un modèle 2025 au même prix).
+            <strong>Verdict : En partie vrai, mais le marché se stabilise.</strong>{" "}C&apos;est le point le plus complexe du débat TCO. Les véhicules électriques ont effectivement connu une décote plus rapide que les thermiques entre 2022 et 2024, principalement a cause de la baisse des prix du neuf (effet Tesla) et de l&apos;évolution rapide de la technologie (un VE de 2022 offre moins d&apos;autonomie qu&apos;un modèle 2025 au même prix).
           </p>
           <p>
-            En 2026, la décote moyenne d&apos;un VE sur 4 ans est estimée a <strong>45 a 50 %</strong>, contre 35 a 40 % pour un thermique équivalent. Concrètement :
+            En 2026, la décote moyenne d&apos;un VE sur 4 ans est estimée a <strong>45 à 50 %</strong>, contre 35 à 40 % pour un thermique équivalent. Concrètement :
           </p>
           <ul>
-            <li>Un VE acheté 30 000 euros vaudra environ 15 000 a 16 500 euros après 4 ans</li>
-            <li>Un thermique acheté 25 000 euros vaudra environ 15 000 a 16 250 euros après 4 ans</li>
+            <li>Un VE acheté 30 000 euros vaudra environ 15 000 à 16 500 euros après 4 ans</li>
+            <li>Un thermique acheté 25 000 euros vaudra environ 15 000 à 16 250 euros après 4 ans</li>
           </ul>
           <p>
             Cependant, plusieurs facteurs pourraient ralentir la décote des VE dans les années a venir : la stabilisation des prix du neuf, l&apos;interdiction progressive des véhicules thermiques dans certaines ZFE (zones a faibles émissions), et l&apos;augmentation de la demande en VE d&apos;occasion portée par les acheteurs qui ne peuvent pas accéder au neuf.
@@ -306,20 +306,20 @@ export default function ComparateurElecThermique() {
 
           <h2>Mythe n°6 : &quot;La batterie est à remplacer après quelques années&quot;</h2>
           <p>
-            <strong>Verdict : Faux.</strong> Les batteries modernes des VE sont garanties <strong>8 ans ou 160 000 km</strong> (voire 10 ans pour certains constructeurs comme Kia et Hyundai) avec un seuil minimal de 70 % de la capacité d&apos;origine. Les données de terrain montrent que la dégradation réelle est bien inférieure aux craintes :
+            <strong>Verdict : Faux.</strong> Les batteries modernes des VE sont garanties <strong>8 ans ou 160 000 km</strong>{" "}(voire 10 ans pour certains constructeurs comme Kia et Hyundai) avec un seuil minimal de 70 % de la capacité d&apos;origine. Les données de terrain montrent que la dégradation réelle est bien inférieure aux craintes :
           </p>
           <ul>
-            <li>Après 100 000 km, la capacité résiduelle est typiquement de 90 a 95 %.</li>
+            <li>Après 100 000 km, la capacité résiduelle est typiquement de 90 à 95 %.</li>
             <li>Après 200 000 km, elle se situe entre 82 et 90 %.</li>
             <li>Les batteries LFP (lithium-fer-phosphate), utilisées par BYD et Tesla (gamme Standard), supportent plus de 3 000 cycles de charge complets, soit l&apos;équivalent de plus de 1 000 000 km théoriques.</li>
           </ul>
           <p>
-            Le remplacement d&apos;une batterie est un événement extrêmement rare qui ne survient pratiquement jamais pendant la durée de possession normale d&apos;un véhicule (5 a 8 ans). Ce coût hypothétique ne doit donc pas être intégré dans le calcul du TCO standard.
+            Le remplacement d&apos;une batterie est un événement extrêmement rare qui ne survient pratiquement jamais pendant la durée de possession normale d&apos;un véhicule (5 à 8 ans). Ce coût hypothétique ne doit donc pas être intégré dans le calcul du TCO standard.
           </p>
 
           <h2>L&apos;impact environnemental : au-delà du TCO financier</h2>
           <p>
-            Si le TCO financier est un argument rationnel et mesurable, l&apos;impact environnemental mérite également d&apos;être mentionné dans cette comparaison. Sur l&apos;ensemble de son cycle de vie (fabrication, utilisation, recyclage), un véhicule électrique émet en France environ <strong>2 a 3 fois moins de CO2</strong> qu&apos;un véhicule thermique équivalent. Cet avantage est particulièrement marqué en France grâce au mix électrique fortement décarboné (plus de 90 % d&apos;électricité bas carbone grâce au nucléaire et aux renouvelables).
+            Si le TCO financier est un argument rationnel et mesurable, l&apos;impact environnemental mérite également d&apos;être mentionné dans cette comparaison. Sur l&apos;ensemble de son cycle de vie (fabrication, utilisation, recyclage), un véhicule électrique émet en France environ <strong>2 à 3 fois moins de CO2</strong>{" "}qu&apos;un véhicule thermique équivalent. Cet avantage est particulièrement marqué en France grâce au mix électrique fortement décarboné (plus de 90 % d&apos;électricité bas carbone grâce au nucléaire et aux renouvelables).
           </p>
           <p>
             Concrètement, sur 15 000 km/an en France :
@@ -327,13 +327,13 @@ export default function ComparateurElecThermique() {
           <ul>
             <li><strong>Voiture essence :</strong> environ 2 600 kg de CO2/an (usage seul, hors fabrication)</li>
             <li><strong>Voiture diesel :</strong> environ 2 200 kg de CO2/an</li>
-            <li><strong>Voiture électrique :</strong> environ 300 a 400 kg de CO2/an (usage seul, électricité française)</li>
+            <li><strong>Voiture électrique :</strong> environ 300 à 400 kg de CO2/an (usage seul, électricité française)</li>
           </ul>
           <p>
-            La fabrication de la batterie génère un &quot;surplus&quot; d&apos;émissions initial (environ 5 a 8 tonnes de CO2 pour une batterie de 60 kWh), mais ce surplus est &quot;rembourse&quot; en 2 a 3 ans d&apos;utilisation en France. Au-delà, chaque kilomètre parcouru en électrique génère un bénéfice climatique net par rapport au thermique.
+            La fabrication de la batterie génère un &quot;surplus&quot; d&apos;émissions initial (environ 5 à 8 tonnes de CO2 pour une batterie de 60 kWh), mais ce surplus est &quot;rembourse&quot; en 2 à 3 ans d&apos;utilisation en France. Au-delà, chaque kilomètre parcouru en électrique génère un bénéfice climatique net par rapport au thermique.
           </p>
 
-          <h2>Synthèse du TCO sur 1 a 10 ans : quand l&apos;électrique devient rentable</h2>
+          <h2>Synthèse du TCO sur 1 à 10 ans : quand l&apos;électrique devient rentable</h2>
           <p>
             En combinant tous les postes de dépenses, voici le moment ou le TCO de l&apos;électrique passé en dessous de celui du thermique, pour un véhicule de segment B (type Renault 5 vs Renault Clio) avec 15 000 km/an :
           </p>
@@ -341,9 +341,9 @@ export default function ComparateurElecThermique() {
             <li><strong>Année 1 :</strong> Le thermique reste moins cher en TCO cumulé (écart d&apos;achat encore prépondérant).</li>
             <li><strong>Année 2 :</strong> L&apos;écart se resserre. Les économies d&apos;énergie et d&apos;entretien commencent à compenser le surprix initial.</li>
             <li><strong>Année 3 :</strong> <strong>Point d&apos;équilibré</strong> pour la plupart des configurations. Le TCO électrique rattrape le thermique.</li>
-            <li><strong>Année 4 :</strong> L&apos;électrique est moins cher de 1 500 a 2 500 euros en TCO cumulé.</li>
-            <li><strong>Année 5 :</strong> Avantage électrique de 3 000 a 5 000 euros.</li>
-            <li><strong>Années 6 a 10 :</strong> L&apos;avantage s&apos;accentue chaque année. A 10 ans, l&apos;économie totale peut dépasser 10 000 euros.</li>
+            <li><strong>Année 4 :</strong> L&apos;électrique est moins cher de 1 500 à 2 500 euros en TCO cumulé.</li>
+            <li><strong>Année 5 :</strong> Avantage électrique de 3 000 à 5 000 euros.</li>
+            <li><strong>Années 6 à 10 :</strong> L&apos;avantage s&apos;accentue chaque année. A 10 ans, l&apos;économie totale peut dépasser 10 000 euros.</li>
           </ul>
           <p>
             Ces chiffres varient selon le modèle, le kilométrage, le mode de recharge et l&apos;évolution des prix de l&apos;énergie. Notre comparateur ci-dessus vous permet de personnaliser tous ces paramètres pour obtenir un résultat adapté à votre situation exacte.
@@ -357,10 +357,10 @@ export default function ComparateurElecThermique() {
             <li><strong>Si vous parcourez moins de 5 000 km/an :</strong> les économies d&apos;usage ne compensent pas le surprix d&apos;achat avant 7-8 ans. Dans ce cas, un véhicule d&apos;occasion thermique reste le choix le plus économique.</li>
             <li><strong>Si vous n&apos;avez aucune solution de recharge à domicile ou au travail :</strong> la dépendance aux bornes publiques réduit significativement l&apos;avantage économique et ajoute des contraintes d&apos;organisation.</li>
             <li><strong>Si vous achetez en occasion a budget très serré (moins de 8 000 euros) :</strong> le marché de l&apos;occasion électrique dans cette gamme de prix reste limité (Renault Zoe ancienne génération, Nissan Leaf 24 kWh).</li>
-            <li><strong>Si vous tractez régulièrement des charges lourdes :</strong> bien que des VE comme le Tesla Model X ou le Mercedes EQE SUV puissent tracter jusqu&apos;a 2 500 kg, la perte d&apos;autonomie en tractant est considérable (40 a 50 %).</li>
+            <li><strong>Si vous tractez régulièrement des charges lourdes :</strong> bien que des VE comme le Tesla Model X ou le Mercedes EQE SUV puissent tracter jusqu&apos;a 2 500 kg, la perte d&apos;autonomie en tractant est considérable (40 à 50 %).</li>
           </ul>
           <p>
-            Dans tous les autres cas, et particulièrement pour un achat neuf avec recharge à domicile et un kilométrage annuel de 10 000 km ou plus, le véhicule électrique est désormais <strong>le choix le plus rationnel économiquement</strong> en France en 2026.
+            Dans tous les autres cas, et particulièrement pour un achat neuf avec recharge à domicile et un kilométrage annuel de 10 000 km ou plus, le véhicule électrique est désormais <strong>le choix le plus rationnel économiquement</strong>{" "}en France en 2026.
           </p>
 
           <h2>Méthodologie de notre comparateur</h2>

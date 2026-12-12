@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo, useEffect, type CSSProperties } from "react";
-import type { Modele } from "@/data/modeles";
+import { estSansPermis, type Modele } from "@/data/modeles";
 import CarteModele from "@/components/CarteModele";
 
 /* ─── SEGMENT → FAMILLE ───────────────────────────────────────────── */
@@ -61,10 +61,10 @@ const AUTO_OPTIONS: { value: AutoRange; label: string }[] = [
 ];
 
 const TRI_OPTIONS: { value: Tri; label: string }[] = [
-  { value: "prix-asc", label: "Prix ↑" },
-  { value: "prix-desc", label: "Prix ↓" },
-  { value: "autonomie-desc", label: "Autonomie ↓" },
-  { value: "note-desc", label: "Note ↓" },
+  { value: "prix-asc", label: "Prix croissant" },
+  { value: "prix-desc", label: "Prix décroissant" },
+  { value: "autonomie-desc", label: "Plus grande autonomie" },
+  { value: "note-desc", label: "Meilleure note" },
 ];
 
 /* ─── STYLES ──────────────────────────────────────────────────────── */
@@ -245,6 +245,9 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
   const [autoMin, setAutoMin] = useState<AutoRange>("");
   const [tri, setTri] = useState<Tri>("note-desc");
   const [searchFocused, setSearchFocused] = useState(false);
+  // Voiturettes sans permis (45 km/h) à part par défaut : elles noyaient la liste « < 25 000 € »
+  // sous six écrans avant la première vraie voiture (testeurs du 2026-12-12).
+  const [avecSansPermis, setAvecSansPermis] = useState(false);
 
   // Recherche et budget venus de la page d'accueil : /modeles/?q=zoe ou ?prix=<25000
   useEffect(() => {
@@ -265,7 +268,8 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
     types.size > 0 ||
     marque !== "" ||
     prixRange !== "" ||
-    autoMin !== "";
+    autoMin !== "" ||
+    avecSansPermis;
 
   function toggleType(t: string) {
     setTypes((prev) => {
@@ -283,12 +287,18 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
     setPrixRange("");
     setAutoMin("");
     setTri("note-desc");
+    setAvecSansPermis(false);
   }
 
   const filtered = useMemo(() => {
     const sansAccent = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     const mots = sansAccent(search).split(/\s+/).filter(Boolean);
+    // Une recherche par nom (« ami », « sans permis ») montre aussi les sans-permis.
+    const voirSansPermis = avecSansPermis || mots.length > 0;
     let result = modeles.filter((m) => {
+      if (!voirSansPermis && estSansPermis(m)) return false;
+      // Un budget porte sur un prix neuf actuel : les modèles arrêtés n'en ont plus.
+      if (prixRange && m.statut === "arrete") return false;
       // chaque mot doit se trouver dans la marque, le nom, le segment ou les étiquettes : « renault zoe », « 7 places »
       const texte = sansAccent(`${m.marque} ${m.modele} ${m.segment.replace(/-/g, " ")} ${m.tags.join(" ").replace(/-/g, " ")}`);
       if (mots.some((w) => !texte.includes(w))) return false;
@@ -321,7 +331,9 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
     }
 
     return result;
-  }, [modeles, search, types, marque, prixRange, autoMin, tri]);
+  }, [modeles, search, types, marque, prixRange, autoMin, tri, avecSansPermis]);
+
+  const nbSansPermis = useMemo(() => modeles.filter(estSansPermis).length, [modeles]);
 
   const searchStyle: CSSProperties = {
     ...s.search,
@@ -352,6 +364,8 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
             <input
               type="text"
               style={searchStyle}
+              id="filtre-recherche"
+              aria-label="Rechercher un modèle ou une marque"
               placeholder="Rechercher un modèle ou une marque…"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
@@ -399,7 +413,7 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
               </div>
             </div>
             <div style={s.filterBlock}>
-              <span style={s.label}>Autonomie min.</span>
+              <span style={s.label}>Autonomie réelle min.</span>
               <div style={s.chips}>
                 {AUTO_OPTIONS.map((o) => (
                   <button
@@ -421,6 +435,8 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
             <div style={s.selectBlock}>
               <span style={s.label}>Marque</span>
               <select
+                id="filtre-marque"
+                aria-label="Marque"
                 style={s.select}
                 value={marque}
                 onChange={(e) => setMarque(e.target.value)}
@@ -434,6 +450,8 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
             <div style={s.selectBlock}>
               <span style={s.label}>Trier par</span>
               <select
+                id="filtre-tri"
+                aria-label="Trier par"
                 style={s.select}
                 value={tri}
                 onChange={(e) => setTri(e.target.value as Tri)}
@@ -446,6 +464,16 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
           </div>
         </div>
       </div>
+
+      <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 14, fontWeight: 600, margin: "0 0 12px", cursor: "pointer" }}>
+        <input type="checkbox" checked={avecSansPermis} onChange={(e) => setAvecSansPermis(e.target.checked)} style={{ width: 18, height: 18 }} />
+        Inclure les {nbSansPermis} voiturettes sans permis (45 km/h maximum)
+      </label>
+      {prixRange && (
+        <p style={{ fontSize: 13, color: "var(--muted)", margin: "0 0 12px" }}>
+          Avec un budget, les modèles qui ne sont plus vendus neufs sont masqués : leur prix n&apos;est plus d&apos;actualité.
+        </p>
+      )}
 
       {/* ─── COMPTEUR + RESET ──────────────────────────────────────── */}
       <div style={s.statusBar} data-resultat aria-live="polite">

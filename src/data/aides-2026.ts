@@ -46,7 +46,7 @@ export const LEASING_SOCIAL = {
 
 /** Prime à la conversion : supprimée pour les voitures à compter du 2 décembre 2024
  *  (décret n° 2024-1084 du 29 novembre 2024). Seule subsiste la prime au rétrofit.
- *  Sources : economie.gouv.fr « Qu'est ce que la prime à la conversion ? » ;
+ *  Sources : économie.gouv.fr « Qu'est ce que la prime à la conversion ? » ;
  *  service-public.gouv.fr F36875 (prime au rétrofit, vérifiée le 1er janvier 2026). */
 export const PRIME_CONVERSION = {
   supprimeeLe: "2 décembre 2024",
@@ -99,4 +99,33 @@ export function decileCoupDePouce(rfrParPart: number): number {
 export function aideLeasingSocial(prixHorsOptions: number, produitEnEurope: boolean): number {
   const plafond = produitEnEurope ? LEASING_SOCIAL.aidePlafondEurope : LEASING_SOCIAL.aidePlafond;
   return Math.min(plafond, Math.round(prixHorsOptions * LEASING_SOCIAL.aideTaux));
+}
+
+/** Exemple d'offre publiée par un constructeur, faute de barème national (testeurs du 2026-12-12 :
+ *  « éligible, mais combien ? »). Montants indicatifs de Renault pour une commande du 1er décembre 2026
+ *  au 4 janvier 2027 inclus, particuliers hors taxis. Source : renault.fr/prime-conversion.html, lue le
+ *  12 décembre 2026. « europe » : véhicule éco-scoré fabriqué en Europe (Twingo, Renault 5, Renault 4,
+ *  Kangoo) ; « batterieEurope » : batterie et cellules aussi fabriquées en Europe (Mégane, Scénic).
+ *  À relire après le 4 janvier 2027. */
+export const EXEMPLE_PRIME_RENAULT = {
+  validite: "commande du 1er décembre 2026 au 4 janvier 2027",
+  plafondPrecaire: 16880,
+  grosRouleurRfrMax: 27310,
+  grosRouleurKmAn: 12000,
+  montants: {
+    precaire: { europe: 7070, batterieEurope: 9420 },
+    grosRouleur: { europe: 6030, batterieEurope: 8050 },
+    autre: { europe: 3620, batterieEurope: 4830 },
+  },
+  source: "https://www.renault.fr/prime-conversion.html",
+} as const;
+
+export type ProfilPrime = keyof typeof EXEMPLE_PRIME_RENAULT.montants;
+
+/** Profil de l'offre Renault : précaire jusqu'à 16 880 € par part ; gros rouleur (plus de 12 000 km
+ *  par an pour le travail) entre 16 881 et 27 310 € ; sinon autre ménage. */
+export function profilPrime(rfrParPart: number, grosRouleur: boolean): ProfilPrime {
+  if (rfrParPart <= EXEMPLE_PRIME_RENAULT.plafondPrecaire) return "precaire";
+  if (grosRouleur && rfrParPart <= EXEMPLE_PRIME_RENAULT.grosRouleurRfrMax) return "grosRouleur";
+  return "autre";
 }

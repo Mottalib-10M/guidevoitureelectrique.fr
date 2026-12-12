@@ -4,7 +4,7 @@
  * et faire au moins 120 mots. Il est construit à partir des données de la page :
  * deux modèles ne peuvent pas produire le même texte.
  */
-import type { Modele } from "@/data/modeles";
+import { aUnMarcheOccasion, minutes10a80, type Modele } from "@/data/modeles";
 
 const euro = (n: number) => `${n.toLocaleString("fr-FR")} €`;
 
@@ -15,21 +15,27 @@ export function resumeModele(m: Modele): string {
   const ecart = Math.round(((m.autonomieWLTP - m.autonomieReelle) / m.autonomieWLTP) * 100);
   const occasion = m.prixOccasion
     ? ` D'occasion, elle se négocie autour de ${euro(m.prixOccasion)}.`
-    : " Elle est trop récente pour qu'un marché de l'occasion se soit formé.";
-  const aides = m.aidesEligible
+    : aUnMarcheOccasion(m)
+      ? ` Elle est sur le marché depuis ${m.annee} : on en trouve d'occasion, à un prix qui dépend surtout de l'année, du kilométrage et de l'état de la batterie.`
+      : " Les exemplaires d'occasion sont encore rares : sa cote n'est pas encore établie.";
+  const aides = m.statut === "arrete"
+    ? " Achetée d'occasion, elle n'ouvre droit à aucune prime à l'achat : la prime coup de pouce CEE ne vise que les voitures neuves."
+    : m.aidesEligible
     ? " Elle entre dans le champ de la prime coup de pouce CEE, qui remplace le bonus écologique, sous réserve du score environnemental de la version choisie."
     : " Elle n'ouvre pas droit à la prime coup de pouce CEE, qui remplace le bonus écologique, son score environnemental ou son prix l'en excluant.";
 
   return (
     `La ${m.modele} est une ${m.segment.toLowerCase()} électrique de ${m.puissanceCh} ch ` +
-    `annoncée à ${m.autonomieWLTP} km d'autonomie WLTP. En usage réel, comptez plutôt ` +
+    `annoncée à ${m.autonomieWLTP} km d'autonomie WLTP (le test officiel d'homologation). En usage réel, comptez plutôt ` +
     `${m.autonomieReelle} km, soit ${ecart} % de moins que l'homologation : l'écart vient du ` +
     `chauffage, de l'autoroute et du froid, que le cycle WLTP ne reproduit pas. Sa batterie de ` +
-    `${m.batterieKwh} kWh et sa consommation de ${conso100} kWh aux 100 km situent le coût au ` +
+    `${m.batterieKwh} kWh (l'énergie qu'elle stocke, l'équivalent d'un réservoir) et sa consommation de ${conso100} kWh aux 100 km situent le coût au ` +
     `tarif réglementé à environ ${coutAuxCent.toLocaleString("fr-FR")} € aux 100 km, et ` +
     `${coutRecharge.toLocaleString("fr-FR")} € pour une charge complète à domicile. ` +
-    `Sur borne rapide, elle accepte ${m.chargeRapideKw} kW, ce qui donne ${m.tempsChargeRapide} ; ` +
-    `sur une prise murale, ${m.tempsChargeAC}. ` +
+    (m.chargeRapideKw > 0
+      ? `Sur borne rapide (courant continu, dit DC), elle accepte ${m.chargeRapideKw} kW, ce qui donne ${m.tempsChargeRapide} ; `
+      : "Elle ne se recharge pas sur les bornes rapides ; ") +
+    `à la maison ou sur borne lente (courant alternatif, dit AC), ${m.tempsChargeAC}. ` +
     (m.statut === "arrete"
       ? `Elle n'est plus vendue neuve ; son dernier prix catalogue était de ${euro(m.prixBase)} hors options.`
       : `Le prix neuf démarre à ${euro(m.prixBase)} hors options.`) +
@@ -57,29 +63,46 @@ export function resumeVille(v: Ville): string {
   );
 }
 
+/** La plus rapide à charger, d'après le temps 10→80 % (et non la puissance de pointe) ;
+ *  null à égalité (moins d'une minute d'écart) ou si aucune des deux ne se compare. */
+export function plusRapideACharger(a: Modele, b: Modele): Modele | null {
+  const ta = minutes10a80(a), tb = minutes10a80(b);
+  if (ta === null && tb === null) return null;
+  if (ta === null) return b;
+  if (tb === null) return a;
+  return Math.abs(ta - tb) < 1 ? null : ta < tb ? a : b;
+}
+
 export function resumeComparatif(a: Modele, b: Modele): string {
   const ecartPrix = Math.abs(a.prixBase - b.prixBase);
   const moinsCher = a.prixBase <= b.prixBase ? a : b;
   const plusLoin = a.autonomieReelle >= b.autonomieReelle ? a : b;
   const ecartAuto = Math.abs(a.autonomieReelle - b.autonomieReelle);
   const plusSobre = a.conso <= b.conso ? a : b;
-  const plusRapide = a.chargeRapideKw >= b.chargeRapideKw ? a : b;
+  const plusRapide = plusRapideACharger(a, b);
   const coutA = Math.round(a.conso * 0.2001 * 100) / 100;
   const coutB = Math.round(b.conso * 0.2001 * 100) / 100;
+  // Chaque phrase suit les chiffres : à égalité, on le dit au lieu de désigner un gagnant.
   return (
-    `La ${a.modele} démarre à ${euro(a.prixBase)} et la ${b.modele} à ` +
-    `${euro(b.prixBase)}, soit ${euro(ecartPrix)} d'écart en faveur de la ${moinsCher.modele}. ` +
-    `Sur l'autonomie réelle, la ${plusLoin.modele} l'emporte avec ${plusLoin.autonomieReelle} km ` +
-    `contre ${plusLoin === a ? b.autonomieReelle : a.autonomieReelle} km, ${ecartAuto} km de plus, ` +
-    `ce qui représente une pause de moins sur un trajet de cinq cents kilomètres. La ` +
-    `${plusSobre.modele} consomme le moins, ${plusSobre.conso.toLocaleString("fr-FR")} kWh aux ` +
-    `100 km, d'où un coût au tarif réglementé de ${(plusSobre === a ? coutA : coutB).toLocaleString("fr-FR")} € ` +
-    `aux 100 km contre ${(plusSobre === a ? coutB : coutA).toLocaleString("fr-FR")} €. Sur borne ` +
-    `rapide, la ${plusRapide.modele} accepte ${plusRapide.chargeRapideKw} kW et annonce ` +
-    `${plusRapide.tempsChargeRapide}. Côté coffre, ${a.coffre} litres contre ${b.coffre} litres. ` +
+    `La ${a.modele} démarre à ${euro(a.prixBase)} et la ${b.modele} à ${euro(b.prixBase)}` +
+    (ecartPrix ? `, soit ${euro(ecartPrix)} d'écart en faveur de la ${moinsCher.modele}. ` : ", le même prix. ") +
+    (ecartAuto
+      ? `Sur l'autonomie réelle, la ${plusLoin.modele} l'emporte avec ${plusLoin.autonomieReelle} km ` +
+        `contre ${plusLoin === a ? b.autonomieReelle : a.autonomieReelle} km, ${ecartAuto} km de plus. `
+      : `Les deux annoncent ${a.autonomieReelle} km d'autonomie réelle. `) +
+    (a.conso === b.conso
+      ? `Elles consomment autant, ${a.conso.toLocaleString("fr-FR")} kWh aux 100 km, soit ${coutA.toLocaleString("fr-FR")} € aux 100 km au tarif réglementé. `
+      : `La ${plusSobre.modele} consomme le moins, ${plusSobre.conso.toLocaleString("fr-FR")} kWh aux ` +
+        `100 km, d'où un coût au tarif réglementé de ${(plusSobre === a ? coutA : coutB).toLocaleString("fr-FR")} € ` +
+        `aux 100 km contre ${(plusSobre === a ? coutB : coutA).toLocaleString("fr-FR")} €. `) +
+    (plusRapide
+      ? `Sur borne rapide, la ${plusRapide.modele} se recharge le plus vite : ${plusRapide.tempsChargeRapide}, ` +
+        `contre ${(plusRapide === a ? b : a).tempsChargeRapide} pour la ${(plusRapide === a ? b : a).modele}. `
+      : `Sur borne rapide, elles se valent : ${a.tempsChargeRapide} pour la ${a.modele}, ${b.tempsChargeRapide} pour la ${b.modele}. `) +
+    `Côté coffre, ${a.coffre} litres contre ${b.coffre} litres. ` +
     `Le détail de chaque poste, y compris les aides et le marché de l'occasion, suit ci-dessous. ` +
-    `Ces trois chiffres, prix d'entrée, autonomie réelle et puissance de charge, suffisent le plus ` +
-    `souvent à trancher : le reste relève du goût et de l'usage.`
+    `Ces trois chiffres, prix d'entrée, autonomie réelle et temps de charge, suffisent le plus ` +
+    `souvent à trancher : le reste relève du goût et de l'usage.`
   );
 }
 

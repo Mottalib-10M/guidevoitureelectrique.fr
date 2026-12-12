@@ -7,6 +7,7 @@ import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { safeParseNumber } from "@/lib/parseNumericInput";
 import { dec } from "@/lib/format";
+import Lexique from "@/components/Lexique";
 
 const euro = (n: number) =>
   new Intl.NumberFormat("fr-FR", {
@@ -151,7 +152,7 @@ export default function FinancementVE({
       },
       {
         key: "loa",
-        nom: "LOA",
+        nom: "LOA (location avec option d'achat)",
         icon: KeyRound,
         mensualite: mLoa,
         sortieInit: apport,
@@ -163,7 +164,7 @@ export default function FinancementVE({
       },
       {
         key: "lld",
-        nom: "LLD",
+        nom: "LLD (location longue durée)",
         icon: RefreshCw,
         mensualite: mLld,
         sortieInit: apport,
@@ -287,7 +288,7 @@ export default function FinancementVE({
       {!editing && (
         <div className="fve-hypo">
           <div className="fve-hypo-text">
-            <strong>Hypothèses :</strong> aide à l&apos;achat {euro(bonus)}, apport {hypo.apportPct} % ({euro(apport)}), {kmAn.toLocaleString("fr-FR")} km/an, {annees} ans, TAEG {dec(taeg)} %
+            <strong>Hypothèses :</strong> {bonus > 0 ? <>aide à l&apos;achat {euro(bonus)} déduite</> : <>aide à l&apos;achat non déduite (son montant dépend du vendeur : saisissez-le avec « Modifier »)</>}, apport {hypo.apportPct} % ({euro(apport)}), {kmAn.toLocaleString("fr-FR")} km/an, {annees} ans, TAEG {dec(taeg)} %
           </div>
           <button className="fve-hypo-btn" onClick={openEditor}>
             <Pencil size={13} />
@@ -399,9 +400,14 @@ export default function FinancementVE({
               )}
               <div className="fve-net">
                 <div className="fve-monthlbl">
-                  Coût total réel sur {annees} ans
+                  Coût total réel sur {annees} ans
                 </div>
                 <div className="fve-netval">{euro(s.net)}</div>
+                <div className="fve-sub2">
+                  {s.revente > 0
+                    ? `Revente estimée déduite : la voiture vaut encore environ ${euro(s.revente)} après ${annees} ans.`
+                    : "Voiture rendue en fin de contrat, rien à revendre."}
+                </div>
                 <div className="fve-bar">
                   <div
                     className="fve-barfill"
@@ -424,7 +430,7 @@ export default function FinancementVE({
 
       <div className="fve-ctas">
         <Link href="/acheter/loa-leasing/" className="fve-cta fve-cta-primary">
-          Voir les offres LOA/LLD pour ce modèle
+          Comprendre la LOA et la LLD
         </Link>
         <Link href="/acheter/assurance/" className="fve-cta fve-cta-secondary">
           Assurer ce modèle
@@ -433,9 +439,13 @@ export default function FinancementVE({
 
       <p className="fve-disc">
         Estimations indicatives basées sur le marché français 2026 (taux crédit moyen,
-        décote VE constatée). L&apos;aide à l&apos;achat est celle que vous saisissez. Le coût total inclut recharge, assurance
-        et entretien. Ne constitue pas un conseil financier.
+        décote constatée des voitures électriques). L&apos;aide à l&apos;achat est celle que vous saisissez. Le coût total réel
+        = ce que vous payez, plus recharge, assurance et entretien, moins la revente estimée au bout de {annees} ans.
+        Ne constitue pas un conseil financier.
       </p>
+      <div style={{ padding: "0 24px 18px" }}>
+        <Lexique termes={["LOA", "LLD", "TAEG"]} />
+      </div>
     </div>
   );
 }

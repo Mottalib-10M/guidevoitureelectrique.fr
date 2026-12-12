@@ -231,21 +231,21 @@ export default function PageMarquesChinoises() {
             Ce dossier propose une analyse journalistique approfondie de chaque constructeur chinois présent sur le marché français, examine les enjeux réglementaires et commerciaux, et vous aide à déterminer si un véhicule chinois constitue un choix pertinent pour vous en 2026.
           </p>
 
-          <h2>BYD : le géant qui defie Tesla</h2>
+          <h2>BYD : le géant qui défie Tesla</h2>
           <p>
-            <strong>Build Your Dreams</strong>, c&apos;est le nom complet de BYD, fondé en 1995 a Shenzhen par Wang Chuanfu, un chimiste devenu industriel. Initialement fabricant de batteries rechargeables pour téléphones portables, BYD est devenu en 2024 le <strong>premier constructeur mondial de véhicules électriques</strong> en volume de ventes, dépassant Tesla pour la première fois sur les ventes de véhicules 100 % électriques.
+            <strong>Build Your Dreams</strong>, c&apos;est le nom complet de BYD, fondé en 1995 a Shenzhen par Wang Chuanfu, un chimiste devenu industriel. Initialement fabricant de batteries rechargeables pour téléphones portables, BYD est devenu en 2024 le <strong>premier constructeur mondial de véhicules électriques</strong>{" "}en volume de ventes, dépassant Tesla pour la première fois sur les ventes de véhicules 100 % électriques.
           </p>
           <p>
-            L&apos;avantage stratégique de BYD est son <strong>intégration verticale</strong> unique dans l&apos;industrie. L&apos;entreprise fabrique elle-même ses cellules de batterie, ses moteurs électriques, ses semi-conducteurs de puissance et même les systèmes électroniques embarques. Cette maîtrise de l&apos;ensemble de la chaîne de valeur lui permet de maîtriser les coûts et d&apos;innover plus rapidement que ses concurrents qui dépendent de fournisseurs externes.
+            L&apos;avantage stratégique de BYD est son <strong>intégration verticale</strong>{" "}unique dans l&apos;industrie. L&apos;entreprise fabrique elle-même ses cellules de batterie, ses moteurs électriques, ses semi-conducteurs de puissance et même les systèmes électroniques embarques. Cette maîtrise de l&apos;ensemble de la chaîne de valeur lui permet de maîtriser les coûts et d&apos;innover plus rapidement que ses concurrents qui dépendent de fournisseurs externes.
           </p>
           <p>
             La technologie phare de BYD est la <strong>batterie Blade</strong>, une architecture LFP (lithium-fer-phosphate) qui se distingue par une sécurité exceptionnelle. Lors du test de pénétration par clou (un clou en acier traverse la cellule), la batterie Blade ne s&apos;enflamme pas et ne dégage aucune fumée, contrairement aux batteries NMC (nickel-manganese-cobalt) traditionnelles. Cette technologie LFP offre également une durée de vie supérieure (plus de 3 000 cycles, soit potentiellement 1 million de kilomètres), une meilleure résistance aux températures extrêmes, et un coût de fabrication inférieur.
           </p>
           <p>
-            En France, BYD propose en 2026 plusieurs modèles couvrant du segment B au segment D : le <strong>BYD Dolphin</strong> (citadine, à partir de 27 990 euros), le <strong>BYD Atto 3</strong> (SUV compact, à partir de 33 990 euros), le <strong>BYD Seal</strong> (berline sportive, à partir de 42 990 euros), et le <strong>BYD Tang</strong> (grand SUV, à partir de 69 990 euros). La marque a également lancé la <strong>BYD Seagull</strong> sous le nom BYD Dolphin Mini en Europe, une micro-citadine a un prix extrêmement compétitif.
+            En France, BYD propose en 2026 plusieurs modèles couvrant du segment B au segment D : le <strong>BYD Dolphin</strong> (citadine, à partir de 27 990 euros), le <strong>BYD Atto 3</strong> (SUV compact, à partir de 33 990 euros), le <strong>BYD Seal</strong> (berline sportive, à partir de 42 990 euros), et le <strong>BYD Tang</strong> (grand SUV, à partir de 69 990 euros). La marque a également lancé la <strong>BYD Seagull</strong>{" "}sous le nom BYD Dolphin Mini en Europe, une micro-citadine a un prix extrêmement compétitif.
           </p>
           <p>
-            Le principal obstacle pour BYD en France reste la <strong>prime coup de pouce CEE</strong>, qui a remplacé le bonus écologique. Les modèles actuellement importés de Chine n&apos;y ouvrent pas droit, ce qui renchérit leur prix réel face aux concurrents européens éligibles. BYD répond a ce défi en construisant deux usines en Europe : une en <strong>Hongrie</strong> (ouverture prévue fin 2026) et une en <strong>Turquie</strong> (2027). Ces usines permettront aux véhicules BYD d&apos;obtenir le score environnemental nécessaire pour l&apos;éligibilité à la prime.
+            Le principal obstacle pour BYD en France reste la <strong>prime coup de pouce CEE</strong>, qui a remplacé le bonus écologique. Les modèles actuellement importés de Chine n&apos;y ouvrent pas droit, ce qui renchérit leur prix réel face aux concurrents européens éligibles. BYD répond a ce défi en construisant deux usines en Europe : une en <strong>Hongrie</strong> (ouverture prévue fin 2026) et une en <strong>Turquie</strong>{" "}(2027). Ces usines permettront aux véhicules BYD d&apos;obtenir le score environnemental nécessaire pour l&apos;éligibilité à la prime.
           </p>
 
           <h2>MG (SAIC Motor) : le plus implante en France</h2>
@@ -253,18 +253,18 @@ export default function PageMarquesChinoises() {
             MG est un cas fascinant de résurrection de marque. Fondée en 1924 a Oxford, en Angleterre, la marque mythique des roadsters britanniques a connu de multiples propriétaires avant d&apos;être rachetée en 2007 par le groupe chinois <strong>SAIC Motor</strong>, le plus grand constructeur automobile chinois par le chiffre d&apos;affaires. Sous la direction de SAIC, MG est devenue une marque résolument électrique, capitalisant sur son héritage britannique pour séduire les acheteurs européens.
           </p>
           <p>
-            MG dispose du <strong>réseau de distribution le plus développé</strong> parmi les constructeurs chinois en France, avec plus de 130 points de vente et après-vente couvrant l&apos;ensemble du territoire. C&apos;est un avantage considérable en termes de confiance des acheteurs et de praticité du service après-vente.
+            MG dispose du <strong>réseau de distribution le plus développé</strong>{" "}parmi les constructeurs chinois en France, avec plus de 130 points de vente et après-vente couvrant l&apos;ensemble du territoire. C&apos;est un avantage considérable en termes de confiance des acheteurs et de praticité du service après-vente.
           </p>
           <p>
             Le produit phare de MG en France est la <strong>MG4</strong>, une compacte électrique lancée en 2022 qui a immédiatement bouscule le segment par son rapport prestations/prix imbattable. À partir de 27 990 euros (version Standard 51 kWh, 350 km d&apos;autonomie WLTP), la MG4 offre un châssis dynamique et bien équilibré, un espace intérieur généreux, et une garantie de 7 ans. La version Extended Range (64 kWh, 450 km WLTP) reste sous les 33 000 euros, un tarif difficilement égalable par la concurrence européenne.
           </p>
           <p>
-            En 2026, la gamme MG s&apos;est élargie avec la <strong>MG3 Hybrid+</strong> (hybride, pas 100 % électrique), le <strong>MG ZS EV</strong> (SUV compact électrique), le <strong>MG Marvel R</strong> (SUV familial), et le <strong>MG Cyberster</strong> (roadster électrique sportif, un clin d&apos;oeil aux racines de la marque). MG explore également l&apos;assemblage en Europe pour contourner les droits de douane supplémentaires imposes par l&apos;UE et rendre ses modèles éligibles à la prime coup de pouce CEE.
+            En 2026, la gamme MG s&apos;est élargie avec la <strong>MG3 Hybrid+</strong> (hybride, pas 100 % électrique), le <strong>MG ZS EV</strong> (SUV compact électrique), le <strong>MG Marvel R</strong> (SUV familial), et le <strong>MG Cyberster</strong>{" "}(roadster électrique sportif, un clin d&apos;oeil aux racines de la marque). MG explore également l&apos;assemblage en Europe pour contourner les droits de douane supplémentaires imposes par l&apos;UE et rendre ses modèles éligibles à la prime coup de pouce CEE.
           </p>
 
           <h2>Leapmotor : le pari Stellantis</h2>
           <p>
-            Leapmotor est un constructeur fondé en 2015 a Hangzhou, dans la province du Zhejiang. Ce qui distingue Leapmotor de ses concurrents chinois en Europe, c&apos;est sa <strong>joint-venture avec Stellantis</strong> (maison mère de Peugeot, Citroen, Fiat, Opel). Stellantis a pris une participation de 21 % dans Leapmotor et a créé la coentreprise <strong>Leapmotor International</strong>, détenue a 51 % par Stellantis, pour distribuer les véhicules Leapmotor en dehors de la Chine.
+            Leapmotor est un constructeur fondé en 2015 a Hangzhou, dans la province du Zhejiang. Ce qui distingue Leapmotor de ses concurrents chinois en Europe, c&apos;est sa <strong>joint-venture avec Stellantis</strong> (maison mère de Peugeot, Citroën, Fiat, Opel). Stellantis a pris une participation de 21 % dans Leapmotor et a créé la coentreprise <strong>Leapmotor International</strong>, détenue a 51 % par Stellantis, pour distribuer les véhicules Leapmotor en dehors de la Chine.
           </p>
           <p>
             Cette alliance stratégique offre a Leapmotor des avantages considérables : l&apos;accès au réseau de distribution de Stellantis (le plus vaste d&apos;Europe), l&apos;utilisation des usines Stellantis en Europe pour l&apos;assemblage local, et la crédibilité d&apos;un partenaire européen établi. Le <strong>Leapmotor T03</strong>, une micro-citadine électrique à partir de 18 900 euros, a été assemblé dans l&apos;usine Stellantis de Tychy, en Pologne, jusqu&apos;au 30 mars 2025 ; il est depuis importé de Chine et ne figure pas sur la liste officielle de la <strong>prime coup de pouce CEE</strong>.
@@ -275,10 +275,10 @@ export default function PageMarquesChinoises() {
 
           <h2>Xpeng : la technologie au service de la conduite</h2>
           <p>
-            Fonde en 2014 a Guangzhou par He Xiaopeng (un ancien cadre d&apos;Alibaba), Xpeng se positionne comme le <strong>Tesla chinois</strong> : un constructeur technologique dont l&apos;obsession est la conduite autonome et la connectivité. Son système de conduite autonome <strong>XNGP</strong> est considéré par de nombreux experts comme le plus avance du marché, surpassant même l&apos;Autopilot de Tesla en termes de capacités en milieu urbain.
+            Fonde en 2014 a Guangzhou par He Xiaopeng (un ancien cadre d&apos;Alibaba), Xpeng se positionne comme le <strong>Tesla chinois</strong> : un constructeur technologique dont l&apos;obsession est la conduite autonome et la connectivité. Son système de conduite autonome <strong>XNGP</strong>{" "}est considéré par de nombreux experts comme le plus avance du marché, surpassant même l&apos;Autopilot de Tesla en termes de capacités en milieu urbain.
           </p>
           <p>
-            En France, Xpeng propose le <strong>G6</strong>, un SUV coupe électrique positionne face au Tesla Model Y. À partir de 42 990 euros, le G6 offre une architecture 800V permettant une charge de 10 a 80 % en seulement 20 minutes, une autonomie WLTP de 570 km (version Grande Autonomie), et un équipement technologique de premier plan : écran central de 14,96 pouces, système audio de 18 haut-parleurs, et une suite ADAS complète.
+            En France, Xpeng propose le <strong>G6</strong>, un SUV coupe électrique positionne face au Tesla Model Y. À partir de 42 990 euros, le G6 offre une architecture 800V permettant une charge de 10 à 80 % en seulement 20 minutes, une autonomie WLTP de 570 km (version Grande Autonomie), et un équipement technologique de premier plan : écran central de 14,96 pouces, système audio de 18 haut-parleurs, et une suite ADAS complète.
           </p>
           <p>
             La présence de Xpeng en France reste cependant limitée. La marque dispose de quelques showrooms dans les grandes villes (Paris, Lyon, Marseille) et d&apos;un réseau de service après-vente en construction. L&apos;absence d&apos;éligibilité à la prime coup de pouce CEE (les véhicules sont importés de Chine) et un prix positionne en face de concurrents européens bien établis rendent la conquête du marché français plus difficile.
@@ -286,10 +286,10 @@ export default function PageMarquesChinoises() {
 
           <h2>Zeekr : le premium selon Geely</h2>
           <p>
-            Zeekr est la marque premium électrique du groupe <strong>Geely</strong>, le conglomérat chinois qui possede également Volvo Cars, Polestar et Lotus. Lancée en 2021, Zeekr vise directement le segment premium occupe par Tesla, BMW et Mercedes.
+            Zeekr est la marque premium électrique du groupe <strong>Geely</strong>, le conglomérat chinois qui possède également Volvo Cars, Polestar et Lotus. Lancée en 2021, Zeekr vise directement le segment premium occupe par Tesla, BMW et Mercedes.
           </p>
           <p>
-            Le <strong>Zeekr 001</strong>, une grande berline shooting brake a l&apos;allure spectaculaire, est le vaisseau amiral de la marque. Avec une batterie de 100 kWh, une autonomie dépassant 600 km WLTP, et une architecture 800V permettant une charge ultra-rapide (de 10 a 80 % en moins de 25 minutes), le 001 se positionne comme une alternative sérieuse au Tesla Model S et à la Porsche Taycan, a un prix nettement inférieur (à partir de 55 000 euros).
+            Le <strong>Zeekr 001</strong>, une grande berline shooting brake a l&apos;allure spectaculaire, est le vaisseau amiral de la marque. Avec une batterie de 100 kWh, une autonomie dépassant 600 km WLTP, et une architecture 800V permettant une charge ultra-rapide (de 10 à 80 % en moins de 25 minutes), le 001 se positionne comme une alternative sérieuse au Tesla Model S et à la Porsche Taycan, a un prix nettement inférieur (à partir de 55 000 euros).
           </p>
           <p>
             Le <strong>Zeekr X</strong>, un SUV compact plus accessible (à partir de 42 990 euros), cible le segment du Volvo EX30 et du BMW iX1. La qualité de fabrication et de matériaux est saluée par la presse spécialisée, bénéficiant clairement de l&apos;expertise de Geely dans le premium via Volvo.
@@ -300,7 +300,7 @@ export default function PageMarquesChinoises() {
 
           <h2>La question des droits de douane européens</h2>
           <p>
-            Depuis octobre 2024, l&apos;Union européenne a impose des <strong>droits de douane supplémentaires</strong> sur les véhicules électriques importés de Chine, en plus des droits existants de 10 %. Ces surtaxes, qui résultent d&apos;une enquête anti-subventions, varient selon les constructeurs :
+            Depuis octobre 2024, l&apos;Union européenne a impose des <strong>droits de douane supplémentaires</strong>{" "}sur les véhicules électriques importés de Chine, en plus des droits existants de 10 %. Ces surtaxes, qui résultent d&apos;une enquête anti-subventions, varient selon les constructeurs :
           </p>
           <ul>
             <li><strong>BYD :</strong> +17,0 % (total : 27,0 %)</li>
@@ -343,7 +343,7 @@ export default function PageMarquesChinoises() {
             <li><strong>Évolution rapide des modèles :</strong> les constructeurs chinois mettent a jour leurs modèles très fréquemment (parfois tous les 12 mois), ce qui peut accélérer l&apos;obsolescence perçue.</li>
           </ul>
           <p>
-            Nous recommandons de prendre en compte une <strong>décote majorée de 5 a 10 points</strong> par rapport aux marques établies lorsque vous évaluez le coût total de possession d&apos;un véhicule chinois. Par exemple, si un VE européen décote de 48 % sur 4 ans, prévoyez 53 a 58 % pour un équivalent chinois. Cette prudence pourrait s&apos;avérer conservative si les marques chinoises s&apos;installent durablement, mais elle protège votre investissement en cas de scénario défavorable.
+            Nous recommandons de prendre en compte une <strong>décote majorée de 5 à 10 points</strong>{" "}par rapport aux marques établies lorsque vous évaluez le coût total de possession d&apos;un véhicule chinois. Par exemple, si un VE européen décote de 48 % sur 4 ans, prévoyez 53 à 58 % pour un équivalent chinois. Cette prudence pourrait s&apos;avérer conservative si les marques chinoises s&apos;installent durablement, mais elle protège votre investissement en cas de scénario défavorable.
           </p>
 
           <h2>Faut-il acheter une voiture électrique chinoise ? Notre analyse</h2>

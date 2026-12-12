@@ -121,7 +121,7 @@ export const pagesRecharge: PageRecharge[] = [
 <p>L'installation d'une borne de recharge pour voiture électrique est une étape incontournable pour tout propriétaire ou futur acquéreur d'un véhicule électrique. En France, plus de 80 % des recharges s'effectuent à domicile ou sur le lieu de travail, ce qui fait de la borne personnelle un équipement aussi fondamental que le véhicule lui-même. Ce guide complet vous accompagne dans la compréhension, le choix et l'installation de votre borne de recharge, avec toutes les informations actualisées pour 2026 et 2027. Posséder une borne de recharge personnelle transforme radicalement l'expérience de la mobilité électrique. Fini les détours vers les bornes publiques, les files d'attente et les tarifs élevés de la recharge rapide. Chaque matin, vous retrouvez votre véhicule chargé, prêt à affronter la journée, sans effort et à moindre coût. Cette commodité est citée par 92 % des propriétaires de voitures électriques comme le principal avantage de la recharge à domicile, selon une étude de l'Avere-France publiée en 2026.</p>
 
 <h2>Comprendre le fonctionnement de la recharge d'une voiture électrique</h2>
-<p>Avant d'investir dans une borne, il est important de comprendre comment fonctionne la recharge d'une voiture électrique. La batterie de votre véhicule stocke de l'énergie sous forme de courant continu (DC). Lorsque vous rechargez en courant alternatif (AC), le réseau domestique fournit du courant alternatif que le chargeur embarqué du véhicule convertit en courant continu pour alimenter la batterie. La puissance de ce chargeur embarqué détermine la vitesse maximale de recharge en AC. La plupart des véhicules électriques vendus en France en 2026 acceptent 7,4 kW en monophasé et 11 kW en triphasé. Certains modèles haut de gamme ou de milieu de gamme, comme la Renault Megane E-Tech, la MG4 ou le Renault Scenic E-Tech, montent jusqu'à 22 kW grâce à un chargeur embarqué triphasé de forte puissance. Il est donc inutile d'installer une borne de 22 kW si votre véhicule ne peut charger qu'à 11 kW maximum : la borne s'adaptera automatiquement à la puissance maximale acceptée par le véhicule, mais vous aurez payé plus cher pour rien.</p>
+<p>Avant d'investir dans une borne, il est important de comprendre comment fonctionne la recharge d'une voiture électrique. La batterie de votre véhicule stocke de l'énergie sous forme de courant continu (DC). Lorsque vous rechargez en courant alternatif (AC), le réseau domestique fournit du courant alternatif que le chargeur embarqué du véhicule convertit en courant continu pour alimenter la batterie. La puissance de ce chargeur embarqué détermine la vitesse maximale de recharge en AC. La plupart des véhicules électriques vendus en France en 2026 acceptent 7,4 kW en monophasé et 11 kW en triphasé. Certains modèles haut de gamme ou de milieu de gamme, comme la Renault Mégane E-Tech, la MG4 ou le Renault Scénic E-Tech, montent jusqu'à 22 kW grâce à un chargeur embarqué triphasé de forte puissance. Il est donc inutile d'installer une borne de 22 kW si votre véhicule ne peut charger qu'à 11 kW maximum : la borne s'adaptera automatiquement à la puissance maximale acceptée par le véhicule, mais vous aurez payé plus cher pour rien.</p>
 <p>Le protocole de communication entre la borne et le véhicule est standardisé. Lors du branchement, la borne et le véhicule échangent des informations via le signal de pilotage (pilot signal) intégré au connecteur Type 2. La borne indique la puissance maximale qu'elle peut fournir, et le véhicule ajuste sa demande en conséquence. Ce dialogue électronique garantit une recharge sûre et optimisée, sans risque de surcharge du réseau domestique.</p>
 
 <h2>Choisir la bonne puissance de borne pour votre véhicule</h2>
@@ -344,7 +344,7 @@ export const pagesRecharge: PageRecharge[] = [
 <h2>Combien de temps dure une recharge sur autoroute</h2>
 <p>Le temps de recharge sur autoroute dépend de trois facteurs principaux : la puissance maximale de la borne, la puissance maximale acceptée par le véhicule et la courbe de charge spécifique du véhicule. La combinaison de ces facteurs détermine le temps réel de votre arrêt.</p>
 <p>Les véhicules en <strong>architecture 800V</strong> (Kia EV6, Hyundai Ioniq 5, Porsche Taycan, Audi e-tron GT, Xpeng G6, Zeekr 001) offrent les performances de charge les plus spectaculaires. Ils acceptent des puissances de 240 à 320 kW en pointe et peuvent passer de 10 % à 80 % en 15 à 22 minutes sur une borne adaptée. En pratique, un arrêt de 15 minutes suffit pour récupérer 200 à 250 km d'autonomie.</p>
-<p>Les véhicules en <strong>architecture 400V</strong> (Tesla Model 3, Renault Scenic E-Tech, Peugeot e-3008, Volkswagen ID.4, BMW iX1) plafonnent généralement entre 100 et 170 kW en pointe. Le temps de charge de 10 % à 80 % varie de 25 à 40 minutes, ce qui permet de récupérer 200 km d'autonomie en 20 à 30 minutes. C'est le temps d'une pause café naturelle.</p>
+<p>Les véhicules en <strong>architecture 400V</strong> (Tesla Model 3, Renault Scénic E-Tech, Peugeot e-3008, Volkswagen ID.4, BMW iX1) plafonnent généralement entre 100 et 170 kW en pointe. Le temps de charge de 10 % à 80 % varie de 25 à 40 minutes, ce qui permet de récupérer 200 km d'autonomie en 20 à 30 minutes. C'est le temps d'une pause café naturelle.</p>
 <p>Il est important de comprendre la notion de <strong>courbe de charge</strong>. Un véhicule n'absorbe pas une puissance constante tout au long de la session. La puissance maximale est atteinte entre 10 % et 30-40 % d'état de charge (SOC), puis diminue progressivement. Au-delà de 80 %, la puissance chute drastiquement pour protéger la batterie. C'est pourquoi la stratégie optimale consiste à arriver à la borne avec 10-15 % et à repartir à 80 %, plutôt que de chercher à atteindre 100 %.</p>
 
 <h2>Combien coûte un trajet autoroutier en électrique</h2>
@@ -429,7 +429,7 @@ export const pagesRecharge: PageRecharge[] = [
 <ul>
 <li>Batterie 40 kWh (Fiat 500e, Renault Twingo E-Tech) : environ 5,5 heures (0-100 %)</li>
 <li>Batterie 52 kWh (Peugeot e-208, Opel Corsa-e) : environ 7 heures (0-100 %)</li>
-<li>Batterie 60 kWh (MG4 Standard, Renault Megane E-Tech) : environ 8 heures (0-100 %)</li>
+<li>Batterie 60 kWh (MG4 Standard, Renault Mégane E-Tech) : environ 8 heures (0-100 %)</li>
 <li>Batterie 77 kWh (Volkswagen ID.4, Hyundai Ioniq 5) : environ 10,5 heures (0-100 %)</li>
 <li>Batterie 100 kWh (Tesla Model S, Mercedes EQS) : environ 13,5 heures (0-100 %)</li>
 </ul>
@@ -481,10 +481,10 @@ export const pagesRecharge: PageRecharge[] = [
 
 <h3>Les chargeurs moyens</h3>
 <ul>
-<li><strong>Renault Scenic E-Tech</strong> : puissance max 150 kW, 10-80 % en 30 minutes</li>
+<li><strong>Renault Scénic E-Tech</strong> : puissance max 150 kW, 10-80 % en 30 minutes</li>
 <li><strong>Volkswagen ID.4 Pro</strong> : puissance max 135 kW, 10-80 % en 36 minutes</li>
 <li><strong>Peugeot e-3008</strong> : puissance max 160 kW, 10-80 % en 30 minutes</li>
-<li><strong>Renault Megane E-Tech</strong> : puissance max 130 kW, 10-80 % en 30 minutes</li>
+<li><strong>Renault Mégane E-Tech</strong> : puissance max 130 kW, 10-80 % en 30 minutes</li>
 </ul>
 
 <h3>Les chargeurs lents</h3>
@@ -543,7 +543,7 @@ export const pagesRecharge: PageRecharge[] = [
 
 <h2>Recharge à domicile : le scénario le plus économique</h2>
 <p>La recharge à domicile représente la solution la plus avantageuse financièrement. C'est aussi la plus pratique, puisque vous rechargez pendant que vous dormez. En 2026, le tarif réglementé de vente de l'électricité (tarif bleu EDF) s'établit à environ 0,2516 euro par kWh en heures pleines et 0,2068 euro par kWh en heures creuses pour l'option heures pleines/heures creuses avec un compteur 9 kVA.</p>
-<p>Pour un véhicule consommant 15 kWh par 100 km en usage mixte urbain et périurbain (moyenne constatée pour les citadines et compactes modernes comme la Peugeot e-208, la Renault Megane E-Tech ou la MG4), le coût aux 100 km s'établit ainsi :</p>
+<p>Pour un véhicule consommant 15 kWh par 100 km en usage mixte urbain et périurbain (moyenne constatée pour les citadines et compactes modernes comme la Peugeot e-208, la Renault Mégane E-Tech ou la MG4), le coût aux 100 km s'établit ainsi :</p>
 <ul>
 <li><strong>En heures pleines</strong> : 15 x 0,2516 = 3,77 euros aux 100 km</li>
 <li><strong>En heures creuses</strong> : 15 x 0,2068 = 3,10 euros aux 100 km</li>
@@ -893,7 +893,7 @@ export const pagesRecharge: PageRecharge[] = [
 
 <h2>La puissance de charge : comprendre les 350 kW</h2>
 <p>La puissance maximale de 350 kW affichée par Ionity est une valeur théorique que très peu de véhicules actuels peuvent exploiter pleinement. En pratique, la puissance de charge acceptée par un véhicule dépend de son architecture électrique, de la température de sa batterie, de son état de charge et des conditions environnementales. Parmi les véhicules les plus performants en recharge rapide, on trouve le Porsche Taycan (jusqu'à 270 kW), la Hyundai Ioniq 5 (jusqu'à 240 kW), la Kia EV6 (jusqu'à 240 kW) et l'Audi e-tron GT (jusqu'à 270 kW).</p>
-<p>La plupart des véhicules électriques grand public acceptent entre 100 et 150 kW en pointe. La Renault Megane E-Tech accepte jusqu'à 130 kW, la Peugeot e-308 jusqu'à 100 kW, et la Tesla Model 3 Standard Range jusqu'à 170 kW. Pour ces véhicules, la différence entre une borne Ionity de 350 kW et une borne concurrente de 150 kW est négligeable en termes de vitesse de charge réelle. C'est un point important à garder en tête lors de l'évaluation du rapport qualité-prix d'Ionity par rapport à ses concurrents.</p>
+<p>La plupart des véhicules électriques grand public acceptent entre 100 et 150 kW en pointe. La Renault Mégane E-Tech accepte jusqu'à 130 kW, la Peugeot e-308 jusqu'à 100 kW, et la Tesla Model 3 Standard Range jusqu'à 170 kW. Pour ces véhicules, la différence entre une borne Ionity de 350 kW et une borne concurrente de 150 kW est négligeable en termes de vitesse de charge réelle. C'est un point important à garder en tête lors de l'évaluation du rapport qualité-prix d'Ionity par rapport à ses concurrents.</p>
 <p>La courbe de charge d'un véhicule électrique n'est pas linéaire. La puissance maximale n'est atteinte que pendant quelques minutes, généralement entre 10 % et 30 % de l'état de charge. Au-delà de 50 %, la puissance diminue progressivement pour protéger la batterie. Au-delà de 80 %, la charge ralentit considérablement. C'est pourquoi il est recommandé de limiter les sessions de recharge rapide à la plage 10-80 %, qui offre le meilleur compromis entre vitesse de charge et temps passé à la borne.</p>
 
 <h2>Grille tarifaire Ionity</h2>

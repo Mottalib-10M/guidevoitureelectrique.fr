@@ -98,19 +98,19 @@ export default function MarquesIndexPage() {
             Le paysage des constructeurs automobiles électriques en France a radicalement évolué en l&apos;espace de quelques années. Si Tesla a longtemps domine le marché en tant que constructeur spécialise, l&apos;offensive des marques traditionnelles et l&apos;arrivée massive des constructeurs chinois ont profondément transforme l&apos;écosystème. En 2026, l&apos;acheteur français a le choix entre des dizaines de marques proposant des véhicules électriques, chacune avec son positionnement, ses forces et sa vision de la mobilité de demain. Ce panorama vous aide a comprendre qui sont les principaux acteurs, leur stratégie électrique et ce que vous pouvez attendre de chaque constructeur.
           </p>
 
-          <h2>Les marques françaises : un savoir-faire reinvente</h2>
+          <h2>Les marques françaises : un savoir-faire réinvente</h2>
 
-          <h3>Renault : le pionnier qui se reinvente</h3>
-          <p>Renault a été le premier constructeur généraliste à parier massivement sur l&apos;électrique avec le lancement de la Zoe en 2012. Plus de dix ans plus tard, cette expérience accumulée porte ses fruits. La gamme E-Tech de Renault est l&apos;une des plus completes du marché français, avec la Renault 5 E-Tech (citadine neo-retro), la Renault 4 E-Tech (crossover compact), le Megane E-Tech (compacte), le Scenic E-Tech (SUV familial) et la Twingo E-Tech (micro-citadine urbaine). Renault mise sur le design émotionnel, la plateforme AmpR (anciennement CMF-EV) et une stratégie de prix agressive pour conserver sa position de leader sur le marché français. La filiale Mobilize développe par ailleurs des services de mobilité partagée et des solutions de recharge, renforçant l&apos;écosystème Renault autour du véhicule électrique. L&apos;usine de Douai (ElectriCity) est devenue l&apos;un des plus grands sites de production de véhicules électriques en Europe, avec une capacité de plus de 400 000 véhicules par an.</p>
+          <h3>Renault : le pionnier qui se réinvente</h3>
+          <p>Renault a été le premier constructeur généraliste à parier massivement sur l&apos;électrique avec le lancement de la Zoe en 2012. Plus de dix ans plus tard, cette expérience accumulée porte ses fruits. La gamme E-Tech de Renault est l&apos;une des plus complètes du marché français, avec la Renault 5 E-Tech (citadine neo-retro), la Renault 4 E-Tech (crossover compact), le Mégane E-Tech (compacte), le Scénic E-Tech (SUV familial) et la Twingo E-Tech (micro-citadine urbaine). Renault mise sur le design émotionnel, la plateforme AmpR (anciennement CMF-EV) et une stratégie de prix agressive pour conserver sa position de leader sur le marché français. La filiale Mobilize développe par ailleurs des services de mobilité partagée et des solutions de recharge, renforçant l&apos;écosystème Renault autour du véhicule électrique. L&apos;usine de Douai (ElectriCity) est devenue l&apos;un des plus grands sites de production de véhicules électriques en Europe, avec une capacité de plus de 400 000 véhicules par an.</p>
 
           <h3>Peugeot : l&apos;élégance électrique</h3>
           <p>
             Peugeot a adopte une stratégie d&apos;électrification rapide de sa gamme existante, proposant une version électrique de la quasi-totalité de ses modèles. La e-208, meilleure vente électrique en France en 2024, la e-308, le e-2008 et le e-3008 couvrent les segments les plus populaires. Le i-cockpit, signature ergonomique de Peugeot, se décline avec bonheur dans les versions électriques, avec un affichage configurable et une position de conduite distincte. Le e-3008, avec sa batterie de 98 kWh et son autonomie dépassant 700 km WLTP, a marqué un tournant en 2025 en proposant l&apos;une des plus grandes autonomies du marché dans un SUV compact premium.
           </p>
 
-          <h3>Citroen : la démocratisation de l&apos;électrique</h3>
+          <h3>Citroën : la démocratisation de l&apos;électrique</h3>
           <p>
-            Citroen a choisi le positionnement de la mobilité accessible et inclusive. La e-C3, lancée à moins de 24 000 euros (prix catalogue), est l&apos;un des véhicules électriques les plus abordables du marché tout en offrant une autonomie et un espace intérieur très compétitifs pour le segment. La philosophie Citroën (confort, simplicité, accessibilité) se traduit par des véhicules électriques pensés pour le plus grand nombre, sans concession sur le confort de suspension (grâce au système Advanced Comfort) ni sur la praticité quotidienne.
+            Citroën a choisi le positionnement de la mobilité accessible et inclusive. La e-C3, lancée à moins de 24 000 euros (prix catalogue), est l&apos;un des véhicules électriques les plus abordables du marché tout en offrant une autonomie et un espace intérieur très compétitifs pour le segment. La philosophie Citroën (confort, simplicité, accessibilité) se traduit par des véhicules électriques pensés pour le plus grand nombre, sans concession sur le confort de suspension (grâce au système Advanced Comfort) ni sur la praticité quotidienne.
           </p>
 
           <h3>Dacia : l&apos;électrique au prix plancher</h3>
@@ -130,9 +130,9 @@ export default function MarquesIndexPage() {
             BMW et Mercedes ont adopte des stratégies différentes dans leur transition électrique. BMW mise sur la polyvalence de ses plateformes, permettant de produire des versions thermiques, hybrides et électriques sur les mêmes lignes d&apos;assemblage (iX1, iX3, i4, i5, i7, iX). Mercedes privilégiée une approche plus segmentée avec des modèles dédiés (EQA, EQB, EQC, EQE, EQS) et une attention particulière portée au luxe et à la technologie embarquée. L&apos;EQS, avec son autonomie de plus de 700 km et son intérieur futuriste, reste la référence du segment premium électrique.
           </p>
 
-          <h3>Hyundai et Kia : l&apos;excellence coreenne</h3>
+          <h3>Hyundai et Kia : l&apos;excellence coréenne</h3>
           <p>
-            Le groupe Hyundai-Kia est probablement le constructeur qui a le mieux réussi sa transition électrique parmi les grands généralistes. La plateforme E-GMP, puis son évolution E-GMP 2.0, offre des performances de recharge parmi les meilleures du marché (charge de 10 a 80 % en 18 minutes sur les meilleurs modèles). Le Hyundai Ioniq 5, le Ioniq 6, le Kia EV6 et le Kia EV3 sont reconnus pour leur design distinctif, leur technologie avancée et leur rapport qualité-prix équilibre. L&apos;architecture 800V, démocratisée par le groupe coreen, permet des vitesses de recharge supérieures a celles de la plupart des concurrents européens.
+            Le groupe Hyundai-Kia est probablement le constructeur qui a le mieux réussi sa transition électrique parmi les grands généralistes. La plateforme E-GMP, puis son évolution E-GMP 2.0, offre des performances de recharge parmi les meilleures du marché (charge de 10 à 80 % en 18 minutes sur les meilleurs modèles). Le Hyundai Ioniq 5, le Ioniq 6, le Kia EV6 et le Kia EV3 sont reconnus pour leur design distinctif, leur technologie avancée et leur rapport qualité-prix équilibre. L&apos;architecture 800V, démocratisée par le groupe coréen, permet des vitesses de recharge supérieures a celles de la plupart des concurrents européens.
           </p>
 
           <h3>Volvo et Polestar : l&apos;électrique scandinave</h3>
@@ -169,7 +169,7 @@ export default function MarquesIndexPage() {
 
           <h3>Tesla : le précurseur incontournable</h3>
           <p>
-            Tesla reste une référence incontournable du marché électrique. La Model 3 et le Model Y figurent parmi les véhicules électriques les plus vendus en France et en Europe. Les forces de Tesla sont connues : un réseau de Superchargers fiable et étendu, des mises à jour logicielles frequentes qui améliorent le véhicule après l&apos;achat, des performances de recharge rapide excellentes et une intégration verticale poussée. Le modèle de vente directe (sans concessions) et l&apos;absence de négociation sur les prix peuvent dérouter certains acheteurs habitues au circuit traditionnel, mais simplifient le processus d&apos;achat.
+            Tesla reste une référence incontournable du marché électrique. La Model 3 et le Model Y figurent parmi les véhicules électriques les plus vendus en France et en Europe. Les forces de Tesla sont connues : un réseau de Superchargers fiable et étendu, des mises à jour logicielles fréquentes qui améliorent le véhicule après l&apos;achat, des performances de recharge rapide excellentes et une intégration verticale poussée. Le modèle de vente directe (sans concessions) et l&apos;absence de négociation sur les prix peuvent dérouter certains acheteurs habitues au circuit traditionnel, mais simplifient le processus d&apos;achat.
           </p>
           <p>
             Les critiques récurrentes concernent la qualité de finition (en amélioration constante, notamment sur les modèles produits a l&apos;usine de Berlin), l&apos;absence de certains équipements traditionnels (tableau de bord derrière le volant, commodos physiques) et le SAV parfois decrie. Malgré ces réservés, Tesla reste le constructeur qui a le plus fait pour démocratiser la voiture électrique dans le monde.
@@ -183,7 +183,7 @@ export default function MarquesIndexPage() {
             <li><strong>Le réseau de distribution et le SAV :</strong> une marque avec un réseau de concessions dense vous garantit un service de proximité pour l&apos;entretien et les réparations. C&apos;est un avantage des marques établies (Renault, Peugeot, Volkswagen) par rapport aux nouveaux entrants.</li>
             <li><strong>La garantie :</strong> comparez les durées et les conditions de garantie, notamment celle de la batterie (généralement 8 ans / 160 000 km, mais avec des conditions variables).</li>
             <li><strong>L&apos;éligibilité aux aides :</strong> la prime coup de pouce CEE et le leasing social exigent un score environnemental qui exclut certains modèles importés de pays a forte empreinte carbone de fabrication. Vérifiez l&apos;éligibilité avant de vous engager.</li>
-            <li><strong>La valeur de revente :</strong> les marques établies et reconnues conservent généralement une meilleure valeur résiduelle. Tesla et les marques premium européennes affichent les meilleures decotes.</li>
+            <li><strong>La valeur de revente :</strong> les marques établies et reconnues conservent généralement une meilleure valeur résiduelle. Tesla et les marques premium européennes affichent les meilleures décotes.</li>
             <li><strong>Les mises à jour logicielles :</strong> certaines marques (Tesla, BMW, Mercedes) proposent des mises à jour OTA régulières qui améliorent le véhicule dans le temps. D&apos;autres ne proposent que des mises à jour ponctuelles en concession.</li>
           </ul>
           <p>

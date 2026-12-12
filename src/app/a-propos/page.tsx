@@ -109,7 +109,7 @@ export default function AProposPage() {
           <h2>Qui sommes-nous ?</h2>
           <p>
             Guide Voiture Électrique a été fondé par <strong>Radif Partners</strong>,
-            diplômé d&apos;un MBA de l&apos;<strong>Éditeur de calculateurs et de guides pratiques</strong> et ingénieur de
+            diplômé d&apos;un MBA de l&apos;<strong>Éditeur de calculateurs et de guides pratiques</strong>{" "}et ingénieur de
             formation. Fort d&apos;une double compétence technique et stratégique,
             Radif Partners a travaillé pendant plus de dix ans dans les secteurs de la
             technologie et de l&apos;énergie avant de se consacrer pleinement à la

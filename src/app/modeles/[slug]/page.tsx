@@ -3,7 +3,8 @@ import { resumeModele } from "@/lib/resume-citable";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { modeles, getModeleBySlug, getAlternatives, ORIGINE_LIBELLE } from "@/data/modeles";
+import { modeles, getModeleBySlug, getAlternatives, ORIGINE_LIBELLE, aUnMarcheOccasion } from "@/data/modeles";
+import Lexique from "@/components/Lexique";
 import { getMarqueBySlug } from "@/data/marques";
 import { vehicleJsonLd, faqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
@@ -307,8 +308,11 @@ export default async function PageModele({ params }: Props) {
               Modèle arrêté : plus vendu neuf en France
             </strong>
             <p style={{ margin: "4px 0 0", fontSize: 13, color: "#374151", lineHeight: 1.45 }}>
-              {m.marque} ne le propose plus à la commande. Le prix indiqué est le dernier prix catalogue ;
-              la fiche reste utile pour un achat d&apos;occasion. Les alternatives plus bas sont en vente.
+              {`${m.marque} ne le propose plus à la commande.`}{" "}Le prix indiqué est le dernier prix catalogue, pas
+              un prix d&apos;occasion. La fiche reste utile pour acheter d&apos;occasion : voir les points à vérifier
+              juste en dessous et notre{" "}
+              <Link href="/guides/voiture-electrique-occasion-guide/">guide de l&apos;occasion</Link>. Les modèles
+              proposés en bas de page sont, eux, encore vendus neufs.
             </p>
           </div>
         )}
@@ -334,8 +338,16 @@ export default async function PageModele({ params }: Props) {
               <div className="encadre-verdict-lbl">Autonomie réelle</div>
             </div>
             <div className="encadre-verdict-item">
+              <div className="encadre-verdict-val">≈ {Math.round(m.autonomieReelle * 0.7)} km</div>
+              <div className="encadre-verdict-lbl">Sur autoroute à 130 km/h</div>
+            </div>
+            <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">{dec(m.chargeRapideKw)} kW</div>
-              <div className="encadre-verdict-lbl">Charge rapide max</div>
+              <div className="encadre-verdict-lbl">{m.chargeRapideKw > 0 ? "Puissance max sur borne rapide" : "Pas de borne rapide"}</div>
+            </div>
+            <div className="encadre-verdict-item">
+              <div className="encadre-verdict-val">{m.coffre} L</div>
+              <div className="encadre-verdict-lbl">Coffre</div>
             </div>
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">{m.note}/10</div>
@@ -343,17 +355,51 @@ export default async function PageModele({ params }: Props) {
             </div>
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">
-                {m.aidesEligible ? "Oui" : "Non"}
+                {m.statut === "arrete" ? "Non (neuf seulement)" : m.aidesEligible ? "Oui" : "Non"}
               </div>
-              <div className="encadre-verdict-lbl">Prime coup de pouce CEE</div>
+              <div className="encadre-verdict-lbl">Prime à l&apos;achat (CEE)</div>
             </div>
           </div>
+          <Lexique termes={["kWh", "kW", "CEE"]} />
+          {m.aidesEligible && m.statut !== "arrete" && (
+            <p className="lexique">
+              Le montant de la prime dépend de vos revenus et du vendeur :{" "}
+              <Link href="/outils/simulateur-aides/">calculez le vôtre avec le simulateur d&apos;aides</Link>.
+            </p>
+          )}
         </div>
 
         {/* ─── CALCULATEUR DE FINANCEMENT ───────────────────────── */}
-        <section style={{ marginBottom: 48 }}>
-          <FinancementVE modele={m.modele} prixBase={m.prixBase} />
-        </section>
+        {m.statut === "arrete" ? (
+          /* Modèle arrêté : un financement calculé sur le dernier prix neuf n'a pas de sens. */
+          <section className="encadre-verdict" style={{ marginBottom: 48 }}>
+            <h2>À vérifier avant d&apos;acheter une {m.modele} d&apos;occasion</h2>
+            <ol style={{ margin: "8px 0 0 20px", lineHeight: 1.6, fontSize: 15 }}>
+              <li>
+                <strong>La batterie est-elle achetée ou louée ?</strong>{" "}Certains modèles ont été vendus batterie
+                en location : le loyer mensuel s&apos;ajoute alors au prix. Demandez le contrat.
+              </li>
+              <li>
+                <strong>Le certificat d&apos;état de la batterie (SOH, en %).</strong>{" "}Au-dessus de 85 %, c&apos;est
+                bon ; sous 70 %, l&apos;autonomie a beaucoup baissé. Sans ce papier, n&apos;achetez pas.
+              </li>
+              <li>
+                <strong>La prise de charge rapide.</strong>{" "}
+                {m.chargeRapideKw > 0
+                  ? "Elle a parfois été vendue en option : regardez sous la trappe de charge qu'elle est bien là."
+                  : "Ce modèle ne se recharge pas sur les bornes rapides : il se recharge à la maison ou sur borne lente."}
+              </li>
+              <li>
+                <strong>L&apos;année, le kilométrage et la garantie batterie restante</strong>{" "}(souvent 8 ans ou
+                160 000 km) : ce sont eux qui font le prix.
+              </li>
+            </ol>
+          </section>
+        ) : (
+          <section style={{ marginBottom: 48 }}>
+            <FinancementVE modele={m.modele} prixBase={m.prixBase} />
+          </section>
+        )}
 
         {/* ─── CONTENU RÉDACTIONNEL ─────────────────────────────── */}
         <div className="prose">
@@ -368,10 +414,10 @@ export default async function PageModele({ params }: Props) {
           <h2>Prix neuf et occasion</h2>
           <p>
             {m.statut === "arrete" ? (
-              <>La {m.modele} n&apos;est plus vendue neuve ; son dernier prix catalogue était
+              <>{`La ${m.modele} n'est plus vendue neuve`} ; son dernier prix catalogue était
                 de <strong>{euro(m.prixBase)}</strong> (hors options).</>
             ) : (
-              <>La {m.modele} est disponible à partir de <strong>{euro(m.prixBase)}</strong> en
+              <>La {m.modele} est disponible à partir de <strong>{euro(m.prixBase)}</strong>{" "}en
                 neuf (tarif constructeur, hors options).</>
             )}
             {m.aidesEligible && (
@@ -380,7 +426,7 @@ export default async function PageModele({ params }: Props) {
             )}
             {m.prixOccasion && (
               <>{" "}Sur le marché de l&apos;occasion, les premiers exemplaires se trouvent à
-                partir de <strong>{euro(m.prixOccasion)}</strong> (prix constaté en juin 2026,
+                partir de <strong>{euro(m.prixOccasion)}</strong>{" "}(prix constaté en juin 2026,
                 variable selon kilométrage et état).</>
             )}
           </p>
@@ -396,8 +442,8 @@ export default async function PageModele({ params }: Props) {
             résistance aérodynamique accrue.
           </p>
           <p>
-            La batterie de <strong>{dec(m.batterieKwh)} kWh</strong> permet une consommation
-            moyenne de <strong>{dec(m.conso)} kWh/100 km</strong> en cycle mixte.
+            La batterie de <strong>{dec(m.batterieKwh)} kWh</strong>{" "}permet une consommation
+            moyenne de <strong>{dec(m.conso)} kWh/100 km</strong>{" "}en cycle mixte.
           </p>
 
           <h2>Recharge : temps et coût</h2>
@@ -412,7 +458,10 @@ export default async function PageModele({ params }: Props) {
             <strong>{euro(Math.round((12000 / 100) * m.conso * 0.2))}/an</strong>, soit
             environ {euro(Math.round(((12000 / 100) * m.conso * 0.2) / 12))}/mois.
             Sur borne rapide publique (~0,45 €/kWh), ce coût monte à environ{" "}
-            {euro(Math.round((12000 / 100) * m.conso * 0.45))}/an.
+            {euro(Math.round((12000 / 100) * m.conso * 0.45))}/an.{" "}
+            <Link href={`/outils/simulateur-cout-recharge/?modele=${m.slug}`}>
+              Calculer le coût de recharge de la {m.modele} selon vos kilomètres
+            </Link>.
           </p>
 
           <h3>Temps de recharge estimé : {m.modele}</h3>
@@ -508,7 +557,7 @@ export default async function PageModele({ params }: Props) {
             alimentant un moteur de <strong>{m.puissanceCh} ch ({dec(m.puissanceKw)} kW)</strong>.
             Le poids total du véhicule atteint {m.poids} kg pour une longueur de{" "}
             {(m.longueur / 1000).toFixed(2).replace('.', ',')} m. Le coffre offre{" "}
-            <strong>{m.coffre} litres</strong> de volume de chargement.
+            <strong>{m.coffre} litres</strong>{" "}de volume de chargement.
           </p>
 
           <h2>Points forts</h2>
@@ -615,12 +664,22 @@ export default async function PageModele({ params }: Props) {
                 supérieur à 90 % après 3 ans est excellent.
               </>
             ) : (
-              <>
-                En tant que modèle récent, la {m.modele}{" "}n&apos;a pas encore de cote d&apos;occasion
-                établie. Les véhicules électriques récents conservent généralement bien leur valeur
-                grâce à la forte demande et à la durabilité des batteries modernes, garanties 8 ans
-                ou 160 000 km par la plupart des constructeurs.
-              </>
+              aUnMarcheOccasion(m) ? (
+                <>
+                  {`La ${m.modele} est sur le marché depuis ${m.annee} : on en trouve d'occasion, mais nous ne publions pas de cote, faute de source officielle.`}{" "}
+                  Le prix dépend surtout de l&apos;année, du kilométrage et de l&apos;état de santé de la
+                  batterie (SOH, en % de sa capacité neuve) : au-dessus de 85 %, elle est en bon état.
+                  Les points à vérifier sont dans notre{" "}
+                  <Link href="/guides/voiture-electrique-occasion-guide/">guide de l&apos;occasion</Link>.
+                </>
+              ) : (
+                <>
+                  {`La ${m.modele} est encore récente : ses exemplaires d'occasion sont rares et sa cote n'est pas établie.`}{" "}
+                  Les voitures électriques récentes conservent généralement bien leur valeur
+                  grâce à la durabilité des batteries, garanties 8 ans ou 160 000 km par la plupart
+                  des constructeurs.
+                </>
+              )
             )}
           </p>
 
@@ -694,12 +753,12 @@ export default async function PageModele({ params }: Props) {
                 <tr><td>Batterie</td><td>{dec(m.batterieKwh)} kWh</td></tr>
                 <tr><td>Consommation</td><td>{dec(m.conso)} kWh/100 km</td></tr>
                 <tr><td>Puissance</td><td>{m.puissanceCh} ch ({dec(m.puissanceKw)} kW)</td></tr>
-                <tr><td>Charge rapide DC</td><td>{dec(m.chargeRapideKw)} kW, {m.tempsChargeRapide}</td></tr>
-                <tr><td>Charge AC</td><td>{m.tempsChargeAC}</td></tr>
+                <tr><td>Charge sur borne rapide (DC)</td><td>{dec(m.chargeRapideKw)} kW, {m.tempsChargeRapide}</td></tr>
+                <tr><td>Charge à la maison (AC)</td><td>{m.tempsChargeAC}</td></tr>
                 <tr><td>Coffre</td><td>{m.coffre} litres</td></tr>
                 <tr><td>Poids</td><td>{m.poids} kg</td></tr>
                 <tr><td>Longueur</td><td>{(m.longueur / 1000).toFixed(2).replace('.', ',')} m</td></tr>
-                <tr><td>Prime coup de pouce CEE</td><td>{m.aidesEligible ? "Éligible (montant selon l'offre)" : "Non éligible"}</td></tr>
+                <tr><td>Prime à l&apos;achat (coup de pouce CEE)</td><td>{m.aidesEligible ? "Oui (montant selon le vendeur)" : "Non"}</td></tr>
                 <tr><td>Note</td><td><strong>{m.note}/10</strong></td></tr>
               </tbody>
             </table>
