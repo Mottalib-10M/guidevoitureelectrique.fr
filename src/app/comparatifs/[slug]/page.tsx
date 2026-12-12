@@ -350,7 +350,7 @@ export default async function PageComparatif({ params }: Props) {
         </div>
 
         {/* ─── CALCULATEURS DE FINANCEMENT ─────────────────────── */}
-        {m1.statut !== "arrete" && (<section style={{ marginBottom: 48 }}>
+        {m1.statut !== "arrete" && (<details className="repli-financement" style={{ marginBottom: 48 }}><summary>{`Voir le coût du financement de la ${m1.modele}`}</summary>
           <h2
             style={{
               fontFamily: "var(--font-display)",
@@ -362,9 +362,9 @@ export default async function PageComparatif({ params }: Props) {
             Financement : {m1.modele}
           </h2>
           <FinancementVE modele={m1.modele} prixBase={m1.prixBase} />
-        </section>)}
+        </details>)}
 
-        {m2.statut !== "arrete" && (<section style={{ marginBottom: 48 }}>
+        {m2.statut !== "arrete" && (<details className="repli-financement" style={{ marginBottom: 48 }}><summary>{`Voir le coût du financement de la ${m2.modele}`}</summary>
           <h2
             style={{
               fontFamily: "var(--font-display)",
@@ -376,7 +376,7 @@ export default async function PageComparatif({ params }: Props) {
             Financement : {m2.modele}
           </h2>
           <FinancementVE modele={m2.modele} prixBase={m2.prixBase} />
-        </section>)}
+        </details>)}
 
         {/* ─── CONTENU RÉDACTIONNEL ───────────────────────────── */}
         <div className="prose">

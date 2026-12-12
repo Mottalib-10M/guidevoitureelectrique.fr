@@ -11,6 +11,8 @@ const euro = (n: number) => `${n.toLocaleString("fr-FR")} €`;
 export function resumeModele(m: Modele): string {
   const conso100 = m.conso.toLocaleString("fr-FR");
   const coutRecharge = Math.round((m.batterieKwh * 0.2001) * 100) / 100;
+  // Heures creuses du tarif bleu (0,1589 €/kWh), celles du simulateur de coût de recharge : les deux chiffres sont nommés.
+  const coutRechargeHC = Math.round((m.batterieKwh * 0.1589) * 100) / 100;
   const coutAuxCent = Math.round(m.conso * 0.2001 * 100) / 100;
   const ecart = Math.round(((m.autonomieWLTP - m.autonomieReelle) / m.autonomieWLTP) * 100);
   const occasion = m.prixOccasion
@@ -30,8 +32,9 @@ export function resumeModele(m: Modele): string {
     `${m.autonomieReelle} km, soit ${ecart} % de moins que l'homologation : l'écart vient du ` +
     `chauffage, de l'autoroute et du froid, que le cycle WLTP ne reproduit pas. Sa batterie de ` +
     `${m.batterieKwh} kWh (l'énergie qu'elle stocke, l'équivalent d'un réservoir) et sa consommation de ${conso100} kWh aux 100 km situent le coût au ` +
-    `tarif réglementé (option Base) à environ ${coutAuxCent.toLocaleString("fr-FR")} € aux 100 km, et ` +
-    `${coutRecharge.toLocaleString("fr-FR")} € pour une charge complète à domicile. ` +
+    `tarif réglementé unique (option Base) à environ ${coutAuxCent.toLocaleString("fr-FR")} € aux 100 km, et ` +
+    `${coutRecharge.toLocaleString("fr-FR")} € pour une charge complète à domicile au tarif unique ` +
+    `(${coutRechargeHC.toLocaleString("fr-FR")} € en heures creuses). ` +
     (m.chargeRapideKw > 0
       ? `Sur borne rapide (courant continu, dit DC), elle accepte ${m.chargeRapideKw} kW, ce qui donne ${m.tempsChargeRapide} ; `
       : "Elle ne se recharge pas sur les bornes rapides ; ") +

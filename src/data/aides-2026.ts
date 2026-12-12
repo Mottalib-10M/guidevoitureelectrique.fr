@@ -129,3 +129,30 @@ export function profilPrime(rfrParPart: number, grosRouleur: boolean): ProfilPri
   if (grosRouleur && rfrParPart <= EXEMPLE_PRIME_RENAULT.grosRouleurRfrMax) return "grosRouleur";
   return "autre";
 }
+
+/** Prime affichée par la marque pour un modèle précis (source : site du constructeur). Renault : tableau
+ *  EXEMPLE_PRIME_RENAULT (« europe » ou « batterieEurope » selon le modèle). Dacia Spring : 3 620 € affichés
+ *  par dacia.fr (Expression à 14 280 € prime déduite, relu le 11 décembre 2026, voir modeles.ts). */
+const RENAULT_PALIER: Record<string, "europe" | "batterieEurope"> = {
+  "renault-5-e-tech": "europe",
+  "renault-4-e-tech": "europe",
+  "renault-twingo-e-tech": "europe",
+  "renault-kangoo-e-tech": "europe",
+  "renault-megane-e-tech": "batterieEurope",
+  "renault-scenic-e-tech": "batterieEurope",
+};
+
+export function primeMarque(slug: string, profil: ProfilPrime): { montant: number; source: string; detail: string } | null {
+  const palier = RENAULT_PALIER[slug];
+  if (palier) {
+    return {
+      montant: EXEMPLE_PRIME_RENAULT.montants[profil][palier],
+      source: EXEMPLE_PRIME_RENAULT.source,
+      detail: `affichée par Renault pour votre profil (${EXEMPLE_PRIME_RENAULT.validite})`,
+    };
+  }
+  if (slug === "dacia-spring") {
+    return { montant: 3620, source: "https://www.dacia.fr/gamme-electrique-et-hybride/spring.html", detail: "affichée par Dacia (relevé du 11 décembre 2026)" };
+  }
+  return null;
+}

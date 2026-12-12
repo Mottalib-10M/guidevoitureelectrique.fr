@@ -39,7 +39,7 @@ export default function CarteModele({ modele }: { modele: Modele }) {
             zIndex: 1,
           }}
         >
-          {modele.statut === "arrete" ? "Plus vendue neuve" : "À venir"}
+          {modele.statut === "arrete" ? "N'est plus vendue neuve" : "À venir"}
         </div>
       )}
       {modele.photo ? (
@@ -100,7 +100,7 @@ export default function CarteModele({ modele }: { modele: Modele }) {
       {modele.tags.length > 0 && (
         <div className="carte-modele-tags">
           {modele.tags
-            .filter((t) => t !== "pas-cher" || modele.prixBase <= 25000)
+            .filter((t) => (t !== "pas-cher" || modele.prixBase <= 25000) && (t !== "grande-autonomie" || modele.autonomieReelle >= 400))
             .slice(0, 3)
             .map((t) => (
               <span key={t} className="carte-modele-tag">

@@ -4,6 +4,7 @@ import { useState, useMemo, useRef, useEffect } from "react";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
+import { getModeleBySlug } from "@/data/modeles";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuteurBio from "@/components/AuteurBio";
 import { safeParseNumber } from "@/lib/parseNumericInput";
@@ -18,6 +19,7 @@ import {
   aideLeasingSocial,
   EXEMPLE_PRIME_RENAULT,
   profilPrime,
+  primeMarque,
   eur,
   type CategorieMenage,
 } from "@/data/aides-2026";
@@ -46,11 +48,21 @@ export default function SimulateurAides() {
   const [europe, setEurope] = useState(false); // véhicule et batterie produits en Europe : non par défaut (on ne le sait pas pour le visiteur)
   const [grosRouleur, setGrosRouleur] = useState(false); // plus de 12 000 km par an pour le travail
   const resultat = useRef<HTMLDivElement>(null);
-  // Prix venu d'une fiche : /outils/simulateur-aides/?prix=17900
+  // Modèle venu d'une fiche : /outils/simulateur-aides/?modele=dacia-spring (prix et origine repris)
+  const [slugModele, setSlugModele] = useState("");
   useEffect(() => {
-    const prix = new URLSearchParams(window.location.search).get("prix");
+    const p = new URLSearchParams(window.location.search);
+    const m = getModeleBySlug(p.get("modele") || "");
+    if (m) {
+      setSlugModele(m.slug);
+      setPrixTxt(String(m.prixBase));
+      setEurope(m.origine === "FR" || m.origine === "EU");
+      return;
+    }
+    const prix = p.get("prix");
     if (prix && /^\d{4,6}$/.test(prix)) setPrixTxt(prix);
   }, []);
+  const modeleChoisi = slugModele ? getModeleBySlug(slugModele) : undefined;
 
   const prixVehicule = safeParseNumber(prixTxt, 0);
   const rfr = safeParseNumber(rfrTxt, 0);
@@ -74,8 +86,9 @@ export default function SimulateurAides() {
     if (!trajet) refusLeasing.push("il faut plus de 10 km de trajet domicile-travail ou 8 000 km par an pour le travail");
     const profil = profilPrime(rfrParPart, grosRouleur);
     const exemple = EXEMPLE_PRIME_RENAULT.montants[profil];
-    return { rfrParPart, coupDePouce, categorie, decile, leasingSocial, aideLeasing, refusLeasing, profil, exemple };
-  }, [prixVehicule, rfr, nbParts, eligible, trajet, europe, grosRouleur]);
+    const prime = slugModele ? primeMarque(slugModele, profil) : null;
+    return { rfrParPart, coupDePouce, categorie, decile, leasingSocial, aideLeasing, refusLeasing, profil, exemple, prime };
+  }, [prixVehicule, rfr, nbParts, eligible, trajet, europe, grosRouleur, slugModele]);
 
   const inputStyle = {
     width: "100%",
@@ -176,15 +189,21 @@ export default function SimulateurAides() {
               <div className="encadre-verdict-grid" style={{ gridTemplateColumns: "1fr 1fr" }}>
                 <div className="encadre-verdict-item">
                   <div className="encadre-verdict-val">
-                    {calc.coupDePouce ? `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}` : <span style={{ color: "var(--muted)" }}>Non éligible</span>}
+                    {!calc.coupDePouce ? <span style={{ color: "var(--muted)" }}>Non éligible</span> : calc.prime ? eur(calc.prime.montant) : `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`}
                   </div>
                   <div className="encadre-verdict-lbl">
-                    {calc.coupDePouce ? "Prime à l'achat pour votre profil (exemple d'offre Renault)" : "Prime à l'achat (coup de pouce CEE)"}
+                    {!calc.coupDePouce
+                      ? "Prime à l'achat (coup de pouce CEE)"
+                      : calc.prime && modeleChoisi
+                        ? `Prime à l'achat ${calc.prime.detail}, pour la ${modeleChoisi.modele} : prix ≈ ${eur(Math.max(0, prixVehicule - calc.prime.montant))}`
+                        : modeleChoisi
+                          ? `Prime à l'achat : montant non publié par ${modeleChoisi.marque}, exemple Renault pour votre profil`
+                          : "Prime à l'achat pour votre profil (exemple d'offre Renault)"}
                   </div>
                 </div>
                 <div className="encadre-verdict-item">
                   <div className="encadre-verdict-val" style={calc.leasingSocial ? undefined : { color: "var(--muted)" }}>{calc.leasingSocial ? `jusqu'à ${eur(calc.aideLeasing)}` : "Non éligible"}</div>
-                  <div className="encadre-verdict-lbl">{calc.leasingSocial ? "Aide de l'État au leasing social (loyer de 200 € par mois au plus)" : "Leasing social 2026"}</div>
+                  <div className="encadre-verdict-lbl">{calc.leasingSocial ? "Leasing social : vous y avez droit. Vous louez une électrique neuve 200 € par mois au plus, sans apport, pendant 3 ans ; l'État paie ce montant à votre place (déduit du 1er loyer)" : "Leasing social 2026"}</div>
                 </div>
               </div>
               {calc.coupDePouce && (

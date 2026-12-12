@@ -13,7 +13,7 @@ import FinancementVE from "@/components/FinancementVE";
 import CarteModele from "@/components/CarteModele";
 import AuteurBio from "@/components/AuteurBio";
 import { dec } from "@/lib/format";
-import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, eur } from "@/data/aides-2026";
+import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, eur, primeMarque } from "@/data/aides-2026";
 // Règle de l'éditeur : on ne retitre jamais une page existante. Titres servis au 2026-12-11, figés ;
 // une fiche ajoutée ensuite prend le titre calculé.
 import TITRES_FIGES from "@/data/titres-modeles.json";
@@ -344,11 +344,12 @@ export default async function PageModele({ params }: Props) {
             {m.chargeRapideKw > 0 && minutes10a80(m) !== null && (() => {
               // 600 km d'autoroute : départ plein (90 % utilisés), puis arrêts de 10 à 80 % (70 % de l'autonomie).
               const auto = m.autonomieReelle * 0.7;
-              const arrets = Math.max(0, Math.ceil((600 - auto * 0.9) / (auto * 0.7)));
+              const arrets = (km: number) => Math.max(0, Math.ceil((km - auto * 0.9) / (auto * 0.7)));
+              const a6 = arrets(600), a8 = arrets(800);
               return (
                 <div className="encadre-verdict-item">
-                  <div className="encadre-verdict-val">{arrets} arrêt{arrets > 1 ? "s" : ""}</div>
-                  <div className="encadre-verdict-lbl">{`pour 600 km d'autoroute, de ${minutes10a80(m)} min chacun`}</div>
+                  <div className="encadre-verdict-val">{a6} arrêt{a6 > 1 ? "s" : ""}</div>
+                  <div className="encadre-verdict-lbl">{`pour 600 km d'autoroute (${a8} pour 800 km), de ${minutes10a80(m)} min chacun`}</div>
                 </div>
               );
             })()}
@@ -362,11 +363,15 @@ export default async function PageModele({ params }: Props) {
             </div>
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">{m.note}/10</div>
-              <div className="encadre-verdict-lbl">Notre note</div>
+              <div className="encadre-verdict-lbl">Notre note (prix, autonomie, recharge, espace, équipement, conduite)</div>
             </div>
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">
-                {m.statut === "arrete" ? <span style={{ color: "var(--muted)", fontSize: "0.8em" }}>Aucune en occasion</span> : m.aidesEligible ? "Oui" : "Non"}
+                {m.statut === "arrete"
+                  ? <span style={{ color: "var(--muted)", fontSize: "0.8em" }}>Aucune en occasion</span>
+                  : m.aidesEligible
+                    ? (primeMarque(m.slug, "autre") ? `dès ${eur(primeMarque(m.slug, "autre")!.montant)}` : "Oui")
+                    : "Non"}
               </div>
               <div className="encadre-verdict-lbl">Prime à l&apos;achat (CEE)</div>
             </div>
@@ -375,7 +380,7 @@ export default async function PageModele({ params }: Props) {
           {m.aidesEligible && m.statut !== "arrete" && (
             <p className="lexique">
               Le montant de la prime dépend de vos revenus et du vendeur :{" "}
-              <Link href={`/outils/simulateur-aides/?prix=${m.prixBase}`}>calculez le vôtre avec le simulateur d&apos;aides</Link>.
+              <Link href={`/outils/simulateur-aides/?modele=${m.slug}`}>calculez le vôtre avec le simulateur d&apos;aides</Link>.
             </p>
           )}
         </div>
@@ -407,11 +412,17 @@ export default async function PageModele({ params }: Props) {
                 d&apos;autonomie. Regardez aussi la garantie batterie restante (souvent 8 ans ou 160 000 km).
               </li>
             </ol>
+            <p style={{ marginTop: 14 }}>
+              <Link href="/guides/voiture-electrique-occasion-guide/" className="btn-primary">
+                Voir les prix d&apos;occasion et le guide complet
+              </Link>
+            </p>
           </section>
         ) : (
-          <section style={{ marginBottom: 48 }}>
+          <details className="repli-financement" style={{ marginBottom: 48 }}>
+            <summary>{`Voir le coût du financement de la ${m.modele} (comptant, crédit, LOA, LLD)`}</summary>
             <FinancementVE modele={m.modele} prixBase={m.prixBase} />
-          </section>
+          </details>
         )}
 
         {/* ─── CONTENU RÉDACTIONNEL ─────────────────────────────── */}

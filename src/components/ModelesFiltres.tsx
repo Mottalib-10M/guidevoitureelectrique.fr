@@ -42,14 +42,15 @@ const TYPE_ICONS: Record<string, string> = {
 
 const TYPES = ["Citadine", "Compacte", "Berline", "SUV", "Autres"] as const;
 
-type PrixRange = "" | "<25000" | "25000-35000" | "35000-50000" | ">50000";
+type PrixRange = "" | "<20000" | "<25000" | "25000-35000" | "35000-50000" | ">50000";
 type AutoRange = "" | "200" | "300" | "400" | "500";
 type Tri = "prix-asc" | "prix-desc" | "autonomie-desc" | "coffre-desc" | "note-desc";
 
 const PRIX_OPTIONS: { value: PrixRange; label: string }[] = [
-  { value: "<25000", label: "< 25 000 €" },
-  { value: "25000-35000", label: "25–35 k€" },
-  { value: "35000-50000", label: "35–50 k€" },
+  { value: "<20000", label: "< 20 000 €" },
+  { value: "<25000", label: "< 25 000 €" },
+  { value: "25000-35000", label: "25 000 à 35 000 €" },
+  { value: "35000-50000", label: "35 000 à 50 000 €" },
   { value: ">50000", label: "> 50 000 €" },
 ];
 
@@ -305,6 +306,7 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
       if (mots.some((w) => !texte.includes(w))) return false;
       if (types.size > 0 && !types.has(getFamille(m.segment))) return false;
       if (marque && m.marque !== marque) return false;
+      if (prixRange === "<20000" && m.prixBase >= 20000) return false;
       if (prixRange === "<25000" && m.prixBase >= 25000) return false;
       if (prixRange === "25000-35000" && (m.prixBase < 25000 || m.prixBase > 35000))
         return false;
@@ -473,6 +475,9 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
         <input type="checkbox" checked={avecSansPermis} onChange={(e) => setAvecSansPermis(e.target.checked)} style={{ width: 18, height: 18 }} />
         Inclure les {nbSansPermis} voiturettes sans permis (45 km/h maximum)
       </label>
+      <p style={{ fontSize: 13, color: "var(--muted)", margin: "0 0 12px" }}>
+        La note sur 10 de chaque carte est la nôtre : prix, autonomie, recharge, espace, équipement et conduite.
+      </p>
       {prixRange && (
         <p style={{ fontSize: 13, color: "var(--muted)", margin: "0 0 12px" }}>
           Avec un budget, les modèles qui ne sont plus vendus neufs sont masqués : leur prix n&apos;est plus d&apos;actualité.

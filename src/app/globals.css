@@ -501,6 +501,17 @@ body {
   }
 }
 
+.repli-financement > summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 14px 18px;
+  border: 1.5px solid var(--accent);
+  border-radius: 14px;
+  color: var(--accent-deep);
+  margin-bottom: 16px;
+}
+
 .lexique {
   font-size: 13px;
   line-height: 1.55;
