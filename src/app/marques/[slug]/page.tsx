@@ -12,6 +12,9 @@ import CarteModele from "@/components/CarteModele";
 import AuteurBio from "@/components/AuteurBio";
 import { dec } from "@/lib/format";
 import { COUP_DE_POUCE, eur } from "@/data/aides-2026";
+import { comparatifs } from "@/data/comparatifs";
+
+const ESSAI_LIENS = ["honda"];
 
 export function generateStaticParams() {
   return marques.map((m) => ({ slug: m.slug }));
@@ -54,6 +57,12 @@ function getFaqs(
   if (modeles.length === 0) return [];
   const euro = (n: number) =>
     new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
+  // « Disponibles », « la moins chère », l'éligibilité : sur ce qui se vend neuf (un modèle arrêté est cité à part).
+  const tous = modeles;
+  const neufsFaq = tous.filter((m) => !m.statut || m.statut === "dispo");
+  if (neufsFaq.length) modeles = neufsFaq;
+  const arretes = tous.filter((m) => m.statut === "arrete");
+  const prep = /^(États|Pays)/.test(marque.pays) ? "aux" : /^(Japon|Royaume)/.test(marque.pays) ? "au" : "en";
   const prix = modeles.map((m) => m.prixBase).sort((a, b) => a - b);
   const autos = modeles.map((m) => m.autonomieReelle).sort((a, b) => a - b);
   const moinsCher = modeles.find((m) => m.prixBase === prix[0])!;
@@ -65,7 +74,7 @@ function getFaqs(
   return [
     {
       question: `Quels mod\u00e8les \u00e9lectriques ${marque.nom} sont disponibles ?`,
-      answer: `Nous suivons ${modeles.length} mod\u00e8le${modeles.length > 1 ? "s" : ""} ${marque.nom} 100 % \u00e9lectrique${modeles.length > 1 ? "s" : ""} : ${modeles.slice(0, 5).map((m) => m.modele).join(", ")}${modeles.length > 5 ? ", entre autres" : ""}. Les prix s'\u00e9chelonnent de ${euro(prix[0])} \u00e0 ${euro(prix[prix.length - 1])} et les autonomies r\u00e9elles de ${autos[0]} km \u00e0 ${autos[autos.length - 1]} km, ce qui couvre aussi bien l'usage urbain que les trajets longue distance r\u00e9guliers.`,
+      answer: `Nous suivons ${modeles.length} mod\u00e8le${modeles.length > 1 ? "s" : ""} ${marque.nom} 100 % \u00e9lectrique${modeles.length > 1 ? "s" : ""} : ${modeles.slice(0, 5).map((m) => m.modele).join(", ")}${modeles.length > 5 ? ", entre autres" : ""}${neufsFaq.length ? " en vente neuve" : ""}${neufsFaq.length && arretes.length ? ` ; ${arretes.map((m) => m.modele).join(", ")} ne se trouve${arretes.length > 1 ? "nt" : ""} plus que d'occasion` : ""}. Les prix s'\u00e9chelonnent de ${euro(prix[0])} \u00e0 ${euro(prix[prix.length - 1])} et les autonomies r\u00e9elles de ${autos[0]} km \u00e0 ${autos[autos.length - 1]} km, ce qui couvre aussi bien l'usage urbain que les trajets longue distance r\u00e9guliers.`,
     },
     {
       question: `Quelle est la ${marque.nom} \u00e9lectrique la moins ch\u00e8re ?`,
@@ -89,7 +98,7 @@ function getFaqs(
     },
     {
       question: `O\u00f9 sont fabriqu\u00e9es les ${marque.nom} \u00e9lectriques ?`,
-      answer: `${marque.nom} est une marque ${marque.pays === "France" ? "fran\u00e7aise" : `bas\u00e9e en ${marque.pays}`}, fond\u00e9e en ${marque.anneeCreation}. Le lieu d'assemblage varie selon les mod\u00e8les et compte directement dans le score environnemental qui conditionne la prime coup de pouce CEE : un m\u00eame mod\u00e8le peut y ouvrir droit ou non selon l'usine qui le produit. Les fiches mod\u00e8le pr\u00e9cisent l'origine retenue pour le calcul.`,
+      answer: `${marque.nom} est une marque ${marque.pays === "France" ? "fran\u00e7aise" : `bas\u00e9e ${prep} ${marque.pays}`}, fond\u00e9e en ${marque.anneeCreation}. Le lieu d'assemblage varie selon les mod\u00e8les et compte directement dans le score environnemental qui conditionne la prime coup de pouce CEE : un m\u00eame mod\u00e8le peut y ouvrir droit ou non selon l'usine qui le produit. Les fiches mod\u00e8le pr\u00e9cisent l'origine retenue pour le calcul.`,
     },
   ];
 }
@@ -101,6 +110,7 @@ export default async function PageMarque({ params }: Props) {
 
   const modelesMarque = getModelesByMarque(marque.slug);
   const faqs = getFaqs(marque, modelesMarque);
+  const neufs = modelesMarque.filter((m) => !m.statut || m.statut === "dispo");
 
   const euro = (n: number) =>
     new Intl.NumberFormat("fr-FR", {
@@ -155,8 +165,9 @@ export default async function PageMarque({ params }: Props) {
           >
             {marque.nom} : {modelesMarque.length} modèle{modelesMarque.length > 1 ? "s" : ""}{" "}
             électrique{modelesMarque.length > 1 ? "s" : ""} référencé
-            {modelesMarque.length > 1 ? "s" : ""}, à partir de{" "}
-            {euro(Math.min(...modelesMarque.map((m) => m.prixBase)))}
+            {modelesMarque.length > 1 ? "s" : ""}
+            {/* « à partir de » ne porte que sur ce qui se vend neuf, pas sur un modèle arrêté */}
+            {neufs.length > 0 ? `, ${neufs.length === modelesMarque.length ? "" : `dont ${neufs.length} en vente neuve, `}à partir de ${euro(Math.min(...neufs.map((m) => m.prixBase)))}` : ", aucun en vente neuve aujourd'hui"}
           </p>
         </header>
 
@@ -168,6 +179,26 @@ export default async function PageMarque({ params }: Props) {
             ))}
           </div>
         </section>
+
+        {/* Essai du 2026-12-19 sur Honda seulement (les autres marques servent de témoin) : chaque modèle en
+            vente neuve est relié à ses duels et à son coût de recharge. À étendre si le CTR progresse. */}
+        {ESSAI_LIENS.includes(marque.slug) && neufs.length > 0 && (
+          <section className="prose" style={{ marginBottom: 32 }}>
+            <h2>Aller plus loin avec chaque modèle en vente</h2>
+            <ul>
+              {neufs.map((m) => (
+                <li key={m.slug}>
+                  <strong>{m.modele}</strong> ({dec(m.batterieKwh)} kWh, {euro(m.prixBase)}) :{" "}
+                  {comparatifs.filter((c) => c.modele1Slug === m.slug || c.modele2Slug === m.slug).map((c) => (
+                    <span key={c.slug}><Link href={`/comparatifs/${c.slug}/`}>{c.titre}</Link>, </span>
+                  ))}
+                  <Link href={`/outils/simulateur-cout-recharge/?modele=${m.slug}`}>coût de recharge</Link>,{" "}
+                  <Link href={`/outils/financement/?modele=${m.slug}`}>financement</Link>.
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* ─── PRÉSENTATION ─────────────────────────────────────── */}
         {/* §21 : bloc citable, construit sur la gamme référencée. */}

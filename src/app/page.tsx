@@ -24,6 +24,7 @@ const BUDGETS = [
   { href: "/modeles/?prix=%3E50000", label: "Plus de 50 000 €" },
   { href: "/categories/suv-electrique/", label: "SUV familial" },
   { href: "/outils/simulateur-aides/", label: "Mes aides à l'achat" },
+  { href: "/recharge/bornes/", label: "Sans prise à domicile" },
   { href: "/categories/sans-permis/", label: "Sans permis" },
   { href: "/categories/utilitaire-electrique/", label: "Utilitaire" },
   { href: "/categories/occasion/", label: "Occasion" },
