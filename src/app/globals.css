@@ -1223,3 +1223,16 @@ select:not([multiple]):not([size]) {
   .accueil-defile { grid-auto-columns: 82%; }
   .grid-comparatifs, .accueil-guides { grid-template-columns: 1fr; }
 }
+
+/* Duel : versions comparées (hypothèses au-dessus du tableau) et note avant le texte */
+.versions-duel-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 720px) { .versions-duel-grille { grid-template-columns: 1fr; } }
+.version-duel { border: 1.5px solid var(--line); border-radius: 16px; padding: 16px; font-size: 14px; min-width: 0; }
+.version-duel-nom { font-family: var(--font-display); font-weight: 800; font-size: 16px; margin: 0 0 8px; }
+.version-duel dl { margin: 0; }
+.version-duel dl > div { display: grid; grid-template-columns: minmax(96px, 36%) 1fr; gap: 8px; padding: 6px 0; border-top: 1px solid var(--line); }
+.version-duel dt { color: var(--muted); font-weight: 600; }
+.version-duel dd { margin: 0; overflow-wrap: anywhere; }
+.version-duel a, .version-duel-suite a { color: var(--accent-deep); text-decoration: underline; }
+.version-duel-suite { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+.prose .note-versions { border-left: 3px solid var(--accent); background: var(--wash); padding: 10px 14px; font-size: 14px; line-height: 1.55; }

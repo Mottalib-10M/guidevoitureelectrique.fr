@@ -26,6 +26,8 @@ export interface Modele {
   modele: string;
   marque: string;
   marqueSlug: string;
+  /** Finition et version exactes auxquelles correspond prixBase, quand elles ont été relevées sur le tarif de la marque. */
+  finition?: string;
   prixBase: number;
   prixOccasion: number | null;
   autonomieWLTP: number;
@@ -86,6 +88,7 @@ const catalogue: Modele[] = [
     modele: "Renault 5 E-Tech",
     marque: "Renault",
     marqueSlug: "renault",
+    finition: "evolution 120 ch « autonomie urbaine »",
     prixBase: 28490,
     prixOccasion: null,
     autonomieWLTP: 312,

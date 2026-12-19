@@ -1,6 +1,8 @@
 import { Fragment } from "react";
 import { fit, TITLE_RANGE, DESC_RANGE } from "@/lib/snippet";
-import { resumeComparatif, plusRapideACharger } from "@/lib/resume-citable";
+import { resumeComparatif, plusRapideACharger, verdictsDuel } from "@/lib/resume-citable";
+import { texteDuel } from "@/lib/texte-duel";
+import { primeMarque, eur } from "@/data/aides-2026";
 import Lexique from "@/components/Lexique";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -19,6 +21,8 @@ export function generateStaticParams() {
 }
 
 type Props = { params: Promise<{ slug: string }> };
+
+const dateFr = (iso: string) => new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 const euro = (n: number) =>
   new Intl.NumberFormat("fr-FR", {
@@ -101,32 +105,6 @@ function arrets700(m: Modele): string {
   const auto = m.autonomieReelle * 0.7;
   const n = Math.max(0, Math.ceil((700 - auto * 0.9) / (auto * 0.7)));
   return `${n} de ≈ ${t} min`;
-}
-
-/** Verdicts tirés des seuls chiffres du tableau : à égalité, « Égalité », jamais un gagnant arbitraire. */
-function verdicts(a: Modele, b: Modele) {
-  // Le chiffre du gagnant vient en premier (testeurs du 2026-12-12 : « 38 min contre 26 min » sous l'Enyaq se lisait à l'envers).
-  const ligne = (lbl: string, va: number, vb: number, plusPetit: boolean, f: (v: number) => string) => {
-    if (va === vb) return { lbl, val: "Égalité", detail: `${f(va)} chacune` };
-    const aGagne = plusPetit ? va < vb : va > vb;
-    return { lbl, val: aGagne ? a.modele : b.modele, detail: `${f(aGagne ? va : vb)} contre ${f(aGagne ? vb : va)}` };
-  };
-  const rapide = plusRapideACharger(a, b);
-  const ta = minutes10a80(a), tb = minutes10a80(b);
-  const gagnantCharge = rapide ?? a;
-  const autre = gagnantCharge === a ? b : a;
-  return [
-    ligne("La moins chère", a.prixBase, b.prixBase, true, euro),
-    ligne("La plus autonome", a.autonomieReelle, b.autonomieReelle, false, (v) => `${v} km réels`),
-    {
-      lbl: "Charge la plus rapide",
-      val: rapide ? rapide.modele : "Égalité",
-      detail: ta !== null && tb !== null
-        ? `≈ ${minutes10a80(gagnantCharge)} min contre ≈ ${minutes10a80(autre)} min, ramenés de 10 à 80 %`
-        : `${gagnantCharge.tempsChargeRapide} contre ${autre.tempsChargeRapide}`,
-    },
-    ligne("Le plus grand coffre", a.coffre, b.coffre, false, (v) => `${v} L`),
-  ];
 }
 
 export default async function PageComparatif({ params }: Props) {
@@ -305,6 +283,50 @@ export default async function PageComparatif({ params }: Props) {
           </div>
         </header>
 
+        {/* ─── VERSIONS COMPARÉES (hypothèses, avant le tableau) ───── */}
+        <section className="versions-duel" aria-labelledby="versions-duel-titre" style={{ marginBottom: 32 }}>
+          <h2 id="versions-duel-titre" style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 20, marginBottom: 8 }}>
+            Versions comparées
+          </h2>
+          <p style={{ fontSize: 14, color: "var(--muted)", lineHeight: 1.5, marginBottom: 12, maxWidth: 760 }}>
+            Tous les chiffres de cette page (tableau, verdict, financement, questions) viennent de ces deux versions, vendues neuves en France.
+            Prix catalogue TTC hors options, avant toute prime. Une donnée que nous n&apos;avons pas relevée est dite « non relevée », jamais devinée.
+          </p>
+          <div className="versions-duel-grille">
+            {[m1, m2].map((m) => {
+              const prime = m.statut === "arrete" ? null : primeMarque(m.slug, "autre");
+              return (
+                <div key={m.slug} className="version-duel" data-version={m.slug}>
+                  <h3 className="version-duel-nom">
+                    {m.modele} {dec(m.batterieKwh)} kWh, {m.puissanceCh} ch
+                  </h3>
+                  <dl>
+                  <div><dt>Version</dt><dd>{m.finition ?? "entrée de gamme (nom de finition non relevé)"}</dd></div>
+                  <div><dt>Batterie</dt><dd>{dec(m.batterieKwh)} kWh (valeur annoncée par la marque, utile ou brute non précisée)</dd></div>
+                  <div><dt>Prix catalogue TTC</dt><dd>{euro(m.prixBase)}{m.statut === "arrete" ? " (dernier prix, modèle arrêté)" : ""}</dd></div>
+                  <div><dt>Exemple après prime</dt><dd>{prime ? `${eur(m.prixBase - prime.montant)} avec la prime de ${eur(prime.montant)} ${prime.detail.replace("pour votre profil", "pour un ménage au-dessus des plafonds de revenus")}` : m.aidesEligible && m.statut !== "arrete" ? "montant de prime non publié par la marque" : "pas de prime coup de pouce CEE"}</dd></div>
+                  <div><dt>Promotion</dt><dd>non relevée</dd></div>
+                  <div><dt>Occasion</dt><dd>{m.prixOccasion ? `autour de ${euro(m.prixOccasion)}` : "cote non relevée"}</dd></div>
+                  <div><dt>Disponibilité</dt><dd>{m.statut === "arrete" ? "plus vendue neuve" : m.statut === "a-venir" ? `à venir${m.sortiePrevue ? ` (${m.sortiePrevue})` : ""}` : "en vente neuve en France"}, modèle lancé en {m.annee}</dd></div>
+                  <div><dt>Relevé</dt><dd>
+                    {dateFr(m.dateMAJ)},{" "}
+                    <a href={m.source} target="_blank" rel="noopener noreferrer">site de {m.marque}</a>
+                  </dd></div>
+                  </dl>
+                  {m.statut !== "arrete" && (
+                    <p className="version-duel-suite">
+                      Même version, mêmes chiffres :{" "}
+                      <Link href={`/outils/financement/?modele=${m.slug}`}>financement</Link>,{" "}
+                      <Link href={`/outils/simulateur-cout-recharge/?modele=${m.slug}`}>coût de recharge</Link>,{" "}
+                      <Link href={`/outils/simulateur-aides/?modele=${m.slug}`}>aides</Link>.
+                    </p>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
         {/* ─── TABLEAU COMPARATIF ──────────────────────────────── */}
         <section style={{ marginBottom: 48 }}>
           <h2
@@ -352,7 +374,7 @@ export default async function PageComparatif({ params }: Props) {
         <div className="encadre-verdict" style={{ marginBottom: 48 }}>
           <h2>Verdict rapide</h2>
           <div className="encadre-verdict-grid">
-            {verdicts(m1, m2).map((v) => (
+            {verdictsDuel(m1, m2).map((v) => (
               <div key={v.lbl} className="encadre-verdict-item">
                 <div className="encadre-verdict-val">{v.val}</div>
                 <div className="encadre-verdict-lbl">{v.lbl}</div>
@@ -401,13 +423,23 @@ export default async function PageComparatif({ params }: Props) {
         <div className="prose">
           {/* §21 : bloc citable, construit sur les chiffres des deux modèles. */}
           <p>{resumeComparatif(m1, m2)}</p>
-          {c.contenu.split("\n\n").map((p, i) => {
+          {/* Le texte parle aussi d'autres versions que celles du tableau : on le dit avant, plutôt que de laisser croire à une contradiction. */}
+          <p className="note-versions">
+            <strong>Avant de lire :</strong>{" "}
+            {`les chiffres du tableau portent sur la version d'entrée de gamme de chaque modèle (${m1.modele} ${dec(m1.batterieKwh)} kWh à ${euro(m1.prixBase)}, ${m2.modele} ${dec(m2.batterieKwh)} kWh à ${euro(m2.prixBase)}), relevés le ${dateFr(m1.dateMAJ)}${m1.dateMAJ === m2.dateMAJ ? "" : ` et le ${dateFr(m2.dateMAJ)}`}. Le texte qui suit cite aussi d'autres batteries, d'autres finitions et des prix observés à sa rédaction, qui n'ont pas tous été relevés à nouveau : quand un chiffre du texte diffère du tableau, il s'agit d'une autre version ou d'un prix plus ancien, et c'est le tableau qui fait foi.`}
+          </p>
+          {texteDuel(c.contenu, m1, m2).split("\n\n").map((p, i) => {
             if (p.startsWith("## ")) {
               return (
                 <h2 key={i}>{p.replace("## ", "")}</h2>
               );
             }
-            return <p key={i}>{p}</p>;
+            // « **Choisissez … si** » s'affichait avec ses astérisques ; listes « - » : une ligne par élément.
+            return (
+              <p key={i} style={p.includes("\n- ") ? { whiteSpace: "pre-line" } : undefined}>
+                {p.split(/\*\*(.+?)\*\*/g).map((t, j) => (j % 2 ? <strong key={j}>{t}</strong> : t))}
+              </p>
+            );
           })}
         </div>
 

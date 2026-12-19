@@ -1,4 +1,10 @@
-import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, eur } from "./aides-2026";
+import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, EXEMPLE_PRIME_RENAULT, eur } from "./aides-2026";
+
+// Autres versions de la Renault 5 citées dans les duels : une seule rédaction, relevée sur renault.fr
+// (page Renault 5 E-Tech électrique, prix affichés prime coup de pouce déduite). À relire avec la fiche.
+const R5_RELEVE = "(renault.fr, relevé du 19 décembre 2026)";
+const R5_TECHNO = "la finition Techno (120 ch, batterie de 40 kWh) est affichée par Renault à partir de 27 270 euros, prime coup de pouce de 3 620 euros déduite";
+const R5_52 = "la batterie de 52 kWh (150 ch) commence en finition iconic cinq, affichée par Renault à partir de 32 270 euros, prime coup de pouce de 3 620 euros déduite";
 
 export interface Comparatif {
   slug: string;
@@ -27,35 +33,35 @@ La Renault 5 E-Tech joue à fond la carte du néo-rétro. Ses lignes reprennent 
 
 La Citroën ë-C3 adopte une approche radicalement différente. Son design est résolument contemporain, avec une silhouette de petit crossover surélevé qui évoque davantage un mini-SUV qu'une citadine classique. À 4,02 m, elle est légèrement plus longue que la R5, ce qui se traduit par un habitacle un peu plus généreux.
 
-## Prix : l'ë-C3 en embuscade
+## Prix : l'ë-C3 nettement moins chère en entrée de gamme
 
-C'est le nerf de la guerre. La Citroën ë-C3 démarre à 23 300 €, soit 1 700 € de moins que la Renault 5 E-Tech (25 000 €). Les deux modèles sont éligibles à la prime coup de pouce CEE, ce qui ramène les prix effectifs à 19 300 € pour l'ë-C3 et 21 000 € pour la R5.
+C'est le nerf de la guerre. En version d'entrée de gamme, la Citroën ë-C3 démarre à {prix:citroen-e-c3} €, soit {ecart:prix} € de moins que la Renault 5 E-Tech ({prix:renault-5-e-tech} €). Ce sont les prix catalogue des deux versions du tableau, avant la prime coup de pouce CEE à laquelle les deux modèles ouvrent droit : son montant dépend de l'offre du vendeur et de vos revenus, il n'est donc pas déduit ici.
 
-Cependant, la comparaison à prix égal (même niveau d'équipement) nuance l'écart. La R5 en finition « évolution » est mieux équipée que l'ë-C3 d'entrée de gamme : écran central plus grand, instrumentation numérique complète, et davantage d'aides à la conduite de série.
+Cependant, ces deux prix d'entrée ne portent pas sur la même voiture : batterie de {kwh:renault-5-e-tech} kWh pour la R5, de {kwh:citroen-e-c3} kWh pour l'ë-C3. La R5 en finition « evolution » est aussi mieux équipée que l'ë-C3 d'entrée de gamme : écran central plus grand, instrumentation numérique complète, et davantage d'aides à la conduite de série. À batterie comparable, il faut regarder l'ë-C3 « autonomie confort » de 44 kWh, plus chère que la version d'entrée ; nous n'en donnons pas le prix ici, faute de l'avoir relevé à la source.
 
-En finition haute, la Renault 5 E-Tech « iconic cinq » s'affiche autour de 33 000 €, tandis que la Citroën ë-C3 « Max » plafonne à environ 27 500 €. L'écart se creuse donc en haut de gamme, où la R5 propose un niveau d'équipement et de personnalisation supérieur (toit bicolore, inserts colorés, système openR link).
+En haut de gamme, l'écart se creuse : chez Renault, ${R5_52} ${R5_RELEVE}. La R5 y propose un niveau d'équipement et de personnalisation supérieur (toit bicolore, inserts colorés, système openR link). Le prix de la Citroën ë-C3 « Max » n'a pas été relevé à la source : il n'est pas repris ici.
 
-## Autonomie et batterie : avantage Renault
+## Autonomie et batterie : avantage Renault dans les versions comparées
 
-La Renault 5 E-Tech embarque une batterie de 52 kWh sur la plateforme AmpR Small, offrant 400 km d'autonomie WLTP. En conditions réelles, comptez environ 320 km en cycle mixte, une valeur très correcte pour une citadine.
+Dans la version du tableau, la Renault 5 E-Tech embarque une batterie de {kwh:renault-5-e-tech} kWh sur la plateforme AmpR Small, pour {wltp:renault-5-e-tech} km d'autonomie WLTP. En conditions réelles, comptez environ {reelle:renault-5-e-tech} km en cycle mixte, une valeur correcte pour une citadine. Avec la batterie de 52 kWh, proposée sur les finitions hautes, Renault annonce jusqu'à 430 km WLTP ${R5_RELEVE}.
 
-La Citroën ë-C3 se contente d'une batterie de 44 kWh sur la plateforme Smart Car, pour 320 km WLTP et environ 260 km réels. C'est suffisant pour un usage urbain et périurbain quotidien (la moyenne française est de 30 km/jour), mais cela peut poser question pour les trajets plus longs.
+La Citroën ë-C3 d'entrée de gamme se contente d'une batterie de {kwh:citroen-e-c3} kWh sur la plateforme Smart Car, pour {wltp:citroen-e-c3} km WLTP et environ {reelle:citroen-e-c3} km réels. C'est suffisant pour un usage urbain et périurbain quotidien (la moyenne française est de 30 km/jour), mais cela pose question pour les trajets plus longs. La version « autonomie confort » de 44 kWh va plus loin ; ses chiffres ne sont pas ceux du tableau.
 
-La différence de 60 km d'autonomie réelle (320 vs 260 km) peut sembler modeste sur le papier, mais elle fait une vraie différence en hiver (perte de 20-30 % d'autonomie par temps froid) ou sur les trajets combinant ville et route.
+La différence de {ecart:reelle} km d'autonomie réelle ({reelle:renault-5-e-tech} contre {reelle:citroen-e-c3} km) pèse au quotidien, et plus encore en hiver (perte de 20-30 % d'autonomie par temps froid) ou sur les trajets combinant ville et route.
 
-## Recharge : match nul sur le rapide
+## Recharge : deux versions d'entrée très différentes sur borne rapide
 
-Les deux modèles acceptent la charge rapide DC jusqu'à 100 kW, ce qui est le standard du segment en 2026. En pratique :
-- Renault 5 E-Tech : 30 min de 15 à 80 % (récupération d'environ 200 km)
-- Citroën ë-C3 : 26 min de 20 à 80 % (récupération d'environ 160 km)
+Sur borne rapide, les deux versions du tableau ne jouent pas dans la même catégorie : la R5 accepte jusqu'à {kw:renault-5-e-tech} kW en courant continu, l'ë-C3 d'entrée de gamme {kw:citroen-e-c3} kW. Temps annoncés par les marques :
+- Renault 5 E-Tech : {tcr:renault-5-e-tech}
+- Citroën ë-C3 : {tcr:citroen-e-c3}
 
-L'ë-C3 est légèrement plus rapide en pourcentage grâce à sa batterie plus petite, mais la R5 récupère davantage de kilomètres en valeur absolue.
+Les plages annoncées ne sont pas les mêmes : le tableau ci-dessus ramène les deux temps à la même plage de 10 à 80 % pour les comparer. Les versions à plus grande batterie des deux modèles acceptent une puissance supérieure : voyez la fiche de chaque modèle.
 
-En charge AC sur borne ou wallbox, la R5 est plus rapide grâce à son chargeur embarqué de 11 kW (3h45 de 10 à 100 %) contre 11 kW également pour l'ë-C3 (4h10 de 0 à 100 %).
+En charge AC sur borne ou wallbox, comptez {tac:renault-5-e-tech} pour la R5 et {tac:citroen-e-c3} pour l'ë-C3.
 
-## Habitabilité et coffre : léger avantage ë-C3
+## Habitabilité et coffre : deux citadines très proches
 
-Le coffre de la Renault 5 E-Tech est de 326 litres, contre 310 litres pour la Citroën ë-C3. La différence est marginale et les deux sont dans la norme du segment. La R5 propose une banquette rabattable en 60/40.
+Le coffre de la Renault 5 E-Tech est de {coffre:renault-5-e-tech} litres, contre 310 litres pour la Citroën ë-C3. La différence est marginale et les deux sont dans la norme du segment. La R5 propose une banquette rabattable en 60/40.
 
 Côté habitabilité arrière, la Citroën ë-C3 tire son épingle du jeu grâce à sa hauteur de pavillon plus généreuse (effet crossover). Les passagers arrière disposent d'un peu plus d'espace à la tête, tandis que l'espace aux jambes est comparable.
 
@@ -81,9 +87,9 @@ La fabrication française de la R5 peut constituer un argument pour les acheteur
 
 **Choisissez la Renault 5 E-Tech si** vous privilégiez l'autonomie, la technologie embarquée, le plaisir de conduite et un design iconique. C'est le meilleur choix pour ceux qui roulent régulièrement au-delà du strict périmètre urbain et qui veulent une expérience connectée complète.
 
-**Choisissez la Citroën ë-C3 si** votre priorité est le budget. À 23 300 € au prix catalogue, avant la prime coup de pouce CEE, c'est tout simplement la citadine électrique la moins chère produite en Europe. Son confort de suspension Citroën est un vrai atout, et son autonomie de 260 km réels suffit largement pour un usage quotidien urbain et périurbain.
+**Choisissez la Citroën ë-C3 si** votre priorité est le budget. À {prix:citroen-e-c3} € au prix catalogue, avant la prime coup de pouce CEE, c'est l'une des citadines électriques les moins chères produites en Europe. Son confort de suspension Citroën est un vrai atout, et son autonomie de {reelle:citroen-e-c3} km réels convient à un usage quotidien urbain et périurbain, moins aux longs trajets.
 
-Au final, les deux modèles illustrent parfaitement la démocratisation de la voiture électrique en France. Qu'on choisisse la R5 ou l'ë-C3, on roule en électrique pour moins de 25 000 € (avant aides), avec des performances et un confort parfaitement adaptés à l'usage quotidien de la majorité des automobilistes français.`,
+Au final, les deux modèles illustrent la démocratisation de la voiture électrique en France. Qu'on choisisse la R5 ({prix:renault-5-e-tech} €) ou l'ë-C3 ({prix:citroen-e-c3} €), ces prix s'entendent avant aides et pour les versions d'entrée de gamme ; les performances et le confort sont adaptés à l'usage quotidien de la majorité des automobilistes français.`,
   },
 {
     slug: "renault-5-e-tech-vs-peugeot-e-208",
@@ -100,27 +106,27 @@ La Peugeot e-208, quant à elle, adopte un design plus conventionnel mais non mo
 
 ## Prix et positionnement
 
-Le positionnement tarifaire constitue l'un des critères les plus déterminants dans le choix entre ces deux citadines électriques françaises. La Renault 5 E-Tech démarre à environ 25 000 euros dans sa version d'entrée de gamme équipée de la batterie de 40 kWh, ce qui en fait une proposition particulièrement agressive sur le marché. La prime coup de pouce CEE, dont le montant dépend de l'offre retenue et des revenus du ménage, vient en déduction pour les acheteurs éligibles. La finition intermédiaire Techno, recommandée pour son rapport équipement-prix, se situe autour de 28 000 euros avec la batterie de 52 kWh.
+Le positionnement tarifaire constitue l'un des critères les plus déterminants dans le choix entre ces deux citadines électriques françaises. La Renault 5 E-Tech démarre à {prix:renault-5-e-tech} euros dans sa version d'entrée de gamme équipée de la batterie de {kwh:renault-5-e-tech} kWh, ce qui en fait une proposition particulièrement agressive sur le marché. La prime coup de pouce CEE, dont le montant dépend de l'offre retenue et des revenus du ménage, vient en déduction pour les acheteurs éligibles. La finition intermédiaire Techno, recommandée pour son rapport équipement-prix, garde la batterie de 40 kWh : ${R5_TECHNO} ; ${R5_52} ${R5_RELEVE}.
 
 La Peugeot e-208 affiche un tarif de départ légèrement supérieur, aux alentours de 27 500 euros en finition Active, au prix catalogue. Pour accéder à une dotation comparable à la R5 Techno, il faut opter pour la finition Allure ou GT, ce qui pousse le budget entre 30 000 et 35 000 euros. Malgré cet écart, la e-208 justifie en partie cette différence par une plateforme éprouvée et un réseau après-vente Peugeot extrêmement dense. Le coût total de possession sur cinq ans, incluant l'assurance, l'entretien et la consommation électrique, reste néanmoins assez comparable entre les deux modèles.
 
 ## Autonomie et batterie
 
-L'autonomie demeure le nerf de la guerre pour tout véhicule électrique, et ces deux citadines se livrent ici un duel serré. La Renault 5 E-Tech est proposée avec deux tailles de batterie : une version 40 kWh offrant environ 300 kilomètres d'autonomie WLTP, et une version 52 kWh qui repousse cette limite à environ 400 kilomètres. Ces chiffres, bien entendu, varient en fonction de la température extérieure, du style de conduite et de l'utilisation du chauffage ou de la climatisation. En conditions hivernales réelles, il faut compter une réduction de 20 à 30 pour cent par rapport aux valeurs annoncées.
+L'autonomie demeure le nerf de la guerre pour tout véhicule électrique, et ces deux citadines se livrent ici un duel serré. La Renault 5 E-Tech est proposée avec deux tailles de batterie : une version {kwh:renault-5-e-tech} kWh offrant {wltp:renault-5-e-tech} kilomètres d'autonomie WLTP, et une version 52 kWh qui repousse cette limite jusqu'à 430 kilomètres selon Renault. Ces chiffres, bien entendu, varient en fonction de la température extérieure, du style de conduite et de l'utilisation du chauffage ou de la climatisation. En conditions hivernales réelles, il faut compter une réduction de 20 à 30 pour cent par rapport aux valeurs annoncées.
 
 La Peugeot e-208 embarque une batterie de 50 kWh dans sa version restylée de 2025, promettant jusqu'à 400 kilomètres d'autonomie en cycle WLTP. En usage urbain pur, la e-208 peut même dépasser cette valeur grâce à une consommation contenue en ville. Toutefois, sur autoroute à 130 km/h, l'autonomie chute significativement aux alentours de 250 à 280 kilomètres. La Renault 5 en version 52 kWh affiche un comportement similaire. L'avantage de la R5 réside dans sa plateforme AmpR Small, spécifiquement conçue pour l'électrique, ce qui optimise l'intégration de la batterie et la gestion thermique. La e-208, bien que performante, repose sur la plateforme CMP qui accueille aussi des motorisations thermiques, un compromis qui limite marginalement l'optimisation.
 
 ## Recharge
 
-En matière de recharge, la Renault 5 E-Tech marque des points significatifs. Grâce à son architecture 400 volts et un chargeur embarqué de 11 kW en courant alternatif, elle accepte la charge rapide en courant continu jusqu'à 100 kW. Dans ces conditions, un passage de 15 à 80 pour cent de batterie s'effectue en environ 30 minutes sur la version 52 kWh. Sur une prise domestique renforcée, comptez une nuit complète pour une recharge intégrale, tandis qu'une wallbox de 7 kW permet de récupérer l'intégralité de la batterie en sept heures environ. Renault propose en outre la fonctionnalité Vehicle-to-Load (V2L) sur certaines finitions, permettant d'alimenter des appareils électriques externes depuis la batterie du véhicule.
+En matière de recharge, la Renault 5 E-Tech marque des points significatifs. Grâce à son architecture 400 volts et un chargeur embarqué de 11 kW en courant alternatif, elle accepte la charge rapide en courant continu jusqu'à {kw:renault-5-e-tech} kW avec la batterie de {kwh:renault-5-e-tech} kWh du tableau (100 kW avec celle de 52 kWh). Dans ces conditions, un passage de 15 à 80 pour cent de batterie s'effectue en environ 30 minutes sur la version 52 kWh. Sur une prise domestique renforcée, comptez une nuit complète pour une recharge intégrale, tandis qu'une wallbox de 7 kW permet de récupérer l'intégralité de la batterie en sept heures environ. Renault propose en outre la fonctionnalité Vehicle-to-Load (V2L) sur certaines finitions, permettant d'alimenter des appareils électriques externes depuis la batterie du véhicule.
 
-La Peugeot e-208 restylée accepte également la charge rapide jusqu'à 100 kW en courant continu et dispose d'un chargeur embarqué de 11 kW en courant alternatif. Les temps de recharge sont donc très proches de ceux de la Renault 5. La différence se joue sur les détails : la courbe de charge de la R5, grâce à la gestion thermique active de la batterie, reste plus stable et linéaire, tandis que celle de la e-208 a tendance à réduire la puissance plus tôt lors des sessions de charge rapide. Pour les trajets quotidiens avec recharge nocturne à domicile, cette distinction n'a toutefois aucune incidence pratique. Les deux véhicules sont compatibles avec l'ensemble des réseaux de bornes publiques en France, y compris Ionity, TotalEnergies et Fastned.
+La Peugeot e-208 restylée accepte également la charge rapide jusqu'à {kw:peugeot-e-208} kW en courant continu et dispose d'un chargeur embarqué de 11 kW en courant alternatif. Les temps de recharge sont donc très proches de ceux de la Renault 5. La différence se joue sur les détails : la courbe de charge de la R5, grâce à la gestion thermique active de la batterie, reste plus stable et linéaire, tandis que celle de la e-208 a tendance à réduire la puissance plus tôt lors des sessions de charge rapide. Pour les trajets quotidiens avec recharge nocturne à domicile, cette distinction n'a toutefois aucune incidence pratique. Les deux véhicules sont compatibles avec l'ensemble des réseaux de bornes publiques en France, y compris Ionity, TotalEnergies et Fastned.
 
 ## Habitabilité et coffre
 
 L'habitabilité intérieure constitue un point de différenciation notable entre ces deux citadines. La Renault 5 E-Tech, malgré ses dimensions contenues, offre un espace étonnamment généreux pour les passagers avant grâce à un empattement de 2,54 mètres. Le tableau de bord, d'inspiration rétro avec ses matériaux colorés et ses formes arrondies, crée une ambiance chaleureuse et originale. En revanche, l'espace aux places arrière reste limité pour les adultes de grande taille, avec une garde au toit réduite et un espace aux genoux tout juste suffisant. Le coffre affiche un volume de 277 litres, correct pour le segment mais inférieur à celui de la e-208.
 
-La Peugeot e-208 profite de ses 14 centimètres supplémentaires en longueur pour offrir un coffre de 309 litres, un avantage concret au quotidien pour les courses ou un bagage de week-end. L'habitacle arbore le fameux i-Cockpit de Peugeot avec son petit volant et ses compteurs en position haute, un agencement qui divise mais qui séduit de nombreux conducteurs. L'espace aux places arrière est comparable à celui de la R5, c'est-à-dire acceptable pour deux adultes de taille moyenne mais inadapté à de longs trajets à quatre ou cinq occupants. La qualité des matériaux dans l'habitacle de la e-208 est globalement satisfaisante, avec cependant quelques plastiques durs dans les parties basses des portières.
+La Peugeot e-208 profite de ses 14 centimètres supplémentaires en longueur pour offrir un coffre de {coffre:peugeot-e-208} litres, un avantage concret au quotidien pour les courses ou un bagage de week-end. L'habitacle arbore le fameux i-Cockpit de Peugeot avec son petit volant et ses compteurs en position haute, un agencement qui divise mais qui séduit de nombreux conducteurs. L'espace aux places arrière est comparable à celui de la R5, c'est-à-dire acceptable pour deux adultes de taille moyenne mais inadapté à de longs trajets à quatre ou cinq occupants. La qualité des matériaux dans l'habitacle de la e-208 est globalement satisfaisante, avec cependant quelques plastiques durs dans les parties basses des portières.
 
 ## Technologie et multimédia
 
@@ -161,21 +167,21 @@ La MG4, en revanche, adopte un gabarit nettement plus imposant avec ses 4,29 mè
 
 ## Prix et positionnement
 
-L'un des atouts majeurs de la MG4 réside dans son positionnement tarifaire agressif. Proposée à partir d'environ 22 000 euros dans sa version Standard de 51 kWh, elle offre un rapport prestations-prix difficilement égalable sur le marché européen. La version Comfort avec batterie de 64 kWh se négocie autour de 27 000 euros, tandis que la version Luxury avec 77 kWh dépasse les 32 000 euros. Ces tarifs incluent déjà un niveau d'équipement généreux, avec climatisation automatique, écran tactile et aide à la conduite de série.
+L'un des atouts majeurs de la MG4 réside dans son positionnement tarifaire agressif. Proposée à partir d'environ 22 000 euros dans sa version Standard de 51 kWh, elle offre un rapport prestations-prix difficilement égalable sur le marché européen. La version Comfort avec batterie de {kwh:mg4} kWh se négocie autour de 27 000 euros, tandis que la version Luxury avec 77 kWh dépasse les 32 000 euros. Ces tarifs incluent déjà un niveau d'équipement généreux, avec climatisation automatique, écran tactile et aide à la conduite de série.
 
-La Renault 5 E-Tech affiche un prix de départ d'environ 25 000 euros en version 40 kWh, et grimpe à environ 28 000 euros pour la version 52 kWh en finition Techno. À première vue, la MG4 apparaît donc moins chère à prestations équivalentes, surtout si l'on compare la MG4 64 kWh à la R5 52 kWh. Toutefois, l'éligibilité à la prime coup de pouce CEE peut rebattre les cartes : la R5, fabriquée en France, y ouvre droit, tandis que la MG4, assemblée en Chine, en est exclue faute de score environnemental suffisant. Le calcul final dépend donc fortement des aides applicables au moment de l'achat.
+La Renault 5 E-Tech affiche un prix de départ de {prix:renault-5-e-tech} euros en version {kwh:renault-5-e-tech} kWh ; ${R5_52} ${R5_RELEVE}. À première vue, la MG4 apparaît donc moins chère à prestations équivalentes, surtout si l'on compare la MG4 {kwh:mg4} kWh à la R5 52 kWh. Toutefois, l'éligibilité à la prime coup de pouce CEE peut rebattre les cartes : la R5, fabriquée en France, y ouvre droit, tandis que la MG4, assemblée en Chine, en est exclue faute de score environnemental suffisant. Le calcul final dépend donc fortement des aides applicables au moment de l'achat.
 
 ## Autonomie et batterie
 
-L'autonomie est un domaine où la MG4 dispose d'un avantage structurel grâce à sa gamme de batteries plus étendue. La version Standard de 51 kWh offre environ 350 kilomètres WLTP, la version Comfort de 64 kWh monte à 450 kilomètres, et la version Extended Range de 77 kWh culmine à plus de 520 kilomètres. Ces valeurs placent la MG4 parmi les références du segment en matière d'endurance routière. En conditions réelles mixtes, la version 64 kWh parcourt confortablement 350 à 380 kilomètres entre deux recharges.
+L'autonomie est un domaine où la MG4 dispose d'un avantage structurel grâce à sa gamme de batteries plus étendue. La version Standard de 51 kWh offre environ 350 kilomètres WLTP, la version Comfort de {kwh:mg4} kWh monte à 450 kilomètres, et la version Extended Range de 77 kWh culmine à plus de 520 kilomètres. Ces valeurs placent la MG4 parmi les références du segment en matière d'endurance routière. En conditions réelles mixtes, la version {kwh:mg4} kWh parcourt confortablement 350 à 380 kilomètres entre deux recharges.
 
-La Renault 5 E-Tech propose deux options de batterie : 40 kWh pour environ 300 kilomètres WLTP et 52 kWh pour environ 400 kilomètres. Ces chiffres sont honorables pour une citadine mais restent inférieurs aux meilleures versions de la MG4. Pour un usage exclusivement urbain et périurbain, la R5 en version 52 kWh suffit amplement, avec des recharges hebdomadaires pour la plupart des utilisateurs. Cependant, pour les conducteurs qui effectuent régulièrement des trajets interurbains ou autoroutiers, la MG4 en version 64 ou 77 kWh offre une sérénité supplémentaire grâce à son rayon d'action élargi. La chimie de batterie LFP sur les versions d'entrée de gamme de la MG4 apporte en outre une durabilité accrue sur le long terme.
+La Renault 5 E-Tech propose deux options de batterie : {kwh:renault-5-e-tech} kWh pour {wltp:renault-5-e-tech} kilomètres WLTP et 52 kWh pour un maximum de 430 kilomètres selon Renault. Ces chiffres sont honorables pour une citadine mais restent inférieurs aux meilleures versions de la MG4. Pour un usage exclusivement urbain et périurbain, la R5 en version 52 kWh suffit amplement, avec des recharges hebdomadaires pour la plupart des utilisateurs. Cependant, pour les conducteurs qui effectuent régulièrement des trajets interurbains ou autoroutiers, la MG4 en version 64 ou 77 kWh offre une sérénité supplémentaire grâce à son rayon d'action élargi. La chimie de batterie LFP sur les versions d'entrée de gamme de la MG4 apporte en outre une durabilité accrue sur le long terme.
 
 ## Recharge
 
-Les deux véhicules adoptent une architecture électrique 400 volts, ce qui les place au même niveau technologique en matière de recharge. La Renault 5 E-Tech accepte la charge rapide en courant continu jusqu'à 100 kW, permettant un passage de 15 à 80 pour cent en une trentaine de minutes sur la version 52 kWh. Le chargeur embarqué de 11 kW en courant alternatif assure une recharge complète en cinq à sept heures sur wallbox domestique, un scénario parfaitement adapté à la recharge nocturne.
+Les deux véhicules adoptent une architecture électrique 400 volts, ce qui les place au même niveau technologique en matière de recharge. La Renault 5 E-Tech accepte la charge rapide en courant continu jusqu'à {kw:renault-5-e-tech} kW avec la batterie de {kwh:renault-5-e-tech} kWh du tableau (100 kW avec celle de 52 kWh), permettant un passage de 15 à 80 pour cent en une trentaine de minutes sur la version 52 kWh. Le chargeur embarqué de 11 kW en courant alternatif assure une recharge complète en cinq à sept heures sur wallbox domestique, un scénario parfaitement adapté à la recharge nocturne.
 
-La MG4 affiche une puissance de charge rapide maximale de 135 kW sur les versions 64 et 77 kWh, ce qui lui confère un léger avantage pour les arrêts rapides sur autoroute. Le passage de 10 à 80 pour cent s'effectue en environ 26 minutes dans les meilleures conditions. En revanche, le chargeur embarqué en courant alternatif est limité à 11 kW sur les versions Comfort et Luxury, identique à celui de la R5. La MG4 Standard en 51 kWh est toutefois bridée à 7 kW en AC sur certains marchés, ce qui allonge considérablement le temps de charge à domicile. La gestion thermique de la batterie est efficace sur les deux modèles, mais la R5 bénéficie du savoir-faire de Renault acquis avec la Mégane E-Tech et le Scénic E-Tech.
+La MG4 affiche une puissance de charge rapide maximale de {kw:mg4} kW sur les versions 64 et 77 kWh, ce qui lui confère un léger avantage pour les arrêts rapides sur autoroute. Le passage de 10 à 80 pour cent s'effectue en environ 26 minutes dans les meilleures conditions. En revanche, le chargeur embarqué en courant alternatif est limité à 11 kW sur les versions Comfort et Luxury, identique à celui de la R5. La MG4 Standard en 51 kWh est toutefois bridée à 7 kW en AC sur certains marchés, ce qui allonge considérablement le temps de charge à domicile. La gestion thermique de la batterie est efficace sur les deux modèles, mais la R5 bénéficie du savoir-faire de Renault acquis avec la Mégane E-Tech et le Scénic E-Tech.
 
 ## Habitabilité et coffre
 
@@ -224,17 +230,17 @@ La BYD Dolphin Surf, anciennement connue sous le nom de BYD Dolphin, a été reb
 
 La bataille tarifaire entre ces deux modèles est particulièrement intéressante. La BYD Dolphin Surf attaque le marché français à partir d'environ 24 000 euros en version Active de 44,9 kWh, un prix extrêmement compétitif pour un véhicule de cette taille et de cette dotation. La version Comfort de 60,4 kWh se négocie autour de 28 000 euros, offrant un rapport contenu-prix remarquable. BYD compense ses marges réduites par des volumes de production colossaux en Chine.
 
-La Renault 5 E-Tech démarre à environ 25 000 euros pour la version 40 kWh et atteint 28 000 euros pour la version 52 kWh en finition Techno. Les tarifs sont donc très proches entre les deux modèles à capacité de batterie comparable. Mais la véritable différence se fait sur le terrain des aides : la R5, assemblée en France, ouvre droit à la prime coup de pouce CEE, tandis que la Dolphin Surf, produite en Chine, en est exclue faute de score environnemental suffisant. En 2026, la surtaxe européenne sur les véhicules électriques chinois et l'absence de prime CEE pèsent sur le prix réel de la BYD. Ce contexte réglementaire mouvant rend la comparaison tarifaire délicate et susceptible d'évoluer rapidement.
+La Renault 5 E-Tech démarre à {prix:renault-5-e-tech} euros pour la version {kwh:renault-5-e-tech} kWh ; ${R5_52} ${R5_RELEVE}. Les tarifs sont donc très proches entre les deux modèles à capacité de batterie comparable. Mais la véritable différence se fait sur le terrain des aides : la R5, assemblée en France, ouvre droit à la prime coup de pouce CEE, tandis que la Dolphin Surf, produite en Chine, en est exclue faute de score environnemental suffisant. En 2026, la surtaxe européenne sur les véhicules électriques chinois et l'absence de prime CEE pèsent sur le prix réel de la BYD. Ce contexte réglementaire mouvant rend la comparaison tarifaire délicate et susceptible d'évoluer rapidement.
 
 ## Autonomie et batterie
 
 L'autonomie est un domaine où BYD excelle grâce à son expertise en batteries. En tant que fabricant de batteries avant d'être constructeur automobile, BYD maîtrise l'ensemble de la chaîne de valeur, de la cellule au pack complet. La Dolphin Surf en version 60,4 kWh promet environ 427 kilomètres WLTP grâce à sa batterie Blade LFP (Lithium Fer Phosphate), une technologie réputée pour sa sécurité, sa longévité et sa résistance aux cycles de charge. La version 44,9 kWh offre environ 310 kilomètres, suffisants pour un usage quotidien standard.
 
-La Renault 5 E-Tech répond avec sa batterie de 52 kWh et ses 400 kilomètres WLTP, un chiffre très proche de celui de la Dolphin Surf. La version 40 kWh, avec 300 kilomètres d'autonomie, se situe légèrement en retrait de la BYD d'entrée de gamme. La technologie de batterie NMC (Nickel Manganèse Cobalt) utilisée par Renault offre une densité énergétique supérieure à poids égal, mais les batteries LFP de BYD compensent par une durabilité accrue et un coût de production inférieur. En conditions hivernales, les deux modèles subissent une perte d'autonomie comparable de 20 à 30 pour cent, le préconditionnement thermique de la batterie étant disponible sur les deux véhicules pour optimiser la recharge par temps froid.
+La Renault 5 E-Tech répond avec sa batterie de 52 kWh et ses 430 kilomètres WLTP au mieux selon Renault, un chiffre très proche de celui de la Dolphin Surf. La version {kwh:renault-5-e-tech} kWh, avec {wltp:renault-5-e-tech} kilomètres d'autonomie WLTP, se situe légèrement en retrait de la BYD d'entrée de gamme. La technologie de batterie NMC (Nickel Manganèse Cobalt) utilisée par Renault offre une densité énergétique supérieure à poids égal, mais les batteries LFP de BYD compensent par une durabilité accrue et un coût de production inférieur. En conditions hivernales, les deux modèles subissent une perte d'autonomie comparable de 20 à 30 pour cent, le préconditionnement thermique de la batterie étant disponible sur les deux véhicules pour optimiser la recharge par temps froid.
 
 ## Recharge
 
-En matière de recharge rapide, la Renault 5 E-Tech accepte une puissance maximale de 100 kW en courant continu, ce qui permet un passage de 15 à 80 pour cent en environ 30 minutes. Ce débit est tout à fait honorable pour une citadine et convient parfaitement aux arrêts sur les aires de repos lors de trajets occasionnels. Le chargeur embarqué de 11 kW en courant alternatif autorise une recharge complète en une nuit sur wallbox domestique.
+En matière de recharge rapide, la Renault 5 E-Tech accepte une puissance maximale de {kw:renault-5-e-tech} kW avec la batterie de {kwh:renault-5-e-tech} kWh du tableau (100 kW avec celle de 52 kWh) en courant continu, ce qui permet un passage de 15 à 80 pour cent en environ 30 minutes. Ce débit est tout à fait honorable pour une citadine et convient parfaitement aux arrêts sur les aires de repos lors de trajets occasionnels. Le chargeur embarqué de 11 kW en courant alternatif autorise une recharge complète en une nuit sur wallbox domestique.
 
 La BYD Dolphin Surf se montre légèrement en retrait en charge rapide avec une puissance maximale de 88 kW en courant continu sur la version 60,4 kWh. Le temps de charge de 30 à 80 pour cent est annoncé à environ 29 minutes, mais la puissance crête est maintenue sur une plage plus courte que celle de la R5. Le chargeur embarqué est limité à 7 kW en courant alternatif de série, ce qui allonge la recharge nocturne à environ neuf heures pour une charge complète de la batterie de 60,4 kWh. Une option à 11 kW est disponible sur certaines finitions mais n'est pas systématique. Pour les utilisateurs qui rechargent principalement à domicile avec une wallbox, ce point mérite attention car il conditionne la durée de la fenêtre de recharge nocturne.
 
@@ -301,9 +307,9 @@ La Dacia Spring est nettement plus limitée sur ce plan. La puissance de charge 
 
 ## Habitabilité et coffre
 
-L'espace intérieur est un point fort de la Citroën ë-C3 par rapport à la Spring. Avec un empattement de 2,54 mètres et une largeur de 1,76 mètre, la ë-C3 offre un habitacle lumineux et aéré, avec un espace aux genoux correct aux places arrière pour deux adultes de taille moyenne. Le coffre de 310 litres est l'un des plus généreux du segment des citadines électriques abordables, permettant d'y loger aisément deux valises cabine ou des courses hebdomadaires volumineuses. La banquette arrière se rabat pour étendre l'espace de chargement en cas de besoin.
+L'espace intérieur est un point fort de la Citroën ë-C3 par rapport à la Spring. Avec un empattement de 2,54 mètres et une largeur de 1,76 mètre, la ë-C3 offre un habitacle lumineux et aéré, avec un espace aux genoux correct aux places arrière pour deux adultes de taille moyenne. Le coffre de {coffre:citroen-e-c3} litres est l'un des plus généreux du segment des citadines électriques abordables, permettant d'y loger aisément deux valises cabine ou des courses hebdomadaires volumineuses. La banquette arrière se rabat pour étendre l'espace de chargement en cas de besoin.
 
-La Dacia Spring, avec ses 3,85 mètres de longueur et son empattement de 2,42 mètres, propose un habitacle plus étriqué. Les places arrière sont réservées aux enfants ou à des trajets courts pour des adultes de petite stature. Le coffre de 337 litres est étonnamment comparable à celui de la ë-C3, un exploit compte tenu des dimensions extérieures réduites de la Spring. L'ambiance intérieure est spartiate mais honnête, avec des plastiques durs omniprésents mais un assemblage correct. La ë-C3, en comparaison, propose des matériaux plus agréables au toucher, des inserts décoratifs et un volant gainé de cuir sur les finitions hautes. L'impression de qualité est nettement supérieure à bord de la Citroën, même si les deux véhicules restent en dessous des standards des citadines premium.
+La Dacia Spring, avec ses 3,85 mètres de longueur et son empattement de 2,42 mètres, propose un habitacle plus étriqué. Les places arrière sont réservées aux enfants ou à des trajets courts pour des adultes de petite stature. Le coffre de {coffre:dacia-spring} litres est étonnamment comparable à celui de la ë-C3, un exploit compte tenu des dimensions extérieures réduites de la Spring. L'ambiance intérieure est spartiate mais honnête, avec des plastiques durs omniprésents mais un assemblage correct. La ë-C3, en comparaison, propose des matériaux plus agréables au toucher, des inserts décoratifs et un volant gainé de cuir sur les finitions hautes. L'impression de qualité est nettement supérieure à bord de la Citroën, même si les deux véhicules restent en dessous des standards des citadines premium.
 
 ## Technologie et multimédia
 
@@ -352,7 +358,7 @@ La Citroën ë-C3 affiche un tarif de départ d'environ 23 300 euros, soit envi
 
 La Citroën ë-C3 embarque une batterie LFP de 44 kWh développée par CATL, offrant une autonomie WLTP d'environ 320 kilomètres. Cette combinaison de capacité et d'efficience énergétique est particulièrement adaptée aux besoins quotidiens de la majorité des conducteurs urbains et périurbains, avec une recharge nécessaire seulement une à deux fois par semaine pour un usage moyen de 40 kilomètres par jour. La chimie LFP garantit en outre une excellente longévité de la batterie, avec une capacité maintenue au-dessus de 80 pour cent après 3 000 cycles de charge complets.
 
-La Leapmotor T03 dispose d'une batterie de 37,3 kWh offrant environ 265 kilomètres d'autonomie WLTP. Ce chiffre est honorable compte tenu du format miniature du véhicule et de son prix plancher. En usage urbain réel, la T03 peut atteindre 230 à 250 kilomètres entre deux recharges, un rayon d'action suffisant pour la majorité des déplacements quotidiens mais qui peut devenir contraignant lors des journées chargées en rendez-vous dispersés dans une grande agglomération. L'écart d'environ 55 kilomètres d'autonomie WLTP en faveur de la ë-C3 peut sembler modeste sur le papier, mais il représente une marge de confort appréciable au quotidien, surtout en hiver lorsque les batteries perdent une partie de leur capacité.
+La Leapmotor T03 dispose d'une batterie de {kwh:leapmotor-t03} kWh offrant environ 265 kilomètres d'autonomie WLTP. Ce chiffre est honorable compte tenu du format miniature du véhicule et de son prix plancher. En usage urbain réel, la T03 peut atteindre 230 à 250 kilomètres entre deux recharges, un rayon d'action suffisant pour la majorité des déplacements quotidiens mais qui peut devenir contraignant lors des journées chargées en rendez-vous dispersés dans une grande agglomération. L'écart d'environ 55 kilomètres d'autonomie WLTP en faveur de la ë-C3 peut sembler modeste sur le papier, mais il représente une marge de confort appréciable au quotidien, surtout en hiver lorsque les batteries perdent une partie de leur capacité.
 
 ## Recharge
 
@@ -364,7 +370,7 @@ La Leapmotor T03 est limitée à une puissance de charge rapide de 48 kW en cour
 
 Malgré ses dimensions compactes, la Leapmotor T03 fait preuve d'une habitabilité intérieure surprenante. L'empattement de 2,40 mètres est exploité au maximum grâce à un plancher plat et une architecture électrique qui libère de l'espace sous le capot. Les places avant sont correctement dimensionnées, avec des réglages de siège suffisants pour accueillir des conducteurs jusqu'à 1,85 mètre. Les places arrière, en revanche, sont étroites et davantage adaptées aux enfants ou aux trajets courts. Le coffre de 210 litres est le point faible de la T03, limitant sérieusement les possibilités de chargement.
 
-La Citroën ë-C3, forte de ses 40 centimètres supplémentaires, offre un espace intérieur nettement plus généreux. Le coffre de 310 litres représente un gain de 100 litres par rapport à la T03, une différence qui se ressent concrètement au quotidien lors du chargement des courses ou d'une poussette. L'espace aux places arrière est plus accueillant, permettant à deux adultes de voyager correctement sur des distances moyennes. La qualité de l'aménagement intérieur est également supérieure dans la ë-C3, avec des matériaux plus agréables et une ergonomie mieux pensée. La T03, malgré un effort louable pour maximiser l'espace dans un format minimal, ne peut rivaliser avec les volumes proposés par la Citroën.
+La Citroën ë-C3, forte de ses 40 centimètres supplémentaires, offre un espace intérieur nettement plus généreux. Le coffre de {coffre:citroen-e-c3} litres représente un gain de 100 litres par rapport à la T03, une différence qui se ressent concrètement au quotidien lors du chargement des courses ou d'une poussette. L'espace aux places arrière est plus accueillant, permettant à deux adultes de voyager correctement sur des distances moyennes. La qualité de l'aménagement intérieur est également supérieure dans la ë-C3, avec des matériaux plus agréables et une ergonomie mieux pensée. La T03, malgré un effort louable pour maximiser l'espace dans un format minimal, ne peut rivaliser avec les volumes proposés par la Citroën.
 
 ## Technologie et multimédia
 
@@ -388,7 +394,7 @@ La Leapmotor T03 a été assemblée en Pologne, à l'usine Stellantis de Tychy, 
 
 La Leapmotor T03 est le choix pertinent pour les conducteurs exclusivement urbains recherchant la voiture électrique la plus abordable possible avec un niveau d'équipement étonnamment complet. Son format ultra-compact en fait la reine du stationnement en ville, et son prix plancher la rend accessible au plus grand nombre. Ses limitations en autonomie, en performances et en espace de chargement la destinent cependant à un usage de niche comme deuxième véhicule ou voiture de ville dédiée.
 
-La Citroën ë-C3 est la recommandation pour les acheteurs qui souhaitent un véhicule électrique abordable mais polyvalent. Son autonomie de 320 kilomètres, sa recharge rapide à 100 kW, son coffre de 310 litres et son confort de conduite supérieur en font un véhicule capable de remplir le rôle de voiture principale pour un foyer aux besoins modérés. L'écart de prix avec la T03 est largement compensé par le saut qualitatif en matière de prestations quotidiennes. En 2026, la ë-C3 représente la meilleure proposition du marché pour les budgets contenus souhaitant passer à l'électrique sans compromis majeur.`,
+La Citroën ë-C3 est la recommandation pour les acheteurs qui souhaitent un véhicule électrique abordable mais polyvalent. Son autonomie de 320 kilomètres, sa recharge rapide à 100 kW, son coffre de {coffre:citroen-e-c3} litres et son confort de conduite supérieur en font un véhicule capable de remplir le rôle de voiture principale pour un foyer aux besoins modérés. L'écart de prix avec la T03 est largement compensé par le saut qualitatif en matière de prestations quotidiennes. En 2026, la ë-C3 représente la meilleure proposition du marché pour les budgets contenus souhaitant passer à l'électrique sans compromis majeur.`,
   },
   {
     slug: "renault-5-e-tech-vs-fiat-500e",
@@ -405,27 +411,27 @@ La Fiat 500e, plus compacte encore avec ses 3,63 mètres de longueur, est un bij
 
 ## Prix et positionnement
 
-Le positionnement tarifaire de la Fiat 500e a considérablement évolué depuis son lancement. Initialement perçue comme chère pour une micro-citadine, Fiat a procédé à plusieurs ajustements de prix. En 2026, la 500e Action en version 24 kWh débute à environ 23 500 euros, tandis que la version Passion en 42 kWh se négocie autour de 27 000 euros. La version cabrio ajoute un supplément de 3 000 à 4 000 euros. Ces tarifs restent supérieurs à ceux de la R5 rapportés au gabarit du véhicule, mais la 500e se positionne davantage comme un produit premium dans le segment des citadines.
+Le positionnement tarifaire de la Fiat 500e a considérablement évolué depuis son lancement. Initialement perçue comme chère pour une micro-citadine, Fiat a procédé à plusieurs ajustements de prix. En 2026, la 500e Action en version {kwh:fiat-500e} kWh débute à environ 23 500 euros, tandis que la version Passion en 42 kWh se négocie autour de 27 000 euros. La version cabrio ajoute un supplément de 3 000 à 4 000 euros. Ces tarifs restent supérieurs à ceux de la R5 rapportés au gabarit du véhicule, mais la 500e se positionne davantage comme un produit premium dans le segment des citadines.
 
-La Renault 5 E-Tech, avec son prix de départ d'environ 25 000 euros en version 40 kWh, offre un rapport taille-prix plus favorable. Pour environ 28 000 euros en finition Techno avec batterie de 52 kWh, elle propose un véhicule plus spacieux, plus autonome et mieux équipé que la 500e à tarif équivalent. L'écart se réduit après prise en compte des aides, les deux modèles étant assemblés en Europe et éligibles à la prime coup de pouce CEE. La R5 profite néanmoins de sa fabrication française, tandis que la 500e, produite à Mirafiori en Italie, ouvre elle aussi droit à la prime coup de pouce CEE.
+La Renault 5 E-Tech, avec son prix de départ de {prix:renault-5-e-tech} euros en version {kwh:renault-5-e-tech} kWh, offre un rapport taille-prix plus favorable. En finition Techno (${R5_TECHNO}, {R5_RELEVE), elle propose un véhicule plus spacieux, plus autonome et mieux équipé que la 500e à tarif comparable. L'écart se réduit après prise en compte des aides, les deux modèles étant assemblés en Europe et éligibles à la prime coup de pouce CEE. La R5 profite néanmoins de sa fabrication française, tandis que la 500e, produite à Mirafiori en Italie, ouvre elle aussi droit à la prime coup de pouce CEE.
 
 ## Autonomie et batterie
 
-La Fiat 500e est proposée avec deux tailles de batterie : une version Action de 24 kWh offrant environ 190 kilomètres d'autonomie WLTP, et une version 42 kWh promettant environ 320 kilomètres. La version 24 kWh est volontairement limitée pour réduire le prix d'entrée, mais son autonomie la confine à un usage strictement urbain avec recharge quotidienne. La version 42 kWh offre un rayon d'action plus confortable, bien que les dimensions réduites du véhicule et la position haute du conducteur génèrent un Cx perfectible qui pénalise la consommation sur autoroute.
+La Fiat 500e est proposée avec deux tailles de batterie : une version Action de {kwh:fiat-500e} kWh offrant environ 190 kilomètres d'autonomie WLTP, et une version 42 kWh promettant environ 320 kilomètres. La version {kwh:fiat-500e} kWh est volontairement limitée pour réduire le prix d'entrée, mais son autonomie la confine à un usage strictement urbain avec recharge quotidienne. La version 42 kWh offre un rayon d'action plus confortable, bien que les dimensions réduites du véhicule et la position haute du conducteur génèrent un Cx perfectible qui pénalise la consommation sur autoroute.
 
-La Renault 5 E-Tech prend l'avantage avec ses batteries de 40 kWh (300 km WLTP) et 52 kWh (400 km WLTP). La version 52 kWh offre 80 kilomètres d'autonomie supplémentaires par rapport à la meilleure version de la 500e, un écart significatif qui se traduit par davantage de sérénité au quotidien et la possibilité d'effectuer des trajets interurbains sans recharge intermédiaire. La gestion thermique de la batterie est plus sophistiquée sur la R5, avec un préconditionnement actif qui maintient les performances de recharge et d'autonomie par temps froid. La 500e, bien que correcte à cet égard, souffre d'une perte d'autonomie plus marquée en hiver, pouvant atteindre 35 pour cent dans les cas extrêmes.
+La Renault 5 E-Tech prend l'avantage avec ses batteries de {kwh:renault-5-e-tech} kWh ({wltp:renault-5-e-tech} km WLTP) et 52 kWh (jusqu'à 430 km WLTP selon Renault). La version 52 kWh offre 80 kilomètres d'autonomie supplémentaires par rapport à la meilleure version de la 500e, un écart significatif qui se traduit par davantage de sérénité au quotidien et la possibilité d'effectuer des trajets interurbains sans recharge intermédiaire. La gestion thermique de la batterie est plus sophistiquée sur la R5, avec un préconditionnement actif qui maintient les performances de recharge et d'autonomie par temps froid. La 500e, bien que correcte à cet égard, souffre d'une perte d'autonomie plus marquée en hiver, pouvant atteindre 35 pour cent dans les cas extrêmes.
 
 ## Recharge
 
-Les deux véhicules proposent la recharge rapide en courant continu, mais avec des performances sensiblement différentes. La Renault 5 E-Tech accepte jusqu'à 100 kW de puissance, permettant un passage de 15 à 80 pour cent en environ 30 minutes sur la version 52 kWh. Cette capacité rend les longs trajets occasionnels envisageables avec des pauses recharge raisonnables. Le chargeur embarqué de 11 kW en courant alternatif est standard sur toutes les versions.
+Les deux véhicules proposent la recharge rapide en courant continu, mais avec des performances sensiblement différentes. La Renault 5 E-Tech accepte jusqu'à {kw:renault-5-e-tech} kW avec la batterie de {kwh:renault-5-e-tech} kWh du tableau (100 kW avec celle de 52 kWh), permettant un passage de 15 à 80 pour cent en environ 30 minutes sur la version 52 kWh. Cette capacité rend les longs trajets occasionnels envisageables avec des pauses recharge raisonnables. Le chargeur embarqué de 11 kW en courant alternatif est standard sur toutes les versions.
 
-La Fiat 500e en version 42 kWh accepte la charge rapide jusqu'à 85 kW, un chiffre légèrement inférieur à celui de la R5. Le temps de charge de 0 à 80 pour cent est annoncé à environ 35 minutes, un résultat honorable. La version 24 kWh est toutefois limitée à 50 kW en charge rapide. Le chargeur embarqué en courant alternatif est de 11 kW sur les deux versions, assurant une recharge complète en quatre heures environ sur wallbox pour la version 42 kWh. Un point notable : la 500e ne dispose pas de fonction Vehicle-to-Load, contrairement à certaines versions de la R5 qui permettent d'alimenter des appareils externes, une fonctionnalité pratique pour le camping ou les activités en plein air.
+La Fiat 500e en version 42 kWh accepte la charge rapide jusqu'à {kw:fiat-500e} kW, un chiffre légèrement inférieur à celui de la R5. Le temps de charge de 0 à 80 pour cent est annoncé à environ 35 minutes, un résultat honorable. La version 24 kWh est toutefois limitée à 50 kW en charge rapide. Le chargeur embarqué en courant alternatif est de 11 kW sur les deux versions, assurant une recharge complète en quatre heures environ sur wallbox pour la version 42 kWh. Un point notable : la 500e ne dispose pas de fonction Vehicle-to-Load, contrairement à certaines versions de la R5 qui permettent d'alimenter des appareils externes, une fonctionnalité pratique pour le camping ou les activités en plein air.
 
 ## Habitabilité et coffre
 
 L'habitabilité est un point de différenciation majeur entre ces deux citadines. La Renault 5 E-Tech, plus longue de 29 centimètres, offre logiquement un habitacle plus spacieux. L'espace aux places avant est confortable, avec des sièges bien dessinés et une position de conduite agréable. Les places arrière, bien que modestes, peuvent accueillir deux passagers adultes pour des trajets courts. Le coffre de 277 litres permet de loger les courses hebdomadaires ou un bagage de week-end sans difficulté majeure.
 
-La Fiat 500e est plus contraignante en matière d'espace. Son coffre de seulement 185 litres (voire 100 litres sur la version cabrio en raison du mécanisme de toit) est l'un des plus petits du marché, limitant sérieusement les possibilités de chargement. Les places arrière sont essentiellement symboliques, utilisables par des enfants mais inconfortables pour des adultes même sur de courtes distances. En revanche, l'ambiance intérieure de la 500e est remarquable, avec un tableau de bord au design soigné, des matériaux de qualité supérieure et des finitions qui justifient le positionnement premium du modèle. La R5 n'est pas en reste avec son habitacle rétro-chic, mais la 500e pousse le curseur plus loin dans le raffinement intérieur, notamment sur les finitions Icon et La Prima.
+La Fiat 500e est plus contraignante en matière d'espace. Son coffre de seulement {coffre:fiat-500e} litres (voire 100 litres sur la version cabrio en raison du mécanisme de toit) est l'un des plus petits du marché, limitant sérieusement les possibilités de chargement. Les places arrière sont essentiellement symboliques, utilisables par des enfants mais inconfortables pour des adultes même sur de courtes distances. En revanche, l'ambiance intérieure de la 500e est remarquable, avec un tableau de bord au design soigné, des matériaux de qualité supérieure et des finitions qui justifient le positionnement premium du modèle. La R5 n'est pas en reste avec son habitacle rétro-chic, mais la 500e pousse le curseur plus loin dans le raffinement intérieur, notamment sur les finitions Icon et La Prima.
 
 ## Technologie et multimédia
 
@@ -484,9 +490,9 @@ La seule différence notable réside dans les services connectés associés à l
 
 ## Habitabilité et coffre
 
-Les dimensions intérieures sont très proches entre les deux modèles, mais des différences ergonomiques significatives méritent d'être soulignées. La Peugeot e-208 se distingue par son i-Cockpit, avec un petit volant de diamètre réduit et une instrumentation en position haute, au-dessus du volant. Ce choix ergonomique, signature de Peugeot depuis plus de dix ans, divise les conducteurs : certains trouvent la lecture des informations plus naturelle et le volant plus maniable, d'autres peinent à trouver une position de conduite qui permette de voir les compteurs sans obstruction. Le coffre de la e-208 affiche 309 litres, un volume correct pour le segment.
+Les dimensions intérieures sont très proches entre les deux modèles, mais des différences ergonomiques significatives méritent d'être soulignées. La Peugeot e-208 se distingue par son i-Cockpit, avec un petit volant de diamètre réduit et une instrumentation en position haute, au-dessus du volant. Ce choix ergonomique, signature de Peugeot depuis plus de dix ans, divise les conducteurs : certains trouvent la lecture des informations plus naturelle et le volant plus maniable, d'autres peinent à trouver une position de conduite qui permette de voir les compteurs sans obstruction. Le coffre de la e-208 affiche {coffre:peugeot-e-208} litres, un volume correct pour le segment.
 
-L'Opel Corsa Electric adopte une ergonomie plus conventionnelle avec un volant de taille standard et une instrumentation placée derrière, comme sur la majorité des véhicules. Cette disposition convient à un plus grand nombre de morphologies et simplifie la prise en main pour les conducteurs venant d'autres marques. Le coffre offre 267 litres, soit 42 litres de moins que la e-208, une différence qui s'explique par un aménagement légèrement différent de l'espace sous le plancher de chargement. L'espace aux places arrière est identique sur les deux modèles, suffisant pour deux adultes de taille moyenne sur des trajets courts. La qualité des matériaux intérieurs est comparable, avec des plastiques durs dans les zones basses mais des surfaces douces au toucher sur le dessus de la planche de bord et les accoudoirs.
+L'Opel Corsa Electric adopte une ergonomie plus conventionnelle avec un volant de taille standard et une instrumentation placée derrière, comme sur la majorité des véhicules. Cette disposition convient à un plus grand nombre de morphologies et simplifie la prise en main pour les conducteurs venant d'autres marques. Le coffre offre {coffre:opel-corsa-electric} litres, soit 42 litres de moins que la e-208, une différence qui s'explique par un aménagement légèrement différent de l'espace sous le plancher de chargement. L'espace aux places arrière est identique sur les deux modèles, suffisant pour deux adultes de taille moyenne sur des trajets courts. La qualité des matériaux intérieurs est comparable, avec des plastiques durs dans les zones basses mais des surfaces douces au toucher sur le dessus de la planche de bord et les accoudoirs.
 
 ## Technologie et multimédia
 
@@ -529,25 +535,25 @@ La Mini Cooper SE, dans sa version restylée de 2024, marque une rupture plus fr
 
 Le positionnement tarifaire constitue l'une des différences les plus marquées entre ces deux citadines de caractère. La Mini Cooper SE débute à environ 32 000 euros en version E avec batterie de 40,7 kWh, un tarif qui grimpe à plus de 36 000 euros en version SE avec batterie de 54,2 kWh. Les finitions Classic, Favoured et JCW ajoutent des équipements et des éléments esthétiques qui peuvent pousser la facture au-delà de 40 000 euros. Mini assume clairement un positionnement premium, légitimé par l'image de marque et la qualité de finition intérieure.
 
-La Renault 5 E-Tech, avec son prix de départ de 25 000 euros en version 40 kWh, est significativement plus accessible. Même la version haut de gamme Iconic en 52 kWh reste en dessous des 33 000 euros. L'écart peut atteindre 7 000 à 10 000 euros à équipement comparable, une somme considérable qui finance plusieurs années de recharge électrique. Les deux véhicules sont éligibles à la prime coup de pouce CEE, mais la R5, fabriquée en France, bénéficie potentiellement de primes complémentaires. La Mini, assemblée en Chine pour le marché européen, risque de ne pas atteindre le score environnemental exigé pour la prime coup de pouce CEE.
+La Renault 5 E-Tech, avec son prix de départ de {prix:renault-5-e-tech} euros en version {kwh:renault-5-e-tech} kWh, est significativement plus accessible. En haut de gamme, ${R5_52} ${R5_RELEVE}. L'écart peut atteindre 7 000 à 10 000 euros à équipement comparable, une somme considérable qui finance plusieurs années de recharge électrique. Les deux véhicules sont éligibles à la prime coup de pouce CEE, mais la R5, fabriquée en France, bénéficie potentiellement de primes complémentaires. La Mini, assemblée en Chine pour le marché européen, risque de ne pas atteindre le score environnemental exigé pour la prime coup de pouce CEE.
 
 ## Autonomie et batterie
 
-La Mini Cooper SE est proposée en deux versions de batterie. La version E embarque 40,7 kWh pour environ 305 kilomètres WLTP, tandis que la version SE dispose de 54,2 kWh pour environ 402 kilomètres. Ces chiffres sont très proches de ceux de la Renault 5 E-Tech, qui offre 300 kilomètres avec 40 kWh et 400 kilomètres avec 52 kWh. Sur le papier, les deux modèles sont donc au coude à coude.
+La Mini Cooper SE est proposée en deux versions de batterie. La version E embarque 40,7 kWh pour environ 305 kilomètres WLTP, tandis que la version SE dispose de 54,2 kWh pour environ 402 kilomètres. Ces chiffres sont très proches de ceux de la Renault 5 E-Tech, qui offre {wltp:renault-5-e-tech} kilomètres avec {kwh:renault-5-e-tech} kWh et jusqu'à 430 kilomètres avec 52 kWh selon Renault. Sur le papier, les deux modèles sont donc au coude à coude.
 
 En conditions réelles, la consommation de la Mini peut être légèrement supérieure à celle de la R5, en raison d'un coefficient de traînée aérodynamique moins favorable lié à sa silhouette plus carrée. En ville, les deux véhicules affichent une consommation d'environ 13 à 15 kWh aux 100 kilomètres. Sur autoroute, la consommation monte à 19-22 kWh aux 100 kilomètres, réduisant l'autonomie effective à 250-280 kilomètres pour la version grande batterie des deux modèles. La gestion thermique de la batterie est efficace sur les deux véhicules, avec un préconditionnement intégré aux systèmes de navigation pour optimiser les temps de recharge lors des longs trajets.
 
 ## Recharge
 
-La Mini Cooper SE bénéficie d'une puissance de charge rapide impressionnante pour le segment. La version SE avec batterie de 54,2 kWh accepte jusqu'à 95 kW en courant continu, permettant un passage de 10 à 80 pour cent en environ 30 minutes. Le chargeur embarqué en courant alternatif est de 11 kW, standard sur toutes les versions. La Mini intègre un système de préconditionnement intelligent de la batterie qui, lorsque la destination est une borne de recharge rapide entrée dans le GPS, ajuste automatiquement la température de la batterie pour garantir une puissance de charge optimale dès le branchement.
+La Mini Cooper SE bénéficie d'une puissance de charge rapide impressionnante pour le segment. La version SE avec batterie de 54,2 kWh accepte jusqu'à {kw:mini-cooper-se} kW en courant continu, permettant un passage de 10 à 80 pour cent en environ 30 minutes. Le chargeur embarqué en courant alternatif est de 11 kW, standard sur toutes les versions. La Mini intègre un système de préconditionnement intelligent de la batterie qui, lorsque la destination est une borne de recharge rapide entrée dans le GPS, ajuste automatiquement la température de la batterie pour garantir une puissance de charge optimale dès le branchement.
 
-La Renault 5 E-Tech propose des performances de recharge comparables, avec une puissance maximale de 100 kW en courant continu et 11 kW en courant alternatif. Le temps de charge de 15 à 80 pour cent est d'environ 30 minutes sur la version 52 kWh, quasi identique à celui de la Mini. Le préconditionnement de la batterie est également disponible via le système de navigation Google Maps intégré. La R5 ajoute la fonctionnalité V2L sur certaines finitions, un atout pratique absent de la Mini. En matière de recharge pure, les deux véhicules sont à parité, et le choix ne peut se faire sur ce critère.
+La Renault 5 E-Tech propose des performances de recharge comparables, avec une puissance maximale de {kw:renault-5-e-tech} kW avec la batterie de {kwh:renault-5-e-tech} kWh du tableau (100 kW avec celle de 52 kWh) en courant continu et 11 kW en courant alternatif. Le temps de charge de 15 à 80 pour cent est d'environ 30 minutes sur la version 52 kWh, quasi identique à celui de la Mini. Le préconditionnement de la batterie est également disponible via le système de navigation Google Maps intégré. La R5 ajoute la fonctionnalité V2L sur certaines finitions, un atout pratique absent de la Mini. En matière de recharge pure, les deux véhicules sont à parité, et le choix ne peut se faire sur ce critère.
 
 ## Habitabilité et coffre
 
 L'espace intérieur est un terrain où les deux micro-voitures rivalisent de créativité pour compenser des dimensions extérieures contenues. La Renault 5 E-Tech offre un coffre de 277 litres et un habitacle aux places arrière étroites mais utilisables pour des trajets courts. L'ambiance intérieure est l'un de ses points forts, avec un tableau de bord rétro modernisé, des matériaux recyclés colorés et une atmosphère joyeuse qui prolonge le design extérieur. La console centrale intègre des touches de couleur et des textures originales qui créent un environnement unique.
 
-La Mini Cooper SE propose un coffre de 210 litres seulement, l'un des plus petits du segment, ce qui constitue une limitation réelle au quotidien. Les places arrière sont également étriquées, davantage réservées aux enfants qu'aux adultes. En revanche, l'ambiance intérieure est d'un raffinement supérieur, avec un grand écran OLED rond de 24 centimètres de diamètre qui centralise l'ensemble des commandes et des informations. Les matériaux sont premium, les assemblages impeccables et l'éclairage d'ambiance paramétrable crée une atmosphère sophistiquée. L'habitacle de la Mini est un écrin technologique et esthétique, mais l'espace de vie et de rangement est inférieur à celui de la R5. C'est un compromis assumé entre le luxe de l'ambiance et la praticité des volumes.
+La Mini Cooper SE propose un coffre de {coffre:mini-cooper-se} litres seulement, l'un des plus petits du segment, ce qui constitue une limitation réelle au quotidien. Les places arrière sont également étriquées, davantage réservées aux enfants qu'aux adultes. En revanche, l'ambiance intérieure est d'un raffinement supérieur, avec un grand écran OLED rond de 24 centimètres de diamètre qui centralise l'ensemble des commandes et des informations. Les matériaux sont premium, les assemblages impeccables et l'éclairage d'ambiance paramétrable crée une atmosphère sophistiquée. L'habitacle de la Mini est un écrin technologique et esthétique, mais l'espace de vie et de rangement est inférieur à celui de la R5. C'est un compromis assumé entre le luxe de l'ambiance et la praticité des volumes.
 
 ## Technologie et multimédia
 
@@ -594,13 +600,13 @@ La Citroën ë-C3 affiche un tarif de départ d'environ 23 300 euros avec sa ba
 
 ## Autonomie et batterie
 
-L'autonomie est un domaine où la Hyundai Inster tire son épingle du jeu de manière remarquable. La version Long Range de 49 kWh promet environ 370 kilomètres d'autonomie WLTP, un chiffre impressionnant pour un véhicule de ce gabarit et de ce prix. La version standard de 42 kWh offre environ 300 kilomètres, ce qui reste très compétitif. Les batteries utilisent une chimie NMC optimisée par Hyundai, bénéficiant de l'expertise du groupe dans la gestion des cellules acquise avec les succès de la Ioniq 5 et du Kona Electric.
+L'autonomie est un domaine où la Hyundai Inster tire son épingle du jeu de manière remarquable. La version Long Range de 49 kWh promet environ 370 kilomètres d'autonomie WLTP, un chiffre impressionnant pour un véhicule de ce gabarit et de ce prix. La version standard de {kwh:hyundai-inster} kWh offre environ 300 kilomètres, ce qui reste très compétitif. Les batteries utilisent une chimie NMC optimisée par Hyundai, bénéficiant de l'expertise du groupe dans la gestion des cellules acquise avec les succès de la Ioniq 5 et du Kona Electric.
 
 La Citroën ë-C3, avec sa batterie LFP de 44 kWh et ses 320 kilomètres d'autonomie WLTP, se situe entre les deux versions de l'Inster. L'avantage de la technologie LFP est sa durabilité exceptionnelle et son coût de production inférieur, tandis que la technologie NMC de l'Inster offre une meilleure densité énergétique à poids égal. En conditions réelles hivernales, les batteries NMC de l'Inster subissent une perte d'autonomie légèrement inférieure à celle des batteries LFP de la ë-C3, la chimie NMC étant naturellement moins sensible aux basses températures. Pour un usage principalement urbain, les deux modèles offrent une autonomie largement suffisante pour plusieurs jours sans recharge.
 
 ## Recharge
 
-La Hyundai Inster se distingue par une capacité de recharge rapide surprenante pour son segment. La version Long Range accepte jusqu'à 85 kW en courant continu, permettant un passage de 10 à 80 pour cent en environ 30 minutes. Le chargeur embarqué en courant alternatif est de 11 kW, standard sur toutes les versions. L'Inster propose en outre la fonctionnalité Vehicle-to-Load (V2L) avec une prise extérieure dédiée, permettant d'alimenter des appareils électriques jusqu'à 3,6 kW, une caractéristique empruntée directement à la Ioniq 5 et rarissime dans ce segment de prix.
+La Hyundai Inster se distingue par une capacité de recharge rapide surprenante pour son segment. La version Long Range accepte jusqu'à {kw:hyundai-inster} kW en courant continu, permettant un passage de 10 à 80 pour cent en environ 30 minutes. Le chargeur embarqué en courant alternatif est de 11 kW, standard sur toutes les versions. L'Inster propose en outre la fonctionnalité Vehicle-to-Load (V2L) avec une prise extérieure dédiée, permettant d'alimenter des appareils électriques jusqu'à 3,6 kW, une caractéristique empruntée directement à la Ioniq 5 et rarissime dans ce segment de prix.
 
 La Citroën ë-C3 accepte la charge rapide jusqu'à 100 kW, soit 15 kW de plus que l'Inster, ce qui se traduit par un temps de charge de 20 à 80 pour cent légèrement inférieur, autour de 26 minutes. Le chargeur embarqué en courant alternatif est limité à 7 kW de série, contre 11 kW pour l'Inster, un avantage notable pour la coréenne lors des recharges à domicile sur wallbox. La ë-C3 ne propose pas de fonction V2L, ce qui est un point en faveur de l'Inster pour les utilisateurs qui souhaitent utiliser leur voiture comme source d'énergie mobile lors de loisirs en plein air ou en cas de coupure de courant.
 
@@ -608,7 +614,7 @@ La Citroën ë-C3 accepte la charge rapide jusqu'à 100 kW, soit 15 kW de plus q
 
 La Hyundai Inster accomplit un véritable tour de force en matière d'habitabilité. Malgré ses 3,83 mètres de long, elle offre un espace intérieur surprenant grâce à un empattement généreux de 2,58 mètres et une forme de caisse cubique qui maximise le volume habitable. Les sièges avant sont rabattables à plat, créant un espace de repos ou de rangement impressionnant. Les sièges arrière se replient en configuration 50/50 et peuvent même coulisser d'avant en arrière pour ajuster la répartition entre espace passagers et volume de coffre. Ce dernier affiche 280 litres en configuration standard, extensibles à plus de 1 000 litres en rabattant la banquette.
 
-La Citroën ë-C3 offre un coffre de 310 litres, légèrement supérieur à celui de l'Inster en configuration standard. L'espace aux places arrière est correct pour deux adultes de taille moyenne, avec un espace aux genoux acceptable. La banquette se rabat en configuration 60/40, mais ne coulisse pas comme celle de l'Inster, ce qui limite la modularité. L'ambiance intérieure de la ë-C3 est plus colorée et plus chaleureuse que celle de l'Inster, qui adopte un style plus technique et minimaliste avec des surfaces gris clair. La qualité des matériaux est comparable entre les deux modèles, avec des plastiques durs dans les parties basses mais des surfaces plus agréables sur le tableau de bord et les accoudoirs.
+La Citroën ë-C3 offre un coffre de {coffre:citroen-e-c3} litres, légèrement supérieur à celui de l'Inster en configuration standard. L'espace aux places arrière est correct pour deux adultes de taille moyenne, avec un espace aux genoux acceptable. La banquette se rabat en configuration 60/40, mais ne coulisse pas comme celle de l'Inster, ce qui limite la modularité. L'ambiance intérieure de la ë-C3 est plus colorée et plus chaleureuse que celle de l'Inster, qui adopte un style plus technique et minimaliste avec des surfaces gris clair. La qualité des matériaux est comparable entre les deux modèles, avec des plastiques durs dans les parties basses mais des surfaces plus agréables sur le tableau de bord et les accoudoirs.
 
 ## Technologie et multimédia
 
@@ -669,7 +675,7 @@ La Dacia Spring est nettement plus limitée avec une puissance de charge rapide 
 
 L'habitabilité est un défi commun à ces deux micro-citadines, mais les approches diffèrent. La Renault Twingo E-Tech devrait profiter de l'architecture spécifiquement électrique de sa plateforme pour libérer un maximum d'espace dans un format compact. Le moteur électrique compact ne nécessite pas le même encombrement qu'un groupe motopropulseur thermique, libérant de l'espace au profit de l'habitacle. Le coffre devrait afficher environ 220 litres, un volume correct pour une micro-citadine permettant de loger deux sacs de courses ou une petite valise.
 
-La Dacia Spring propose un coffre de 337 litres, un volume remarquable pour ses dimensions et qui constitue l'un de ses atouts majeurs. L'espace aux places arrière est limité pour les adultes mais suffisant pour des enfants. L'habitacle est spartiate avec des plastiques durs omniprésents, des commandes manuelles pour les vitres et la climatisation, et une ambiance générale qui rappelle davantage une voiture des années 2000 qu'un véhicule de 2025. La Twingo E-Tech devrait proposer un intérieur plus soigné, avec des matériaux plus agréables et une planche de bord modernisée, conformément aux standards actuels de Renault. Le gain de qualité perçue à bord de la Twingo par rapport à la Spring devrait être immédiatement perceptible.
+La Dacia Spring propose un coffre de {coffre:dacia-spring} litres, un volume remarquable pour ses dimensions et qui constitue l'un de ses atouts majeurs. L'espace aux places arrière est limité pour les adultes mais suffisant pour des enfants. L'habitacle est spartiate avec des plastiques durs omniprésents, des commandes manuelles pour les vitres et la climatisation, et une ambiance générale qui rappelle davantage une voiture des années 2000 qu'un véhicule de 2025. La Twingo E-Tech devrait proposer un intérieur plus soigné, avec des matériaux plus agréables et une planche de bord modernisée, conformément aux standards actuels de Renault. Le gain de qualité perçue à bord de la Twingo par rapport à la Spring devrait être immédiatement perceptible.
 
 ## Technologie et multimédia
 
@@ -718,7 +724,7 @@ La Renault Twingo E-Tech vise un prix d'environ 20 000 euros, soit environ 1 1
 
 La Renault Twingo E-Tech devrait proposer une batterie d'environ 37 kWh pour une autonomie visée de 300 kilomètres WLTP. La plateforme AmpR Small, optimisée pour l'électrique, devrait permettre une consommation remarquablement basse autour de 12 kWh aux 100 kilomètres, repoussant les limites de l'efficience énergétique dans le segment des micro-citadines. En ville, l'autonomie pourrait même dépasser les 350 kilomètres grâce à la récupération d'énergie au freinage et à la faible résistance au roulement.
 
-La Leapmotor T03 embarque une batterie de 37,3 kWh, une capacité quasi identique à celle de la Twingo, pour une autonomie WLTP d'environ 265 kilomètres. L'écart d'une trentaine de kilomètres en faveur de la Twingo s'explique par l'optimisation de la plateforme native électrique de Renault par rapport à celle de Leapmotor. En conditions réelles, les deux modèles affichent une consommation d'environ 13 à 14 kWh aux 100 kilomètres, suffisante pour couvrir les besoins hebdomadaires de la grande majorité des citadins avec une seule recharge. La chimie de batterie est similaire entre les deux modèles, avec des cellules LFP qui garantissent longévité et sécurité.
+La Leapmotor T03 embarque une batterie de {kwh:leapmotor-t03} kWh, une capacité quasi identique à celle de la Twingo, pour une autonomie WLTP d'environ 265 kilomètres. L'écart d'une trentaine de kilomètres en faveur de la Twingo s'explique par l'optimisation de la plateforme native électrique de Renault par rapport à celle de Leapmotor. En conditions réelles, les deux modèles affichent une consommation d'environ 13 à 14 kWh aux 100 kilomètres, suffisante pour couvrir les besoins hebdomadaires de la grande majorité des citadins avec une seule recharge. La chimie de batterie est similaire entre les deux modèles, avec des cellules LFP qui garantissent longévité et sécurité.
 
 ## Recharge
 
@@ -771,7 +777,7 @@ La Mini Cooper SE, dans sa version 2024, a opéré une métamorphose stylistique
 
 ## Prix et positionnement
 
-Les deux modèles se positionnent dans le haut du panier des citadines, avec des tarifs qui reflètent leur statut premium. La Fiat 500e Action en batterie 24 kWh débute à environ 23 500 euros, un prix d'appel séduisant mais qui correspond à une autonomie très limitée. La version Passion en 42 kWh, plus pertinente au quotidien, se situe autour de 27 000 euros. La version cabriolet La Prima, intégralement équipée, peut dépasser les 35 000 euros.
+Les deux modèles se positionnent dans le haut du panier des citadines, avec des tarifs qui reflètent leur statut premium. La Fiat 500e Action en batterie {kwh:fiat-500e} kWh débute à environ 23 500 euros, un prix d'appel séduisant mais qui correspond à une autonomie très limitée. La version Passion en 42 kWh, plus pertinente au quotidien, se situe autour de 27 000 euros. La version cabriolet La Prima, intégralement équipée, peut dépasser les 35 000 euros.
 
 La Mini Cooper SE affiche un tarif de départ plus élevé à environ 32 000 euros en version E (40,7 kWh), grimpant à 36 000 euros en version SE (54,2 kWh). Les finitions Favoured et JCW avec les packs de personnalisation peuvent pousser la facture au-delà de 40 000 euros. L'écart de prix entre la 500e 42 kWh et la Mini SE 54,2 kWh est d'environ 9 000 euros, une différence substantielle qui pose la question de la valeur apportée par la Mini. La réponse se trouve dans l'autonomie supplémentaire, la puissance accrue et la qualité de finition intérieure supérieure de la Mini. Les deux modèles s'adressent à une clientèle qui n'achète pas uniquement un moyen de transport mais un accessoire de style de vie.
 
@@ -783,15 +789,15 @@ La Fiat 500e en version 42 kWh annonce environ 320 kilomètres WLTP, soit 80 kil
 
 ## Recharge
 
-La Mini Cooper SE propose une recharge rapide jusqu'à 95 kW en version SE, avec un temps de charge de 10 à 80 pour cent d'environ 30 minutes. Le système de préconditionnement intelligent ajuste la température de la batterie en amont de l'arrêt recharge lorsque le GPS détecte une borne sur l'itinéraire, garantissant des performances optimales à chaque branchement. Le chargeur embarqué de 11 kW en courant alternatif est de série sur toutes les versions.
+La Mini Cooper SE propose une recharge rapide jusqu'à {kw:mini-cooper-se} kW en version SE, avec un temps de charge de 10 à 80 pour cent d'environ 30 minutes. Le système de préconditionnement intelligent ajuste la température de la batterie en amont de l'arrêt recharge lorsque le GPS détecte une borne sur l'itinéraire, garantissant des performances optimales à chaque branchement. Le chargeur embarqué de 11 kW en courant alternatif est de série sur toutes les versions.
 
-La Fiat 500e accepte la charge rapide jusqu'à 85 kW en version 42 kWh, avec un temps de charge de 0 à 80 pour cent d'environ 35 minutes. La version 24 kWh est limitée à 50 kW. Le chargeur embarqué en courant alternatif de 11 kW est standard, offrant des temps de recharge à domicile comparables à ceux de la Mini. En matière de recharge pure, les deux modèles sont compétitifs, avec un léger avantage pour la Mini en puissance de charge rapide. La 500e compense par sa batterie plus petite qui, proportionnellement, se recharge plus rapidement en valeur absolue : passer de 20 à 80 pour cent d'une batterie de 42 kWh est mathématiquement plus rapide que pour une batterie de 54,2 kWh à puissance de charge comparable.
+La Fiat 500e accepte la charge rapide jusqu'à {kw:fiat-500e} kW en version 42 kWh, avec un temps de charge de 0 à 80 pour cent d'environ 35 minutes. La version {kwh:fiat-500e} kWh est limitée à 50 kW. Le chargeur embarqué en courant alternatif de 11 kW est standard, offrant des temps de recharge à domicile comparables à ceux de la Mini. En matière de recharge pure, les deux modèles sont compétitifs, avec un léger avantage pour la Mini en puissance de charge rapide. La 500e compense par sa batterie plus petite qui, proportionnellement, se recharge plus rapidement en valeur absolue : passer de 20 à 80 pour cent d'une batterie de 42 kWh est mathématiquement plus rapide que pour une batterie de 54,2 kWh à puissance de charge comparable.
 
 ## Habitabilité et coffre
 
-Ni la 500e ni la Mini ne sont des modèles de praticité, mais elles assument leur vocation de citadines premium pour deux avec une banquette arrière de dépannage. La Fiat 500e propose un coffre de 185 litres (100 litres sur la version cabriolet), le plus petit du comparatif. Les places arrière sont accessibles uniquement du côté passager via un système de basculement du dossier, la 500e étant exclusivement en configuration 3 portes. L'espace arrière est véritablement réservé aux enfants ou au rangement de sacs supplémentaires.
+Ni la 500e ni la Mini ne sont des modèles de praticité, mais elles assument leur vocation de citadines premium pour deux avec une banquette arrière de dépannage. La Fiat 500e propose un coffre de {coffre:fiat-500e} litres (100 litres sur la version cabriolet), le plus petit du comparatif. Les places arrière sont accessibles uniquement du côté passager via un système de basculement du dossier, la 500e étant exclusivement en configuration 3 portes. L'espace arrière est véritablement réservé aux enfants ou au rangement de sacs supplémentaires.
 
-La Mini Cooper SE offre un coffre de 210 litres, marginalement plus grand, et des places arrière accessibles par les deux côtés sur la version 5 portes désormais disponible. L'espace arrière reste néanmoins limité. L'intérieur de la Mini impressionne par son écran OLED rond de 24 centimètres qui domine le tableau de bord avec élégance. L'éclairage d'ambiance projette des motifs lumineux personnalisables sur le tableau de bord, créant une atmosphère nocturne captivante. La 500e réplique avec un intérieur tout en rondeurs et en raffinement, un tableau de bord aux matériaux agréables et un volant à deux branches caractéristique. Les deux habitacles sont des écrins de design, et le choix sera guidé par la préférence pour le minimalisme high-tech de Mini ou l'élégance italienne de Fiat.
+La Mini Cooper SE offre un coffre de {coffre:mini-cooper-se} litres, marginalement plus grand, et des places arrière accessibles par les deux côtés sur la version 5 portes désormais disponible. L'espace arrière reste néanmoins limité. L'intérieur de la Mini impressionne par son écran OLED rond de 24 centimètres qui domine le tableau de bord avec élégance. L'éclairage d'ambiance projette des motifs lumineux personnalisables sur le tableau de bord, créant une atmosphère nocturne captivante. La 500e réplique avec un intérieur tout en rondeurs et en raffinement, un tableau de bord aux matériaux agréables et un volant à deux branches caractéristique. Les deux habitacles sont des écrins de design, et le choix sera guidé par la préférence pour le minimalisme high-tech de Mini ou l'élégance italienne de Fiat.
 
 ## Technologie et multimédia
 
@@ -832,19 +838,19 @@ La Cupra Born joue dans un registre radicalement opposé. Avec ses 4,32 mètres 
 
 ## Prix et positionnement
 
-L'écart de prix entre ces deux modèles reflète la différence de segment. La Renault 5 E-Tech débute à environ 25 000 euros en version 40 kWh, plaçant le curseur sur l'accessibilité. La version Techno en 52 kWh, la plus recommandée, se situe autour de 28 000 euros. Même la finition haut de gamme Iconic reste sous les 33 000 euros, un tarif très compétitif pour une citadine électrique complète et fabriquée en France.
+L'écart de prix entre ces deux modèles reflète la différence de segment. La Renault 5 E-Tech débute à {prix:renault-5-e-tech} euros en version {kwh:renault-5-e-tech} kWh, plaçant le curseur sur l'accessibilité. En milieu de gamme, ${R5_TECHNO} ${R5_RELEVE}. En haut de gamme, ${R5_52}, un tarif très compétitif pour une citadine électrique complète et fabriquée en France.
 
-La Cupra Born affiche un tarif de départ sensiblement plus élevé, aux alentours de 32 000 euros en version 58 kWh. La version e-Boost de 77 kWh, qui maximise l'autonomie, se négocie autour de 38 000 euros. La finition V2 avec pack performance peut même dépasser les 42 000 euros. L'écart de 7 000 à 14 000 euros entre les deux modèles est considérable et place la Born dans une catégorie de prix supérieure. Toutefois, la Born offre en contrepartie des dimensions, un espace et des performances sans commune mesure avec ceux de la R5. C'est un choix de segment autant qu'un choix de modèle.
+La Cupra Born affiche un tarif de départ sensiblement plus élevé, aux alentours de 32 000 euros en version {kwh:cupra-born} kWh. La version e-Boost de 77 kWh, qui maximise l'autonomie, se négocie autour de 38 000 euros. La finition V2 avec pack performance peut même dépasser les 42 000 euros. L'écart de 7 000 à 14 000 euros entre les deux modèles est considérable et place la Born dans une catégorie de prix supérieure. Toutefois, la Born offre en contrepartie des dimensions, un espace et des performances sans commune mesure avec ceux de la R5. C'est un choix de segment autant qu'un choix de modèle.
 
 ## Autonomie et batterie
 
-La Cupra Born dispose d'un avantage structurel en matière d'autonomie grâce à sa plateforme MEB (Modularer Elektrobaukasten) du groupe Volkswagen et ses batteries de grande capacité. La version 58 kWh offre environ 424 kilomètres WLTP, tandis que la version e-Boost de 77 kWh atteint 548 kilomètres, un chiffre qui dissipe toute anxiété d'autonomie pour la plupart des usages, y compris les trajets autoroutiers de moyenne distance. En conditions réelles mixtes, la Born 77 kWh parcourt aisément 420 à 460 kilomètres entre deux recharges.
+La Cupra Born dispose d'un avantage structurel en matière d'autonomie grâce à sa plateforme MEB (Modularer Elektrobaukasten) du groupe Volkswagen et ses batteries de grande capacité. La version {kwh:cupra-born} kWh offre environ 424 kilomètres WLTP, tandis que la version e-Boost de 77 kWh atteint 548 kilomètres, un chiffre qui dissipe toute anxiété d'autonomie pour la plupart des usages, y compris les trajets autoroutiers de moyenne distance. En conditions réelles mixtes, la Born 77 kWh parcourt aisément 420 à 460 kilomètres entre deux recharges.
 
-La Renault 5 E-Tech, avec ses 400 kilomètres WLTP en version 52 kWh, se défend honorablement mais ne peut égaler les chiffres de la Born en version grande batterie. L'écart de 148 kilomètres d'autonomie WLTP entre la R5 52 kWh et la Born 77 kWh est significatif et se traduit par une flexibilité accrue au quotidien pour la Born. Pour un usage exclusivement urbain, la R5 suffit amplement. Pour les conducteurs qui alternent entre trajets urbains et interurbains réguliers, la Born offre une polyvalence nettement supérieure qui peut justifier le surcoût.
+La Renault 5 E-Tech, avec ses 430 kilomètres WLTP au mieux en version 52 kWh, se défend honorablement mais ne peut égaler les chiffres de la Born en version grande batterie. L'écart de 148 kilomètres d'autonomie WLTP entre la R5 52 kWh et la Born 77 kWh est significatif et se traduit par une flexibilité accrue au quotidien pour la Born. Pour un usage exclusivement urbain, la R5 suffit amplement. Pour les conducteurs qui alternent entre trajets urbains et interurbains réguliers, la Born offre une polyvalence nettement supérieure qui peut justifier le surcoût.
 
 ## Recharge
 
-La Cupra Born bénéficie de l'expertise du groupe Volkswagen en matière de recharge. La version 77 kWh accepte la charge rapide jusqu'à 135 kW en courant continu, permettant un passage de 10 à 80 pour cent en environ 35 minutes. La version 58 kWh accepte jusqu'à 120 kW. Le chargeur embarqué en courant alternatif de 11 kW est standard, et une option à 22 kW est disponible pour les utilisateurs ayant accès à des bornes triphasées, réduisant considérablement le temps de charge à domicile ou en entreprise.
+La Cupra Born bénéficie de l'expertise du groupe Volkswagen en matière de recharge. La version 77 kWh accepte la charge rapide jusqu'à 135 kW en courant continu, permettant un passage de 10 à 80 pour cent en environ 35 minutes. La version {kwh:cupra-born} kWh accepte jusqu'à 120 kW. Le chargeur embarqué en courant alternatif de 11 kW est standard, et une option à 22 kW est disponible pour les utilisateurs ayant accès à des bornes triphasées, réduisant considérablement le temps de charge à domicile ou en entreprise.
 
 La Renault 5 E-Tech propose une recharge rapide jusqu'à 100 kW, un chiffre inférieur à celui de la Born mais suffisant pour une batterie de 52 kWh. Le passage de 15 à 80 pour cent s'effectue en environ 30 minutes, un temps comparable à celui de la Born grâce à la batterie plus petite. Le chargeur embarqué de 11 kW en courant alternatif est standard. L'option 22 kW en courant alternatif de la Born constitue un avantage pour les professionnels ayant accès à des bornes de recharge sur leur lieu de travail. Pour les utilisateurs qui rechargent exclusivement à domicile sur wallbox monophasée de 7 kW, cette différence n'a pas d'incidence pratique.
 
@@ -911,7 +917,7 @@ La seule différence réside dans les services numériques associés : Citroën
 
 ## Habitabilité et coffre
 
-L'aménagement intérieur est le domaine où les deux constructeurs ont pu exprimer leur identité respective. La Citroën ë-C3 propose un intérieur aux tonalités chaleureuses, avec des inserts décoratifs colorés et une planche de bord qui reprend le langage visuel de la marque aux chevrons. Le coffre de 310 litres est correctement proportionné, et la banquette arrière se rabat en configuration 60/40 pour accroître la capacité de chargement. L'espace aux places arrière est suffisant pour deux adultes de taille moyenne sur des trajets de durée raisonnable.
+L'aménagement intérieur est le domaine où les deux constructeurs ont pu exprimer leur identité respective. La Citroën ë-C3 propose un intérieur aux tonalités chaleureuses, avec des inserts décoratifs colorés et une planche de bord qui reprend le langage visuel de la marque aux chevrons. Le coffre de {coffre:citroen-e-c3} litres est correctement proportionné, et la banquette arrière se rabat en configuration 60/40 pour accroître la capacité de chargement. L'espace aux places arrière est suffisant pour deux adultes de taille moyenne sur des trajets de durée raisonnable.
 
 La Fiat Grande Panda joue la carte de la modularité intelligente héritée de la Panda historique. Des rangements astucieux sont disséminés dans l'habitacle, et le design intérieur carré et fonctionnel maximise l'utilisation de chaque centimètre cube. Le coffre devrait avoisiner les 300 litres, légèrement en retrait de la ë-C3, mais la banquette arrière rabattable devrait offrir un plancher quasi plat pour le transport d'objets volumineux. L'ambiance intérieure de la Grande Panda est plus ludique, avec des motifs graphiques qui rappellent le patrimoine Fiat et des matériaux recyclés qui témoignent d'un engagement environnemental. Les deux habitacles sont accueillants et bien pensés, mais la ë-C3 l'emporte marginalement en volume de coffre tandis que la Grande Panda séduit par son originalité décorative.
 
@@ -968,13 +974,13 @@ La Peugeot e-208, avec sa batterie de 50 kWh et ses 400 kilomètres d'autonomie 
 
 Les deux modèles proposent la recharge rapide en courant continu, mais avec des performances différentes. La Renault Mégane E-Tech en version 60 kWh accepte jusqu'à 130 kW, permettant un passage de 15 à 80 pour cent en environ 30 minutes. C'est la courbe de charge la plus performante des deux véhicules, maintenue grâce à un système de gestion thermique sophistiqué qui préserve la puissance de charge sur une large plage de l'état de charge. Le chargeur embarqué en courant alternatif est de 7 kW de série, avec une option à 22 kW en triphasé.
 
-La Peugeot e-208 accepte la charge rapide jusqu'à 100 kW, un chiffre inférieur de 30 kW à celui de la Mégane. Le temps de charge de 20 à 80 pour cent est d'environ 25 minutes, un résultat respectable qui reste suffisant pour les arrêts recharge occasionnels. Le chargeur embarqué de 11 kW en courant alternatif est standard sur toutes les versions. L'avantage de la Mégane en charge rapide se manifeste surtout lors des longs trajets où chaque kilowatt de puissance supplémentaire réduit le temps passé aux bornes. Pour la recharge quotidienne à domicile, les deux véhicules offrent des performances comparables.
+La Peugeot e-208 accepte la charge rapide jusqu'à {kw:peugeot-e-208} kW, un chiffre inférieur de 30 kW à celui de la Mégane. Le temps de charge de 20 à 80 pour cent est d'environ 25 minutes, un résultat respectable qui reste suffisant pour les arrêts recharge occasionnels. Le chargeur embarqué de 11 kW en courant alternatif est standard sur toutes les versions. L'avantage de la Mégane en charge rapide se manifeste surtout lors des longs trajets où chaque kilowatt de puissance supplémentaire réduit le temps passé aux bornes. Pour la recharge quotidienne à domicile, les deux véhicules offrent des performances comparables.
 
 ## Habitabilité et coffre
 
-L'espace intérieur est un domaine où la Mégane E-Tech justifie son surcoût. Son empattement de 2,69 mètres et sa largeur généreuse offrent un habitacle spacieux et confortable pour quatre adultes. Les places arrière sont accueillantes, avec un espace aux genoux confortable et une garde au toit suffisante malgré le pavillon incliné. Le coffre de 440 litres est nettement plus généreux que celui de la e-208, offrant une capacité de chargement digne d'un break compact.
+L'espace intérieur est un domaine où la Mégane E-Tech justifie son surcoût. Son empattement de 2,69 mètres et sa largeur généreuse offrent un habitacle spacieux et confortable pour quatre adultes. Les places arrière sont accueillantes, avec un espace aux genoux confortable et une garde au toit suffisante malgré le pavillon incliné. Le coffre de {coffre:renault-megane-e-tech} litres est nettement plus généreux que celui de la e-208, offrant une capacité de chargement digne d'un break compact.
 
-La Peugeot e-208, avec son coffre de 309 litres et ses places arrière plus modestes, est plus contraignante pour les familles ou les conducteurs qui transportent régulièrement des charges volumineuses. L'espace avant est néanmoins bien aménagé avec le i-Cockpit caractéristique. L'avantage de la Mégane est indiscutable en matière de volumes : 131 litres de coffre en plus et un espace aux jambes aux places arrière supérieur d'environ 5 centimètres. Pour un couple avec enfants ou un conducteur qui effectue régulièrement des courses volumineuses, cette différence est déterminante.
+La Peugeot e-208, avec son coffre de {coffre:peugeot-e-208} litres et ses places arrière plus modestes, est plus contraignante pour les familles ou les conducteurs qui transportent régulièrement des charges volumineuses. L'espace avant est néanmoins bien aménagé avec le i-Cockpit caractéristique. L'avantage de la Mégane est indiscutable en matière de volumes : 131 litres de coffre en plus et un espace aux jambes aux places arrière supérieur d'environ 5 centimètres. Pour un couple avec enfants ou un conducteur qui effectue régulièrement des courses volumineuses, cette différence est déterminante.
 
 ## Technologie et multimédia
 
@@ -1015,13 +1021,13 @@ La BYD Dolphin Surf, de dimensions très proches avec ses 4,29 mètres, emprunte
 
 ## Prix et positionnement
 
-Le positionnement tarifaire est l'arme principale de ces deux véhicules chinois. La MG4 est proposée à partir d'environ 22 000 euros en version Standard 51 kWh, un tarif qui a établi un nouveau standard de prix dans le segment des compactes électriques. La version Comfort 64 kWh se situe autour de 27 000 euros et la Luxury 77 kWh aux alentours de 32 000 euros. Ces prix incluent un équipement de série généreux qui rendrait jaloux bon nombre de constructeurs européens.
+Le positionnement tarifaire est l'arme principale de ces deux véhicules chinois. La MG4 est proposée à partir d'environ 22 000 euros en version Standard 51 kWh, un tarif qui a établi un nouveau standard de prix dans le segment des compactes électriques. La version Comfort {kwh:mg4} kWh se situe autour de 27 000 euros et la Luxury 77 kWh aux alentours de 32 000 euros. Ces prix incluent un équipement de série généreux qui rendrait jaloux bon nombre de constructeurs européens.
 
 La BYD Dolphin Surf affiche des tarifs très proches, avec un prix de départ d'environ 24 000 euros en version Active 44,9 kWh et environ 28 000 euros en version Comfort 60,4 kWh. À capacité de batterie comparable, la MG4 est généralement un peu moins chère que la Dolphin Surf, mais l'écart est modeste. Les deux véhicules sont fabriqués en Chine, ce qui les exclut de la prime coup de pouce CEE et les expose aux droits de douane européens. Les promotions commerciales sont fréquentes chez les deux constructeurs, avec des remises pouvant atteindre 3 000 à 5 000 euros en fin de trimestre pour stimuler les ventes.
 
 ## Autonomie et batterie
 
-L'autonomie constitue un terrain de bataille crucial entre ces deux compactes chinoises. La MG4 dispose de l'offre la plus étendue avec trois capacités de batterie. La version Standard 51 kWh offre environ 350 kilomètres WLTP, la Comfort 64 kWh monte à 450 kilomètres et la Luxury Extended Range 77 kWh culmine à 520 kilomètres. Cette dernière version offre un rayon d'action qui élimine toute anxiété d'autonomie, même pour les longs trajets autoroutiers.
+L'autonomie constitue un terrain de bataille crucial entre ces deux compactes chinoises. La MG4 dispose de l'offre la plus étendue avec trois capacités de batterie. La version Standard 51 kWh offre environ 350 kilomètres WLTP, la Comfort {kwh:mg4} kWh monte à 450 kilomètres et la Luxury Extended Range 77 kWh culmine à 520 kilomètres. Cette dernière version offre un rayon d'action qui élimine toute anxiété d'autonomie, même pour les longs trajets autoroutiers.
 
 La BYD Dolphin Surf se limite à deux options de batterie. La version 44,9 kWh affiche environ 310 kilomètres WLTP et la version 60,4 kWh atteint 427 kilomètres. L'avantage de BYD réside dans sa technologie de batterie Blade, une variation de la chimie LFP qui offre une sécurité et une durabilité exceptionnelles. Les cellules Blade sont empilées dans une configuration unique qui optimise l'utilisation de l'espace et assure une résistance remarquable aux perforations et aux chocs thermiques. La MG4, utilisant des batteries NMC sur les versions supérieures et LFP sur la version Standard, offre une gamme plus étendue mais sans le même avantage technologique en matière de longévité de la batterie.
 
@@ -1057,7 +1063,7 @@ L'éligibilité à la prime coup de pouce CEE est soumise au score environnement
 
 ## Verdict : pour qui ?
 
-La MG4 est le choix idéal pour les conducteurs qui recherchent le meilleur rapport prestations-prix du marché des compactes électriques, avec une priorité donnée au plaisir de conduite et à l'autonomie maximale. Sa gamme étendue de batteries, son comportement routier dynamique et son coffre spacieux en font un véhicule polyvalent capable de rivaliser avec des modèles européens nettement plus chers. La version 64 kWh Comfort représente le meilleur compromis de la gamme.
+La MG4 est le choix idéal pour les conducteurs qui recherchent le meilleur rapport prestations-prix du marché des compactes électriques, avec une priorité donnée au plaisir de conduite et à l'autonomie maximale. Sa gamme étendue de batteries, son comportement routier dynamique et son coffre spacieux en font un véhicule polyvalent capable de rivaliser avec des modèles européens nettement plus chers. La version {kwh:mg4} kWh Comfort représente le meilleur compromis de la gamme.
 
 La BYD Dolphin Surf conviendra aux acheteurs sensibles à la qualité de finition intérieure et à la durabilité de la batterie, qui apprécient une conduite confortable et silencieuse plutôt que sportive. Sa technologie Blade rassure quant à la longévité de la batterie, et son design agréable en fait un compagnon plaisant au quotidien. Pour un usage familial tranquille avec recharge principalement à domicile, la Dolphin Surf est un choix solide et rassurant dans le segment des compactes électriques chinoises.`,
   },
@@ -1139,17 +1145,17 @@ La Cupra Born, longue de 4,32 mètres, partage l'architecture de l'ID.3 mais l'h
 
 Le positionnement tarifaire révèle la stratégie de différenciation au sein du groupe Volkswagen. L'ID.3 Pure 52 kWh démarre à environ 37 000 euros, la version Pro 58 kWh se situe autour de 40 000 euros et la Pro S 77 kWh atteint 44 000 euros. Ces tarifs incluent un équipement de série décent mais sans être exceptionnel, des packs optionnels étant nécessaires pour accéder aux fonctionnalités avancées.
 
-La Cupra Born débute à environ 32 000 euros en version 58 kWh, soit 5 000 euros de moins que l'ID.3 à batterie comparable. La version e-Boost 77 kWh se négocie autour de 38 000 euros, contre 44 000 euros pour l'ID.3 Pro S. L'écart tarifaire en faveur de la Born est donc substantiel, ce qui peut paraître paradoxal pour un véhicule au positionnement plus sportif et premium. Cette politique tarifaire agressive de Cupra vise à conquérir des parts de marché et à établir la marque face à ses rivales, quitte à comprimer les marges. Pour l'acheteur, c'est une aubaine : la Born offre davantage de personnalité et souvent un meilleur équipement de série pour un prix inférieur.
+La Cupra Born débute à environ 32 000 euros en version {kwh:cupra-born} kWh, soit 5 000 euros de moins que l'ID.3 à batterie comparable. La version e-Boost 77 kWh se négocie autour de 38 000 euros, contre 44 000 euros pour l'ID.3 Pro S. L'écart tarifaire en faveur de la Born est donc substantiel, ce qui peut paraître paradoxal pour un véhicule au positionnement plus sportif et premium. Cette politique tarifaire agressive de Cupra vise à conquérir des parts de marché et à établir la marque face à ses rivales, quitte à comprimer les marges. Pour l'acheteur, c'est une aubaine : la Born offre davantage de personnalité et souvent un meilleur équipement de série pour un prix inférieur.
 
 ## Autonomie et batterie
 
-Les deux véhicules utilisent les mêmes packs de batteries MEB, ce qui se traduit par des autonomies très proches. L'ID.3 Pro S 77 kWh annonce jusqu'à 560 kilomètres WLTP, tandis que la Born e-Boost 77 kWh promet 548 kilomètres. Cet écart de 12 kilomètres s'explique principalement par les jantes plus larges et les pneumatiques plus sportifs de la Born, qui génèrent une résistance au roulement légèrement supérieure. La version 58 kWh des deux modèles affiche des autonomies comparables autour de 420-430 kilomètres.
+Les deux véhicules utilisent les mêmes packs de batteries MEB, ce qui se traduit par des autonomies très proches. L'ID.3 Pro S 77 kWh annonce jusqu'à 560 kilomètres WLTP, tandis que la Born e-Boost 77 kWh promet 548 kilomètres. Cet écart de 12 kilomètres s'explique principalement par les jantes plus larges et les pneumatiques plus sportifs de la Born, qui génèrent une résistance au roulement légèrement supérieure. La version {kwh:cupra-born} kWh des deux modèles affiche des autonomies comparables autour de 420-430 kilomètres.
 
 En conditions réelles, les deux véhicules affichent une consommation entre 15 et 18 kWh aux 100 kilomètres selon le style de conduite et les conditions climatiques. La Born, en raison de son calibrage sportif qui invite à une conduite plus vive, peut consommer un peu plus que l'ID.3 dans un usage quotidien, mais la différence reste marginale. En usage autoroute à 130 km/h, les deux modèles consomment environ 20 à 22 kWh aux 100 kilomètres, réduisant l'autonomie effective à environ 350-380 kilomètres pour la version 77 kWh. La gestion thermique de la batterie est identique et efficace sur les deux véhicules.
 
 ## Recharge
 
-Les performances de recharge sont identiques entre l'ID.3 et la Born, les deux véhicules utilisant le même onduleur et le même système de gestion de batterie. La version 77 kWh des deux modèles accepte la charge rapide jusqu'à 170 kW en courant continu, avec un temps de charge de 10 à 80 pour cent d'environ 30 minutes. La version 58 kWh est limitée à 120 kW. Le chargeur embarqué en courant alternatif est de 11 kW sur les deux véhicules, avec une option à 22 kW en triphasé disponible de part et d'autre.
+Les performances de recharge sont identiques entre l'ID.3 et la Born, les deux véhicules utilisant le même onduleur et le même système de gestion de batterie. La version 77 kWh des deux modèles accepte la charge rapide jusqu'à 170 kW en courant continu, avec un temps de charge de 10 à 80 pour cent d'environ 30 minutes. La version {kwh:cupra-born} kWh est limitée à 120 kW. Le chargeur embarqué en courant alternatif est de 11 kW sur les deux véhicules, avec une option à 22 kW en triphasé disponible de part et d'autre.
 
 Le préconditionnement de la batterie en approche d'une borne de recharge rapide fonctionne de manière identique sur les deux modèles, ajustant automatiquement la température de la batterie via le système de navigation lorsqu'un arrêt recharge est planifié. Les services de recharge Volkswagen We Charge et Cupra Charge donnent accès aux mêmes réseaux de bornes, avec des tarifs parfois légèrement différents selon les partenariats commerciaux de chaque marque. En matière de recharge, le choix entre l'ID.3 et la Born ne fait aucune différence pratique.
 
@@ -1212,7 +1218,7 @@ La Peugeot e-308 embarque une batterie de 54 kWh sur sa plateforme EMP2, une arc
 
 La Volkswagen ID.3 prend l'avantage en matière de recharge rapide avec sa puissance maximale de 170 kW en courant continu sur la version Pro S. Cette puissance élevée permet des arrêts recharge express d'environ 30 minutes pour passer de 10 à 80 pour cent, avec une courbe de charge bien gérée qui maintient la puissance sur une large plage.
 
-La Peugeot e-308 accepte la charge rapide jusqu'à 100 kW en courant continu, un chiffre inférieur de 70 kW. Le temps de charge de 20 à 80 pour cent est d'environ 25 minutes grâce à la batterie plus petite. Le chargeur embarqué de 11 kW en courant alternatif est standard sur les deux véhicules. L'écart de puissance de charge rapide est conséquent et se fait sentir lors des longs trajets : sur un Paris-Lyon par exemple, l'ID.3 récupérera davantage de kilomètres dans le même temps d'arrêt. Pour l'usage quotidien avec recharge nocturne, cette différence est sans incidence.
+La Peugeot e-308 accepte la charge rapide jusqu'à {kw:peugeot-e-308} kW en courant continu, un chiffre inférieur de 70 kW. Le temps de charge de 20 à 80 pour cent est d'environ 25 minutes grâce à la batterie plus petite. Le chargeur embarqué de 11 kW en courant alternatif est standard sur les deux véhicules. L'écart de puissance de charge rapide est conséquent et se fait sentir lors des longs trajets : sur un Paris-Lyon par exemple, l'ID.3 récupérera davantage de kilomètres dans le même temps d'arrêt. Pour l'usage quotidien avec recharge nocturne, cette différence est sans incidence.
 
 ## Habitabilité et coffre
 
@@ -1269,7 +1275,7 @@ Le Volkswagen ID.4 se positionne à partir d'environ 41 990 euros en version Pu
 
 ## Autonomie et batterie
 
-L'autonomie constitue l'un des critères les plus scrutés par les acheteurs de véhicules électriques. Le Tesla Model Y Grande Autonomie revendique jusqu'à 533 kilomètres selon le cycle WLTP grâce à sa batterie de 75 kWh utiles. En conditions réelles, sur autoroute à 130 km/h, on peut tabler sur environ 350 à 380 kilomètres, ce qui reste une performance très honorable. La version Propulsion avec sa batterie de 60 kWh offre environ 455 kilomètres WLTP.
+L'autonomie constitue l'un des critères les plus scrutés par les acheteurs de véhicules électriques. Le Tesla Model Y Grande Autonomie revendique jusqu'à 533 kilomètres selon le cycle WLTP grâce à sa batterie de {kwh:tesla-model-y} kWh utiles. En conditions réelles, sur autoroute à 130 km/h, on peut tabler sur environ 350 à 380 kilomètres, ce qui reste une performance très honorable. La version Propulsion avec sa batterie de 60 kWh offre environ 455 kilomètres WLTP.
 
 Le Volkswagen ID.4 Pro avec la batterie de 77 kWh annonce jusqu'à 521 kilomètres en cycle WLTP. Dans la pratique, les utilisateurs rapportent une autonomie autoroutière comprise entre 330 et 360 kilomètres. La version d'entrée de gamme avec la batterie de 52 kWh se limite à environ 360 kilomètres WLTP. Sur ce critère, le Tesla conserve un léger avantage grâce à une meilleure efficience énergétique, fruit d'une optimisation poussée de l'aérodynamique et de l'électronique de puissance. La consommation moyenne du Model Y tourne autour de 16 kWh/100 km en usage mixte, contre environ 17,5 kWh/100 km pour l'ID.4.
 
@@ -1281,7 +1287,7 @@ Le Volkswagen ID.4 peut charger à une puissance maximale de 175 kW en courant c
 
 ## Habitabilité et coffre
 
-L'espace intérieur est un critère essentiel pour les familles. Le Tesla Model Y offre un habitacle spacieux avec une excellente garde au tête grâce à son toit en verre panoramique qui s'étend sur toute la longueur du pavillon. La banquette arrière accueille confortablement trois adultes, et l'espace aux jambes est généreux. Le coffre affiche un volume de 835 litres sous la plage arrière, extensible à 2 004 litres en rabattant les sièges. Un frunk (coffre avant) de 114 litres complète l'offre de rangement et s'avère très pratique pour les courses ou les câbles de recharge.
+L'espace intérieur est un critère essentiel pour les familles. Le Tesla Model Y offre un habitacle spacieux avec une excellente garde au tête grâce à son toit en verre panoramique qui s'étend sur toute la longueur du pavillon. La banquette arrière accueille confortablement trois adultes, et l'espace aux jambes est généreux. Le coffre affiche un volume de {coffre:tesla-model-y} litres sous la plage arrière, extensible à 2 004 litres en rabattant les sièges. Un frunk (coffre avant) de 114 litres complète l'offre de rangement et s'avère très pratique pour les courses ou les câbles de recharge.
 
 Le Volkswagen ID.4 propose également un habitacle accueillant, bénéficiant d'un empattement long permis par la plateforme MEB dédiée à l'électrique. L'espace aux jambes à l'arrière est comparable à celui du Tesla, voire légèrement supérieur. Le coffre offre un volume de 543 litres, nettement inférieur à celui du Model Y, extensible à 1 575 litres avec la banquette rabattue. L'ID.4 ne dispose pas de frunk, le compartiment moteur avant ne laissant pas de place pour un espace de rangement supplémentaire. Sur ce critère, le Tesla Model Y prend un avantage net et significatif qui peut faire la différence pour les familles ayant besoin d'emporter beaucoup de bagages.
 
@@ -1328,13 +1334,13 @@ Le Tesla Model Y, en comparaison, adopte une approche bien plus sobre et aérody
 
 ## Prix et versions disponibles
 
-En 2026, le Hyundai Ioniq 5 restylé débute à environ 43 500 euros en version Intuitive avec la batterie de 63 kWh, tandis que la version avec batterie longue autonomie de 84 kWh démarre aux alentours de 47 500 euros. La déclinaison à transmission intégrale avec double moteur se positionne autour de 51 000 euros, et la version sportive N, véritable fusée électrique, dépasse les 65 000 euros.
+En 2026, le Hyundai Ioniq 5 restylé débute à environ 43 500 euros en version Intuitive avec la batterie de {kwh:hyundai-ioniq-5} kWh, tandis que la version avec batterie longue autonomie de 84 kWh démarre aux alentours de 47 500 euros. La déclinaison à transmission intégrale avec double moteur se positionne autour de 51 000 euros, et la version sportive N, véritable fusée électrique, dépasse les 65 000 euros.
 
 Face à lui, le Tesla Model Y Propulsion s'affiche à partir de 42 990 euros, la Grande Autonomie à 48 990 euros et la Performance à 55 990 euros. En comparant des configurations équivalentes, c'est-à-dire batterie longue autonomie et propulsion arrière, les deux véhicules sont extrêmement proches en prix. Cependant, le Hyundai Ioniq 5 propose un équipement de série souvent plus généreux dans les finitions intermédiaires, avec notamment des sièges ventilés, des rétroviseurs extérieurs rabattables électriquement et une instrumentation numérique en plus de l'écran central, autant d'éléments qui nécessitent des options chez Tesla ou ne sont tout simplement pas disponibles.
 
 ## Autonomie et batterie
 
-L'autonomie est un domaine où les deux rivaux se tiennent de très près. Le Tesla Model Y Grande Autonomie annonce 533 kilomètres WLTP avec sa batterie de 75 kWh utiles. Le Hyundai Ioniq 5 avec la batterie de 84 kWh revendique jusqu'à 507 kilomètres WLTP. En usage réel mixte, les deux véhicules offrent entre 380 et 420 kilomètres, une performance largement suffisante pour la quasi-totalité des trajets quotidiens et même pour les voyages occasionnels.
+L'autonomie est un domaine où les deux rivaux se tiennent de très près. Le Tesla Model Y Grande Autonomie annonce 533 kilomètres WLTP avec sa batterie de {kwh:tesla-model-y} kWh utiles. Le Hyundai Ioniq 5 avec la batterie de 84 kWh revendique jusqu'à 507 kilomètres WLTP. En usage réel mixte, les deux véhicules offrent entre 380 et 420 kilomètres, une performance largement suffisante pour la quasi-totalité des trajets quotidiens et même pour les voyages occasionnels.
 
 Sur autoroute à vitesse stabilisée de 130 km/h, le Tesla Model Y conserve un léger avantage grâce à son meilleur coefficient aérodynamique, avec une autonomie réelle d'environ 350 à 380 kilomètres contre 320 à 360 kilomètres pour l'Ioniq 5 dont la forme plus anguleuse pénalise l'efficience à haute vitesse. La consommation moyenne du Model Y se situe autour de 16 kWh/100 km contre environ 17 kWh/100 km pour l'Ioniq 5, un écart modeste mais mesurable sur les longs trajets.
 
@@ -1348,7 +1354,7 @@ Le Tesla Model Y peut charger à 250 kW maximum sur un Superchargeur V3 ou V4, a
 
 L'empattement généreux de l'Ioniq 5 (3 000 mm, soit 60 mm de plus que le Model Y) se traduit par un espace intérieur remarquable, en particulier aux places arrière. L'absence de tunnel de transmission grâce à la plateforme E-GMP dédiée à l'électrique libère un plancher parfaitement plat qui améliore considérablement le confort du passager central arrière. La console centrale coulissante et les sièges avant inclinables à plat ajoutent une dimension de polyvalence originale.
 
-Le coffre de l'Ioniq 5 affiche 527 litres, complétés par un frunk de 57 litres sous le capot avant. Le Tesla Model Y riposte avec un coffre bien plus volumineux de 835 litres et un frunk de 114 litres, soit un avantage total considérable en matière de capacité de chargement. Sièges rabattus, le Model Y atteint 2 004 litres contre 1 587 litres pour l'Ioniq 5. Pour les familles avec poussettes, valises et équipements sportifs, cette différence n'est pas anecdotique. L'Ioniq 5 compense par une meilleure habitabilité perçue grâce à des matériaux plus chaleureux et un aménagement intérieur plus soigné.
+Le coffre de l'Ioniq 5 affiche {coffre:hyundai-ioniq-5} litres, complétés par un frunk de 57 litres sous le capot avant. Le Tesla Model Y riposte avec un coffre bien plus volumineux de {coffre:tesla-model-y} litres et un frunk de 114 litres, soit un avantage total considérable en matière de capacité de chargement. Sièges rabattus, le Model Y atteint 2 004 litres contre 1 587 litres pour l'Ioniq 5. Pour les familles avec poussettes, valises et équipements sportifs, cette différence n'est pas anecdotique. L'Ioniq 5 compense par une meilleure habitabilité perçue grâce à des matériaux plus chaleureux et un aménagement intérieur plus soigné.
 
 ## Technologie et multimédia
 
@@ -1391,15 +1397,15 @@ Le Tesla Model Y joue sur un registre complètement différent avec ses formes l
 
 ## Prix et versions disponibles
 
-Le Kia EV6 s'affiche en 2026 à partir d'environ 42 990 euros en version Air avec la batterie de 63 kWh et la propulsion arrière. La version avec batterie longue autonomie de 84 kWh monte à environ 47 490 euros. La déclinaison GT-Line à transmission intégrale se positionne autour de 53 000 euros, tandis que la redoutable version GT culmine au-delà de 60 000 euros avec ses 585 ch.
+Le Kia EV6 s'affiche en 2026 à partir d'environ 42 990 euros en version Air avec la batterie de 63 kWh et la propulsion arrière. La version avec batterie longue autonomie de {kwh:kia-ev6} kWh monte à environ 47 490 euros. La déclinaison GT-Line à transmission intégrale se positionne autour de 53 000 euros, tandis que la redoutable version GT culmine au-delà de 60 000 euros avec ses 585 ch.
 
 Le Tesla Model Y Propulsion débute à 42 990 euros, la Grande Autonomie à 48 990 euros et la Performance à 55 990 euros. Les prix sont donc très proches entre les deux véhicules sur des configurations comparables. Toutefois, Kia se montre plus généreux en équipement de série dans ses finitions intermédiaires, incluant sièges chauffants et ventilés, toit ouvrant, affichage tête haute et système audio premium là où Tesla adopte une approche plus dépouillée mais propose ces éléments via des mises à jour logicielles payantes ou des options.
 
 ## Autonomie et batterie
 
-Le Tesla Model Y Grande Autonomie revendique 533 kilomètres WLTP, une performance rendue possible par son excellente efficience énergétique et sa batterie de 75 kWh utiles. En conditions réelles et usage mixte, comptez entre 380 et 430 kilomètres selon la saison et le style de conduite.
+Le Tesla Model Y Grande Autonomie revendique 533 kilomètres WLTP, une performance rendue possible par son excellente efficience énergétique et sa batterie de {kwh:tesla-model-y} kWh utiles. En conditions réelles et usage mixte, comptez entre 380 et 430 kilomètres selon la saison et le style de conduite.
 
-Le Kia EV6 avec la batterie de 84 kWh affiche 528 kilomètres WLTP en propulsion arrière, un chiffre très proche de celui du Tesla. En pratique, l'autonomie réelle se situe entre 370 et 410 kilomètres en usage mixte. L'écart se creuse légèrement sur autoroute où le profil plus aérodynamique du Tesla lui permet de consommer moins à haute vitesse. La consommation moyenne du Model Y tourne autour de 16 kWh/100 km contre environ 17,5 kWh/100 km pour l'EV6. Cette différence, bien que modeste, se traduit par un arrêt recharge supplémentaire sur les très longs trajets.
+Le Kia EV6 avec la batterie de {kwh:kia-ev6} kWh affiche 528 kilomètres WLTP en propulsion arrière, un chiffre très proche de celui du Tesla. En pratique, l'autonomie réelle se situe entre 370 et 410 kilomètres en usage mixte. L'écart se creuse légèrement sur autoroute où le profil plus aérodynamique du Tesla lui permet de consommer moins à haute vitesse. La consommation moyenne du Model Y tourne autour de 16 kWh/100 km contre environ 17,5 kWh/100 km pour l'EV6. Cette différence, bien que modeste, se traduit par un arrêt recharge supplémentaire sur les très longs trajets.
 
 ## Recharge
 
@@ -1409,9 +1415,9 @@ Le Tesla Model Y monte à 250 kW sur les Superchargeurs V3 et V4, avec un temps 
 
 ## Habitabilité et coffre
 
-L'EV6, malgré sa ligne de toit plongeante, offre un espace intérieur surprenant grâce à son empattement de 2 900 mm. Le plancher plat libère l'espace aux places arrière, et l'espace aux genoux est généreux. Toutefois, la garde au toit arrière est un peu juste pour les passagers de grande taille en raison du design de crossover surbaissé. Le coffre affiche 490 litres, complétés par un frunk de 52 litres sous le capot avant.
+L'EV6, malgré sa ligne de toit plongeante, offre un espace intérieur surprenant grâce à son empattement de 2 900 mm. Le plancher plat libère l'espace aux places arrière, et l'espace aux genoux est généreux. Toutefois, la garde au toit arrière est un peu juste pour les passagers de grande taille en raison du design de crossover surbaissé. Le coffre affiche {coffre:kia-ev6} litres, complétés par un frunk de 52 litres sous le capot avant.
 
-Le Tesla Model Y surpasse nettement son rival sur le volume de chargement avec 835 litres de coffre et 114 litres de frunk, soit un total largement supérieur. Sièges rabattus, le Model Y offre 2 004 litres contre 1 300 litres pour l'EV6. Cette différence est significative pour les familles qui voyagent avec beaucoup de bagages. En revanche, la qualité des matériaux et la finition intérieure de l'EV6 sont jugées supérieures par de nombreux essayeurs, avec des revêtements plus agréables au toucher et un assemblage plus soigné.
+Le Tesla Model Y surpasse nettement son rival sur le volume de chargement avec {coffre:tesla-model-y} litres de coffre et 114 litres de frunk, soit un total largement supérieur. Sièges rabattus, le Model Y offre 2 004 litres contre 1 300 litres pour l'EV6. Cette différence est significative pour les familles qui voyagent avec beaucoup de bagages. En revanche, la qualité des matériaux et la finition intérieure de l'EV6 sont jugées supérieures par de nombreux essayeurs, avec des revêtements plus agréables au toucher et un assemblage plus soigné.
 
 ## Technologie et multimédia
 
@@ -1454,13 +1460,13 @@ Le Tesla Model Y, avec ses lignes fluides et son profil de crossover, adopte une
 
 ## Prix et versions disponibles
 
-Le Skoda Enyaq constitue l'une des propositions les plus intéressantes financièrement dans le segment des SUV électriques. En 2026, il débute à environ 40 990 euros en version 60 avec la batterie de 58 kWh, et la version 85 avec la batterie de 77 kWh se positionne aux alentours de 45 990 euros. La déclinaison RS, plus sportive et à transmission intégrale, atteint environ 54 000 euros. Skoda a toujours su proposer un excellent rapport prestations-prix, et l'Enyaq ne fait pas exception avec un équipement de série compétitif incluant climatisation bi-zone, écran tactile de 13 pouces et connectivité smartphone.
+Le Skoda Enyaq constitue l'une des propositions les plus intéressantes financièrement dans le segment des SUV électriques. En 2026, il débute à environ 40 990 euros en version 60 avec la batterie de {kwh:skoda-enyaq} kWh, et la version 85 avec la batterie de 77 kWh se positionne aux alentours de 45 990 euros. La déclinaison RS, plus sportive et à transmission intégrale, atteint environ 54 000 euros. Skoda a toujours su proposer un excellent rapport prestations-prix, et l'Enyaq ne fait pas exception avec un équipement de série compétitif incluant climatisation bi-zone, écran tactile de 13 pouces et connectivité smartphone.
 
 Le Tesla Model Y affiche un ticket d'entrée légèrement supérieur à 42 990 euros en version Propulsion. Sur des configurations comparables avec grande batterie, l'Enyaq 85 est environ 3 000 euros moins cher que le Model Y Grande Autonomie. Cet écart de prix est significatif et peut orienter les acheteurs soucieux de leur budget vers la proposition tchèque, d'autant que l'Enyaq ne sacrifie pas la qualité pour autant.
 
 ## Autonomie et batterie
 
-Le Tesla Model Y Grande Autonomie annonce 533 kilomètres WLTP grâce à sa batterie de 75 kWh et son efficience remarquable. En usage réel, les propriétaires rapportent une autonomie mixte de 380 à 430 kilomètres, descendant à 340 à 370 kilomètres sur autoroute à 130 km/h.
+Le Tesla Model Y Grande Autonomie annonce 533 kilomètres WLTP grâce à sa batterie de {kwh:tesla-model-y} kWh et son efficience remarquable. En usage réel, les propriétaires rapportent une autonomie mixte de 380 à 430 kilomètres, descendant à 340 à 370 kilomètres sur autoroute à 130 km/h.
 
 Le Skoda Enyaq 85 revendique 567 kilomètres WLTP avec sa batterie de 77 kWh, un chiffre théoriquement supérieur à celui du Tesla. Cependant, dans la pratique, l'écart se resserre considérablement voire s'inverse, le Tesla étant plus efficient grâce à une meilleure aérodynamique et une gestion électronique de la batterie optimisée. L'Enyaq offre néanmoins une autonomie réelle très confortable de 360 à 400 kilomètres en usage mixte. La version 60 avec sa batterie plus modeste se limite à environ 390 kilomètres WLTP, suffisants pour un usage principalement urbain et périurbain.
 
@@ -1472,9 +1478,9 @@ Le Tesla Model Y grimpe à 250 kW sur les Superchargeurs, avec un temps de 10 à
 
 ## Habitabilité et coffre
 
-C'est sur le terrain de l'habitabilité et de l'espace de chargement que le Skoda Enyaq fait valoir ses arguments les plus convaincants. Le coffre affiche un volume de 585 litres, bien supérieur à la moyenne du segment, et atteint 1 710 litres banquette rabattue. La banquette arrière coulissante sur certaines finitions permet d'ajuster la répartition entre espace pour les jambes et volume de coffre selon les besoins. L'habitacle est spacieux, bien agencé, avec de nombreux rangements astucieux typiques de Skoda.
+C'est sur le terrain de l'habitabilité et de l'espace de chargement que le Skoda Enyaq fait valoir ses arguments les plus convaincants. Le coffre affiche un volume de {coffre:skoda-enyaq} litres, bien supérieur à la moyenne du segment, et atteint 1 710 litres banquette rabattue. La banquette arrière coulissante sur certaines finitions permet d'ajuster la répartition entre espace pour les jambes et volume de coffre selon les besoins. L'habitacle est spacieux, bien agencé, avec de nombreux rangements astucieux typiques de Skoda.
 
-Le Tesla Model Y riposte avec son coffre de 835 litres et son frunk de 114 litres, surpassant l'Enyaq en volume total de chargement. Sièges rabattus, le Model Y atteint 2 004 litres, dépassant là encore le Skoda. L'espace aux places arrière est comparable entre les deux véhicules, avec un léger avantage pour l'Enyaq en matière de garde au toit grâce à sa forme de SUV plus traditionnelle. La qualité perçue de l'habitacle du Skoda est souvent jugée supérieure, avec des matériaux plus chaleureux et un design plus conventionnel mais soigné.
+Le Tesla Model Y riposte avec son coffre de {coffre:tesla-model-y} litres et son frunk de 114 litres, surpassant l'Enyaq en volume total de chargement. Sièges rabattus, le Model Y atteint 2 004 litres, dépassant là encore le Skoda. L'espace aux places arrière est comparable entre les deux véhicules, avec un léger avantage pour l'Enyaq en matière de garde au toit grâce à sa forme de SUV plus traditionnelle. La qualité perçue de l'habitacle du Skoda est souvent jugée supérieure, avec des matériaux plus chaleureux et un design plus conventionnel mais soigné.
 
 ## Technologie et multimédia
 
@@ -1523,13 +1529,13 @@ Le Tesla Model Y Propulsion à 42 990 euros est donc plus cher que l'Explorer E
 
 ## Autonomie et batterie
 
-Le Tesla Model Y Grande Autonomie affiche 533 kilomètres WLTP avec sa batterie de 75 kWh utiles, consolidant sa position de référence en matière d'efficience. En usage réel, comptez entre 380 et 430 kilomètres selon les conditions.
+Le Tesla Model Y Grande Autonomie affiche 533 kilomètres WLTP avec sa batterie de {kwh:tesla-model-y} kWh utiles, consolidant sa position de référence en matière d'efficience. En usage réel, comptez entre 380 et 430 kilomètres selon les conditions.
 
 Le Ford Explorer Extended Range annonce 602 kilomètres WLTP avec sa batterie de 77 kWh, un chiffre théorique impressionnant. Toutefois, en conditions réelles, les propriétaires rapportent une autonomie de 370 à 410 kilomètres en usage mixte. L'écart WLTP ne se retrouve donc pas intégralement dans la pratique. Sur autoroute à 130 km/h, le Tesla conserve un léger avantage grâce à sa meilleure aérodynamique. La version Standard Range du Ford avec sa batterie de 52 kWh affiche 380 kilomètres WLTP, suffisants pour un usage quotidien mais limitants pour les longs trajets réguliers.
 
 ## Recharge
 
-Le Ford Explorer EV peut accepter jusqu'à 185 kW en charge rapide DC avec la batterie de 77 kWh, permettant un passage de 10 à 80 % en environ 26 minutes. Cette performance est correcte sans être exceptionnelle. Ford a intégré un planificateur d'itinéraire dans le système de navigation qui suggère les arrêts recharge, mais son fonctionnement est moins abouti que celui de Tesla. Le partenariat avec le réseau BlueOval Charge Network donne accès à un large choix de bornes publiques.
+Le Ford Explorer EV peut accepter jusqu'à {kw:ford-explorer-ev} kW en charge rapide DC avec la batterie de 77 kWh, permettant un passage de 10 à 80 % en environ 26 minutes. Cette performance est correcte sans être exceptionnelle. Ford a intégré un planificateur d'itinéraire dans le système de navigation qui suggère les arrêts recharge, mais son fonctionnement est moins abouti que celui de Tesla. Le partenariat avec le réseau BlueOval Charge Network donne accès à un large choix de bornes publiques.
 
 Le Tesla Model Y grimpe à 250 kW sur les Superchargeurs avec un temps de charge similaire d'environ 25 minutes pour la même plage. L'avantage de Tesla sur la recharge n'est pas tant dans la vitesse pure que dans l'expérience globale : fiabilité des bornes, facilité de paiement, préconditionnement automatique de la batterie et intégration parfaite avec la navigation. C'est un écosystème complet qui simplifie considérablement les longs trajets et réduit l'anxiété liée à la recharge pour les néophytes.
 
@@ -1537,7 +1543,7 @@ Le Tesla Model Y grimpe à 250 kW sur les Superchargeurs avec un temps de charge
 
 Le Ford Explorer EV offre un habitacle bien conçu avec un plancher plat à l'arrière et un espace correct pour quatre adultes. Les places arrière sont confortables avec un espace aux genoux satisfaisant, même si la compacité du véhicule se fait sentir par rapport au Model Y plus long. Le coffre affiche 470 litres, un volume honnête pour le gabarit mais nettement inférieur à celui du Tesla. L'original MegaBox, un compartiment de rangement sous le plancher du coffre d'un volume de 64 litres, permet de loger des objets hauts comme des plantes ou des bouteilles debout grâce à un fond amovible.
 
-Le Tesla Model Y écrase la concurrence sur le volume de chargement avec ses 835 litres de coffre, son frunk de 114 litres et ses 2 004 litres banquette rabattue. L'écart est considérable et constitue un argument massif en faveur du Tesla pour les familles. L'Explorer compense partiellement avec sa MegaBox ingénieuse et une modularité intérieure bien pensée, mais ne peut rivaliser en volume pur avec le Model Y.
+Le Tesla Model Y écrase la concurrence sur le volume de chargement avec ses {coffre:tesla-model-y} litres de coffre, son frunk de 114 litres et ses 2 004 litres banquette rabattue. L'écart est considérable et constitue un argument massif en faveur du Tesla pour les familles. L'Explorer compense partiellement avec sa MegaBox ingénieuse et une modularité intérieure bien pensée, mais ne peut rivaliser en volume pur avec le Model Y.
 
 ## Technologie et multimédia
 
@@ -1598,7 +1604,7 @@ Le Tesla Model Y avec ses 250 kW de puissance de charge DC et ses 25 minutes pou
 
 ## Habitabilité et coffre
 
-Le Scénic E-Tech hérite de l'ADN monospace de son prédécesseur thermique et cela se ressent positivement dans l'aménagement intérieur. L'habitacle est remarquablement spacieux pour un véhicule de 4,47 m, grâce à un empattement généreux et un plancher plat permis par la plateforme CMF-EV. Les places arrière sont accueillantes avec un excellent espace aux genoux et une bonne garde au toit. Le coffre de 545 litres est bien dimensionné et sa forme régulière facilite le chargement. Le seuil de chargement bas est un atout pratique au quotidien.
+Le Scénic E-Tech hérite de l'ADN monospace de son prédécesseur thermique et cela se ressent positivement dans l'aménagement intérieur. L'habitacle est remarquablement spacieux pour un véhicule de 4,47 m, grâce à un empattement généreux et un plancher plat permis par la plateforme CMF-EV. Les places arrière sont accueillantes avec un excellent espace aux genoux et une bonne garde au toit. Le coffre de {coffre:renault-scenic-e-tech} litres est bien dimensionné et sa forme régulière facilite le chargement. Le seuil de chargement bas est un atout pratique au quotidien.
 
 Le Tesla Model Y surpasse le Scénic en volume pur avec ses 835 litres de coffre et ses 114 litres de frunk. Banquette rabattue, l'avantage est encore plus marqué avec 2 004 litres contre 1 670 litres. Cependant, le Scénic propose des astuces de rangement héritées de l'expérience monospace de Renault, avec des bacs sous le plancher du coffre et des rangements de portes généreux. L'espace de vie à bord du Scénic est optimisé avec une intelligence qui fait parfois défaut au Tesla, plus brut dans sa conception intérieure.
 
@@ -1643,25 +1649,25 @@ Le Tesla Model Y paraît presque austère en comparaison. Son design épuré et 
 
 ## Prix et versions disponibles
 
-Le Peugeot e-3008 se décline en deux versions de batterie au lancement. La version avec batterie de 73 kWh et moteur de 210 ch débute à environ 44 990 euros en finition Allure. La version Long Range avec batterie de 98 kWh et moteur de 230 ch est proposée à partir d'environ 49 990 euros en finition GT. La finition GT Pack, la plus équipée, avoisine les 53 000 euros. Une version ultra-longue autonomie avec batterie de 110 kWh et plus de 700 kilomètres WLTP est annoncée pour compléter la gamme.
+Le Peugeot e-3008 se décline en deux versions de batterie au lancement. La version avec batterie de {kwh:peugeot-e-3008} kWh et moteur de 210 ch débute à environ 44 990 euros en finition Allure. La version Long Range avec batterie de 98 kWh et moteur de 230 ch est proposée à partir d'environ 49 990 euros en finition GT. La finition GT Pack, la plus équipée, avoisine les 53 000 euros. Une version ultra-longue autonomie avec batterie de 110 kWh et plus de 700 kilomètres WLTP est annoncée pour compléter la gamme.
 
 Le Tesla Model Y Propulsion à 42 990 euros est donc légèrement moins cher que le e-3008 d'entrée de gamme, mais la comparaison n'est pas entièrement équitable car les niveaux d'équipement diffèrent. Le Peugeot Allure de base intègre déjà le Panoramic i-Cockpit, l'écran central de 16 pouces, la caméra de recul et les aides à la conduite avancées. Pour une comparaison à équipement similaire, les prix sont très proches. Le Tesla Grande Autonomie à 48 990 euros fait face au e-3008 Long Range GT à 49 990 euros, un écart marginal.
 
 ## Autonomie et batterie
 
-Le Peugeot e-3008 Long Range avec sa batterie de 98 kWh annonce 700 kilomètres WLTP, un chiffre spectaculaire qui place le modèle parmi les véhicules électriques les plus endurants du marché. En conditions réelles, les essayeurs rapportent une autonomie de 480 à 530 kilomètres en usage mixte et environ 400 à 440 kilomètres sur autoroute. La version standard avec 73 kWh affiche 527 kilomètres WLTP, avec une autonomie réelle de 370 à 410 kilomètres.
+Le Peugeot e-3008 Long Range avec sa batterie de 98 kWh annonce 700 kilomètres WLTP, un chiffre spectaculaire qui place le modèle parmi les véhicules électriques les plus endurants du marché. En conditions réelles, les essayeurs rapportent une autonomie de 480 à 530 kilomètres en usage mixte et environ 400 à 440 kilomètres sur autoroute. La version standard avec {kwh:peugeot-e-3008} kWh affiche 527 kilomètres WLTP, avec une autonomie réelle de 370 à 410 kilomètres.
 
 Le Tesla Model Y Grande Autonomie avec ses 533 kilomètres WLTP est donc surpassé sur le papier par le e-3008 Long Range. En pratique, l'écart est réel mais moindre qu'annoncé, le Tesla étant plus efficient grâce à un meilleur aérodynamisme. Néanmoins, la capacité brute de la batterie du Peugeot lui confère un avantage indéniable en autonomie pure, surtout pour les trajets routiers où l'on roule à vitesse élevée pendant de longues périodes. C'est un argument de poids pour les gros rouleurs qui souhaitent minimiser les arrêts recharge.
 
 ## Recharge
 
-Le Peugeot e-3008 accepte une puissance de recharge maximale de 160 kW en courant continu avec la batterie de 98 kWh, permettant de passer de 20 à 80 % en environ 30 minutes. C'est une performance correcte mais qui ne fait pas partie des meilleures du marché. La batterie de 73 kWh est limitée à 150 kW. En courant alternatif, le chargeur embarqué de 11 kW en triphasé assure une recharge complète en environ 9 heures pour la version Long Range sur une wallbox domestique.
+Le Peugeot e-3008 accepte une puissance de recharge maximale de {kw:peugeot-e-3008} kW en courant continu avec la batterie de 98 kWh, permettant de passer de 20 à 80 % en environ 30 minutes. C'est une performance correcte mais qui ne fait pas partie des meilleures du marché. La batterie de {kwh:peugeot-e-3008} kWh est limitée à 150 kW. En courant alternatif, le chargeur embarqué de 11 kW en triphasé assure une recharge complète en environ 9 heures pour la version Long Range sur une wallbox domestique.
 
 Le Tesla Model Y est clairement supérieur sur ce critère avec ses 250 kW de puissance de charge DC et un temps de 10 à 80 % en environ 25 minutes. Le réseau de Superchargeurs Tesla, fiable et dense, facilite considérablement les longs trajets. Pour un grand voyageur qui effectue régulièrement de longs trajets, la vitesse de recharge supérieure du Tesla compense en partie l'avantage d'autonomie du Peugeot. Sur un trajet Paris-Marseille par exemple, le Tesla nécessitera des arrêts plus courts même s'ils sont potentiellement plus fréquents.
 
 ## Habitabilité et coffre
 
-Le Peugeot e-3008 offre un intérieur soigné et spacieux. La plateforme STLA Medium permet un plancher plat et un empattement généreux qui se traduit par un bon espace aux places arrière. Le coffre de 520 litres est correctement dimensionné pour un usage familial, avec une ouverture large et un seuil de chargement accessible. La banquette arrière fractionnée 40/20/40 offre une belle modularité. Le volume maximal atteint environ 1 480 litres avec les sièges rabattus.
+Le Peugeot e-3008 offre un intérieur soigné et spacieux. La plateforme STLA Medium permet un plancher plat et un empattement généreux qui se traduit par un bon espace aux places arrière. Le coffre de {coffre:peugeot-e-3008} litres est correctement dimensionné pour un usage familial, avec une ouverture large et un seuil de chargement accessible. La banquette arrière fractionnée 40/20/40 offre une belle modularité. Le volume maximal atteint environ 1 480 litres avec les sièges rabattus.
 
 Le Tesla Model Y surpasse largement le e-3008 en volume de chargement avec 835 litres de coffre, 114 litres de frunk et 2 004 litres banquette rabattue. Cet avantage en termes de capacité de rangement est l'un des atouts les plus tangibles du Model Y face à pratiquement tous ses concurrents. Pour les départs en vacances chargés ou le transport d'objets volumineux, la différence est significative.
 
@@ -1706,13 +1712,13 @@ Le Tesla Model Y, plus long de 18 centimètres, présente un design plus neutre 
 
 ## Prix et versions disponibles
 
-Le Xpeng G6 débarque en Europe avec une stratégie tarifaire offensive. En 2026, la version Standard avec batterie de 66 kWh est proposée à partir d'environ 38 990 euros, tandis que la version Long Range avec batterie de 87,5 kWh se positionne aux alentours de 42 990 euros. La version Performance AWD avec double moteur est affichée à environ 47 990 euros. Ces tarifs sont très compétitifs et positionnent le G6 sous le Model Y sur quasiment toute la gamme.
+Le Xpeng G6 débarque en Europe avec une stratégie tarifaire offensive. En 2026, la version Standard avec batterie de 66 kWh est proposée à partir d'environ 38 990 euros, tandis que la version Long Range avec batterie de 87,5 kWh se positionne aux alentours de {prix:xpeng-g6} euros. La version Performance AWD avec double moteur est affichée à environ 47 990 euros. Ces tarifs sont très compétitifs et positionnent le G6 sous le Model Y sur quasiment toute la gamme.
 
 Le Tesla Model Y Propulsion à 42 990 euros se retrouve au même prix que le Xpeng G6 Long Range, mais ce dernier dispose d'une batterie plus généreuse. Le Model Y Grande Autonomie à 48 990 euros est nettement plus cher que le G6 Performance AWD. Cet écart tarifaire est le principal argument du Xpeng G6 : offrir des prestations comparables voire supérieures pour un prix sensiblement inférieur. Toutefois, il faut prendre en compte la question des aides à l'achat, le G6 étant potentiellement pénalisé par son lieu de fabrication chinois.
 
 ## Autonomie et batterie
 
-Le Xpeng G6 Long Range revendique 570 kilomètres WLTP avec sa batterie de 87,5 kWh, un chiffre impressionnant qui dépasse celui du Tesla Model Y Grande Autonomie et ses 533 kilomètres WLTP avec 75 kWh utiles. En usage réel, le G6 offre environ 400 à 450 kilomètres en conduite mixte, une performance très respectable. La version Standard avec 66 kWh annonce 435 kilomètres WLTP.
+Le Xpeng G6 Long Range revendique 570 kilomètres WLTP avec sa batterie de 87,5 kWh, un chiffre impressionnant qui dépasse celui du Tesla Model Y Grande Autonomie et ses 533 kilomètres WLTP avec {kwh:tesla-model-y} kWh utiles. En usage réel, le G6 offre environ 400 à 450 kilomètres en conduite mixte, une performance très respectable. La version Standard avec 66 kWh annonce 435 kilomètres WLTP.
 
 En conditions réelles et usage mixte, le Tesla Model Y se situe entre 380 et 430 kilomètres. L'avantage du G6 en autonomie pure est réel mais modéré dans la pratique, le Tesla compensant par une meilleure efficience énergétique. Sur autoroute, les deux véhicules se tiennent en 330 à 380 kilomètres. L'écart de consommation est faible : environ 16 kWh/100 km pour le Tesla contre 16,5 kWh/100 km pour le G6 en usage mixte.
 
@@ -1724,9 +1730,9 @@ Le Tesla Model Y, avec ses 250 kW et ses 25 minutes de 10 à 80 %, est légère
 
 ## Habitabilité et coffre
 
-Le Xpeng G6, malgré sa ligne de toit plongeante de SUV coupé, offre un habitacle correctement dimensionné. L'espace aux places arrière est satisfaisant pour deux adultes, un peu juste pour trois en raison de la largeur. La garde au toit arrière est limitée par le profil de toit, ce qui peut gêner les passagers de grande taille. Le coffre affiche 571 litres, un volume honorable complété par un frunk de 71 litres sous le capot avant.
+Le Xpeng G6, malgré sa ligne de toit plongeante de SUV coupé, offre un habitacle correctement dimensionné. L'espace aux places arrière est satisfaisant pour deux adultes, un peu juste pour trois en raison de la largeur. La garde au toit arrière est limitée par le profil de toit, ce qui peut gêner les passagers de grande taille. Le coffre affiche {coffre:xpeng-g6} litres, un volume honorable complété par un frunk de 71 litres sous le capot avant.
 
-Le Tesla Model Y domine une nouvelle fois sur le volume de chargement avec ses 835 litres de coffre et ses 114 litres de frunk, soit un avantage total d'environ 330 litres. Banquette rabattue, le Model Y atteint 2 004 litres contre environ 1 576 litres pour le G6. L'espace aux places arrière est également plus généreux dans le Tesla grâce à son empattement plus long et sa forme de toit moins plongeante. Pour les familles, cet avantage en espace et en volume est significatif.
+Le Tesla Model Y domine une nouvelle fois sur le volume de chargement avec ses {coffre:tesla-model-y} litres de coffre et ses 114 litres de frunk, soit un avantage total d'environ 330 litres. Banquette rabattue, le Model Y atteint 2 004 litres contre environ 1 576 litres pour le G6. L'espace aux places arrière est également plus généreux dans le Tesla grâce à son empattement plus long et sa forme de toit moins plongeante. Pour les familles, cet avantage en espace et en volume est significatif.
 
 ## Technologie et multimédia
 
@@ -1771,7 +1777,7 @@ Le Renault Scénic E-Tech adopte une approche différente, plus harmonieuse et c
 
 Les deux SUV français se livrent une bataille tarifaire serrée. Le Renault Scénic E-Tech Comfort Range 60 kWh débute à environ 35 000 euros, et la version Long Range 87 kWh à environ 40 000 euros. La finition Iconic haut de gamme avec grande batterie se positionne autour de 45 000 euros.
 
-Le Peugeot e-3008 avec batterie de 73 kWh démarre à environ 44 990 euros en finition Allure, et la version Long Range 98 kWh en GT atteint environ 49 990 euros. L'écart de prix est significatif en faveur du Scénic, particulièrement en entrée de gamme où la différence atteint près de 10 000 euros entre les deux versions les moins chères. Le Scénic offre ainsi un accès à la mobilité électrique familiale française nettement plus abordable. Pour une comparaison à batterie comparable, le Scénic Long Range 87 kWh reste environ 5 000 euros moins cher que le e-3008 73 kWh, tout en offrant une batterie plus capacitaire.
+Le Peugeot e-3008 avec batterie de {kwh:peugeot-e-3008} kWh démarre à environ 44 990 euros en finition Allure, et la version Long Range 98 kWh en GT atteint environ 49 990 euros. L'écart de prix est significatif en faveur du Scénic, particulièrement en entrée de gamme où la différence atteint près de 10 000 euros entre les deux versions les moins chères. Le Scénic offre ainsi un accès à la mobilité électrique familiale française nettement plus abordable. Pour une comparaison à batterie comparable, le Scénic Long Range 87 kWh reste environ 5 000 euros moins cher que le e-3008 {kwh:peugeot-e-3008} kWh, tout en offrant une batterie plus capacitaire.
 
 ## Autonomie et batterie
 
@@ -1783,13 +1789,13 @@ Le Peugeot e-3008 Long Range va encore plus loin avec 700 kilomètres WLTP grâc
 
 Le Renault Scénic E-Tech Long Range accepte jusqu'à 150 kW en charge rapide DC, permettant de passer de 15 à 80 % en environ 37 minutes. Un chargeur embarqué de 22 kW en courant alternatif est disponible en option, permettant une recharge complète en environ 4 heures sur une borne adaptée, un avantage considérable pour ceux disposant d'une installation triphasée à domicile ou au travail.
 
-Le Peugeot e-3008 Long Range monte à 160 kW en DC avec un temps de 20 à 80 % d'environ 30 minutes. Le chargeur embarqué est de 11 kW en triphasé, nécessitant environ 9 heures pour une charge complète de la batterie de 98 kWh. Les deux véhicules sont dans des eaux comparables en recharge rapide, avec un léger avantage pour le Peugeot en puissance crête. En recharge domestique, l'option 22 kW du Scénic constitue un atout significatif pour réduire le temps de charge nocturne. Les deux constructeurs proposent des planificateurs d'itinéraire intégrés pour les longs trajets, avec une qualité de fonctionnement comparable.
+Le Peugeot e-3008 Long Range monte à {kw:peugeot-e-3008} kW en DC avec un temps de 20 à 80 % d'environ 30 minutes. Le chargeur embarqué est de 11 kW en triphasé, nécessitant environ 9 heures pour une charge complète de la batterie de 98 kWh. Les deux véhicules sont dans des eaux comparables en recharge rapide, avec un léger avantage pour le Peugeot en puissance crête. En recharge domestique, l'option 22 kW du Scénic constitue un atout significatif pour réduire le temps de charge nocturne. Les deux constructeurs proposent des planificateurs d'itinéraire intégrés pour les longs trajets, avec une qualité de fonctionnement comparable.
 
 ## Habitabilité et coffre
 
-Le Renault Scénic E-Tech bénéficie de son héritage monospace pour proposer un aménagement intérieur particulièrement bien pensé. Le coffre de 545 litres est bien dessiné avec des parois droites facilitant le chargement. Des rangements sous le plancher ajoutent de la praticité. L'espace aux places arrière est généreux, avec un plancher plat et une bonne garde au toit. Les rangements de portes sont volumineux, les vide-poches judicieusement placés, et l'ensemble respire le sens pratique à la française.
+Le Renault Scénic E-Tech bénéficie de son héritage monospace pour proposer un aménagement intérieur particulièrement bien pensé. Le coffre de {coffre:renault-scenic-e-tech} litres est bien dessiné avec des parois droites facilitant le chargement. Des rangements sous le plancher ajoutent de la praticité. L'espace aux places arrière est généreux, avec un plancher plat et une bonne garde au toit. Les rangements de portes sont volumineux, les vide-poches judicieusement placés, et l'ensemble respire le sens pratique à la française.
 
-Le Peugeot e-3008 propose un coffre de 520 litres, légèrement inférieur à celui du Scénic. L'espace aux places arrière est correct sans être aussi spacieux que dans le Renault, la forme fastback limitant légèrement la garde au toit. En revanche, la qualité perçue de l'habitacle est supérieure chez Peugeot, avec des matériaux plus cossu et un dessin plus sophistiqué. Banquette rabattue, le Scénic atteint 1 670 litres contre environ 1 480 litres pour le e-3008. L'avantage volumétrique est au Scénic, l'avantage qualitatif au e-3008.
+Le Peugeot e-3008 propose un coffre de {coffre:peugeot-e-3008} litres, légèrement inférieur à celui du Scénic. L'espace aux places arrière est correct sans être aussi spacieux que dans le Renault, la forme fastback limitant légèrement la garde au toit. En revanche, la qualité perçue de l'habitacle est supérieure chez Peugeot, avec des matériaux plus cossu et un dessin plus sophistiqué. Banquette rabattue, le Scénic atteint 1 670 litres contre environ 1 480 litres pour le e-3008. L'avantage volumétrique est au Scénic, l'avantage qualitatif au e-3008.
 
 ## Technologie et multimédia
 
@@ -1834,7 +1840,7 @@ Le Skoda Enyaq est un SUV aux proportions plus classiques et au design plus conv
 
 Le Renault Scénic E-Tech est très compétitif tarifairement. La version Comfort Range 60 kWh démarre à environ 35 000 euros, tandis que la Long Range 87 kWh débute aux alentours de 40 000 euros. La finition Iconic la plus équipée avoisine les 45 000 euros.
 
-Le Skoda Enyaq débute à environ 40 990 euros en version 60 avec la batterie de 58 kWh, et la version 85 avec la batterie de 77 kWh monte à environ 45 990 euros. La version RS Performance atteint environ 54 000 euros. Le Scénic est donc significativement moins cher que l'Enyaq sur toute la gamme, avec un écart de 5 000 à 6 000 euros à batterie comparable. Cette différence est d'autant plus remarquable que le Scénic ne sacrifie pas l'équipement : il intègre de série le système OpenR Link avec Google, l'écran d'instrumentation numérique et la connectivité smartphone complète.
+Le Skoda Enyaq débute à environ 40 990 euros en version 60 avec la batterie de {kwh:skoda-enyaq} kWh, et la version 85 avec la batterie de 77 kWh monte à environ 45 990 euros. La version RS Performance atteint environ 54 000 euros. Le Scénic est donc significativement moins cher que l'Enyaq sur toute la gamme, avec un écart de 5 000 à 6 000 euros à batterie comparable. Cette différence est d'autant plus remarquable que le Scénic ne sacrifie pas l'équipement : il intègre de série le système OpenR Link avec Google, l'écran d'instrumentation numérique et la connectivité smartphone complète.
 
 ## Autonomie et batterie
 
@@ -1850,9 +1856,9 @@ En recharge domestique, le Scénic dispose d'un atout majeur avec son chargeur e
 
 ## Habitabilité et coffre
 
-Le Skoda Enyaq joue sa carte maîtresse dans ce domaine. Fidèle à la tradition Skoda, l'habitacle est remarquablement spacieux et truffé d'astuces de rangement ingénieuses. Le coffre de 585 litres est l'un des plus grands du segment, et la banquette arrière coulissante permet d'ajuster le compromis entre espace pour les passagers et volume de bagages. Le plancher plat, les grands bacs de portes et les nombreux vide-poches font de l'Enyaq un champion de la praticité au quotidien.
+Le Skoda Enyaq joue sa carte maîtresse dans ce domaine. Fidèle à la tradition Skoda, l'habitacle est remarquablement spacieux et truffé d'astuces de rangement ingénieuses. Le coffre de {coffre:skoda-enyaq} litres est l'un des plus grands du segment, et la banquette arrière coulissante permet d'ajuster le compromis entre espace pour les passagers et volume de bagages. Le plancher plat, les grands bacs de portes et les nombreux vide-poches font de l'Enyaq un champion de la praticité au quotidien.
 
-Le Scénic E-Tech propose un coffre de 545 litres, légèrement inférieur mais tout à fait convenable. L'espace aux places arrière est excellent grâce au plancher plat et à l'empattement généreux de la plateforme CMF-EV. Les rangements sont bien pensés, hérités de l'ADN monospace du Scénic. Banquette rabattue, le Scénic atteint 1 670 litres contre 1 710 litres pour l'Enyaq. Les deux véhicules sont très proches en habitabilité, avec un léger avantage pour le Skoda en termes de modularité et de volume de coffre brut.
+Le Scénic E-Tech propose un coffre de {coffre:renault-scenic-e-tech} litres, légèrement inférieur mais tout à fait convenable. L'espace aux places arrière est excellent grâce au plancher plat et à l'empattement généreux de la plateforme CMF-EV. Les rangements sont bien pensés, hérités de l'ADN monospace du Scénic. Banquette rabattue, le Scénic atteint 1 670 litres contre 1 710 litres pour l'Enyaq. Les deux véhicules sont très proches en habitabilité, avec un léger avantage pour le Skoda en termes de modularité et de volume de coffre brut.
 
 ## Technologie et multimédia
 
@@ -1913,9 +1919,9 @@ La différence se joue davantage sur le plan logiciel et l'intégration des serv
 
 ## Habitabilité et coffre
 
-Le Skoda Elroq surprend par la générosité de son espace intérieur compte tenu de ses dimensions extérieures compactes. Le coffre affiche 470 litres, un volume remarquable pour un véhicule de moins de 4,50 m. La banquette arrière offre un espace aux genoux correct pour deux adultes, plus juste pour trois. Le plancher plat à l'arrière améliore le confort du passager central. Les astuces de rangement typiques de Skoda sont présentes : parapluie intégré dans la portière, grattoir à glace dans la trappe du réservoir, filet de coffre et crochets pour les sacs.
+Le Skoda Elroq surprend par la générosité de son espace intérieur compte tenu de ses dimensions extérieures compactes. Le coffre affiche {coffre:skoda-elroq} litres, un volume remarquable pour un véhicule de moins de 4,50 m. La banquette arrière offre un espace aux genoux correct pour deux adultes, plus juste pour trois. Le plancher plat à l'arrière améliore le confort du passager central. Les astuces de rangement typiques de Skoda sont présentes : parapluie intégré dans la portière, grattoir à glace dans la trappe du réservoir, filet de coffre et crochets pour les sacs.
 
-Le Volkswagen ID.4, plus long de 9 centimètres, offre logiquement un peu plus d'espace, notamment aux places arrière. Le coffre de 543 litres est plus généreux que celui de l'Elroq. L'habitacle est aéré et bien fini, avec des matériaux de qualité correcte. L'ID.4 reste plus spacieux sur tous les critères, ce qui est normal vu sa taille supérieure. Mais le rapport volume intérieur / encombrement extérieur penche en faveur de l'Elroq, plus efficient dans son utilisation de l'espace.
+Le Volkswagen ID.4, plus long de 9 centimètres, offre logiquement un peu plus d'espace, notamment aux places arrière. Le coffre de {coffre:volkswagen-id4} litres est plus généreux que celui de l'Elroq. L'habitacle est aéré et bien fini, avec des matériaux de qualité correcte. L'ID.4 reste plus spacieux sur tous les critères, ce qui est normal vu sa taille supérieure. Mais le rapport volume intérieur / encombrement extérieur penche en faveur de l'Elroq, plus efficient dans son utilisation de l'espace.
 
 ## Technologie et multimédia
 
@@ -1958,13 +1964,13 @@ Le Skoda Elroq adopte le nouveau langage « Modern Solid » de la marque, avec
 
 ## Prix et versions disponibles
 
-Le Kia EV3 fait sensation par son positionnement tarifaire en 2026. La version Air avec batterie de 58,3 kWh est proposée à partir d'environ 36 990 euros, et la version Long Range avec batterie de 81,4 kWh atteint environ 40 990 euros. La finition GT-Line haut de gamme avec grande batterie monte à environ 44 990 euros.
+Le Kia EV3 fait sensation par son positionnement tarifaire en 2026. La version Air avec batterie de {kwh:kia-ev3} kWh est proposée à partir d'environ 36 990 euros, et la version Long Range avec batterie de 81,4 kWh atteint environ 40 990 euros. La finition GT-Line haut de gamme avec grande batterie monte à environ 44 990 euros.
 
 Le Skoda Elroq 50 avec 52 kWh débute à environ 33 900 euros, soit 3 000 euros de moins que le Kia. L'Elroq 60 avec 59 kWh se positionne à environ 36 900 euros, et l'Elroq 85 avec 77 kWh atteint environ 43 900 euros. Les deux véhicules sont compétitifs, avec un avantage prix pour le Skoda en entrée de gamme et des tarifs proches sur les versions longue autonomie. L'équipement de série est comparable, les deux constructeurs jouant le jeu de la générosité pour attirer les acheteurs dans cette gamme de prix crucial.
 
 ## Autonomie et batterie
 
-Le Kia EV3 Long Range avec sa batterie de 81,4 kWh annonce une autonomie spectaculaire de 605 kilomètres WLTP, une performance remarquable pour un véhicule de ce gabarit et de ce prix. En usage réel, les premiers retours font état de 420 à 470 kilomètres en conduite mixte. La version standard avec 58,3 kWh affiche 436 kilomètres WLTP.
+Le Kia EV3 Long Range avec sa batterie de 81,4 kWh annonce une autonomie spectaculaire de 605 kilomètres WLTP, une performance remarquable pour un véhicule de ce gabarit et de ce prix. En usage réel, les premiers retours font état de 420 à 470 kilomètres en conduite mixte. La version standard avec {kwh:kia-ev3} kWh affiche 436 kilomètres WLTP.
 
 Le Skoda Elroq 85 avec 77 kWh revendique 560 kilomètres WLTP, soit 45 kilomètres de moins que le Kia malgré une batterie de capacité proche. L'Elroq 60 avec 59 kWh annonce 400 kilomètres WLTP. Le Kia EV3 prend un avantage significatif en autonomie grâce à un poids inférieur et une bonne efficience énergétique. Pour les conducteurs qui parcourent de longues distances régulièrement, cet avantage du Kia est un argument de poids dans la balance.
 
@@ -1976,9 +1982,9 @@ Le Skoda Elroq 85 accepte jusqu'à 175 kW en charge rapide, avec un temps de 10 
 
 ## Habitabilité et coffre
 
-Le Kia EV3 réalise un tour de force en matière d'aménagement intérieur. Malgré ses 4,30 m de longueur compacte, il offre un espace intérieur digne de véhicules bien plus grands grâce à son empattement de 2 680 mm et à l'optimisation poussée de la plateforme dédiée à l'électrique. Le plancher est plat, l'espace aux genoux arrière correct, et le coffre de 460 litres est impressionnant pour le gabarit. Le siège avant droit peut se replier complètement à plat pour créer une surface de repos, une fonctionnalité originale héritée du grand EV9.
+Le Kia EV3 réalise un tour de force en matière d'aménagement intérieur. Malgré ses 4,30 m de longueur compacte, il offre un espace intérieur digne de véhicules bien plus grands grâce à son empattement de 2 680 mm et à l'optimisation poussée de la plateforme dédiée à l'électrique. Le plancher est plat, l'espace aux genoux arrière correct, et le coffre de {coffre:kia-ev3} litres est impressionnant pour le gabarit. Le siège avant droit peut se replier complètement à plat pour créer une surface de repos, une fonctionnalité originale héritée du grand EV9.
 
-Le Skoda Elroq, plus long de 19 centimètres, offre logiquement un peu plus d'espace, avec un coffre de 470 litres et un habitacle arrière légèrement plus spacieux. Les astuces de rangement Skoda sont bien présentes : grattoir dans la trappe, parapluie dans la porte, crochets de coffre. La modularité est bonne avec la banquette fractionnable. En résumé, l'EV3 optimise mieux son espace par rapport à son gabarit, mais l'Elroq offre plus d'espace en valeur absolue.
+Le Skoda Elroq, plus long de 19 centimètres, offre logiquement un peu plus d'espace, avec un coffre de {coffre:skoda-elroq} litres et un habitacle arrière légèrement plus spacieux. Les astuces de rangement Skoda sont bien présentes : grattoir dans la trappe, parapluie dans la porte, crochets de coffre. La modularité est bonne avec la banquette fractionnable. En résumé, l'EV3 optimise mieux son espace par rapport à son gabarit, mais l'Elroq offre plus d'espace en valeur absolue.
 
 ## Technologie et multimédia
 
@@ -2021,27 +2027,27 @@ Le Hyundai Kona Electric de deuxième génération adopte un style plus fluide e
 
 ## Prix et versions disponibles
 
-Le Hyundai Kona Electric est proposé à partir d'environ 33 800 euros en version Intuitive avec la batterie de 48,4 kWh, un tarif d'entrée très compétitif. La version avec batterie de 65,4 kWh débute à environ 37 800 euros, et la finition Executive haut de gamme monte à environ 42 800 euros.
+Le Hyundai Kona Electric est proposé à partir d'environ 33 800 euros en version Intuitive avec la batterie de {kwh:hyundai-kona-electric} kWh, un tarif d'entrée très compétitif. La version avec batterie de 65,4 kWh débute à environ 37 800 euros, et la finition Executive haut de gamme monte à environ 42 800 euros.
 
-Le Kia EV3 Air avec batterie de 58,3 kWh démarre à environ 36 990 euros, et la version Long Range avec 81,4 kWh à environ 40 990 euros. Le Kona est donc moins cher en entrée de gamme, mais il faut comparer les batteries : le Kona 48,4 kWh face au Kia 58,3 kWh n'est pas une comparaison équitable. À batterie longue autonomie, le Kona 65,4 kWh à 37 800 euros fait face au Kia 81,4 kWh à 40 990 euros. Le Kona est moins cher mais dispose d'une batterie moins capacitaire. Le rapport prix par kWh de batterie est relativement similaire entre les deux modèles.
+Le Kia EV3 Air avec batterie de {kwh:kia-ev3} kWh démarre à environ 36 990 euros, et la version Long Range avec 81,4 kWh à environ 40 990 euros. Le Kona est donc moins cher en entrée de gamme, mais il faut comparer les batteries : le Kona {kwh:hyundai-kona-electric} kWh face au Kia {kwh:kia-ev3} kWh n'est pas une comparaison équitable. À batterie longue autonomie, le Kona 65,4 kWh à 37 800 euros fait face au Kia 81,4 kWh à 40 990 euros. Le Kona est moins cher mais dispose d'une batterie moins capacitaire. Le rapport prix par kWh de batterie est relativement similaire entre les deux modèles.
 
 ## Autonomie et batterie
 
-Le Kia EV3 Long Range avec sa batterie de 81,4 kWh annonce 605 kilomètres WLTP, un chiffre exceptionnel pour un véhicule compact à ce prix. En conditions réelles, attendez-vous à environ 420 à 470 kilomètres en usage mixte. La version standard avec 58,3 kWh offre 436 kilomètres WLTP.
+Le Kia EV3 Long Range avec sa batterie de 81,4 kWh annonce 605 kilomètres WLTP, un chiffre exceptionnel pour un véhicule compact à ce prix. En conditions réelles, attendez-vous à environ 420 à 470 kilomètres en usage mixte. La version standard avec {kwh:kia-ev3} kWh offre 436 kilomètres WLTP.
 
-Le Hyundai Kona Electric avec la batterie de 65,4 kWh revendique 514 kilomètres WLTP, une performance très correcte. En usage réel, comptez environ 350 à 400 kilomètres. La version 48,4 kWh se limite à 377 kilomètres WLTP. L'avantage du Kia EV3 en autonomie est substantiel, avec environ 90 kilomètres WLTP de plus à grande batterie. Cette différence est significative et peut influencer le choix pour les conducteurs qui parcourent de longues distances ou qui n'ont pas de possibilité de recharge quotidienne à domicile.
+Le Hyundai Kona Electric avec la batterie de 65,4 kWh revendique 514 kilomètres WLTP, une performance très correcte. En usage réel, comptez environ 350 à 400 kilomètres. La version {kwh:hyundai-kona-electric} kWh se limite à 377 kilomètres WLTP. L'avantage du Kia EV3 en autonomie est substantiel, avec environ 90 kilomètres WLTP de plus à grande batterie. Cette différence est significative et peut influencer le choix pour les conducteurs qui parcourent de longues distances ou qui n'ont pas de possibilité de recharge quotidienne à domicile.
 
 ## Recharge
 
-Le Hyundai Kona Electric avec la batterie de 65,4 kWh accepte une puissance de charge maximale de 102 kW en DC, permettant de passer de 10 à 80 % en environ 41 minutes. C'est la principale faiblesse du Kona par rapport à la concurrence : sa puissance de charge est limitée et les temps de recharge sont parmi les plus longs du segment. La batterie de 48,4 kWh est encore plus limitée avec 72 kW maximum.
+Le Hyundai Kona Electric avec la batterie de 65,4 kWh accepte une puissance de charge maximale de {kw:hyundai-kona-electric} kW en DC, permettant de passer de 10 à 80 % en environ 41 minutes. C'est la principale faiblesse du Kona par rapport à la concurrence : sa puissance de charge est limitée et les temps de recharge sont parmi les plus longs du segment. La batterie de {kwh:hyundai-kona-electric} kWh est encore plus limitée avec 72 kW maximum.
 
 Le Kia EV3 fait nettement mieux avec une puissance maximale de 128 kW et un temps de 10 à 80 % d'environ 31 minutes. L'avantage de vitesse de recharge du Kia est significatif pour les utilisateurs faisant régulièrement de longs trajets. En revanche, les deux véhicules sont comparables en recharge domestique sur wallbox 11 kW. Le Kia dispose en plus de la fonctionnalité V2L pour alimenter des appareils externes, un atout polyvalent absent du Kona. Cette différence de capacité de recharge rapide est un point critique qui peut disqualifier le Kona pour certains usages.
 
 ## Habitabilité et coffre
 
-Le Kia EV3 réussit le tour de force d'offrir un habitacle spacieux dans un gabarit compact de 4,30 m. Le plancher plat et l'empattement optimisé libèrent un espace aux genoux correct à l'arrière. Le coffre de 460 litres est remarquable pour la taille du véhicule. Le siège avant passager peut se replier à plat pour créer une surface allongée, une fonctionnalité pratique pour le repos ou le transport d'objets longs. Les finitions intérieures sont soignées avec des matériaux durables.
+Le Kia EV3 réussit le tour de force d'offrir un habitacle spacieux dans un gabarit compact de 4,30 m. Le plancher plat et l'empattement optimisé libèrent un espace aux genoux correct à l'arrière. Le coffre de {coffre:kia-ev3} litres est remarquable pour la taille du véhicule. Le siège avant passager peut se replier à plat pour créer une surface allongée, une fonctionnalité pratique pour le repos ou le transport d'objets longs. Les finitions intérieures sont soignées avec des matériaux durables.
 
-Le Hyundai Kona Electric propose un habitacle agréable avec un coffre de 466 litres, quasi identique à celui de l'EV3. L'espace arrière est correct sans être exceptionnel, la forme arrondie du toit limitant légèrement la garde au toit pour les grands passagers. Le Kona ne dispose pas de frunk, tout comme l'EV3. Les rangements sont bien répartis dans l'habitacle. La qualité de finition intérieure du Kona est bonne, avec des matériaux agréables au toucher et un assemblage soigné. Les deux véhicules sont très proches en habitabilité, avec un léger avantage en modularité pour le Kia grâce au siège rabattable.
+Le Hyundai Kona Electric propose un habitacle agréable avec un coffre de {coffre:hyundai-kona-electric} litres, quasi identique à celui de l'EV3. L'espace arrière est correct sans être exceptionnel, la forme arrondie du toit limitant légèrement la garde au toit pour les grands passagers. Le Kona ne dispose pas de frunk, tout comme l'EV3. Les rangements sont bien répartis dans l'habitacle. La qualité de finition intérieure du Kona est bonne, avec des matériaux agréables au toucher et un assemblage soigné. Les deux véhicules sont très proches en habitabilité, avec un léger avantage en modularité pour le Kia grâce au siège rabattable.
 
 ## Technologie et multimédia
 
@@ -2053,7 +2059,7 @@ Le Hyundai Kona Electric embarque un duo d'écrans de 12,3 pouces avec le systè
 
 Le Kia EV3 offre une conduite alerte et dynamique malgré son positionnement familial. Le moteur de 204 ch permet un 0 à 100 km/h en 7,5 secondes. La direction est vive, le châssis bien calibré, et les palettes de freinage régénératif au volant offrent une belle flexibilité de conduite. Le mode i-Pedal permet la conduite à une pédale. L'amortissement est un bon compromis entre confort urbain et stabilité routière, et le véhicule se montre agile et plaisant dans les enchaînements de virages.
 
-Le Hyundai Kona Electric, avec son moteur de 218 ch dans la version 65,4 kWh, est un poil plus puissant et abat le 0 à 100 en 7,8 secondes. La conduite est confortable et facile, avec une direction légère et des suspensions qui privilégient le confort. Le Kona est un compagnon quotidien agréable, sans prétention sportive mais efficace dans tous les domaines. La version 48,4 kWh avec 156 ch est plus modeste mais suffisante pour un usage urbain et périurbain. Entre les deux cousins, le Kia offre un brin de dynamisme en plus, le Kona un poil de confort supplémentaire.
+Le Hyundai Kona Electric, avec son moteur de 218 ch dans la version 65,4 kWh, est un poil plus puissant et abat le 0 à 100 en 7,8 secondes. La conduite est confortable et facile, avec une direction légère et des suspensions qui privilégient le confort. Le Kona est un compagnon quotidien agréable, sans prétention sportive mais efficace dans tous les domaines. La version {kwh:hyundai-kona-electric} kWh avec 156 ch est plus modeste mais suffisante pour un usage urbain et périurbain. Entre les deux cousins, le Kia offre un brin de dynamisme en plus, le Kona un poil de confort supplémentaire.
 
 ## Fabrication et aides à l'achat
 
@@ -2063,7 +2069,7 @@ La grande différence réside dans la garantie : Kia offre 7 ans ou 150 000 km
 
 ## Verdict
 
-Le Kia EV3 et le Hyundai Kona Electric sont deux SUV compacts électriques de grande qualité issus du même groupe mais offrant des expériences distinctes. Le Kia EV3 prend l'avantage avec son autonomie remarquable de 605 km WLTP, sa recharge plus rapide, son design plus original et sa fonctionnalité V2L. Le Hyundai Kona Electric séduit par son prix d'entrée inférieur, sa conduite confortable et sa finition soignée. Pour un usage principalement urbain avec un budget serré, le Kona en version 48,4 kWh est un excellent choix. Pour ceux qui ont besoin d'autonomie et de polyvalence, le Kia EV3 Long Range est difficile à égaler dans cette gamme de prix. Le groupe coréen offre dans les deux cas des produits remarquablement complets.`,
+Le Kia EV3 et le Hyundai Kona Electric sont deux SUV compacts électriques de grande qualité issus du même groupe mais offrant des expériences distinctes. Le Kia EV3 prend l'avantage avec son autonomie remarquable de 605 km WLTP, sa recharge plus rapide, son design plus original et sa fonctionnalité V2L. Le Hyundai Kona Electric séduit par son prix d'entrée inférieur, sa conduite confortable et sa finition soignée. Pour un usage principalement urbain avec un budget serré, le Kona en version {kwh:hyundai-kona-electric} kWh est un excellent choix. Pour ceux qui ont besoin d'autonomie et de polyvalence, le Kia EV3 Long Range est difficile à égaler dans cette gamme de prix. Le groupe coréen offre dans les deux cas des produits remarquablement complets.`,
   },
   {
     slug: "kia-ev3-vs-renault-scenic-e-tech",
@@ -2084,7 +2090,7 @@ Le Renault Scénic E-Tech adopte une approche plus harmonieuse et équilibrée. 
 
 ## Prix et versions disponibles
 
-Le Kia EV3 Air avec batterie de 58,3 kWh est proposé à environ 36 990 euros, et la version Long Range avec 81,4 kWh à environ 40 990 euros. La finition GT-Line haut de gamme avec grande batterie monte à environ 44 990 euros, s'approchant du territoire du Scénic.
+Le Kia EV3 Air avec batterie de {kwh:kia-ev3} kWh est proposé à environ 36 990 euros, et la version Long Range avec 81,4 kWh à environ 40 990 euros. La finition GT-Line haut de gamme avec grande batterie monte à environ 44 990 euros, s'approchant du territoire du Scénic.
 
 Le Renault Scénic E-Tech Comfort Range 60 kWh démarre à environ 35 000 euros, soit 2 000 euros de moins que le Kia. La version Long Range 87 kWh débute aux alentours de 40 000 euros, là encore environ 1 000 euros de moins que le Kia Long Range. La finition Iconic haut de gamme avec grande batterie atteint environ 45 000 euros. Le Scénic est donc légèrement moins cher sur toute la gamme, un avantage renforcé par sa fabrication française.
 
@@ -2098,13 +2104,13 @@ Le Renault Scénic E-Tech Long Range annonce 625 kilomètres WLTP avec une batte
 
 Le Renault Scénic E-Tech Long Range accepte jusqu'à 150 kW en charge rapide DC, avec un temps de 15 à 80 % d'environ 37 minutes. L'atout du Scénic est son chargeur embarqué optionnel de 22 kW en courant alternatif, permettant une recharge complète rapide sur les bornes AC adaptées.
 
-Le Kia EV3 monte à 128 kW en DC avec un temps de 10 à 80 % d'environ 31 minutes. Bien que la puissance crête soit inférieure à celle du Scénic, le temps de charge total est plus court grâce à une meilleure gestion de la courbe de charge. Le Kia dispose en plus de la fonctionnalité V2L, absente du Scénic, permettant d'utiliser le véhicule comme une source d'énergie mobile. En recharge domestique sur wallbox 11 kW, les deux véhicules se rechargent en une nuit complète. L'avantage du chargeur 22 kW du Scénic est significatif pour ceux qui ont une borne adaptée, mais le V2L du Kia est un atout unique dans d'autres situations.
+Le Kia EV3 monte à {kw:kia-ev3} kW en DC avec un temps de 10 à 80 % d'environ 31 minutes. Bien que la puissance crête soit inférieure à celle du Scénic, le temps de charge total est plus court grâce à une meilleure gestion de la courbe de charge. Le Kia dispose en plus de la fonctionnalité V2L, absente du Scénic, permettant d'utiliser le véhicule comme une source d'énergie mobile. En recharge domestique sur wallbox 11 kW, les deux véhicules se rechargent en une nuit complète. L'avantage du chargeur 22 kW du Scénic est significatif pour ceux qui ont une borne adaptée, mais le V2L du Kia est un atout unique dans d'autres situations.
 
 ## Habitabilité et coffre
 
-Le Renault Scénic E-Tech, plus long de 17 centimètres et bénéficiant d'un empattement supérieur, offre logiquement plus d'espace intérieur. Les places arrière sont spacieuses avec un excellent espace aux genoux et une bonne garde au toit. Le coffre de 545 litres est généreux et bien agencé, avec des rangements sous le plancher hérités de l'ADN monospace. Les rangements de portes sont volumineux et l'habitacle respire la praticité.
+Le Renault Scénic E-Tech, plus long de 17 centimètres et bénéficiant d'un empattement supérieur, offre logiquement plus d'espace intérieur. Les places arrière sont spacieuses avec un excellent espace aux genoux et une bonne garde au toit. Le coffre de {coffre:renault-scenic-e-tech} litres est généreux et bien agencé, avec des rangements sous le plancher hérités de l'ADN monospace. Les rangements de portes sont volumineux et l'habitacle respire la praticité.
 
-Le Kia EV3 optimise remarquablement son espace intérieur par rapport à son gabarit compact. Le coffre de 460 litres est impressionnant pour 4,30 m de longueur. L'espace arrière est correct pour deux adultes mais un peu juste pour trois. Le siège avant passager rabattable à plat est une fonctionnalité originale qui ajoute de la polyvalence. Cependant, sur les trajets familiaux avec enfants et bagages, le Scénic offre objectivement plus d'espace et de confort pour tous les occupants. C'est la contrepartie logique de la différence de gabarit.
+Le Kia EV3 optimise remarquablement son espace intérieur par rapport à son gabarit compact. Le coffre de {coffre:kia-ev3} litres est impressionnant pour 4,30 m de longueur. L'espace arrière est correct pour deux adultes mais un peu juste pour trois. Le siège avant passager rabattable à plat est une fonctionnalité originale qui ajoute de la polyvalence. Cependant, sur les trajets familiaux avec enfants et bagages, le Scénic offre objectivement plus d'espace et de confort pour tous les occupants. C'est la contrepartie logique de la différence de gabarit.
 
 ## Technologie et multimédia
 
@@ -2147,9 +2153,9 @@ Le Hyundai Ioniq 5 joue sur un registre complètement différent avec son design
 
 ## Prix et versions disponibles
 
-Le Kia EV6 est proposé à partir d'environ 42 990 euros en version Air avec batterie de 63 kWh. La version avec batterie de 84 kWh monte à environ 47 490 euros, et la version GT-Line AWD à environ 53 000 euros. La version GT de 585 ch dépasse les 60 000 euros.
+Le Kia EV6 est proposé à partir d'environ 42 990 euros en version Air avec batterie de 63 kWh. La version avec batterie de {kwh:kia-ev6} kWh monte à environ 47 490 euros, et la version GT-Line AWD à environ 53 000 euros. La version GT de 585 ch dépasse les 60 000 euros.
 
-Le Hyundai Ioniq 5 restylé débute à environ 43 500 euros en version Intuitive 63 kWh, et la version longue autonomie 84 kWh à environ 47 500 euros. La version AWD 325 ch se positionne autour de 51 000 euros, et la terrifiante version N à plus de 65 000 euros. Les prix sont quasi identiques entre les deux cousins sur des configurations comparables, la différence dépassant rarement quelques centaines d'euros. La vraie distinction se fait sur l'équipement de série et les options, chaque marque proposant des packs différents.
+Le Hyundai Ioniq 5 restylé débute à environ 43 500 euros en version Intuitive {kwh:hyundai-ioniq-5} kWh, et la version longue autonomie 84 kWh à environ 47 500 euros. La version AWD 325 ch se positionne autour de 51 000 euros, et la terrifiante version N à plus de 65 000 euros. Les prix sont quasi identiques entre les deux cousins sur des configurations comparables, la différence dépassant rarement quelques centaines d'euros. La vraie distinction se fait sur l'équipement de série et les options, chaque marque proposant des packs différents.
 
 ## Autonomie et batterie
 
@@ -2165,9 +2171,9 @@ Les deux véhicules disposent également de la fonctionnalité V2L (Vehicle-to-L
 
 ## Habitabilité et coffre
 
-Le Hyundai Ioniq 5, avec son empattement de 3 000 mm (le plus long de sa catégorie), offre un avantage substantiel en espace intérieur. Le plancher parfaitement plat, l'absence de tunnel central et la console centrale coulissante créent un sentiment d'espace remarquable. Les places arrière sont très généreuses en espace aux genoux et la garde au toit est bonne malgré la carrure modeste du véhicule. Le coffre de 527 litres est bien dimensionné.
+Le Hyundai Ioniq 5, avec son empattement de 3 000 mm (le plus long de sa catégorie), offre un avantage substantiel en espace intérieur. Le plancher parfaitement plat, l'absence de tunnel central et la console centrale coulissante créent un sentiment d'espace remarquable. Les places arrière sont très généreuses en espace aux genoux et la garde au toit est bonne malgré la carrure modeste du véhicule. Le coffre de {coffre:hyundai-ioniq-5} litres est bien dimensionné.
 
-Le Kia EV6, avec un empattement de 2 900 mm, offre un espace arrière un peu moins généreux, et la ligne de toit plongeante limite la garde au toit pour les grands passagers. Le coffre de 490 litres est un peu plus compact. Les deux véhicules disposent d'un petit frunk : 57 litres pour l'Ioniq 5 et 52 litres pour l'EV6 en propulsion. Pour le confort des passagers arrière et l'espace intérieur, l'Ioniq 5 prend un avantage clair grâce à son empattement plus long et sa forme de carrosserie plus généreuse.
+Le Kia EV6, avec un empattement de 2 900 mm, offre un espace arrière un peu moins généreux, et la ligne de toit plongeante limite la garde au toit pour les grands passagers. Le coffre de {coffre:kia-ev6} litres est un peu plus compact. Les deux véhicules disposent d'un petit frunk : 57 litres pour l'Ioniq 5 et 52 litres pour l'EV6 en propulsion. Pour le confort des passagers arrière et l'espace intérieur, l'Ioniq 5 prend un avantage clair grâce à son empattement plus long et sa forme de carrosserie plus généreuse.
 
 ## Technologie et multimédia
 
@@ -2210,7 +2216,7 @@ Le Skoda Enyaq est plus long à 4,65 m et affiche un style plus robuste et muscl
 
 ## Prix et versions disponibles
 
-C'est sur le prix que Skoda joue sa carte maîtresse. L'Enyaq 60 avec batterie de 58 kWh est proposé à environ 40 990 euros, contre environ 41 990 euros pour l'ID.4 Pure avec la même batterie de 52 kWh. L'écart de 1 000 euros ne semble pas énorme, mais l'Enyaq dispose d'une batterie plus capacitaire pour un prix inférieur. En version grande batterie 77 kWh, l'Enyaq 85 est proposé à environ 45 990 euros contre 45 990 euros pour l'ID.4 Pro : prix identiques mais l'Enyaq offre généralement un meilleur niveau d'équipement de série.
+C'est sur le prix que Skoda joue sa carte maîtresse. L'Enyaq 60 avec batterie de {kwh:skoda-enyaq} kWh est proposé à environ 40 990 euros, contre environ 41 990 euros pour l'ID.4 Pure avec la même batterie de 52 kWh. L'écart de 1 000 euros ne semble pas énorme, mais l'Enyaq dispose d'une batterie plus capacitaire pour un prix inférieur. En version grande batterie 77 kWh, l'Enyaq 85 est proposé à environ 45 990 euros contre 45 990 euros pour l'ID.4 Pro : prix identiques mais l'Enyaq offre généralement un meilleur niveau d'équipement de série.
 
 La version RS de l'Enyaq avec transmission intégrale se positionne à environ 54 000 euros, contre environ 52 990 euros pour l'ID.4 GTX. Les deux véhicules sont dans les mêmes eaux tarifaires, mais le Skoda tend à offrir plus d'équipement pour un prix comparable. La tradition de valeur de Skoda se confirme dans l'électrique, ce qui est une bonne nouvelle pour les acheteurs rationnels.
 
@@ -2228,7 +2234,7 @@ L'expérience de recharge diffère légèrement par les services associés. Volk
 
 ## Habitabilité et coffre
 
-Le Skoda Enyaq prend un avantage net en matière d'espace pratique. Son coffre de 585 litres surpasse celui de l'ID.4 qui affiche 543 litres. La banquette arrière coulissante disponible sur certaines finitions de l'Enyaq est un atout de modularité que l'ID.4 ne propose pas. Les astuces de rangement « Simply Clever » de Skoda sont bien présentes : parapluie dans la porte, grattoir à givre dans la trappe, crochets pour sacs dans le coffre, filet de retenue et organisateur de coffre.
+Le Skoda Enyaq prend un avantage net en matière d'espace pratique. Son coffre de {coffre:skoda-enyaq} litres surpasse celui de l'ID.4 qui affiche {coffre:volkswagen-id4} litres. La banquette arrière coulissante disponible sur certaines finitions de l'Enyaq est un atout de modularité que l'ID.4 ne propose pas. Les astuces de rangement « Simply Clever » de Skoda sont bien présentes : parapluie dans la porte, grattoir à givre dans la trappe, crochets pour sacs dans le coffre, filet de retenue et organisateur de coffre.
 
 L'ID.4 offre un habitacle agréable et aéré, avec un espace aux places arrière comparable à celui de l'Enyaq. Le plancher est plat dans les deux cas. La qualité de finition intérieure est similaire, utilisant les mêmes fournisseurs pour la plupart des composants. L'Enyaq démontre toutefois une supériorité en termes de praticité quotidienne, fidèle à l'ADN de la marque Skoda. Banquette rabattue, l'Enyaq atteint 1 710 litres contre 1 575 pour l'ID.4, confirmant l'avantage volumétrique du Skoda.
 
@@ -2285,7 +2291,7 @@ En conditions réelles, le Ford offre environ 380 à 420 kilomètres en usage mi
 
 ## Recharge
 
-Les performances de recharge sont très proches entre les deux véhicules, ce qui est logique vu la plateforme commune. Le Ford Explorer Extended Range accepte jusqu'à 185 kW en DC avec un temps de 10 à 80 % d'environ 26 minutes. L'ID.4 Pro monte à 175 kW avec environ 28 minutes pour la même plage. Le Ford bénéficie d'une optimisation logicielle qui lui permet d'atteindre une puissance légèrement supérieure.
+Les performances de recharge sont très proches entre les deux véhicules, ce qui est logique vu la plateforme commune. Le Ford Explorer Extended Range accepte jusqu'à {kw:ford-explorer-ev} kW en DC avec un temps de 10 à 80 % d'environ 26 minutes. L'ID.4 Pro monte à 175 kW avec environ 28 minutes pour la même plage. Le Ford bénéficie d'une optimisation logicielle qui lui permet d'atteindre une puissance légèrement supérieure.
 
 En courant alternatif, les deux véhicules proposent un chargeur embarqué de 11 kW en triphasé. Le Ford Explorer intègre un planificateur de recharge dans son système de navigation basé sur Google, fonctionnel mais encore perfectible. L'ID.4 dispose de We Charge et d'un planificateur intégré comparable. Ni l'un ni l'autre ne rivalisent avec l'expérience de recharge des réseaux propriétaires comme Tesla, mais les deux offrent une expérience satisfaisante pour les longs trajets.
 
@@ -2336,7 +2342,7 @@ Le Kia EV6 poursuit une ambition esthétique différente, celle d'un crossover s
 
 ## Prix et versions disponibles
 
-Les tarifs des deux véhicules sont remarquablement proches, les deux marques appartenant au même groupe et ne souhaitant pas se cannibaliser excessivement. Le Hyundai Ioniq 5 Intuitive 63 kWh débute à environ 43 500 euros, le Kia EV6 Air 63 kWh à environ 42 990 euros. En version longue autonomie 84 kWh, l'Ioniq 5 est à environ 47 500 euros et l'EV6 à environ 47 490 euros. Les versions sportives N et GT représentent les sommets respectifs de chaque gamme à des tarifs bien différents : plus de 65 000 euros pour la N et environ 60 000 euros pour la GT.
+Les tarifs des deux véhicules sont remarquablement proches, les deux marques appartenant au même groupe et ne souhaitant pas se cannibaliser excessivement. Le Hyundai Ioniq 5 Intuitive {kwh:hyundai-ioniq-5} kWh débute à environ 43 500 euros, le Kia EV6 Air 63 kWh à environ 42 990 euros. En version longue autonomie {kwh:kia-ev6} kWh, l'Ioniq 5 est à environ 47 500 euros et l'EV6 à environ 47 490 euros. Les versions sportives N et GT représentent les sommets respectifs de chaque gamme à des tarifs bien différents : plus de 65 000 euros pour la N et environ 60 000 euros pour la GT.
 
 L'équipement varie selon les finitions, chaque marque composant des packs différents. Le Kia EV6 GT-Line offre généralement un équipement plus complet que le Hyundai Ioniq 5 Creative à prix comparable, avec notamment les sièges ventilés, le toit ouvrant et le système audio premium de série. Le choix du meilleur rapport équipement-prix nécessite une comparaison finition par finition selon les éléments importants pour chaque acheteur.
 
@@ -2356,7 +2362,7 @@ La fonctionnalité V2L est présente sur les deux véhicules, avec une prise 230
 
 C'est ici que les différences de carrosserie créent des distinctions marquées. Le Hyundai Ioniq 5, avec son empattement de 3 000 mm (100 mm de plus que l'EV6), son toit haut et sa forme de hatchback surélevé, offre un espace intérieur nettement supérieur. Le plancher est parfaitement plat, la console centrale coulissante libère un passage entre les places avant, et l'espace aux genoux arrière est digne d'une grande berline. Le coffre de 527 litres est complété par un frunk de 57 litres.
 
-Le Kia EV6, avec sa ligne de toit plongeante et son empattement de 2 900 mm, offre un espace arrière plus contraint, notamment en garde au toit pour les passagers de grande taille. Le coffre de 490 litres et le frunk de 52 litres sont inférieurs à ceux de l'Ioniq 5. Pour les familles avec enfants et bagages, l'Ioniq 5 est objectivement le choix le plus pratique. L'EV6 compense par une position de conduite plus sportive et un sentiment d'être dans un véhicule plus compact et plus engageant.
+Le Kia EV6, avec sa ligne de toit plongeante et son empattement de 2 900 mm, offre un espace arrière plus contraint, notamment en garde au toit pour les passagers de grande taille. Le coffre de {coffre:kia-ev6} litres et le frunk de 52 litres sont inférieurs à ceux de l'Ioniq 5. Pour les familles avec enfants et bagages, l'Ioniq 5 est objectivement le choix le plus pratique. L'EV6 compense par une position de conduite plus sportive et un sentiment d'être dans un véhicule plus compact et plus engageant.
 
 ## Technologie et multimédia
 
@@ -2401,23 +2407,23 @@ Le Ford Explorer EV adopte un style plus conventionnel mais efficace. Les lignes
 
 Le Ford Explorer est nettement plus accessible financièrement. La version Standard Range 52 kWh débute à environ 36 900 euros, et l'Extended Range 77 kWh à environ 42 900 euros. La version AWD avec double moteur atteint environ 49 900 euros.
 
-Le Peugeot e-3008 avec batterie de 73 kWh démarre à environ 44 990 euros en Allure, et la version Long Range 98 kWh en GT monte à environ 49 990 euros. L'écart de prix est conséquent : environ 7 000 euros entre l'Explorer Extended Range et le e-3008 73 kWh pour des prestations globales comparables. Le Ford offre un rapport qualité-prix objectivement supérieur pour les acheteurs focalisés sur le budget. Le Peugeot justifie son prix par une autonomie supérieure, un design premium et un habitacle plus spectaculaire.
+Le Peugeot e-3008 avec batterie de {kwh:peugeot-e-3008} kWh démarre à environ 44 990 euros en Allure, et la version Long Range 98 kWh en GT monte à environ 49 990 euros. L'écart de prix est conséquent : environ 7 000 euros entre l'Explorer Extended Range et le e-3008 {kwh:peugeot-e-3008} kWh pour des prestations globales comparables. Le Ford offre un rapport qualité-prix objectivement supérieur pour les acheteurs focalisés sur le budget. Le Peugeot justifie son prix par une autonomie supérieure, un design premium et un habitacle plus spectaculaire.
 
 ## Autonomie et batterie
 
-Le Peugeot e-3008 Long Range avec sa batterie de 98 kWh annonce 700 kilomètres WLTP, un chiffre qui marque les esprits. En conditions réelles, comptez entre 480 et 530 kilomètres en usage mixte, une performance remarquable qui réduit considérablement la fréquence des arrêts recharge. Même la version 73 kWh affiche un honorable 527 km WLTP.
+Le Peugeot e-3008 Long Range avec sa batterie de 98 kWh annonce 700 kilomètres WLTP, un chiffre qui marque les esprits. En conditions réelles, comptez entre 480 et 530 kilomètres en usage mixte, une performance remarquable qui réduit considérablement la fréquence des arrêts recharge. Même la version {kwh:peugeot-e-3008} kWh affiche un honorable 527 km WLTP.
 
 Le Ford Explorer Extended Range revendique 602 kilomètres WLTP avec sa batterie de 77 kWh, soit 100 kilomètres de moins que le e-3008 Long Range malgré une batterie de 21 kWh inférieure. En usage réel, le Ford offre 380 à 420 kilomètres en conduite mixte. L'avantage d'autonomie du Peugeot est massif et constitue l'un de ses arguments les plus puissants. Pour les gros rouleurs et les conducteurs effectuant de longs trajets réguliers, cette différence peut être déterminante.
 
 ## Recharge
 
-Le Ford Explorer Extended Range accepte jusqu'à 185 kW en charge rapide DC, avec un temps de 10 à 80 % d'environ 26 minutes. Le Peugeot e-3008 Long Range monte à 160 kW avec un temps de 20 à 80 % d'environ 30 minutes. Le Ford est donc légèrement plus rapide en recharge rapide, un avantage modéré qui compense partiellement son autonomie inférieure.
+Le Ford Explorer Extended Range accepte jusqu'à {kw:ford-explorer-ev} kW en charge rapide DC, avec un temps de 10 à 80 % d'environ 26 minutes. Le Peugeot e-3008 Long Range monte à 160 kW avec un temps de 20 à 80 % d'environ 30 minutes. Le Ford est donc légèrement plus rapide en recharge rapide, un avantage modéré qui compense partiellement son autonomie inférieure.
 
 En recharge domestique, les deux véhicules proposent un chargeur embarqué de 11 kW en triphasé. La batterie plus capacitaire du Peugeot nécessite logiquement plus de temps pour une charge complète : environ 9 heures contre 7 heures pour le Ford. Les deux constructeurs proposent des planificateurs d'itinéraire intégrés. Le Ford bénéficie de Google Maps natif pour la navigation et la planification de recharge, ce qui est un plus en termes d'ergonomie et de précision des données trafic.
 
 ## Habitabilité et coffre
 
-Le Peugeot e-3008 offre un coffre de 520 litres avec une ouverture large et un seuil de chargement correct. L'espace arrière est bien dimensionné, avec un plancher plat et un bon espace aux genoux. La finition intérieure est soignée avec des matériaux de qualité qui témoignent du positionnement premium du véhicule. La banquette fractionnée 40/20/40 offre une bonne modularité.
+Le Peugeot e-3008 offre un coffre de {coffre:peugeot-e-3008} litres avec une ouverture large et un seuil de chargement correct. L'espace arrière est bien dimensionné, avec un plancher plat et un bon espace aux genoux. La finition intérieure est soignée avec des matériaux de qualité qui témoignent du positionnement premium du véhicule. La banquette fractionnée 40/20/40 offre une bonne modularité.
 
 Le Ford Explorer propose un coffre de 470 litres, inférieur à celui du Peugeot, mais compensé par la MegaBox de 64 litres sous le plancher. L'espace arrière est un peu plus limité en raison de la longueur réduite du véhicule. L'aménagement intérieur du Ford est bien pensé avec des rangements astucieux et l'écran coulissant qui révèle un vide-poche secret. En volume pur, le Peugeot l'emporte, mais le Ford se rattrape par ses solutions de rangement originales.
 
@@ -2470,13 +2476,13 @@ Le Mercedes EQB 250+ débute à environ 52 950 euros, et l'EQB 350 4MATIC avec 
 
 Le Peugeot e-5008 Long Range avec sa batterie de 98 kWh annonce environ 660 kilomètres WLTP, une autonomie remarquable pour un véhicule sept places de ce gabarit. En conditions réelles, les premiers retours font état de 440 à 500 kilomètres en usage mixte. La version 73 kWh affiche environ 500 kilomètres WLTP. Ces chiffres sont impressionnants et placent le e-5008 parmi les SUV familiaux les plus endurants du marché.
 
-Le Mercedes EQB 250+ avec sa batterie de 70,5 kWh annonce 489 kilomètres WLTP, nettement inférieur au Peugeot. En conditions réelles, comptez entre 320 et 370 kilomètres en usage mixte. L'EQB 350 4MATIC avec la même batterie et la transmission intégrale est encore plus limité avec 413 kilomètres WLTP. L'avantage du Peugeot en autonomie est considérable, pouvant dépasser 170 kilomètres WLTP en comparant les versions Long Range, un écart qui se traduit par une différence tangible au quotidien et surtout sur les longs trajets.
+Le Mercedes EQB 250+ avec sa batterie de {kwh:mercedes-eqb} kWh annonce 489 kilomètres WLTP, nettement inférieur au Peugeot. En conditions réelles, comptez entre 320 et 370 kilomètres en usage mixte. L'EQB 350 4MATIC avec la même batterie et la transmission intégrale est encore plus limité avec 413 kilomètres WLTP. L'avantage du Peugeot en autonomie est considérable, pouvant dépasser 170 kilomètres WLTP en comparant les versions Long Range, un écart qui se traduit par une différence tangible au quotidien et surtout sur les longs trajets.
 
 ## Recharge
 
-Le Mercedes EQB accepte jusqu'à 100 kW en charge rapide DC, avec un temps de 10 à 80 % d'environ 32 minutes. C'est la puissance de charge la plus faible de ce comparatif, et un point de faiblesse notable du modèle. La technologie de charge du EQB trahit ses origines de plateforme adaptée plutôt que native électrique.
+Le Mercedes EQB accepte jusqu'à {kw:mercedes-eqb} kW en charge rapide DC, avec un temps de 10 à 80 % d'environ 32 minutes. C'est la puissance de charge la plus faible de ce comparatif, et un point de faiblesse notable du modèle. La technologie de charge du EQB trahit ses origines de plateforme adaptée plutôt que native électrique.
 
-Le Peugeot e-5008 Long Range monte à 160 kW en DC avec un temps de 20 à 80 % d'environ 30 minutes. C'est nettement mieux que le Mercedes, même si ce n'est pas le plus rapide du marché. L'avantage du Peugeot en puissance de charge et en autonomie signifie des arrêts recharge moins fréquents et plus courts, un double avantage appréciable pour les longs trajets familiaux. En recharge domestique, les deux véhicules chargent à 11 kW en triphasé, le Peugeot nécessitant plus de temps en raison de sa batterie plus capacitaire.
+Le Peugeot e-5008 Long Range monte à {kw:peugeot-e-5008} kW en DC avec un temps de 20 à 80 % d'environ 30 minutes. C'est nettement mieux que le Mercedes, même si ce n'est pas le plus rapide du marché. L'avantage du Peugeot en puissance de charge et en autonomie signifie des arrêts recharge moins fréquents et plus courts, un double avantage appréciable pour les longs trajets familiaux. En recharge domestique, les deux véhicules chargent à 11 kW en triphasé, le Peugeot nécessitant plus de temps en raison de sa batterie plus capacitaire.
 
 ## Habitabilité et coffre
 
@@ -2551,9 +2557,9 @@ Les deux véhicules offrent des performances de recharge comparables et adaptée
 
 ## Habitabilité et coffre
 
-L'habitabilité est un point crucial pour ces citadines qui doivent pouvoir accueillir confortablement une famille. La Renault 4 E-Tech tire parti de son empattement allongé pour offrir un espace aux jambes généreux à l'arrière. Deux adultes s'y installent sans difficulté, et la garde au toit est excellente grâce à la silhouette haute du véhicule. Le coffre affiche un volume de 420 litres, un chiffre impressionnant pour la catégorie qui rivalise avec certains SUV compacts.
+L'habitabilité est un point crucial pour ces citadines qui doivent pouvoir accueillir confortablement une famille. La Renault 4 E-Tech tire parti de son empattement allongé pour offrir un espace aux jambes généreux à l'arrière. Deux adultes s'y installent sans difficulté, et la garde au toit est excellente grâce à la silhouette haute du véhicule. Le coffre affiche un volume de {coffre:renault-4-e-tech} litres, un chiffre impressionnant pour la catégorie qui rivalise avec certains SUV compacts.
 
-La Citroën ë-C3 propose un habitacle bien pensé malgré des dimensions extérieures plus contenues. L'espace arrière est correct pour deux adultes de taille moyenne, mais les grands gabarits pourront se sentir un peu à l'étroit au niveau des genoux. Le coffre offre un volume de 310 litres, ce qui est dans la moyenne de la catégorie mais nettement inférieur à celui de la Renault. Citroën compense par des rangements astucieux dans l'habitacle et une modularité bien pensée.
+La Citroën ë-C3 propose un habitacle bien pensé malgré des dimensions extérieures plus contenues. L'espace arrière est correct pour deux adultes de taille moyenne, mais les grands gabarits pourront se sentir un peu à l'étroit au niveau des genoux. Le coffre offre un volume de {coffre:citroen-e-c3} litres, ce qui est dans la moyenne de la catégorie mais nettement inférieur à celui de la Renault. Citroën compense par des rangements astucieux dans l'habitacle et une modularité bien pensée.
 
 La Renault 4 E-Tech prend ici un avantage significatif avec son coffre plus volumineux de 110 litres et son habitabilité arrière supérieure. Pour les familles ou les conducteurs ayant besoin de transporter régulièrement des bagages, ce critère peut faire pencher la balance.
 
@@ -2618,7 +2624,7 @@ Côté financement, les deux véhicules sont éligibles à la prime coup de pouc
 
 ## Autonomie et batterie
 
-Le Volvo EX30 Single Motor embarque une batterie NMC de 51 kWh offrant une autonomie WLTP de 344 kilomètres. La version Single Motor Extended Range dispose d'une batterie LFP de 69 kWh portant l'autonomie à 476 kilomètres en cycle WLTP. En conditions réelles, la version la plus endurante permet de parcourir entre 370 et 420 kilomètres, un excellent résultat pour un véhicule de cette taille.
+Le Volvo EX30 Single Motor embarque une batterie NMC de {kwh:volvo-ex30} kWh offrant une autonomie WLTP de 344 kilomètres. La version Single Motor Extended Range dispose d'une batterie LFP de 69 kWh portant l'autonomie à 476 kilomètres en cycle WLTP. En conditions réelles, la version la plus endurante permet de parcourir entre 370 et 420 kilomètres, un excellent résultat pour un véhicule de cette taille.
 
 Le Mini Countryman SE est équipé d'une batterie de 66,5 kWh qui lui confère une autonomie WLTP d'environ 462 kilomètres. En usage réel, on peut compter sur 360 à 400 kilomètres selon les conditions. Le moteur électrique de 204 chevaux offre un bon rendement énergétique, et le système de récupération d'énergie au freinage est efficace, contribuant à optimiser l'autonomie en conduite urbaine.
 
@@ -2626,17 +2632,17 @@ Les deux véhicules offrent une autonomie suffisante pour la grande majorité de
 
 ## Recharge
 
-Le Volvo EX30 accepte la charge rapide DC jusqu'à 153 kW pour la version standard et 153 kW pour la version Extended Range. Un passage de 10 à 80 pour cent de batterie prend environ vingt-six minutes dans les meilleures conditions. Le chargeur embarqué AC de 11 kW permet une recharge complète en environ six à sept heures sur wallbox. La courbe de charge est régulière et bien gérée par le système de gestion thermique de la batterie.
+Le Volvo EX30 accepte la charge rapide DC jusqu'à {kw:volvo-ex30} kW pour la version standard et {kw:volvo-ex30} kW pour la version Extended Range. Un passage de 10 à 80 pour cent de batterie prend environ vingt-six minutes dans les meilleures conditions. Le chargeur embarqué AC de 11 kW permet une recharge complète en environ six à sept heures sur wallbox. La courbe de charge est régulière et bien gérée par le système de gestion thermique de la batterie.
 
-Le Mini Countryman SE propose une puissance de charge rapide DC maximale de 130 kW. Le temps de charge de 10 à 80 pour cent est annoncé à environ trente minutes. En charge alternative, le chargeur embarqué de 11 kW assure une recharge complète en environ six heures et demie. Le système de préconditionnement de la batterie, hérité de BMW, optimise la charge rapide lorsqu'une destination avec borne rapide est programmée dans le GPS.
+Le Mini Countryman SE propose une puissance de charge rapide DC maximale de {kw:mini-countryman-se} kW. Le temps de charge de 10 à 80 pour cent est annoncé à environ trente minutes. En charge alternative, le chargeur embarqué de 11 kW assure une recharge complète en environ six heures et demie. Le système de préconditionnement de la batterie, hérité de BMW, optimise la charge rapide lorsqu'une destination avec borne rapide est programmée dans le GPS.
 
 Le Volvo EX30 prend un avantage sur la puissance de charge rapide maximale, ce qui peut faire la différence lors des longs trajets avec arrêts multiples. Au quotidien, sur wallbox domestique, les deux véhicules sont parfaitement équivalents.
 
 ## Habitabilité et coffre
 
-Le Mini Countryman SE profite de ses dimensions généreuses pour offrir un habitacle spacieux. Les places avant sont confortables avec un bon maintien latéral, et l'espace arrière peut accueillir deux adultes dans de bonnes conditions. La garde au toit est suffisante même pour les passagers de grande taille. Le coffre affiche un volume de 460 litres, extensible à 1 450 litres banquette rabattue, des chiffres très compétitifs dans la catégorie.
+Le Mini Countryman SE profite de ses dimensions généreuses pour offrir un habitacle spacieux. Les places avant sont confortables avec un bon maintien latéral, et l'espace arrière peut accueillir deux adultes dans de bonnes conditions. La garde au toit est suffisante même pour les passagers de grande taille. Le coffre affiche un volume de {coffre:mini-countryman-se} litres, extensible à 1 450 litres banquette rabattue, des chiffres très compétitifs dans la catégorie.
 
-Le Volvo EX30 est plus compact et cela se ressent dans l'habitabilité. Les places avant sont bien dimensionnées avec des sièges confortables typiques de Volvo, mais l'espace arrière est plus limité. Les passagers de plus d'un mètre quatre-vingts pourront se sentir à l'étroit au niveau des genoux et de la tête. Le coffre de 318 litres est modeste pour un SUV, même compact. Un petit espace de rangement avant (frunk) de 7 litres vient compléter l'offre, mais ne change pas fondamentalement la donne.
+Le Volvo EX30 est plus compact et cela se ressent dans l'habitabilité. Les places avant sont bien dimensionnées avec des sièges confortables typiques de Volvo, mais l'espace arrière est plus limité. Les passagers de plus d'un mètre quatre-vingts pourront se sentir à l'étroit au niveau des genoux et de la tête. Le coffre de {coffre:volvo-ex30} litres est modeste pour un SUV, même compact. Un petit espace de rangement avant (frunk) de 7 litres vient compléter l'offre, mais ne change pas fondamentalement la donne.
 
 Sur ce critère, le Mini Countryman SE domine clairement grâce à ses dimensions supérieures. Pour les familles ou les utilisateurs ayant des besoins de chargement importants, c'est un argument de poids.
 
@@ -2695,21 +2701,21 @@ Du point de vue stylistique, le Kona Electric est plus audacieux et polarisant, 
 
 Le Honda e:Ny1 est proposé à partir d'environ 36 000 euros en finition Elegance. La version haut de gamme Advance grimpe à environ 40 000 euros. Honda ne propose qu'un seul niveau de motorisation et de batterie, simplifiant ainsi le choix mais limitant les possibilités d'optimisation budgétaire. L'équipement de série est cependant complet dès l'entrée de gamme, incluant la climatisation automatique, les sièges chauffants et un système multimédia avec écran tactile.
 
-Le Hyundai Kona Electric démarre à environ 33 000 euros en finition Intuitive avec la batterie de 48,4 kWh, et à environ 37 000 euros avec la grande batterie de 65,4 kWh. La version haut de gamme Executive en grande batterie approche les 42 000 euros. Cette gamme plus étendue permet à Hyundai de couvrir un spectre de clientèle plus large, du primo-accédant à l'automobiliste exigeant.
+Le Hyundai Kona Electric démarre à environ 33 000 euros en finition Intuitive avec la batterie de {kwh:hyundai-kona-electric} kWh, et à environ 37 000 euros avec la grande batterie de 65,4 kWh. La version haut de gamme Executive en grande batterie approche les 42 000 euros. Cette gamme plus étendue permet à Hyundai de couvrir un spectre de clientèle plus large, du primo-accédant à l'automobiliste exigeant.
 
 En termes de rapport prix-équipement, le Kona Electric offre un avantage notable grâce à son prix d'attaque plus bas et sa politique de garantie exceptionnelle de 5 ans ou 120 000 kilomètres, étendue à 8 ans pour la batterie. Le Honda compense par un taux de décote historiquement faible et une excellente valeur de revente.
 
 ## Autonomie et batterie
 
-Le Honda e:Ny1 est équipé d'une batterie de 68,8 kWh qui lui confère une autonomie WLTP de 412 kilomètres. En conditions réelles, les conducteurs peuvent espérer entre 320 et 370 kilomètres selon le style de conduite et les conditions météorologiques. La gestion thermique de la batterie est assurée par un système de refroidissement liquide qui maintient les cellules dans leur plage de température optimale.
+Le Honda e:Ny1 est équipé d'une batterie de {kwh:honda-e-ny1} kWh qui lui confère une autonomie WLTP de 412 kilomètres. En conditions réelles, les conducteurs peuvent espérer entre 320 et 370 kilomètres selon le style de conduite et les conditions météorologiques. La gestion thermique de la batterie est assurée par un système de refroidissement liquide qui maintient les cellules dans leur plage de température optimale.
 
-Le Hyundai Kona Electric en version 65,4 kWh affiche une autonomie WLTP de 514 kilomètres, un chiffre remarquable qui place le Kona parmi les leaders de sa catégorie. En usage réel, comptez entre 400 et 460 kilomètres, un résultat excellent. La version 48,4 kWh propose une autonomie WLTP de 377 kilomètres, suffisante pour un usage quotidien. La plateforme E-GMP de Hyundai et son architecture 800 volts contribuent à cette efficience remarquable.
+Le Hyundai Kona Electric en version 65,4 kWh affiche une autonomie WLTP de 514 kilomètres, un chiffre remarquable qui place le Kona parmi les leaders de sa catégorie. En usage réel, comptez entre 400 et 460 kilomètres, un résultat excellent. La version {kwh:hyundai-kona-electric} kWh propose une autonomie WLTP de 377 kilomètres, suffisante pour un usage quotidien. La plateforme E-GMP de Hyundai et son architecture 800 volts contribuent à cette efficience remarquable.
 
 Sur le critère de l'autonomie, le Kona Electric grande batterie devance significativement le Honda e:Ny1 avec plus de 100 kilomètres d'avantage en cycle WLTP. C'est un argument de poids pour les conducteurs effectuant régulièrement de longs trajets.
 
 ## Recharge
 
-Le Honda e:Ny1 accepte la charge rapide DC jusqu'à 78 kW seulement. C'est le talon d'Achille du modèle : un passage de 10 à 80 pour cent nécessite environ quarante-cinq minutes, un temps bien supérieur à la concurrence. En charge AC, le chargeur embarqué de 11 kW permet une recharge complète en environ sept heures sur wallbox domestique. Cette limitation de la puissance de charge rapide est le principal point faible du e:Ny1 et peut rendre les longs trajets autoroutiers fastidieux.
+Le Honda e:Ny1 accepte la charge rapide DC jusqu'à {kw:honda-e-ny1} kW seulement. C'est le talon d'Achille du modèle : un passage de 10 à 80 pour cent nécessite environ quarante-cinq minutes, un temps bien supérieur à la concurrence. En charge AC, le chargeur embarqué de 11 kW permet une recharge complète en environ sept heures sur wallbox domestique. Cette limitation de la puissance de charge rapide est le principal point faible du e:Ny1 et peut rendre les longs trajets autoroutiers fastidieux.
 
 Le Hyundai Kona Electric tire pleinement parti de son architecture 800 volts pour offrir une charge rapide impressionnante jusqu'à 233 kW en version grande batterie. Le passage de 10 à 80 pour cent ne prend que vingt-quatre minutes environ, soit presque deux fois moins que le Honda. Le chargeur embarqué AC de 11 kW assure une recharge complète en sept heures. Le Kona propose également la fonction V2L (Vehicle-to-Load) permettant d'alimenter des appareils électriques jusqu'à 3,6 kW depuis la batterie du véhicule.
 
@@ -2717,9 +2723,9 @@ La supériorité du Kona Electric en matière de recharge rapide est écrasante.
 
 ## Habitabilité et coffre
 
-Le Honda e:Ny1 propose un habitacle bien conçu avec une ergonomie typiquement Honda. Les places avant sont confortables avec un bon maintien, et les rangements sont nombreux et bien dimensionnés. À l'arrière, l'espace aux genoux est correct pour deux adultes, mais le tunnel central réduit légèrement le confort du passager central. Le coffre affiche un volume de 344 litres, un chiffre modeste qui peut s'avérer limitant pour les familles. L'absence de frunk (coffre avant) est également regrettable.
+Le Honda e:Ny1 propose un habitacle bien conçu avec une ergonomie typiquement Honda. Les places avant sont confortables avec un bon maintien, et les rangements sont nombreux et bien dimensionnés. À l'arrière, l'espace aux genoux est correct pour deux adultes, mais le tunnel central réduit légèrement le confort du passager central. Le coffre affiche un volume de {coffre:honda-e-ny1} litres, un chiffre modeste qui peut s'avérer limitant pour les familles. L'absence de frunk (coffre avant) est également regrettable.
 
-Le Hyundai Kona Electric offre un intérieur spacieux grâce à son empattement allongé de deuxième génération. Les sièges avant sont larges et confortables, tandis que l'espace arrière est généreux pour la catégorie avec une bonne garde au toit et un espace aux jambes suffisant pour des adultes de grande taille. Le coffre de 466 litres est nettement supérieur à celui du Honda et rivalise avec certaines berlines compactes. Un petit frunk de 27 litres est disponible pour ranger les câbles de charge.
+Le Hyundai Kona Electric offre un intérieur spacieux grâce à son empattement allongé de deuxième génération. Les sièges avant sont larges et confortables, tandis que l'espace arrière est généreux pour la catégorie avec une bonne garde au toit et un espace aux jambes suffisant pour des adultes de grande taille. Le coffre de {coffre:hyundai-kona-electric} litres est nettement supérieur à celui du Honda et rivalise avec certaines berlines compactes. Un petit frunk de 27 litres est disponible pour ranger les câbles de charge.
 
 Le Kona Electric se montre significativement plus pratique que le e:Ny1 grâce à son coffre plus volumineux et son habitabilité arrière supérieure. C'est un critère déterminant pour les acheteurs familiaux.
 
@@ -2751,7 +2757,7 @@ En termes d'aides, le Kona Electric ouvre droit à la prime coup de pouce CEE. L
 
 Le Hyundai Kona Electric domine ce comparatif sur la quasi-totalité des critères : autonomie supérieure, recharge ultra-rapide, coffre plus spacieux, prix plus compétitif et fabrication européenne garantissant les aides à l'achat. C'est objectivement le choix le plus rationnel pour un acheteur de SUV compact électrique en 2026.
 
-Le Honda e:Ny1 n'est pas dépourvu de qualités pour autant. Sa finition soignée, son grand écran de 15,1 pouces et la fiabilité légendaire de Honda en font un véhicule attachant. Cependant, sa vitesse de charge rapide limitée à 78 kW et son coffre modeste constituent des handicaps importants face à un Kona Electric brillant dans presque tous les domaines.
+Le Honda e:Ny1 n'est pas dépourvu de qualités pour autant. Sa finition soignée, son grand écran de 15,1 pouces et la fiabilité légendaire de Honda en font un véhicule attachant. Cependant, sa vitesse de charge rapide limitée à {kw:honda-e-ny1} kW et son coffre modeste constituent des handicaps importants face à un Kona Electric brillant dans presque tous les domaines.
 
 Notre recommandation va clairement au Hyundai Kona Electric, en particulier dans sa version grande batterie qui offre une polyvalence et une tranquillité d'esprit supérieures. Le Honda e:Ny1 reste un choix pertinent pour les inconditionnels de la marque ou pour un usage principalement urbain où la vitesse de charge rapide importe peu.`,
   },
@@ -2796,7 +2802,7 @@ Pour un usage quotidien avec recharge à domicile, les deux voitures se valent. 
 
 ## Habitabilité et coffre
 
-La Mégane E-Tech offre un habitacle spacieux à l'avant, avec une planche de bord épurée et moderne dominée par un double écran en L composé d'un combiné d'instrumentation de 12,3 pouces et d'un écran multimédia de 12 pouces. L'espace aux jambes arrière est correct sans être exceptionnel, en raison de l'empattement modéré et de la présence de la batterie sous le plancher. Le coffre affiche 440 litres, une valeur honorable pour le segment. La modularité est limitée car il n'y a pas de frunk.
+La Mégane E-Tech offre un habitacle spacieux à l'avant, avec une planche de bord épurée et moderne dominée par un double écran en L composé d'un combiné d'instrumentation de 12,3 pouces et d'un écran multimédia de 12 pouces. L'espace aux jambes arrière est correct sans être exceptionnel, en raison de l'empattement modéré et de la présence de la batterie sous le plancher. Le coffre affiche {coffre:renault-megane-e-tech} litres, une valeur honorable pour le segment. La modularité est limitée car il n'y a pas de frunk.
 
 L'ID.3 compense son design plus trapu par un empattement généreux qui libère de l'espace aux jambes à l'arrière. La garde au toit est également plus confortable grâce à la hauteur supérieure de la voiture. Le coffre est en revanche un point faible avec seulement 385 litres, ce qui est inférieur à la Mégane et même à certaines citadines. La planche de bord de l'ID.3 a été critiquée pour son ergonomie tout-tactile, bien que le restylage ait apporté quelques améliorations avec le retour de commandes physiques pour le volume et la climatisation.
 
@@ -2847,13 +2853,13 @@ La Nissan Leaf, dans sa deuxième génération lancée en 2017, affiche un desig
 
 ## Prix et versions disponibles
 
-Le prix constitue le premier argument de la MG4. Elle est proposée à partir d'environ 27 990 euros en version Standard avec batterie de 51 kWh, écologique. La version Comfort avec batterie de 64 kWh s'affiche aux alentours de 31 990 euros, tandis que la Luxury culmine à environ 35 990 euros. Il existe aussi une version Extended Range de 77 kWh pour les gros rouleurs. Avant l'instauration du score environnemental, quand elle était éligible au bonus écologique, la MG4 descendait sous la barre des 25 000 euros.
+Le prix constitue le premier argument de la MG4. Elle est proposée à partir d'environ 27 990 euros en version Standard avec batterie de 51 kWh, écologique. La version Comfort avec batterie de {kwh:mg4} kWh s'affiche aux alentours de 31 990 euros, tandis que la Luxury culmine à environ 35 990 euros. Il existe aussi une version Extended Range de 77 kWh pour les gros rouleurs. Avant l'instauration du score environnemental, quand elle était éligible au bonus écologique, la MG4 descendait sous la barre des 25 000 euros.
 
 La Nissan Leaf débute à environ 33 900 euros en finition Acenta avec la batterie de 40 kWh. La version e+ avec batterie de 62 kWh démarre autour de 38 400 euros. La finition Tekna la mieux équipée dépasse les 40 000 euros. L'écart de prix est donc considérable en faveur de la MG4, qui offre plus de batterie pour moins d'argent. Même en prenant en compte les promotions régulières que Nissan propose sur la Leaf, le rapport contenance batterie par euro investi reste nettement favorable à la MG4.
 
 ## Autonomie et batterie
 
-La MG4 propose trois tailles de batterie. La version Standard 51 kWh annonce 350 km WLTP, réalistes à environ 280 à 310 km en conditions réelles. La version Comfort 64 kWh promet 450 km WLTP, soit environ 360 à 400 km au quotidien. La version Extended Range 77 kWh atteint 520 km WLTP et environ 420 à 450 km en usage mixte. Ces valeurs placent la MG4 parmi les meilleures du segment en termes d'efficience énergétique, avec une consommation moyenne autour de 15,5 kWh aux 100 km.
+La MG4 propose trois tailles de batterie. La version Standard 51 kWh annonce 350 km WLTP, réalistes à environ 280 à 310 km en conditions réelles. La version Comfort {kwh:mg4} kWh promet 450 km WLTP, soit environ 360 à 400 km au quotidien. La version Extended Range 77 kWh atteint 520 km WLTP et environ 420 à 450 km en usage mixte. Ces valeurs placent la MG4 parmi les meilleures du segment en termes d'efficience énergétique, avec une consommation moyenne autour de 15,5 kWh aux 100 km.
 
 La Nissan Leaf 40 kWh affiche 270 km WLTP, ce qui se traduit par environ 200 à 230 km en conditions réelles. La version e+ 62 kWh monte à 385 km WLTP, soit environ 300 à 330 km au quotidien. La Leaf souffre ici de son architecture plus ancienne et de son système de refroidissement de batterie par air, moins efficace que le refroidissement liquide de la MG4. En hiver, la dégradation de l'autonomie peut atteindre 30 à 35 pour cent sur la Leaf, contre 20 à 25 pour cent sur la MG4.
 
@@ -2861,7 +2867,7 @@ La technologie de batterie diffère fondamentalement entre les deux modèles. La
 
 ## Recharge rapide et quotidienne
 
-La MG4 accepte la recharge rapide DC via un connecteur CCS Combo jusqu'à 135 kW sur les versions 64 et 77 kWh, et 117 kW sur la version 51 kWh. Un passage de 10 à 80 pour cent prend environ 26 à 35 minutes selon la version. En AC, la MG4 est équipée d'un chargeur embarqué de 11 kW, suffisant pour une recharge complète en une nuit sur wallbox.
+La MG4 accepte la recharge rapide DC via un connecteur CCS Combo jusqu'à {kw:mg4} kW sur les versions 64 et 77 kWh, et 117 kW sur la version 51 kWh. Un passage de 10 à 80 pour cent prend environ 26 à 35 minutes selon la version. En AC, la MG4 est équipée d'un chargeur embarqué de 11 kW, suffisant pour une recharge complète en une nuit sur wallbox.
 
 La Nissan Leaf utilise le connecteur CHAdeMO pour la recharge rapide, un standard en voie de disparition en Europe au profit du CCS Combo. La puissance maximale est de 50 kW sur la version 40 kWh et de 100 kW sur la version e+ 62 kWh. Un passage de 20 à 80 pour cent prend environ 40 minutes sur la version 40 kWh et 60 minutes sur la version e+. En AC, la Leaf accepte jusqu'à 6,6 kW, soit une recharge complète en environ 7 heures sur la version 40 kWh.
 
@@ -2871,7 +2877,7 @@ Le connecteur CHAdeMO de la Leaf est un inconvénient majeur en 2026. De nombreu
 
 L'habitacle de la MG4 surprend par son volume intérieur. L'empattement de 2,705 m libère un espace aux jambes généreux à l'arrière pour le segment. La planche de bord est moderne avec un écran d'instrumentation de 7 pouces et un écran central tactile de 10,25 pouces orienté vers le conducteur. Les matériaux sont corrects pour le prix, bien que certains plastiques durs rappellent le positionnement tarifaire. Le coffre offre 363 litres, extensibles à 1 177 litres banquette rabattue. Il n'y a pas de frunk.
 
-La Nissan Leaf propose un habitacle conventionnel mais bien pensé. L'espace avant est confortable et l'espace arrière est correct, sans plus. La planche de bord a vieilli dans son dessin mais reste fonctionnelle avec des commandes physiques ergonomiques. L'écran tactile de 8 pouces est réactif sans être spectaculaire. Le coffre est un point fort avec 435 litres, soit 72 litres de plus que la MG4. La banquette rabattable permet d'augmenter significativement le volume de chargement. Le seuil de chargement est bien dimensionné.
+La Nissan Leaf propose un habitacle conventionnel mais bien pensé. L'espace avant est confortable et l'espace arrière est correct, sans plus. La planche de bord a vieilli dans son dessin mais reste fonctionnelle avec des commandes physiques ergonomiques. L'écran tactile de 8 pouces est réactif sans être spectaculaire. Le coffre est un point fort avec {coffre:nissan-leaf} litres, soit 72 litres de plus que la MG4. La banquette rabattable permet d'augmenter significativement le volume de chargement. Le seuil de chargement est bien dimensionné.
 
 La Leaf marque un point important avec son coffre plus grand, un critère décisif pour les familles. La MG4 compense par un habitacle plus moderne et plus spacieux aux places arrière.
 
@@ -2928,7 +2934,7 @@ La Mégane E-Tech démarre à environ 35 200 euros en version Equilibre avec la
 
 ## Autonomie et batterie
 
-La Peugeot e-308 embarque une batterie de 54 kWh utiles qui offre une autonomie WLTP d'environ 410 km. En conditions réelles, comptez entre 320 et 360 km en usage mixte. Sur autoroute à vitesse soutenue, l'autonomie tombe à environ 260 à 280 km. La e-308 bénéficie d'un moteur électrique particulièrement efficient de 156 ch qui contribue à une consommation moyenne contenue autour de 15 kWh aux 100 km en conduite souple.
+La Peugeot e-308 embarque une batterie de 54 kWh utiles qui offre une autonomie WLTP d'environ 410 km. En conditions réelles, comptez entre 320 et {reelle:peugeot-e-308} km en usage mixte. Sur autoroute à vitesse soutenue, l'autonomie tombe à environ 260 à 280 km. La e-308 bénéficie d'un moteur électrique particulièrement efficient de 156 ch qui contribue à une consommation moyenne contenue autour de 15 kWh aux 100 km en conduite souple.
 
 La Mégane E-Tech en version 60 kWh affiche une autonomie WLTP d'environ 450 km, soit 40 km de plus que la e-308. En conditions réelles, elle offre entre 350 et 380 km en usage mixte. La version 40 kWh se contente d'environ 300 km WLTP et 220 à 250 km réels. Le moteur de 220 ch de la version 60 kWh est plus puissant que celui de la e-308 mais aussi légèrement plus gourmand, avec une consommation moyenne autour de 16 kWh aux 100 km.
 
@@ -2936,7 +2942,7 @@ La différence de plateforme joue ici en faveur de la Mégane. Sa plateforme dé
 
 ## Recharge rapide et quotidienne
 
-La Peugeot e-308 accepte la recharge rapide DC jusqu'à 100 kW. Un passage de 20 à 80 pour cent prend environ 25 minutes dans des conditions optimales. La courbe de charge est plutôt régulière avec un plateau correct autour de 95 kW pendant les premières phases. En courant alternatif, la e-308 est équipée d'un chargeur embarqué de 11 kW de série, suffisant pour une recharge complète en environ 5 heures et demie sur wallbox.
+La Peugeot e-308 accepte la recharge rapide DC jusqu'à {kw:peugeot-e-308} kW. Un passage de 20 à 80 pour cent prend environ 25 minutes dans des conditions optimales. La courbe de charge est plutôt régulière avec un plateau correct autour de 95 kW pendant les premières phases. En courant alternatif, la e-308 est équipée d'un chargeur embarqué de 11 kW de série, suffisant pour une recharge complète en environ 5 heures et demie sur wallbox.
 
 La Mégane E-Tech 60 kWh monte à 130 kW en recharge rapide DC, soit 30 kW de plus que la e-308. Le temps de charge de 15 à 80 pour cent est d'environ 30 minutes. En option, la Mégane peut être équipée d'un chargeur embarqué de 22 kW en AC, un avantage significatif pour ceux qui rechargent régulièrement sur des bornes publiques AC de forte puissance ou qui disposent d'une installation triphasée à domicile.
 
@@ -2999,15 +3005,15 @@ Les deux voitures sont parmi les plus jolies de leur catégorie. L'Astra séduit
 
 ## Prix et versions disponibles
 
-La MG4 est proposée à partir d'environ 27 990 euros en version Standard 51 kWh. La version Comfort 64 kWh se situe autour de 31 990 euros. La version Luxury avec le même pack batterie est affichée à environ 33 990 euros. La version Extended Range 77 kWh avoisine les 35 990 euros. Ces tarifs font de la MG4 l'une des compactes électriques les moins chères du marché.
+La MG4 est proposée à partir d'environ 27 990 euros en version Standard 51 kWh. La version Comfort {kwh:mg4} kWh se situe autour de 31 990 euros. La version Luxury avec le même pack batterie est affichée à environ 33 990 euros. La version Extended Range 77 kWh avoisine les 35 990 euros. Ces tarifs font de la MG4 l'une des compactes électriques les moins chères du marché.
 
-L'Opel Astra Electric démarre à environ 38 990 euros en finition Edition. La version Elegance se situe autour de 41 490 euros et la GS Line aux alentours de 43 990 euros. La version Sports Tourer ajoute environ 1 300 euros au prix de la berline. L'écart est donc considérable avec un différentiel de plus de 10 000 euros entre les versions d'entrée de gamme. Pour le prix d'une Astra Electric de base, on peut s'offrir une MG4 en finition Luxury avec la batterie de 64 kWh.
+L'Opel Astra Electric démarre à environ {prix:opel-astra-electric} euros en finition Edition. La version Elegance se situe autour de 41 490 euros et la GS Line aux alentours de 43 990 euros. La version Sports Tourer ajoute environ 1 300 euros au prix de la berline. L'écart est donc considérable avec un différentiel de plus de 10 000 euros entre les versions d'entrée de gamme. Pour le prix d'une Astra Electric de base, on peut s'offrir une MG4 en finition Luxury avec la batterie de {kwh:mg4} kWh.
 
 Ce positionnement tarifaire très différent reflète les coûts de production respectifs et les stratégies commerciales des deux constructeurs. Opel mise sur la montée en gamme de son image, MG sur la conquête par le volume et les prix cassés.
 
 ## Autonomie et batterie
 
-La MG4 Standard 51 kWh affiche 350 km WLTP, soit environ 280 à 310 km en conditions réelles. La version 64 kWh promet 450 km WLTP et offre environ 360 à 400 km au quotidien. La version 77 kWh atteint 520 km WLTP pour environ 420 à 450 km réels. L'efficience énergétique de la MG4 est excellente, autour de 15,5 kWh aux 100 km en usage mixte.
+La MG4 Standard 51 kWh affiche 350 km WLTP, soit environ 280 à 310 km en conditions réelles. La version {kwh:mg4} kWh promet 450 km WLTP et offre environ 360 à 400 km au quotidien. La version 77 kWh atteint 520 km WLTP pour environ 420 à 450 km réels. L'efficience énergétique de la MG4 est excellente, autour de 15,5 kWh aux 100 km en usage mixte.
 
 L'Opel Astra Electric dispose d'une unique batterie de 54 kWh qui permet une autonomie WLTP d'environ 416 km. En usage réel, comptez entre 320 et 360 km en conduite mixte. Sur autoroute, l'autonomie tombe à environ 260 à 290 km. La consommation moyenne se situe autour de 15,5 kWh aux 100 km, comparable à la MG4 malgré un poids supérieur.
 
@@ -3015,9 +3021,9 @@ La MG4 prend l'avantage grâce à sa diversité de configurations. Celui qui n'a
 
 ## Recharge rapide et quotidienne
 
-La MG4 accepte la recharge rapide DC jusqu'à 135 kW sur les versions 64 et 77 kWh, et 117 kW sur la version 51 kWh. Un passage de 10 à 80 pour cent prend entre 26 et 35 minutes selon la version. Le connecteur CCS Combo est universel. En AC, le chargeur embarqué de 11 kW assure une recharge nocturne complète sans difficulté.
+La MG4 accepte la recharge rapide DC jusqu'à {kw:mg4} kW sur les versions 64 et 77 kWh, et 117 kW sur la version 51 kWh. Un passage de 10 à 80 pour cent prend entre 26 et 35 minutes selon la version. Le connecteur CCS Combo est universel. En AC, le chargeur embarqué de 11 kW assure une recharge nocturne complète sans difficulté.
 
-L'Opel Astra Electric accepte jusqu'à 100 kW en recharge rapide DC. Un passage de 20 à 80 pour cent prend environ 26 minutes, ce qui est correct pour une batterie de 54 kWh. En AC, le chargeur embarqué de 11 kW est disponible de série, avec l'option 22 kW triphasé sur les finitions supérieures. Cette option 22 kW est un atout considérable que la MG4 ne propose pas.
+L'Opel Astra Electric accepte jusqu'à {kw:opel-astra-electric} kW en recharge rapide DC. Un passage de 20 à 80 pour cent prend environ 26 minutes, ce qui est correct pour une batterie de 54 kWh. En AC, le chargeur embarqué de 11 kW est disponible de série, avec l'option 22 kW triphasé sur les finitions supérieures. Cette option 22 kW est un atout considérable que la MG4 ne propose pas.
 
 En recharge rapide, la MG4 a l'avantage de la puissance crête supérieure. En recharge AC, l'Astra Electric peut proposer le chargeur 22 kW qui réduit considérablement les temps de charge sur wallbox triphasée ou borne publique AC. Le choix dépend de votre infrastructure de recharge habituelle.
 
@@ -3078,7 +3084,7 @@ La Cupra Born joue une partition bien différente. Issue de la même plateforme 
 
 La BYD Dolphin Surf est proposée à partir d'environ 33 990 euros en version Comfort avec batterie de 45,3 kWh. La version Design avec batterie de 60,4 kWh est affichée aux alentours de 37 990 euros. Une version Boost plus puissante est également disponible autour de 39 990 euros. BYD pratique une politique de prix compétitive, même si la Dolphin Surf est positionnée un peu plus haut que la Dolphin originale qui visait le segment des citadines.
 
-La Cupra Born démarre à environ 36 820 euros en version de base avec batterie de 58 kWh. La version V avec 231 ch se négocie autour de 39 600 euros. La version e-Boost avec batterie de 77 kWh et 231 ch dépasse les 43 000 euros. Les finitions supérieures avec le pack technology ou le pack pilot L ajoutent encore au tarif. La Born est globalement plus chère que la Dolphin Surf à configuration comparable.
+La Cupra Born démarre à environ 36 820 euros en version de base avec batterie de {kwh:cupra-born} kWh. La version V avec 231 ch se négocie autour de 39 600 euros. La version e-Boost avec batterie de 77 kWh et 231 ch dépasse les 43 000 euros. Les finitions supérieures avec le pack technology ou le pack pilot L ajoutent encore au tarif. La Born est globalement plus chère que la Dolphin Surf à configuration comparable.
 
 L'écart de prix entre les deux voitures oscille entre 2 000 et 5 000 euros selon les configurations comparées. C'est un différentiel significatif mais pas rédhibitoire, d'autant que les prestations ne sont pas identiques.
 
@@ -3086,7 +3092,7 @@ L'écart de prix entre les deux voitures oscille entre 2 000 et 5 000 euros se
 
 La BYD Dolphin Surf en version 45,3 kWh annonce environ 310 km WLTP, soit environ 240 à 270 km en conditions réelles. La version 60,4 kWh promet environ 420 km WLTP pour environ 340 à 370 km au quotidien. BYD utilise sa propre technologie de batterie Blade LFP (lithium fer phosphate) reconnue pour sa sécurité thermique et sa longévité. Les batteries LFP supportent un plus grand nombre de cycles de charge sans dégradation significative.
 
-La Cupra Born en version 58 kWh offre environ 420 km WLTP, soit environ 340 à 370 km en usage réel. La version 77 kWh monte à 548 km WLTP pour environ 430 à 470 km en conditions réelles. Les batteries NMC utilisées par Cupra offrent une meilleure densité énergétique que le LFP, ce qui explique l'autonomie supérieure de la version grande batterie.
+La Cupra Born en version {kwh:cupra-born} kWh offre environ 420 km WLTP, soit environ 340 à 370 km en usage réel. La version 77 kWh monte à 548 km WLTP pour environ 430 à 470 km en conditions réelles. Les batteries NMC utilisées par Cupra offrent une meilleure densité énergétique que le LFP, ce qui explique l'autonomie supérieure de la version grande batterie.
 
 La Born prend clairement l'avantage en autonomie maximale grâce à sa version 77 kWh qui n'a pas d'équivalent chez BYD. En version batterie moyenne, les deux voitures sont à égalité. La technologie LFP de BYD rassure sur le long terme en termes de durabilité de la batterie.
 
@@ -3094,7 +3100,7 @@ La Born prend clairement l'avantage en autonomie maximale grâce à sa version 7
 
 La BYD Dolphin Surf accepte la recharge rapide DC jusqu'à 88 kW sur la version 45,3 kWh et jusqu'à 100 kW sur la version 60,4 kWh. Un passage de 30 à 80 pour cent prend environ 29 minutes sur la grande batterie. Les batteries LFP ont la particularité de mieux supporter les charges régulières à haute puissance sans dégradation. En AC, le chargeur embarqué est de 7 kW en monophasé sur l'entrée de gamme et 11 kW sur les versions supérieures.
 
-La Cupra Born accepte jusqu'à 135 kW en DC sur la version 58 kWh et 170 kW sur la version 77 kWh. Le temps de charge de 10 à 80 pour cent est d'environ 25 minutes sur la version 58 kWh et 35 minutes sur la version 77 kWh. L'avantage en puissance de charge est significatif. En AC, la Born propose 11 kW de série avec une option 22 kW sur certaines configurations.
+La Cupra Born accepte jusqu'à 135 kW en DC sur la version {kwh:cupra-born} kWh et 170 kW sur la version 77 kWh. Le temps de charge de 10 à 80 pour cent est d'environ 25 minutes sur la version {kwh:cupra-born} kWh et 35 minutes sur la version 77 kWh. L'avantage en puissance de charge est significatif. En AC, la Born propose 11 kW de série avec une option 22 kW sur certaines configurations.
 
 La Cupra Born domine nettement sur la recharge rapide, tant en puissance crête qu'en temps de charge effectif. C'est un avantage décisif pour les longs trajets autoroutiers où la rapidité de recharge conditionne le temps total de parcours. La Dolphin Surf se rattrape sur la durabilité de la batterie face aux charges répétées.
 
@@ -3102,7 +3108,7 @@ La Cupra Born domine nettement sur la recharge rapide, tant en puissance crête 
 
 La BYD Dolphin Surf propose un habitacle moderne et bien aménagé. L'écran central rotatif de 12,8 pouces est l'élément le plus marquant de la planche de bord, capable de pivoter entre les modes portrait et paysage selon l'application utilisée. L'espace intérieur est bien exploité avec des rangements nombreux et pratiques. L'espace aux jambes arrière est correct et la garde au toit suffisante. Le coffre offre environ 400 litres, un volume standard pour le segment.
 
-La Cupra Born hérite de l'architecture de l'ID.3 avec un empattement généreux qui libère de l'espace aux jambes arrière. La planche de bord est plus sportive avec des surpiqûres cuivrées et des matériaux de qualité. Les sièges sport à assise profilée maintiennent bien le corps dans les virages. L'écran central de 12 pouces est bien intégré et l'instrumentation numérique de 5,3 pouces est plus petite que celle de la concurrence. Le coffre est limité à 385 litres, ce qui est inférieur à la Dolphin Surf et constitue un point faible récurrent de la plateforme MEB dans sa configuration compacte.
+La Cupra Born hérite de l'architecture de l'ID.3 avec un empattement généreux qui libère de l'espace aux jambes arrière. La planche de bord est plus sportive avec des surpiqûres cuivrées et des matériaux de qualité. Les sièges sport à assise profilée maintiennent bien le corps dans les virages. L'écran central de 12 pouces est bien intégré et l'instrumentation numérique de 5,3 pouces est plus petite que celle de la concurrence. Le coffre est limité à {coffre:cupra-born} litres, ce qui est inférieur à la Dolphin Surf et constitue un point faible récurrent de la plateforme MEB dans sa configuration compacte.
 
 La Dolphin Surf offre un meilleur volume de coffre et un écran central plus spectaculaire. La Born compense par une ambiance intérieure plus sportive et un espace arrière légèrement supérieur grâce à son empattement plus long.
 
@@ -3155,25 +3161,25 @@ Les deux voitures ont des proportions très différentes : la MG4 est basse et 
 
 ## Prix et versions disponibles
 
-La MG4 est disponible à partir d'environ 27 990 euros en version Standard 51 kWh. La version Comfort 64 kWh se situe autour de 31 990 euros. La version Luxury avec toutes les options culmine à environ 33 990 euros. La version Extended Range 77 kWh est proposée autour de 35 990 euros. Ces prix font de la MG4 la référence en termes d'accessibilité dans le segment.
+La MG4 est disponible à partir d'environ 27 990 euros en version Standard 51 kWh. La version Comfort {kwh:mg4} kWh se situe autour de 31 990 euros. La version Luxury avec toutes les options culmine à environ 33 990 euros. La version Extended Range 77 kWh est proposée autour de 35 990 euros. Ces prix font de la MG4 la référence en termes d'accessibilité dans le segment.
 
-La Kia EV3 est proposée à partir d'environ 35 990 euros en version Air avec batterie de 58,3 kWh. La version GT-Line monte à environ 39 990 euros. Une version Long Range avec batterie de 81,4 kWh est disponible à partir d'environ 40 990 euros. L'écart avec la MG4 est d'environ 8 000 euros pour les versions d'entrée de gamme, ce qui est significatif.
+La Kia EV3 est proposée à partir d'environ 35 990 euros en version Air avec batterie de {kwh:kia-ev3} kWh. La version GT-Line monte à environ 39 990 euros. Une version Long Range avec batterie de 81,4 kWh est disponible à partir d'environ 40 990 euros. L'écart avec la MG4 est d'environ 8 000 euros pour les versions d'entrée de gamme, ce qui est significatif.
 
 Cependant, la Kia EV3 bénéficie d'une garantie de 7 ans ou 150 000 km, batterie incluse, là où MG propose 7 ans mais avec des conditions parfois différentes sur la batterie. Cette garantie exceptionnelle doit être intégrée dans le calcul du coût total de possession.
 
 ## Autonomie et batterie
 
-La MG4 propose une gamme étendue d'autonomies. La version 51 kWh offre 350 km WLTP, la 64 kWh promet 450 km WLTP et la 77 kWh atteint 520 km WLTP. En conditions réelles, comptez respectivement environ 280, 360 et 430 km. L'efficience est bonne avec une consommation moyenne autour de 15,5 kWh aux 100 km.
+La MG4 propose une gamme étendue d'autonomies. La version 51 kWh offre 350 km WLTP, la {kwh:mg4} kWh promet 450 km WLTP et la 77 kWh atteint 520 km WLTP. En conditions réelles, comptez respectivement environ 280, 360 et 430 km. L'efficience est bonne avec une consommation moyenne autour de 15,5 kWh aux 100 km.
 
-La Kia EV3 en version 58,3 kWh annonce environ 410 km WLTP, soit environ 330 à 360 km en conditions réelles. La version Long Range 81,4 kWh est impressionnante avec 600 km WLTP et environ 480 à 520 km en usage mixte. Cette autonomie place l'EV3 Long Range parmi les véhicules électriques les plus endurants du marché, toutes catégories confondues. La consommation moyenne tourne autour de 14,5 kWh aux 100 km, une valeur remarquable.
+La Kia EV3 en version {kwh:kia-ev3} kWh annonce environ 410 km WLTP, soit environ 330 à 360 km en conditions réelles. La version Long Range 81,4 kWh est impressionnante avec 600 km WLTP et environ 480 à 520 km en usage mixte. Cette autonomie place l'EV3 Long Range parmi les véhicules électriques les plus endurants du marché, toutes catégories confondues. La consommation moyenne tourne autour de 14,5 kWh aux 100 km, une valeur remarquable.
 
 L'EV3 Long Range est la grande gagnante en autonomie avec ses 600 km WLTP qui rendent les longs trajets aussi simples qu'en thermique. En version batterie standard, les deux voitures sont proches, avec un léger avantage à la MG4 en termes de rapport autonomie-prix.
 
 ## Recharge rapide et quotidienne
 
-La MG4 accepte la recharge rapide DC jusqu'à 135 kW sur les versions 64 et 77 kWh. Le temps de charge de 10 à 80 pour cent varie de 26 à 35 minutes. En AC, le chargeur embarqué de 11 kW est standard sur toutes les versions.
+La MG4 accepte la recharge rapide DC jusqu'à {kw:mg4} kW sur les versions 64 et 77 kWh. Le temps de charge de 10 à 80 pour cent varie de 26 à 35 minutes. En AC, le chargeur embarqué de 11 kW est standard sur toutes les versions.
 
-La Kia EV3 bénéficie de la technologie de recharge ultrarapide du groupe Hyundai-Kia avec une architecture 800 volts de série. Elle accepte jusqu'à 128 kW en DC sur la version standard et jusqu'à 128 kW également sur la version Long Range. Grâce à l'architecture 800 volts, la courbe de charge est remarquablement plate et maintient une puissance élevée pendant plus longtemps. Un passage de 10 à 80 pour cent prend environ 29 minutes sur la version standard et 31 minutes sur la Long Range. En AC, le chargeur embarqué est de 11 kW.
+La Kia EV3 bénéficie de la technologie de recharge ultrarapide du groupe Hyundai-Kia avec une architecture 800 volts de série. Elle accepte jusqu'à {kw:kia-ev3} kW en DC sur la version standard et jusqu'à {kw:kia-ev3} kW également sur la version Long Range. Grâce à l'architecture 800 volts, la courbe de charge est remarquablement plate et maintient une puissance élevée pendant plus longtemps. Un passage de 10 à 80 pour cent prend environ 29 minutes sur la version standard et 31 minutes sur la Long Range. En AC, le chargeur embarqué est de 11 kW.
 
 Bien que les puissances crête soient similaires, l'architecture 800 volts de l'EV3 offre un avantage structurel sur la durée. La courbe de charge reste constante là où la MG4 en 400 volts voit sa puissance diminuer plus rapidement au-delà de 50 pour cent de charge. L'EV3 peut aussi utiliser la fonction Vehicle-to-Load (V2L) pour alimenter des appareils électriques, une exclusivité absente de la MG4.
 
@@ -3232,25 +3238,25 @@ La Citroën ë-C3 Aircross adopte un style plus conventionnel de petit SUV famil
 
 ## Prix et versions disponibles
 
-La Renault 4 E-Tech est proposée à partir d'environ 28 400 euros en version Évolution avec la batterie de 40 kWh. La version Techno avec la batterie de 52 kWh débute aux alentours de 32 900 euros. La finition Iconic monte à environ 35 000 euros. Le prix d'entrée est attractif et se situe dans la fourchette visée par Renault pour démocratiser l'électrique.
+La Renault 4 E-Tech est proposée à partir d'environ 28 400 euros en version Évolution avec la batterie de {kwh:renault-4-e-tech} kWh. La version Techno avec la batterie de 52 kWh débute aux alentours de 32 900 euros. La finition Iconic monte à environ 35 000 euros. Le prix d'entrée est attractif et se situe dans la fourchette visée par Renault pour démocratiser l'électrique.
 
-La Citroën ë-C3 Aircross frappe fort avec un tarif d'attaque d'environ 27 400 euros en version You avec la batterie de 44 kWh. La version Max avec la même batterie se situe autour de 29 900 euros. Une version avec batterie de 54 kWh est annoncée aux alentours de 31 400 euros. Citroën réussit le pari de proposer un SUV électrique familial sous la barre des 28 000 euros, ce qui est remarquable.
+La Citroën ë-C3 Aircross frappe fort avec un tarif d'attaque d'environ 27 400 euros en version You avec la batterie de {kwh:citroen-e-c3-aircross} kWh. La version Max avec la même batterie se situe autour de 29 900 euros. Une version avec batterie de 54 kWh est annoncée aux alentours de 31 400 euros. Citroën réussit le pari de proposer un SUV électrique familial sous la barre des 28 000 euros, ce qui est remarquable.
 
 L'écart de prix entre les deux modèles est modéré, d'environ 1 000 à 2 000 euros en faveur de la Citroën sur les versions comparables. Les deux constructeurs français démontrent qu'il est possible de produire des véhicules électriques accessibles sans sacrifier l'essentiel.
 
 ## Autonomie et batterie
 
-La Renault 4 E-Tech en version 40 kWh offre environ 300 km WLTP, soit environ 230 à 260 km en conditions réelles. La version 52 kWh monte à environ 400 km WLTP pour environ 320 à 350 km au quotidien. La plateforme AmpR Small, dérivée de la CMF-BEV, est optimisée pour l'efficience avec un moteur de 120 ch particulièrement frugal. La consommation moyenne se situe autour de 14,5 kWh aux 100 km.
+La Renault 4 E-Tech en version {kwh:renault-4-e-tech} kWh offre environ 300 km WLTP, soit environ 230 à 260 km en conditions réelles. La version 52 kWh monte à environ 400 km WLTP pour environ 320 à 350 km au quotidien. La plateforme AmpR Small, dérivée de la CMF-BEV, est optimisée pour l'efficience avec un moteur de 120 ch particulièrement frugal. La consommation moyenne se situe autour de 14,5 kWh aux 100 km.
 
-La Citroën ë-C3 Aircross avec sa batterie de 44 kWh annonce environ 300 km WLTP, ce qui donne environ 230 à 260 km en conditions réelles. La version 54 kWh promet environ 370 km WLTP pour environ 290 à 320 km au quotidien. La plateforme Smart Car est partagée avec la ë-C3 berline et optimise les coûts de production. Le moteur de 113 ch est suffisant pour un usage quotidien et la consommation est maîtrisée autour de 15 kWh aux 100 km.
+La Citroën ë-C3 Aircross avec sa batterie de {kwh:citroen-e-c3-aircross} kWh annonce environ 300 km WLTP, ce qui donne environ 230 à 260 km en conditions réelles. La version 54 kWh promet environ 370 km WLTP pour environ 290 à 320 km au quotidien. La plateforme Smart Car est partagée avec la ë-C3 berline et optimise les coûts de production. Le moteur de 113 ch est suffisant pour un usage quotidien et la consommation est maîtrisée autour de 15 kWh aux 100 km.
 
 La Renault 4 E-Tech prend un léger avantage en autonomie, surtout avec la version 52 kWh qui offre environ 30 km supplémentaires en conditions réelles par rapport à la ë-C3 Aircross 54 kWh. L'écart reste modeste et ne devrait pas constituer le critère décisif.
 
 ## Recharge rapide et quotidienne
 
-La Renault 4 E-Tech accepte la recharge rapide DC jusqu'à 100 kW sur la version 52 kWh et 80 kW sur la version 40 kWh. Un passage de 15 à 80 pour cent prend environ 30 minutes sur la grande batterie. En AC, le chargeur embarqué de 11 kW est disponible, avec une option 22 kW qui est un véritable atout pour la recharge quotidienne sur borne publique ou installation triphasée.
+La Renault 4 E-Tech accepte la recharge rapide DC jusqu'à 100 kW sur la version 52 kWh et {kw:renault-4-e-tech} kW sur la version {kwh:renault-4-e-tech} kWh. Un passage de 15 à 80 pour cent prend environ 30 minutes sur la grande batterie. En AC, le chargeur embarqué de 11 kW est disponible, avec une option 22 kW qui est un véritable atout pour la recharge quotidienne sur borne publique ou installation triphasée.
 
-La Citroën ë-C3 Aircross accepte jusqu'à 100 kW en DC sur la version 54 kWh et 80 kW sur la version 44 kWh. Le temps de charge de 20 à 80 pour cent est d'environ 26 minutes sur la grande batterie. En AC, le chargeur embarqué est de 7 kW en version de base et 11 kW en option. Le chargeur de 7 kW est un peu juste pour ceux qui rechargent à domicile sur wallbox, car une charge complète de la batterie de 44 kWh prend alors environ 7 heures.
+La Citroën ë-C3 Aircross accepte jusqu'à {kw:citroen-e-c3-aircross} kW en DC sur la version 54 kWh et 80 kW sur la version {kwh:citroen-e-c3-aircross} kWh. Le temps de charge de 20 à 80 pour cent est d'environ 26 minutes sur la grande batterie. En AC, le chargeur embarqué est de 7 kW en version de base et 11 kW en option. Le chargeur de 7 kW est un peu juste pour ceux qui rechargent à domicile sur wallbox, car une charge complète de la batterie de {kwh:citroen-e-c3-aircross} kWh prend alors environ 7 heures.
 
 Les deux voitures sont équivalentes en recharge rapide DC. La Renault 4 prend l'avantage en recharge AC grâce au chargeur 11 kW de série et à l'option 22 kW. C'est un point important pour l'usage quotidien, car la majorité des recharges se fait à domicile ou au travail en courant alternatif.
 
@@ -3288,7 +3294,7 @@ Les deux véhicules fabriqués en Europe ouvrent droit à la prime coup de pouce
 
 ## Verdict : Renault 4 E-Tech ou Citroën ë-C3 Aircross ?
 
-Ce duel français des petits SUV électriques abordables aboutit à un verdict qui dépend du profil de l'acheteur. La Citroën ë-C3 Aircross est le choix idéal pour les familles grâce à son habitabilité supérieure, son coffre de 460 litres et son confort de suspension exceptionnel. Son prix d'attaque le plus bas du segment en fait aussi le choix le plus accessible. La Renault 4 E-Tech séduit par son design rétro-chic, sa meilleure autonomie, sa recharge AC plus performante et surtout son système multimédia Google de premier plan.
+Ce duel français des petits SUV électriques abordables aboutit à un verdict qui dépend du profil de l'acheteur. La Citroën ë-C3 Aircross est le choix idéal pour les familles grâce à son habitabilité supérieure, son coffre de {coffre:citroen-e-c3-aircross} litres et son confort de suspension exceptionnel. Son prix d'attaque le plus bas du segment en fait aussi le choix le plus accessible. La Renault 4 E-Tech séduit par son design rétro-chic, sa meilleure autonomie, sa recharge AC plus performante et surtout son système multimédia Google de premier plan.
 
 Pour les célibataires et les couples qui veulent un petit SUV électrique plein de caractère et bien connecté, la Renault 4 est une proposition unique sur le marché. Pour les familles qui ont besoin d'espace et de confort au meilleur prix possible, la ë-C3 Aircross est la réponse la plus pertinente. Les deux véhicules méritent leur place dans le paysage automobile français et contribuent activement à rendre la mobilité électrique enfin accessible à tous.`,
   },
@@ -3311,23 +3317,23 @@ Les deux voitures sont esthétiquement réussies mais s'adressent à des sensibi
 
 ## Prix et versions disponibles
 
-Le Volvo EX30 est proposé à partir d'environ 36 500 euros en version Single Motor Core avec batterie LFP de 51 kWh. La version Single Motor Plus monte à environ 40 200 euros avec la batterie NMC de 69 kWh. La version Twin Motor Performance avec transmission intégrale et 428 ch culmine à environ 48 700 euros. Volvo a réussi le pari de proposer un véhicule premium à des tarifs contenus.
+Le Volvo EX30 est proposé à partir d'environ 36 500 euros en version Single Motor Core avec batterie LFP de {kwh:volvo-ex30} kWh. La version Single Motor Plus monte à environ 40 200 euros avec la batterie NMC de 69 kWh. La version Twin Motor Performance avec transmission intégrale et 428 ch culmine à environ 48 700 euros. Volvo a réussi le pari de proposer un véhicule premium à des tarifs contenus.
 
-Le Smart #1 démarre à environ 34 990 euros en version Pure+ avec batterie de 49 kWh. La version Pro+ avec batterie de 66 kWh est affichée autour de 38 490 euros. La version Premium avec le même pack batterie monte à environ 41 490 euros. La version Brabus sportive avec transmission intégrale et 428 ch dépasse les 45 000 euros.
+Le Smart #1 démarre à environ 34 990 euros en version Pure+ avec batterie de {kwh:smart-1} kWh. La version Pro+ avec batterie de 66 kWh est affichée autour de 38 490 euros. La version Premium avec le même pack batterie monte à environ 41 490 euros. La version Brabus sportive avec transmission intégrale et 428 ch dépasse les 45 000 euros.
 
 Les deux véhicules sont proches en termes de tarification, avec un léger avantage au Smart #1 pour le prix d'entrée. Les versions haut de gamme sportives sont au même niveau. Le choix entre les deux ne se fera pas sur le prix mais sur les prestations et l'image de marque.
 
 ## Autonomie et batterie
 
-Le Volvo EX30 en version LFP 51 kWh offre environ 344 km WLTP, soit environ 270 à 300 km en conditions réelles. La version NMC 69 kWh monte à environ 480 km WLTP pour environ 380 à 420 km au quotidien. La version Twin Motor 69 kWh affiche 460 km WLTP en raison de la consommation plus élevée des deux moteurs. L'efficience est excellente grâce au poids contenu de 1 600 kg environ et à l'aérodynamique soignée.
+Le Volvo EX30 en version LFP {kwh:volvo-ex30} kWh offre environ 344 km WLTP, soit environ 270 à 300 km en conditions réelles. La version NMC 69 kWh monte à environ 480 km WLTP pour environ 380 à 420 km au quotidien. La version Twin Motor 69 kWh affiche 460 km WLTP en raison de la consommation plus élevée des deux moteurs. L'efficience est excellente grâce au poids contenu de 1 600 kg environ et à l'aérodynamique soignée.
 
-Le Smart #1 en version 49 kWh propose environ 310 km WLTP, ce qui donne environ 240 à 270 km réels. La version 66 kWh monte à environ 440 km WLTP pour environ 350 à 380 km en usage mixte. La version Brabus à transmission intégrale se contente d'environ 400 km WLTP. La consommation est un peu plus élevée que celle de l'EX30, autour de 17 kWh aux 100 km.
+Le Smart #1 en version {kwh:smart-1} kWh propose environ {wltp:smart-1} km WLTP, ce qui donne environ 240 à 270 km réels. La version 66 kWh monte à environ 440 km WLTP pour environ 350 à 380 km en usage mixte. La version Brabus à transmission intégrale se contente d'environ 400 km WLTP. La consommation est un peu plus élevée que celle de l'EX30, autour de 17 kWh aux 100 km.
 
 L'EX30 prend l'avantage en autonomie, notamment grâce à sa version 69 kWh qui offre près de 40 km WLTP supplémentaires par rapport au Smart #1 66 kWh. Cette différence s'explique par le poids inférieur du Volvo et sa meilleure efficience aérodynamique.
 
 ## Recharge rapide et quotidienne
 
-Le Volvo EX30 accepte la recharge rapide DC jusqu'à 153 kW sur la version NMC 69 kWh et 134 kW sur la version LFP 51 kWh. Un passage de 10 à 80 pour cent prend environ 26 minutes sur la version NMC. La courbe de charge est bien gérée avec un maintien de puissance élevé jusque vers 60 pour cent. En AC, le chargeur embarqué de 11 kW est standard.
+Le Volvo EX30 accepte la recharge rapide DC jusqu'à {kw:volvo-ex30} kW sur la version NMC 69 kWh et 134 kW sur la version LFP {kwh:volvo-ex30} kWh. Un passage de 10 à 80 pour cent prend environ 26 minutes sur la version NMC. La courbe de charge est bien gérée avec un maintien de puissance élevé jusque vers 60 pour cent. En AC, le chargeur embarqué de 11 kW est standard.
 
 Le Smart #1 accepte jusqu'à 150 kW en DC sur la version 66 kWh. Le temps de charge de 10 à 80 pour cent est d'environ 30 minutes. En AC, le chargeur embarqué est de 7,4 kW en version de base et 22 kW en option sur les finitions supérieures. L'option 22 kW est un avantage significatif pour la recharge quotidienne que l'EX30 ne propose pas.
 
@@ -3388,23 +3394,23 @@ Le Hyundai Kona Electric de deuxième génération, lancé en 2023, a opéré un
 
 ## Prix et versions disponibles
 
-Le Volvo EX30 démarre à environ 36 500 euros en version Core avec batterie LFP de 51 kWh et moteur de 272 ch. La version Plus avec batterie NMC de 69 kWh est proposée autour de 40 200 euros. La version Ultra monte à environ 43 200 euros. La version Twin Motor Performance culmine à environ 48 700 euros avec ses 428 ch et sa transmission intégrale.
+Le Volvo EX30 démarre à environ 36 500 euros en version Core avec batterie LFP de {kwh:volvo-ex30} kWh et moteur de 272 ch. La version Plus avec batterie NMC de 69 kWh est proposée autour de 40 200 euros. La version Ultra monte à environ 43 200 euros. La version Twin Motor Performance culmine à environ 48 700 euros avec ses 428 ch et sa transmission intégrale.
 
-Le Hyundai Kona Electric est proposé à partir d'environ 33 300 euros en version Intuitive avec batterie de 48,4 kWh. La version Creative avec batterie de 65,4 kWh se situe autour de 37 300 euros. La version Executive avec le même pack batterie dépasse les 40 000 euros. L'écart entre les deux modèles est d'environ 3 000 euros en faveur du Kona à configuration comparable.
+Le Hyundai Kona Electric est proposé à partir d'environ 33 300 euros en version Intuitive avec batterie de {kwh:hyundai-kona-electric} kWh. La version Creative avec batterie de 65,4 kWh se situe autour de {prix:hyundai-kona-electric} euros. La version Executive avec le même pack batterie dépasse les 40 000 euros. L'écart entre les deux modèles est d'environ 3 000 euros en faveur du Kona à configuration comparable.
 
 Le Kona est objectivement moins cher que l'EX30, mais il ne joue pas dans la même catégorie de positionnement premium. L'écart de prix reflète la différence de perception de marque entre Volvo et Hyundai.
 
 ## Autonomie et batterie
 
-Le Volvo EX30 LFP 51 kWh offre environ 344 km WLTP et la version NMC 69 kWh monte à environ 480 km WLTP. En conditions réelles, comptez respectivement 270 à 300 km et 380 à 420 km. L'efficience est remarquable grâce au poids contenu autour de 1 600 kg et au Cx de 0,28.
+Le Volvo EX30 LFP {kwh:volvo-ex30} kWh offre environ 344 km WLTP et la version NMC 69 kWh monte à environ 480 km WLTP. En conditions réelles, comptez respectivement 270 à 300 km et 380 à 420 km. L'efficience est remarquable grâce au poids contenu autour de 1 600 kg et au Cx de 0,28.
 
-Le Hyundai Kona Electric 48,4 kWh annonce environ 377 km WLTP, soit environ 300 à 330 km en conditions réelles. La version 65,4 kWh promet 514 km WLTP pour environ 410 à 450 km au quotidien. La consommation est contenue autour de 14,5 kWh aux 100 km, ce qui place le Kona parmi les SUV électriques les plus efficients du marché.
+Le Hyundai Kona Electric {kwh:hyundai-kona-electric} kWh annonce environ {wltp:hyundai-kona-electric} km WLTP, soit environ 300 à 330 km en conditions réelles. La version 65,4 kWh promet 514 km WLTP pour environ 410 à 450 km au quotidien. La consommation est contenue autour de 14,5 kWh aux 100 km, ce qui place le Kona parmi les SUV électriques les plus efficients du marché.
 
 Le Kona prend un léger avantage en autonomie WLTP grâce à sa version 65,4 kWh qui dépasse les 500 km. En conditions réelles, la différence est plus serrée. La batterie LFP de l'EX30 en entrée de gamme offre l'avantage de la durabilité accrue et de la meilleure résistance aux températures extrêmes.
 
 ## Recharge rapide et quotidienne
 
-Le Volvo EX30 accepte jusqu'à 153 kW en DC sur la version NMC et 134 kW sur la version LFP. Le temps de charge de 10 à 80 pour cent est d'environ 26 minutes sur la version NMC, une performance de premier plan dans le segment. En AC, le chargeur embarqué est de 11 kW.
+Le Volvo EX30 accepte jusqu'à {kw:volvo-ex30} kW en DC sur la version NMC et 134 kW sur la version LFP. Le temps de charge de 10 à 80 pour cent est d'environ 26 minutes sur la version NMC, une performance de premier plan dans le segment. En AC, le chargeur embarqué est de 11 kW.
 
 Le Hyundai Kona Electric bénéficie de la technologie 800 volts héritée de l'Ioniq 5, bien que la puissance de charge maximale soit limitée à 102 kW sur la version 65,4 kWh. Cela peut paraître décevant au regard de la technologie embarquée, mais Hyundai a choisi de limiter la puissance pour préserver la longévité de la batterie. Un passage de 10 à 80 pour cent prend environ 41 minutes. En AC, le chargeur embarqué est de 11 kW de série avec une option 22 kW.
 
@@ -3412,9 +3418,9 @@ L'EX30 domine nettement en recharge rapide avec une puissance crête supérieure
 
 ## Habitabilité et coffre
 
-L'intérieur du Volvo EX30 est un exercice de minimalisme radical. L'écran central de 12,3 pouces est le seul interface, sans instrumentation dédiée devant le conducteur. Les matériaux durables incluent du plastique recyclé des océans, du textile recyclé et du bois de lin. L'espace avant est suffisant mais les places arrière sont un peu étriquées pour les grands gabarits. Le coffre de 318 litres est modeste, complété par un minuscule frunk de 7 litres.
+L'intérieur du Volvo EX30 est un exercice de minimalisme radical. L'écran central de 12,3 pouces est le seul interface, sans instrumentation dédiée devant le conducteur. Les matériaux durables incluent du plastique recyclé des océans, du textile recyclé et du bois de lin. L'espace avant est suffisant mais les places arrière sont un peu étriquées pour les grands gabarits. Le coffre de {coffre:volvo-ex30} litres est modeste, complété par un minuscule frunk de 7 litres.
 
-Le Hyundai Kona Electric offre un intérieur nettement plus spacieux. Avec 13 cm de plus en longueur, il libère un espace arrière confortable pour deux adultes de grande taille. La planche de bord intègre un double écran incurvé de 12,3 pouces chacun, bien intégré et moderne. Les matériaux sont de bonne qualité avec des surfaces douces au toucher sur les zones de contact fréquent. Le coffre de 466 litres est considérablement plus grand que celui de l'EX30, et le dossier de banquette rabattable offre une modularité appréciable. Un frunk de 27 litres est également présent.
+Le Hyundai Kona Electric offre un intérieur nettement plus spacieux. Avec 13 cm de plus en longueur, il libère un espace arrière confortable pour deux adultes de grande taille. La planche de bord intègre un double écran incurvé de 12,3 pouces chacun, bien intégré et moderne. Les matériaux sont de bonne qualité avec des surfaces douces au toucher sur les zones de contact fréquent. Le coffre de {coffre:hyundai-kona-electric} litres est considérablement plus grand que celui de l'EX30, et le dossier de banquette rabattable offre une modularité appréciable. Un frunk de 27 litres est également présent.
 
 Le Kona l'emporte largement sur l'habitabilité et le coffre. C'est un véhicule fondamentalement plus pratique au quotidien, capable d'absorber les bagages de toute une famille là où l'EX30 impose des compromis.
 
@@ -3444,7 +3450,7 @@ L'éligibilité du Kona à la prime coup de pouce CEE est un avantage financier 
 
 ## Verdict : Volvo EX30 ou Hyundai Kona Electric ?
 
-Ce comparatif met en lumière deux approches très différentes du SUV compact électrique. Le Volvo EX30 offre une expérience premium avec un design iconique, des performances impressionnantes, une recharge rapide efficace et une sécurité de référence. Le Hyundai Kona Electric répond avec un espace intérieur largement supérieur, un coffre de 466 litres, une meilleure autonomie maximale, le V2L et surtout l'éligibilité à la prime coup de pouce CEE grâce à sa fabrication européenne.
+Ce comparatif met en lumière deux approches très différentes du SUV compact électrique. Le Volvo EX30 offre une expérience premium avec un design iconique, des performances impressionnantes, une recharge rapide efficace et une sécurité de référence. Le Hyundai Kona Electric répond avec un espace intérieur largement supérieur, un coffre de {coffre:hyundai-kona-electric} litres, une meilleure autonomie maximale, le V2L et surtout l'éligibilité à la prime coup de pouce CEE grâce à sa fabrication européenne.
 
 Pour un couple sans enfants qui cherche un véhicule premium compact et performant, l'EX30 est un bijou de design et d'agrément de conduite. Pour une famille qui a besoin d'espace et de polyvalence, le Kona Electric est le choix rationnel et financièrement plus avantageux. Une fois la prime déduite, le Kona peut devenir sensiblement moins cher que l'EX30 tout en offrant plus d'espace et d'autonomie, un rapport qualité-prix difficile à battre.`,
   },
@@ -3467,29 +3473,29 @@ Le Nissan Ariya joue la carte de l'élégance fluide. Sa silhouette est plus har
 
 Le Toyota bZ4X est disponible à partir d'environ 42 600 euros en version deux roues motrices avec batterie de 71,4 kWh. La version à transmission intégrale démarre aux alentours de 48 400 euros. La finition haute dépasse les 52 000 euros. Toyota propose une offre de leasing intégrant la maintenance et l'assurance batterie qui peut rendre le bZ4X plus attractif financièrement.
 
-Le Nissan Ariya est proposé à partir d'environ 41 800 euros en version Engage 63 kWh à deux roues motrices. La version Evolve 87 kWh débute autour de 49 000 euros. La version e-4ORCE à transmission intégrale avec batterie de 87 kWh dépasse les 53 000 euros. Les deux véhicules sont positionnés dans la même zone tarifaire, avec un léger avantage au Nissan pour l'entrée de gamme.
+Le Nissan Ariya est proposé à partir d'environ 41 800 euros en version Engage 63 kWh à deux roues motrices. La version Evolve {kwh:nissan-ariya} kWh débute autour de 49 000 euros. La version e-4ORCE à transmission intégrale avec batterie de {kwh:nissan-ariya} kWh dépasse les 53 000 euros. Les deux véhicules sont positionnés dans la même zone tarifaire, avec un léger avantage au Nissan pour l'entrée de gamme.
 
 Comparés à la concurrence européenne et coréenne dans le même segment de taille, les deux japonais sont chers pour les prestations offertes. Le rapport prix-autonomie est particulièrement défavorable face à des concurrents comme le Hyundai Ioniq 5 ou le Kia EV6.
 
 ## Autonomie et batterie
 
-Le Toyota bZ4X avec sa batterie de 71,4 kWh annonce environ 513 km WLTP en version deux roues motrices et 470 km en version intégrale. En conditions réelles, comptez environ 380 à 420 km en deux roues motrices et 350 à 390 km en intégrale. La consommation moyenne se situe autour de 17,5 kWh aux 100 km, une valeur correcte pour un SUV de cette taille.
+Le Toyota bZ4X avec sa batterie de 71,4 kWh annonce environ 513 km WLTP en version deux roues motrices et 470 km en version intégrale. En conditions réelles, comptez environ 380 à {reelle:toyota-bz4x} km en deux roues motrices et 350 à 390 km en intégrale. La consommation moyenne se situe autour de 17,5 kWh aux 100 km, une valeur correcte pour un SUV de cette taille.
 
-Le Nissan Ariya 63 kWh affiche environ 403 km WLTP et la version 87 kWh monte à environ 533 km WLTP en deux roues motrices. En conditions réelles, la version 63 kWh offre environ 310 à 350 km et la version 87 kWh entre 410 et 450 km. La consommation est comparable à celle du bZ4X.
+Le Nissan Ariya 63 kWh affiche environ 403 km WLTP et la version {kwh:nissan-ariya} kWh monte à environ 533 km WLTP en deux roues motrices. En conditions réelles, la version 63 kWh offre environ 310 à 350 km et la version {kwh:nissan-ariya} kWh entre 410 et 450 km. La consommation est comparable à celle du bZ4X.
 
-L'Ariya prend l'avantage en autonomie maximale grâce à sa batterie de 87 kWh, la plus grosse proposée entre les deux modèles. Le bZ4X offre néanmoins un bon rapport autonomie avec sa configuration unique de 71,4 kWh. Les deux voitures souffrent d'une efficience énergétique en retrait par rapport aux meilleures du segment.
+L'Ariya prend l'avantage en autonomie maximale grâce à sa batterie de {kwh:nissan-ariya} kWh, la plus grosse proposée entre les deux modèles. Le bZ4X offre néanmoins un bon rapport autonomie avec sa configuration unique de 71,4 kWh. Les deux voitures souffrent d'une efficience énergétique en retrait par rapport aux meilleures du segment.
 
 ## Recharge rapide et quotidienne
 
-Le Toyota bZ4X accepte la recharge rapide DC jusqu'à 150 kW. Cependant, dans la pratique, la puissance réelle se situe souvent autour de 100 à 110 kW, la courbe de charge étant assez conservative. Un passage de 10 à 80 pour cent prend environ 30 minutes dans des conditions optimales, mais peut facilement atteindre 40 à 45 minutes en hiver ou si la batterie n'est pas préchauffée. En AC, le chargeur embarqué est de 6,6 kW de série, ce qui est insuffisant en 2026. L'option 11 kW est indispensable.
+Le Toyota bZ4X accepte la recharge rapide DC jusqu'à {kw:toyota-bz4x} kW. Cependant, dans la pratique, la puissance réelle se situe souvent autour de 100 à 110 kW, la courbe de charge étant assez conservative. Un passage de 10 à 80 pour cent prend environ 30 minutes dans des conditions optimales, mais peut facilement atteindre 40 à 45 minutes en hiver ou si la batterie n'est pas préchauffée. En AC, le chargeur embarqué est de 6,6 kW de série, ce qui est insuffisant en 2026. L'option 11 kW est indispensable.
 
-Le Nissan Ariya accepte jusqu'à 130 kW en DC. La courbe de charge est plus régulière que celle du bZ4X et le temps de charge de 20 à 80 pour cent est d'environ 28 minutes sur la version 63 kWh et 35 minutes sur la version 87 kWh. En AC, le chargeur embarqué est de 7,4 kW de série avec une option 22 kW sur les versions supérieures. Cette option 22 kW est un avantage considérable par rapport au bZ4X.
+Le Nissan Ariya accepte jusqu'à {kw:nissan-ariya} kW en DC. La courbe de charge est plus régulière que celle du bZ4X et le temps de charge de 20 à 80 pour cent est d'environ 28 minutes sur la version 63 kWh et 35 minutes sur la version 87 kWh. En AC, le chargeur embarqué est de 7,4 kW de série avec une option 22 kW sur les versions supérieures. Cette option 22 kW est un avantage considérable par rapport au bZ4X.
 
 La recharge est un point faible relatif des deux modèles comparé aux meilleurs du segment. L'Ariya a un léger avantage grâce à l'option 22 kW en AC et une courbe de charge DC plus prévisible. Le bZ4X peut atteindre une puissance crête plus élevée mais la maintient moins longtemps.
 
 ## Habitabilité et coffre
 
-Le Toyota bZ4X offre un habitacle spacieux grâce à un empattement généreux de 2,85 m. L'espace aux jambes arrière est l'un des meilleurs du segment. La planche de bord est dominée par un combiné d'instrumentation compact situé au-dessus du volant, un choix ergonomique controversé qui peut être partiellement masqué par la couronne du volant. L'écran multimédia de 12,3 pouces est bien positionné. Les matériaux sont corrects mais manquent de richesse pour le prix demandé. Le coffre de 452 litres est correct sans être exceptionnel.
+Le Toyota bZ4X offre un habitacle spacieux grâce à un empattement généreux de 2,85 m. L'espace aux jambes arrière est l'un des meilleurs du segment. La planche de bord est dominée par un combiné d'instrumentation compact situé au-dessus du volant, un choix ergonomique controversé qui peut être partiellement masqué par la couronne du volant. L'écran multimédia de 12,3 pouces est bien positionné. Les matériaux sont corrects mais manquent de richesse pour le prix demandé. Le coffre de {coffre:toyota-bz4x} litres est correct sans être exceptionnel.
 
 Le Nissan Ariya propose un intérieur plus raffiné avec une planche de bord épurée intégrant deux écrans de 12,3 pouces côte à côte. Les matériaux sont flatteurs avec des inserts en bois et des textiles de qualité. La console centrale coulissante est une touche d'originalité appréciable qui permet de moduler l'espace entre les passagers avant. L'espace arrière est généreux, comparable à celui du bZ4X. Le coffre offre 468 litres, un volume légèrement supérieur.
 
@@ -3521,7 +3527,7 @@ Les deux véhicules sont dans une situation comparable en termes d'aides. Leur p
 
 ## Verdict : Toyota bZ4X ou Nissan Ariya ?
 
-Ce duel japonais est remporté par le Nissan Ariya qui offre un meilleur ensemble. Son design extérieur plus harmonieux, son intérieur plus raffiné, son système multimédia plus complet, sa recharge AC plus performante avec l'option 22 kW et son agrément de conduite supérieur en version e-4ORCE lui donnent l'avantage sur la majorité des critères. L'Ariya est aussi le seul des deux à proposer une batterie de 87 kWh pour une autonomie maximale dépassant les 530 km WLTP.
+Ce duel japonais est remporté par le Nissan Ariya qui offre un meilleur ensemble. Son design extérieur plus harmonieux, son intérieur plus raffiné, son système multimédia plus complet, sa recharge AC plus performante avec l'option 22 kW et son agrément de conduite supérieur en version e-4ORCE lui donnent l'avantage sur la majorité des critères. L'Ariya est aussi le seul des deux à proposer une batterie de {kwh:nissan-ariya} kWh pour une autonomie maximale dépassant les {wltp:nissan-ariya} km WLTP.
 
 Le Toyota bZ4X conserve des atouts comme la fiabilité légendaire de Toyota, un bon espace intérieur et une puissance de charge crête supérieure. Cependant, il peine à justifier son positionnement tarifaire face à un Ariya globalement meilleur. Les deux modèles souffrent de la comparaison avec les concurrents coréens et européens qui offrent davantage de prestations pour un prix similaire ou inférieur. Le choix entre bZ4X et Ariya est néanmoins clair en faveur du Nissan.`,
   },
@@ -3542,7 +3548,7 @@ Le Hyundai Ioniq 5 est un véhicule radicalement différent esthétiquement. Son
 
 ## Prix et versions disponibles
 
-Le Nissan Ariya démarre à environ 41 800 euros en version Engage 63 kWh. La version Evolve 87 kWh se situe autour de 49 000 euros. La version e-4ORCE Performance avec transmission intégrale et 87 kWh dépasse les 55 000 euros. La gamme est claire avec deux tailles de batterie et le choix entre deux et quatre roues motrices.
+Le Nissan Ariya démarre à environ 41 800 euros en version Engage 63 kWh. La version Evolve {kwh:nissan-ariya} kWh se situe autour de 49 000 euros. La version e-4ORCE Performance avec transmission intégrale et {kwh:nissan-ariya} kWh dépasse les 55 000 euros. La gamme est claire avec deux tailles de batterie et le choix entre deux et quatre roues motrices.
 
 Le Hyundai Ioniq 5 est proposé à partir d'environ 43 600 euros en version Intuitive avec batterie de 58 kWh. La version Creative avec batterie de 77 kWh débute autour de 47 500 euros. La version Executive avec le même pack dépasse les 50 000 euros. La version N Performance avec 650 ch est un cas à part à plus de 65 000 euros. Le restylage a introduit une batterie de 84 kWh sur certaines versions.
 
@@ -3550,15 +3556,15 @@ Les deux véhicules sont positionnés dans une zone tarifaire proche, avec un l�
 
 ## Autonomie et batterie
 
-Le Nissan Ariya 63 kWh offre environ 403 km WLTP, soit environ 310 à 350 km en conditions réelles. La version 87 kWh monte à environ 533 km WLTP pour environ 410 à 450 km au quotidien. La consommation moyenne tourne autour de 17 kWh aux 100 km.
+Le Nissan Ariya 63 kWh offre environ 403 km WLTP, soit environ 310 à 350 km en conditions réelles. La version {kwh:nissan-ariya} kWh monte à environ 533 km WLTP pour environ 410 à 450 km au quotidien. La consommation moyenne tourne autour de 17 kWh aux 100 km.
 
 Le Hyundai Ioniq 5 58 kWh annonce environ 400 km WLTP, soit environ 310 à 340 km en conditions réelles. La version 77 kWh promet environ 507 km WLTP pour environ 400 à 440 km au quotidien. La version restylée avec batterie de 84 kWh atteint 570 km WLTP. La consommation est légèrement meilleure que celle de l'Ariya grâce à une aérodynamique plus efficace malgré les lignes droites, avec environ 16,5 kWh aux 100 km.
 
-L'Ioniq 5 dans sa version restylée avec batterie de 84 kWh est l'offre la plus endurante. L'Ariya 87 kWh reste compétitif mais ne peut rivaliser avec les dernières évolutions de Hyundai. En version standard, les deux véhicules sont à égalité.
+L'Ioniq 5 dans sa version restylée avec batterie de 84 kWh est l'offre la plus endurante. L'Ariya {kwh:nissan-ariya} kWh reste compétitif mais ne peut rivaliser avec les dernières évolutions de Hyundai. En version standard, les deux véhicules sont à égalité.
 
 ## Recharge rapide et quotidienne
 
-Le Nissan Ariya accepte jusqu'à 130 kW en recharge rapide DC. Un passage de 20 à 80 pour cent prend environ 28 minutes sur la version 63 kWh et 35 minutes sur la version 87 kWh. La courbe de charge est régulière mais la puissance est en retrait par rapport aux meilleurs du segment. En AC, le chargeur embarqué va de 7,4 kW à 22 kW selon les versions.
+Le Nissan Ariya accepte jusqu'à {kw:nissan-ariya} kW en recharge rapide DC. Un passage de 20 à 80 pour cent prend environ 28 minutes sur la version 63 kWh et 35 minutes sur la version {kwh:nissan-ariya} kWh. La courbe de charge est régulière mais la puissance est en retrait par rapport aux meilleurs du segment. En AC, le chargeur embarqué va de 7,4 kW à 22 kW selon les versions.
 
 Le Hyundai Ioniq 5 avec son architecture 800 volts accepte jusqu'à 240 kW en recharge rapide DC sur la version restylée. Un passage de 10 à 80 pour cent prend seulement 18 minutes dans des conditions optimales. C'est l'une des recharges les plus rapides du marché, tous segments confondus. La fonction de préconditionnement de la batterie optimise les températures avant l'arrivée à la borne. En AC, le chargeur embarqué est de 11 kW de série avec option 22 kW.
 
@@ -3566,9 +3572,9 @@ L'Ioniq 5 domine massivement sur la recharge rapide. Son architecture 800 volts 
 
 ## Habitabilité et coffre
 
-Le Nissan Ariya offre un intérieur élégant et spacieux. La planche de bord épurée avec son double écran de 12,3 pouces est bien présentée. La console centrale coulissante ajoute de la polyvalence. L'espace arrière est confortable pour deux adultes. Les matériaux sont soignés avec des touches de bois et de textile de qualité. Le coffre de 468 litres est correct pour le segment.
+Le Nissan Ariya offre un intérieur élégant et spacieux. La planche de bord épurée avec son double écran de 12,3 pouces est bien présentée. La console centrale coulissante ajoute de la polyvalence. L'espace arrière est confortable pour deux adultes. Les matériaux sont soignés avec des touches de bois et de textile de qualité. Le coffre de {coffre:nissan-ariya} litres est correct pour le segment.
 
-Le Hyundai Ioniq 5 pousse l'habitabilité encore plus loin grâce à son empattement exceptionnel de 3 m, le plus long du segment. L'espace intérieur est phénoménal, avec un plancher parfaitement plat et un espace aux jambes arrière qui rivalise avec certaines berlines de luxe. Les sièges avant sont inclinables à plat pour former un lit, une fonctionnalité unique pour le camping ou les pauses longues. Le coffre de 527 litres est le plus grand du comparatif, complété par un frunk de 57 litres sous le capot avant. La console centrale coulissante permet de libérer un passage entre les sièges avant.
+Le Hyundai Ioniq 5 pousse l'habitabilité encore plus loin grâce à son empattement exceptionnel de 3 m, le plus long du segment. L'espace intérieur est phénoménal, avec un plancher parfaitement plat et un espace aux jambes arrière qui rivalise avec certaines berlines de luxe. Les sièges avant sont inclinables à plat pour former un lit, une fonctionnalité unique pour le camping ou les pauses longues. Le coffre de {coffre:hyundai-ioniq-5} litres est le plus grand du comparatif, complété par un frunk de 57 litres sous le capot avant. La console centrale coulissante permet de libérer un passage entre les sièges avant.
 
 L'Ioniq 5 est le grand gagnant sur l'espace intérieur. Son habitabilité est exceptionnelle pour le segment et constitue l'un de ses arguments les plus convaincants. Le Nissan Ariya ne démérite pas mais ne peut rivaliser avec l'espace offert par l'empattement record de l'Ioniq 5.
 
@@ -3598,7 +3604,7 @@ La production européenne partielle de l'Ioniq 5 lui donne un avantage en termes
 
 ## Verdict : Nissan Ariya ou Hyundai Ioniq 5 ?
 
-Le Hyundai Ioniq 5 remporte ce comparatif grâce à des avantages déterminants. Sa recharge ultrarapide en 800 volts est un game changer pour les longs trajets. Son habitabilité exceptionnelle grâce à l'empattement de 3 m en fait le véhicule le plus spacieux du segment. Le V2L apporte une polyvalence unique. Le coffre de 527 litres est le plus grand. La fabrication européenne partielle favorise l'éligibilité aux aides. La gamme étendue avec la version N offre quelque chose pour chaque profil.
+Le Hyundai Ioniq 5 remporte ce comparatif grâce à des avantages déterminants. Sa recharge ultrarapide en 800 volts est un game changer pour les longs trajets. Son habitabilité exceptionnelle grâce à l'empattement de 3 m en fait le véhicule le plus spacieux du segment. Le V2L apporte une polyvalence unique. Le coffre de {coffre:hyundai-ioniq-5} litres est le plus grand. La fabrication européenne partielle favorise l'éligibilité aux aides. La gamme étendue avec la version N offre quelque chose pour chaque profil.
 
 Le Nissan Ariya n'est pas sans qualités : son design élégant, son intérieur raffiné, l'e-Pedal apprécié et un prix d'entrée légèrement plus bas sont des arguments valables. Mais face à la supériorité technique et fonctionnelle de l'Ioniq 5, l'Ariya peine à justifier son choix sauf pour ceux qui sont viscéralement attachés au design Nissan ou à la conduite à une pédale. L'Ioniq 5 est tout simplement l'un des meilleurs véhicules électriques du marché, toutes catégories confondues.`,
   },
@@ -3619,25 +3625,25 @@ Le DS 3 E-Tense adopte une approche radicalement différente, toute en sophistic
 
 ## Prix et versions disponibles
 
-L'Opel Mokka Electric est proposé à partir d'environ 36 900 euros en version Edition. La version Elegance débute aux alentours de 39 400 euros. La finition GS monte à environ 41 900 euros. Une seule configuration de batterie est disponible avec 54 kWh utiles et 156 ch. L'offre est simple et sans chausse-trappe.
+L'Opel Mokka Electric est proposé à partir d'environ 36 900 euros en version Edition. La version Elegance débute aux alentours de 39 400 euros. La finition GS monte à environ 41 900 euros. Une seule configuration de batterie est disponible avec {kwh:opel-mokka-electric} kWh utiles et 156 ch. L'offre est simple et sans chausse-trappe.
 
-Le DS 3 E-Tense démarre à environ 38 400 euros en finition Bastille+. La version Rivoli+ se situe autour de 41 900 euros. La finition Performance Line+ dépasse les 43 000 euros. Le DS 3 est équipé de la même motorisation de 156 ch et d'une batterie de 54 kWh. Des options comme les sièges en cuir Nappa, le système audio Focal Electra ou les vitres surteintées peuvent faire grimper la facture.
+Le DS 3 E-Tense démarre à environ 38 400 euros en finition Bastille+. La version Rivoli+ se situe autour de 41 900 euros. La finition Performance Line+ dépasse les 43 000 euros. Le DS 3 est équipé de la même motorisation de 156 ch et d'une batterie de {kwh:ds-3-e-tense} kWh. Des options comme les sièges en cuir Nappa, le système audio Focal Electra ou les vitres surteintées peuvent faire grimper la facture.
 
 L'écart de prix entre les deux modèles est d'environ 1 500 à 2 000 euros en faveur du Mokka pour des configurations équivalentes. Le DS 3 justifie ce surcoût par un positionnement premium plus marqué et des matériaux de finition supérieurs.
 
 ## Autonomie et batterie
 
-L'Opel Mokka Electric avec sa batterie de 54 kWh offre une autonomie WLTP d'environ 406 km. En conditions réelles, comptez entre 300 et 340 km en usage mixte. Sur autoroute à 130 km/h, l'autonomie tombe à environ 240 à 270 km. La consommation moyenne se situe autour de 16 kWh aux 100 km, une valeur correcte pour un petit SUV.
+L'Opel Mokka Electric avec sa batterie de {kwh:opel-mokka-electric} kWh offre une autonomie WLTP d'environ 406 km. En conditions réelles, comptez entre 300 et 340 km en usage mixte. Sur autoroute à 130 km/h, l'autonomie tombe à environ 240 à 270 km. La consommation moyenne se situe autour de 16 kWh aux 100 km, une valeur correcte pour un petit SUV.
 
-Le DS 3 E-Tense dispose de la même batterie de 54 kWh et annonce une autonomie WLTP similaire d'environ 403 km. En conditions réelles, les performances sont comparables avec environ 300 à 340 km en usage mixte. La consommation est quasi identique à celle du Mokka. L'aérodynamique légèrement différente et le poids comparable font que les deux voitures se comportent de manière très similaire sur ce critère.
+Le DS 3 E-Tense dispose de la même batterie de {kwh:ds-3-e-tense} kWh et annonce une autonomie WLTP similaire d'environ 403 km. En conditions réelles, les performances sont comparables avec environ 300 à 340 km en usage mixte. La consommation est quasi identique à celle du Mokka. L'aérodynamique légèrement différente et le poids comparable font que les deux voitures se comportent de manière très similaire sur ce critère.
 
 Sans surprise au vu de la base technique commune, les deux véhicules sont à parfaite égalité sur l'autonomie et la consommation. Aucun ne peut revendiquer un avantage significatif sur l'autre dans ce domaine.
 
 ## Recharge rapide et quotidienne
 
-L'Opel Mokka Electric accepte la recharge rapide DC jusqu'à 100 kW. Un passage de 20 à 80 pour cent prend environ 26 minutes. En AC, le chargeur embarqué est de 11 kW de série avec l'option 22 kW triphasé disponible sur les finitions supérieures. Cette option est particulièrement recommandée pour les utilisateurs qui rechargent régulièrement sur des bornes publiques ou qui disposent d'une installation triphasée à domicile.
+L'Opel Mokka Electric accepte la recharge rapide DC jusqu'à {kw:opel-mokka-electric} kW. Un passage de 20 à 80 pour cent prend environ 26 minutes. En AC, le chargeur embarqué est de 11 kW de série avec l'option 22 kW triphasé disponible sur les finitions supérieures. Cette option est particulièrement recommandée pour les utilisateurs qui rechargent régulièrement sur des bornes publiques ou qui disposent d'une installation triphasée à domicile.
 
-Le DS 3 E-Tense offre les mêmes performances de charge avec un maximum de 100 kW en DC et un temps de charge comparable de 20 à 80 pour cent en environ 26 minutes. Le chargeur embarqué AC est de 11 kW avec l'option 22 kW également disponible. La base technique commune garantit des performances de recharge identiques.
+Le DS 3 E-Tense offre les mêmes performances de charge avec un maximum de {kw:ds-3-e-tense} kW en DC et un temps de charge comparable de 20 à 80 pour cent en environ 26 minutes. Le chargeur embarqué AC est de 11 kW avec l'option 22 kW également disponible. La base technique commune garantit des performances de recharge identiques.
 
 Là encore, les deux véhicules sont à égalité technique. La différence peut se jouer sur l'accessibilité de l'option 22 kW AC selon la finition choisie. Le partage de la plateforme signifie que les performances brutes sont strictement les mêmes.
 
@@ -3710,7 +3716,7 @@ En version standard, les deux véhicules offrent une autonomie comparable autour
 
 ## Recharge rapide et quotidienne
 
-Le MG S5 EV accepte la recharge rapide DC jusqu'à 150 kW sur la version grande batterie et 120 kW sur la version standard. Un passage de 10 à 80 pour cent prend environ 25 à 30 minutes selon la version. En AC, le chargeur embarqué est de 11 kW, adapté à une recharge nocturne complète sur wallbox.
+Le MG S5 EV accepte la recharge rapide DC jusqu'à 150 kW sur la version grande batterie et {kw:mg-s5-ev} kW sur la version standard. Un passage de 10 à 80 pour cent prend environ 25 à 30 minutes selon la version. En AC, le chargeur embarqué est de 11 kW, adapté à une recharge nocturne complète sur wallbox.
 
 Le Leapmotor B10 accepte jusqu'à 84 kW en recharge rapide DC, une valeur en retrait par rapport au MG S5 EV. Le temps de charge de 30 à 80 pour cent est d'environ 30 minutes. La puissance limitée s'explique par le choix d'une architecture 400 volts avec des composants optimisés pour le coût plutôt que pour la performance. En AC, le chargeur embarqué est de 6,6 kW en version de base et 11 kW en option, une limitation notable.
 
@@ -3771,25 +3777,25 @@ Le MG ZS EV a été restylé pour rester compétitif face à la concurrence croi
 
 ## Prix et versions disponibles
 
-Le BYD Atto 3 est proposé à partir d'environ 33 990 euros en version Comfort avec batterie de 49,9 kWh. La version Design avec batterie de 60,5 kWh débute aux alentours de 37 990 euros. Une version Active plus accessible a été introduite pour élargir la clientèle. BYD offre une garantie de 6 ans ou 150 000 km sur le véhicule et 8 ans ou 200 000 km sur la batterie.
+Le BYD Atto 3 est proposé à partir d'environ {prix:byd-atto-3} euros en version Comfort avec batterie de 49,9 kWh. La version Design avec batterie de {kwh:byd-atto-3} kWh débute aux alentours de 37 990 euros. Une version Active plus accessible a été introduite pour élargir la clientèle. BYD offre une garantie de 6 ans ou 150 000 km sur le véhicule et 8 ans ou 200 000 km sur la batterie.
 
-Le MG ZS EV est proposé à partir d'environ 29 990 euros en version Comfort avec batterie de 51 kWh. La version Luxury avec batterie de 72,6 kWh se situe autour de 34 990 euros. Le ZS EV est donc nettement moins cher que l'Atto 3, surtout en entrée de gamme où l'écart dépasse les 4 000 euros. MG propose une garantie de 7 ans sur le véhicule.
+Le MG ZS EV est proposé à partir d'environ {prix:mg-zs-ev} euros en version Comfort avec batterie de 51 kWh. La version Luxury avec batterie de {kwh:mg-zs-ev} kWh se situe autour de 34 990 euros. Le ZS EV est donc nettement moins cher que l'Atto 3, surtout en entrée de gamme où l'écart dépasse les {ecart:prix} euros. MG propose une garantie de 7 ans sur le véhicule.
 
-L'avantage tarifaire du MG ZS EV est considérable et constitue son principal argument commercial. Pour le prix d'un Atto 3 avec la petite batterie, on peut s'offrir un ZS EV avec la grande batterie de 72,6 kWh.
+L'avantage tarifaire du MG ZS EV est considérable et constitue son principal argument commercial. Pour le prix d'un Atto 3 avec la petite batterie, on peut s'offrir un ZS EV avec la grande batterie de {kwh:mg-zs-ev} kWh.
 
 ## Autonomie et batterie
 
-Le BYD Atto 3 en version 49,9 kWh offre environ 320 km WLTP, soit environ 250 à 280 km en conditions réelles. La version 60,5 kWh monte à environ 420 km WLTP pour environ 340 à 370 km au quotidien. BYD utilise sa technologie de batterie Blade LFP, reconnue pour sa sécurité exceptionnelle et sa longévité. Les batteries Blade ont passé le test de pénétration par clou sans s'enflammer, un exploit qui rassure sur la sécurité.
+Le BYD Atto 3 en version 49,9 kWh offre environ 320 km WLTP, soit environ 250 à 280 km en conditions réelles. La version {kwh:byd-atto-3} kWh monte à environ {wltp:byd-atto-3} km WLTP pour environ 340 à 370 km au quotidien. BYD utilise sa technologie de batterie Blade LFP, reconnue pour sa sécurité exceptionnelle et sa longévité. Les batteries Blade ont passé le test de pénétration par clou sans s'enflammer, un exploit qui rassure sur la sécurité.
 
-Le MG ZS EV en version 51 kWh annonce environ 320 km WLTP, ce qui donne environ 250 à 280 km réels. La version 72,6 kWh promet environ 440 km WLTP pour environ 350 à 380 km en conditions réelles. MG utilise des batteries NMC qui offrent une bonne densité énergétique. La consommation moyenne tourne autour de 17 kWh aux 100 km, un peu plus élevée que celle de l'Atto 3 en raison d'une aérodynamique moins travaillée.
+Le MG ZS EV en version 51 kWh annonce environ 320 km WLTP, ce qui donne environ 250 à 280 km réels. La version {kwh:mg-zs-ev} kWh promet environ {wltp:mg-zs-ev} km WLTP pour environ 350 à 380 km en conditions réelles. MG utilise des batteries NMC qui offrent une bonne densité énergétique. La consommation moyenne tourne autour de 17 kWh aux 100 km, un peu plus élevée que celle de l'Atto 3 en raison d'une aérodynamique moins travaillée.
 
 Les deux véhicules sont à égalité en version petite batterie. Le ZS EV prend un net avantage en grande batterie avec 12 kWh supplémentaires qui se traduisent par environ 20 km de plus en conditions réelles. La technologie Blade LFP de BYD offre en revanche une meilleure durabilité à long terme.
 
 ## Recharge rapide et quotidienne
 
-Le BYD Atto 3 accepte la recharge rapide DC jusqu'à 88 kW. Un passage de 30 à 80 pour cent prend environ 29 minutes. La puissance de charge est limitée par rapport à la concurrence, ce qui pénalise le véhicule sur les longs trajets avec recharges multiples. La courbe de charge est en revanche très stable, les batteries LFP maintenant une puissance plus constante que les NMC. En AC, le chargeur embarqué est de 7 kW en monophasé.
+Le BYD Atto 3 accepte la recharge rapide DC jusqu'à {kw:byd-atto-3} kW. Un passage de 30 à 80 pour cent prend environ 29 minutes. La puissance de charge est limitée par rapport à la concurrence, ce qui pénalise le véhicule sur les longs trajets avec recharges multiples. La courbe de charge est en revanche très stable, les batteries LFP maintenant une puissance plus constante que les NMC. En AC, le chargeur embarqué est de 7 kW en monophasé.
 
-Le MG ZS EV accepte jusqu'à 92 kW en DC sur la version 72,6 kWh et 76 kW sur la version 51 kWh. Le temps de charge de 10 à 80 pour cent est d'environ 36 minutes sur la version grande batterie. En AC, le chargeur embarqué est de 11 kW, un avantage significatif par rapport à l'Atto 3 qui est limité à 7 kW.
+Le MG ZS EV accepte jusqu'à {kw:mg-zs-ev} kW en DC sur la version {kwh:mg-zs-ev} kWh et 76 kW sur la version 51 kWh. Le temps de charge de 10 à 80 pour cent est d'environ 36 minutes sur la version grande batterie. En AC, le chargeur embarqué est de 11 kW, un avantage significatif par rapport à l'Atto 3 qui est limité à 7 kW.
 
 Les performances de recharge rapide sont modestes chez les deux concurrents. Le ZS EV a un léger avantage en DC et un avantage net en AC avec son chargeur 11 kW qui divise le temps de recharge nocturne par rapport au 7 kW de l'Atto 3. Pour ceux qui rechargent à domicile, cette différence est significative au quotidien.
 
@@ -3813,7 +3819,7 @@ L'Atto 3 est nettement mieux équipé technologiquement que le ZS EV. L'écran r
 
 Le BYD Atto 3 développe 204 ch et réalise le 0 à 100 km/h en 7,3 secondes, des performances correctes pour un SUV compact. La suspension est confortable et absorbe bien les défauts de la route. La direction est légère et maniable en ville. Le comportement routier est stable et sécurisant, sans prétention sportive. Le freinage régénératif est paramétrable sur deux niveaux. L'insonorisation est d'un bon niveau pour le segment avec un habitacle assez silencieux à vitesse modérée.
 
-Le MG ZS EV en version 51 kWh développe 177 ch et la version 72,6 kWh monte à 203 ch. Le 0 à 100 km/h se fait en environ 8,6 secondes sur la version de base. La conduite est facile et sans surprise, avec une suspension plutôt souple qui privilégie le confort. La direction manque de consistance à haute vitesse. Le comportement en virage est sain mais le roulis est plus prononcé que sur l'Atto 3. L'insonorisation est acceptable sans être remarquable.
+Le MG ZS EV en version 51 kWh développe 177 ch et la version {kwh:mg-zs-ev} kWh monte à 203 ch. Le 0 à 100 km/h se fait en environ 8,6 secondes sur la version de base. La conduite est facile et sans surprise, avec une suspension plutôt souple qui privilégie le confort. La direction manque de consistance à haute vitesse. Le comportement en virage est sain mais le roulis est plus prononcé que sur l'Atto 3. L'insonorisation est acceptable sans être remarquable.
 
 L'Atto 3 offre des performances supérieures et un comportement routier légèrement meilleur que le ZS EV. La différence se ressent surtout en conduite dynamique, où l'Atto 3 est plus réactif et mieux tenu. En conduite tranquille au quotidien, les deux véhicules se valent.
 
@@ -3829,7 +3835,7 @@ Les deux véhicules sont dans la même situation pour les aides. Le prix facial 
 
 Le verdict dépend fondamentalement de votre budget. Le MG ZS EV est le choix rationnel pour les acheteurs au budget serré : il offre plus d'autonomie en version grande batterie, un meilleur chargeur AC et un prix inférieur de 4 000 à 5 000 euros. Le BYD Atto 3 justifie son surcoût par un habitacle plus spacieux aux places arrière, une technologie embarquée plus riche, une batterie Blade plus sûre, de meilleures performances et un design plus original.
 
-Si votre budget est limité à 30 000 euros, le MG ZS EV est la seule option viable. Si vous pouvez investir 35 000 à 38 000 euros, l'Atto 3 en version 60,5 kWh représente un meilleur investissement global grâce à sa batterie LFP plus durable, son équipement plus complet et son agrément de conduite supérieur. Dans tous les cas, ces deux SUV électriques chinois prouvent qu'il est possible de rouler en électrique à des tarifs raisonnables.`,
+Si votre budget est limité à 30 000 euros, le MG ZS EV est la seule option viable. Si vous pouvez investir 35 000 à 38 000 euros, l'Atto 3 en version {kwh:byd-atto-3} kWh représente un meilleur investissement global grâce à sa batterie LFP plus durable, son équipement plus complet et son agrément de conduite supérieur. Dans tous les cas, ces deux SUV électriques chinois prouvent qu'il est possible de rouler en électrique à des tarifs raisonnables.`,
   },
   {
     slug: "volvo-ex40-vs-bmw-ix1",
@@ -3866,15 +3872,15 @@ Les deux véhicules sont à quasi-égalité en autonomie WLTP. Le BMW est légè
 
 Le Volvo EX40 accepte la recharge rapide DC jusqu'à 200 kW. Un passage de 10 à 80 pour cent prend environ 28 minutes. La courbe de charge est performante avec un bon maintien de puissance dans les premiers 50 pour cent. En AC, le chargeur embarqué est de 11 kW de série. La planification d'itinéraire intégrée au système de navigation anticipe les arrêts recharge et peut préconditionner la batterie.
 
-Le BMW iX1 accepte jusqu'à 130 kW en DC. Le temps de charge de 10 à 80 pour cent est d'environ 29 minutes. La puissance crête est nettement inférieure à celle du Volvo, mais le temps total de charge est comparable grâce à la batterie plus petite et une courbe bien gérée. En AC, le chargeur embarqué est de 11 kW de série avec l'option 22 kW disponible, un avantage notable.
+Le BMW iX1 accepte jusqu'à {kw:bmw-ix1} kW en DC. Le temps de charge de 10 à 80 pour cent est d'environ 29 minutes. La puissance crête est nettement inférieure à celle du Volvo, mais le temps total de charge est comparable grâce à la batterie plus petite et une courbe bien gérée. En AC, le chargeur embarqué est de 11 kW de série avec l'option 22 kW disponible, un avantage notable.
 
 Le Volvo domine en recharge rapide DC avec 200 kW contre 130 kW pour le BMW. Le BMW compense avec l'option du chargeur AC 22 kW qui fait la différence pour la recharge quotidienne. Pour les longs trajets avec recharges rapides en série, l'EX40 sera plus à l'aise.
 
 ## Habitabilité et coffre
 
-Le Volvo EX40 propose un intérieur reconnaissable au premier coup d'oeil avec la verticalité caractéristique de la planche de bord Volvo. L'écran central de 9 pouces fonctionne sous Google Built-In. Les matériaux sont de haute qualité avec des options de sellerie en cuir sans chrome, en textile recyclé ou en laine Woolmark. Les sièges sont confortables et bien dessinés. L'espace arrière est correct pour le segment, avec un accès facilité par des portes largement ouvrantes. Le coffre de 452 litres est bien dimensionné avec un plancher modulable et un petit frunk sous le capot.
+Le Volvo EX40 propose un intérieur reconnaissable au premier coup d'oeil avec la verticalité caractéristique de la planche de bord Volvo. L'écran central de 9 pouces fonctionne sous Google Built-In. Les matériaux sont de haute qualité avec des options de sellerie en cuir sans chrome, en textile recyclé ou en laine Woolmark. Les sièges sont confortables et bien dessinés. L'espace arrière est correct pour le segment, avec un accès facilité par des portes largement ouvrantes. Le coffre de {coffre:volvo-ex40} litres est bien dimensionné avec un plancher modulable et un petit frunk sous le capot.
 
-Le BMW iX1 offre un habitacle plus spacieux grâce à ses dimensions extérieures légèrement supérieures. La planche de bord est dominée par le BMW Curved Display, un écran incurvé de 10,25 pouces pour l'instrumentation et 10,7 pouces pour le multimédia. L'ambiance est sportive et high-tech, typique de BMW. L'espace arrière est l'un des meilleurs du segment grâce à une banquette coulissante disponible en option. Le coffre de 490 litres est supérieur à celui du Volvo, et la banquette coulissante permet de l'augmenter à 540 litres.
+Le BMW iX1 offre un habitacle plus spacieux grâce à ses dimensions extérieures légèrement supérieures. La planche de bord est dominée par le BMW Curved Display, un écran incurvé de 10,25 pouces pour l'instrumentation et 10,7 pouces pour le multimédia. L'ambiance est sportive et high-tech, typique de BMW. L'espace arrière est l'un des meilleurs du segment grâce à une banquette coulissante disponible en option. Le coffre de {coffre:bmw-ix1} litres est supérieur à celui du Volvo, et la banquette coulissante permet de l'augmenter à 540 litres.
 
 Le BMW iX1 marque un point sur l'habitabilité globale et le coffre. La banquette coulissante est une fonctionnalité appréciable qui n'a pas d'équivalent chez Volvo. La qualité des matériaux est au même niveau premium dans les deux véhicules.
 
@@ -3906,7 +3912,7 @@ Les deux véhicules sont fabriqués en Europe et bénéficient des mêmes avanta
 
 Ce duel premium entre le Volvo EX40 et le BMW iX1 est extrêmement serré et le verdict dépend de votre profil de conducteur. Le Volvo EX40 séduit par sa recharge rapide supérieure à 200 kW, sa puissance moteur plus généreuse en entrée de gamme, son système Google Built-In intuitif, sa sécurité active de référence et un prix légèrement plus bas. Le BMW iX1 répond avec un habitacle plus spacieux, un coffre plus grand, une banquette coulissante, un comportement routier plus dynamique et l'option du chargeur AC 22 kW.
 
-Pour les familles qui ont besoin d'espace et de praticité, le BMW iX1 avec sa banquette coulissante et son coffre de 490 litres est le choix le plus logique. Pour les conducteurs qui privilégient les longs trajets avec recharge rapide efficace et la sécurité maximale, le Volvo EX40 avec ses 200 kW de recharge et son Pilot Assist est la meilleure option. Les deux véhicules sont d'excellents représentants du segment premium électrique et aucun ne décevra son propriétaire.`,
+Pour les familles qui ont besoin d'espace et de praticité, le BMW iX1 avec sa banquette coulissante et son coffre de {coffre:bmw-ix1} litres est le choix le plus logique. Pour les conducteurs qui privilégient les longs trajets avec recharge rapide efficace et la sécurité maximale, le Volvo EX40 avec ses 200 kW de recharge et son Pilot Assist est la meilleure option. Les deux véhicules sont d'excellents représentants du segment premium électrique et aucun ne décevra son propriétaire.`,
   },
   {
     slug: "bmw-ix1-vs-audi-q4-e-tron",
@@ -3933,7 +3939,7 @@ L'Audi Q4 e-tron est moins chère en entrée de gamme absolue, mais sa version d
 
 ## Autonomie et batterie
 
-Le BMW iX1 eDrive20 avec sa batterie de 64,7 kWh offre environ 475 km WLTP, soit environ 360 à 400 km en conditions réelles. La version xDrive30 se contente d'environ 440 km WLTP. BMW optimise l'efficience avec une consommation remarquablement basse autour de 16 kWh aux 100 km.
+Le BMW iX1 eDrive20 avec sa batterie de 64,7 kWh offre environ 475 km WLTP, soit environ 360 à {reelle:bmw-ix1} km en conditions réelles. La version xDrive30 se contente d'environ 440 km WLTP. BMW optimise l'efficience avec une consommation remarquablement basse autour de 16 kWh aux 100 km.
 
 L'Audi Q4 35 e-tron avec sa batterie de 52 kWh annonce environ 345 km WLTP, soit environ 270 à 300 km réels. La version Q4 40 e-tron avec 77 kWh monte à environ 530 km WLTP pour environ 420 à 460 km au quotidien. La version quattro avec la même batterie de 77 kWh se contente d'environ 490 km WLTP. La consommation est d'environ 17 kWh aux 100 km.
 
@@ -3941,17 +3947,17 @@ L'Audi Q4 40 e-tron avec sa grande batterie de 77 kWh offre la meilleure autonom
 
 ## Recharge rapide et quotidienne
 
-Le BMW iX1 accepte jusqu'à 130 kW en recharge rapide DC. Le temps de charge de 10 à 80 pour cent est d'environ 29 minutes. En AC, le chargeur embarqué est de 11 kW avec option 22 kW. La planification d'itinéraire BMW intègre les arrêts recharge avec préconditionnement automatique de la batterie.
+Le BMW iX1 accepte jusqu'à {kw:bmw-ix1} kW en recharge rapide DC. Le temps de charge de 10 à 80 pour cent est d'environ 29 minutes. En AC, le chargeur embarqué est de 11 kW avec option 22 kW. La planification d'itinéraire BMW intègre les arrêts recharge avec préconditionnement automatique de la batterie.
 
-L'Audi Q4 e-tron en version 77 kWh accepte jusqu'à 175 kW en DC. Le temps de charge de 10 à 80 pour cent est d'environ 28 minutes malgré la batterie plus grosse, grâce à la puissance crête supérieure. La version 52 kWh plafonne à 110 kW. En AC, le chargeur embarqué est de 11 kW de série avec option 22 kW.
+L'Audi Q4 e-tron en version 77 kWh accepte jusqu'à {kw:audi-q4-e-tron} kW en DC. Le temps de charge de 10 à 80 pour cent est d'environ 28 minutes malgré la batterie plus grosse, grâce à la puissance crête supérieure. La version 52 kWh plafonne à 110 kW. En AC, le chargeur embarqué est de 11 kW de série avec option 22 kW.
 
-L'Audi prend un avantage net en recharge rapide avec 175 kW contre 130 kW pour le BMW. Cette différence se traduit par des arrêts plus courts sur les longs trajets autoroutiers. Le préconditionnement de la batterie est efficace chez les deux constructeurs. L'option 22 kW en AC est disponible des deux côtés.
+L'Audi prend un avantage net en recharge rapide avec {kw:audi-q4-e-tron} kW contre 130 kW pour le BMW. Cette différence se traduit par des arrêts plus courts sur les longs trajets autoroutiers. Le préconditionnement de la batterie est efficace chez les deux constructeurs. L'option 22 kW en AC est disponible des deux côtés.
 
 ## Habitabilité et coffre
 
-Le BMW iX1 offre un habitacle sportif et bien fini dominé par le BMW Curved Display. L'espace avant est confortable avec des sièges sport bien dessinés. L'espace arrière bénéficie de la banquette coulissante optionnelle qui permet d'ajuster l'espace entre passagers et coffre. Le coffre de 490 litres est bien dimensionné et peut être augmenté à 540 litres avec la banquette avancée. La modularité est un point fort de l'iX1.
+Le BMW iX1 offre un habitacle sportif et bien fini dominé par le BMW Curved Display. L'espace avant est confortable avec des sièges sport bien dessinés. L'espace arrière bénéficie de la banquette coulissante optionnelle qui permet d'ajuster l'espace entre passagers et coffre. Le coffre de {coffre:bmw-ix1} litres est bien dimensionné et peut être augmenté à 540 litres avec la banquette avancée. La modularité est un point fort de l'iX1.
 
-L'Audi Q4 e-tron profite de son empattement généreux de 2,77 m pour offrir l'un des espaces arrière les plus généreux du segment. La garde au toit et l'espace aux jambes sont impressionnants, dignes d'un véhicule de catégorie supérieure. La planche de bord est sobre et bien construite avec le système Virtual Cockpit plus de 10,25 pouces et un écran multimédia de 11,6 pouces. Le coffre de 520 litres est le plus grand des deux, complété par un frunk de 20 litres. La version Sportback réduit le coffre à 535 litres mais reste spacieuse.
+L'Audi Q4 e-tron profite de son empattement généreux de 2,77 m pour offrir l'un des espaces arrière les plus généreux du segment. La garde au toit et l'espace aux jambes sont impressionnants, dignes d'un véhicule de catégorie supérieure. La planche de bord est sobre et bien construite avec le système Virtual Cockpit plus de 10,25 pouces et un écran multimédia de 11,6 pouces. Le coffre de {coffre:audi-q4-e-tron} litres est le plus grand des deux, complété par un frunk de 20 litres. La version Sportback réduit le coffre à 535 litres mais reste spacieuse.
 
 L'Audi Q4 e-tron est objectivement plus spacieuse que le BMW iX1, tant aux places arrière que dans le coffre. C'est la conséquence directe de la plateforme MEB dédiée à l'électrique, plus optimisée pour l'espace que la plateforme multi-énergie du BMW. La banquette coulissante du BMW compense partiellement cet écart.
 
@@ -4006,29 +4012,29 @@ Les deux véhicules sont réussis esthétiquement mais parlent des langages diff
 
 Le BMW iX1 eDrive20 débute à environ 46 750 euros. La version xDrive30 avec transmission intégrale est proposée autour de 52 600 euros. BMW offre un configurateur riche avec de nombreuses options et packs qui permettent de personnaliser finement le véhicule. Les finitions M Sport et xLine sont les plus populaires.
 
-Le Mercedes EQA 250+ avec batterie de 70,5 kWh et 190 ch est proposé à partir d'environ 49 950 euros. La version EQA 300 4MATIC avec transmission intégrale et 228 ch débute aux alentours de 53 950 euros. La version EQA 350 4MATIC monte à 292 ch pour environ 56 950 euros. Les lignes d'équipement Progressive et AMG Line permettent de personnaliser l'apparence.
+Le Mercedes EQA 250+ avec batterie de {kwh:mercedes-eqa} kWh et 190 ch est proposé à partir d'environ 49 950 euros. La version EQA 300 4MATIC avec transmission intégrale et 228 ch débute aux alentours de 53 950 euros. La version EQA 350 4MATIC monte à 292 ch pour environ 56 950 euros. Les lignes d'équipement Progressive et AMG Line permettent de personnaliser l'apparence.
 
 Le BMW iX1 est sensiblement moins cher que le Mercedes EQA, avec un écart d'environ 3 000 euros entre les versions d'entrée de gamme. Cet écart se creuse si l'on compare les versions à transmission intégrale. Le rapport puissance-prix est nettement favorable au BMW qui offre 204 ch contre 190 ch pour un tarif inférieur.
 
 ## Autonomie et batterie
 
-Le BMW iX1 eDrive20 avec sa batterie de 64,7 kWh offre environ 475 km WLTP, soit environ 360 à 400 km en conditions réelles. L'efficience du BMW est remarquable avec une consommation moyenne autour de 16 kWh aux 100 km, l'une des meilleures du segment.
+Le BMW iX1 eDrive20 avec sa batterie de 64,7 kWh offre environ 475 km WLTP, soit environ 360 à {reelle:bmw-ix1} km en conditions réelles. L'efficience du BMW est remarquable avec une consommation moyenne autour de 16 kWh aux 100 km, l'une des meilleures du segment.
 
-Le Mercedes EQA 250+ avec sa batterie de 70,5 kWh annonce environ 528 km WLTP, soit environ 410 à 450 km en conditions réelles. La version 4MATIC se contente d'environ 467 km WLTP en raison de la consommation supérieure des deux moteurs. La consommation moyenne est d'environ 16,5 kWh aux 100 km.
+Le Mercedes EQA 250+ avec sa batterie de {kwh:mercedes-eqa} kWh annonce environ 528 km WLTP, soit environ 410 à 450 km en conditions réelles. La version 4MATIC se contente d'environ 467 km WLTP en raison de la consommation supérieure des deux moteurs. La consommation moyenne est d'environ 16,5 kWh aux 100 km.
 
 Le Mercedes EQA prend l'avantage en autonomie grâce à sa batterie plus grande de presque 6 kWh. L'écart de 50 km WLTP se traduit par environ 30 à 50 km de plus en conditions réelles, une marge appréciable pour les longs trajets. Le BMW compense par une meilleure efficience mais la capacité brute de la batterie fait la différence.
 
 ## Recharge rapide et quotidienne
 
-Le BMW iX1 accepte jusqu'à 130 kW en recharge rapide DC. Le temps de charge de 10 à 80 pour cent est d'environ 29 minutes. La courbe de charge est bien gérée et le préconditionnement automatique de la batterie optimise les performances. En AC, le chargeur embarqué est de 11 kW avec option 22 kW.
+Le BMW iX1 accepte jusqu'à {kw:bmw-ix1} kW en recharge rapide DC. Le temps de charge de 10 à 80 pour cent est d'environ 29 minutes. La courbe de charge est bien gérée et le préconditionnement automatique de la batterie optimise les performances. En AC, le chargeur embarqué est de 11 kW avec option 22 kW.
 
-Le Mercedes EQA accepte jusqu'à 100 kW en DC sur la version 250+ et 100 kW également sur les versions 4MATIC. Le temps de charge de 10 à 80 pour cent est d'environ 32 minutes. En AC, le chargeur embarqué est de 11 kW de série avec option 22 kW. Le système Mercedes me Charge donne accès à un réseau étendu de bornes de recharge avec facturation simplifiée.
+Le Mercedes EQA accepte jusqu'à {kw:mercedes-eqa} kW en DC sur la version 250+ et {kw:mercedes-eqa} kW également sur les versions 4MATIC. Le temps de charge de 10 à 80 pour cent est d'environ 32 minutes. En AC, le chargeur embarqué est de 11 kW de série avec option 22 kW. Le système Mercedes me Charge donne accès à un réseau étendu de bornes de recharge avec facturation simplifiée.
 
-Le BMW domine en recharge rapide DC avec 130 kW contre 100 kW pour le Mercedes. Cette différence est significative sur les longs trajets autoroutiers. Le réseau Mercedes me Charge est en revanche un atout pour simplifier la recharge au quotidien. Les deux véhicules proposent l'option 22 kW en AC.
+Le BMW domine en recharge rapide DC avec {kw:bmw-ix1} kW contre 100 kW pour le Mercedes. Cette différence est significative sur les longs trajets autoroutiers. Le réseau Mercedes me Charge est en revanche un atout pour simplifier la recharge au quotidien. Les deux véhicules proposent l'option 22 kW en AC.
 
 ## Habitabilité et coffre
 
-Le BMW iX1 propose un habitacle sportif et fonctionnel. Le BMW Curved Display domine la planche de bord avec ses deux écrans incurvés. Les sièges sport sont bien profilés et maintiennent efficacement dans les virages. L'espace arrière est correct et la banquette coulissante optionnelle ajoute de la polyvalence. Le coffre de 490 litres est généreux et peut être porté à 540 litres avec la banquette avancée. La modularité globale est un point fort.
+Le BMW iX1 propose un habitacle sportif et fonctionnel. Le BMW Curved Display domine la planche de bord avec ses deux écrans incurvés. Les sièges sport sont bien profilés et maintiennent efficacement dans les virages. L'espace arrière est correct et la banquette coulissante optionnelle ajoute de la polyvalence. Le coffre de {coffre:bmw-ix1} litres est généreux et peut être porté à 540 litres avec la banquette avancée. La modularité globale est un point fort.
 
 Le Mercedes EQA offre un intérieur typiquement Mercedes avec une qualité de finition irréprochable. Le système MBUX est affiché sur un double écran de 10,25 pouces chacun. Les matériaux sont luxueux avec des surpiqûres soignées et des garnitures en aluminium brossé. L'ambiance est raffinée et chaleureuse. L'espace arrière est correct mais un peu juste en garde au toit pour les grands gabarits, une conséquence de la dérivation du GLA dont le toit est plus bas que celui de l'iX1. Le coffre de 340 litres est le principal point faible du EQA, nettement inférieur aux 490 litres du BMW.
 
@@ -4060,9 +4066,9 @@ Les deux véhicules sont fabriqués en Allemagne et éligibles aux aides dans de
 
 ## Verdict : BMW iX1 ou Mercedes EQA ?
 
-Le BMW iX1 remporte ce comparatif de manière assez nette. Son coffre de 490 litres contre 340 litres pour le Mercedes est un avantage considérable. Sa recharge rapide plus puissante à 130 kW, son prix inférieur, son dynamisme de conduite supérieur et sa banquette coulissante modulable constituent un ensemble d'arguments difficile à contester. Le BMW est tout simplement un véhicule plus complet et plus polyvalent que le Mercedes EQA.
+Le BMW iX1 remporte ce comparatif de manière assez nette. Son coffre de {coffre:bmw-ix1} litres contre 340 litres pour le Mercedes est un avantage considérable. Sa recharge rapide plus puissante à 130 kW, son prix inférieur, son dynamisme de conduite supérieur et sa banquette coulissante modulable constituent un ensemble d'arguments difficile à contester. Le BMW est tout simplement un véhicule plus complet et plus polyvalent que le Mercedes EQA.
 
-Le Mercedes EQA conserve des qualités indéniables : son autonomie WLTP supérieure grâce à la batterie plus grande, son confort de roulement exceptionnel, son silence de fonctionnement remarquable et sa finition intérieure luxueuse en font un choix pertinent pour les conducteurs qui privilégient le raffinement sur la polyvalence. Mais face au coffre famélique de 340 litres et au prix plus élevé, le EQA peine à justifier son choix face au iX1 pour la majorité des acheteurs. Le Mercedes EQA attend impatiemment un successeur qui corrigera ces faiblesses.`,
+Le Mercedes EQA conserve des qualités indéniables : son autonomie WLTP supérieure grâce à la batterie plus grande, son confort de roulement exceptionnel, son silence de fonctionnement remarquable et sa finition intérieure luxueuse en font un choix pertinent pour les conducteurs qui privilégient le raffinement sur la polyvalence. Mais face au coffre famélique de {coffre:mercedes-eqa} litres et au prix plus élevé, le EQA peine à justifier son choix face au iX1 pour la majorité des acheteurs. Le Mercedes EQA attend impatiemment un successeur qui corrigera ces faiblesses.`,
   },
   {
     slug: "smart-1-vs-mini-countryman-se",
@@ -4081,7 +4087,7 @@ Le Mini Countryman SE adopte le nouveau langage de design Mini qui mélange hér
 
 ## Prix et versions disponibles
 
-Le Smart #1 est proposé à partir d'environ 34 990 euros en version Pure+ avec batterie de 49 kWh. La version Pro+ avec batterie de 66 kWh débute autour de 38 490 euros. La version Premium monte à environ 41 490 euros. La version Brabus avec transmission intégrale et 428 ch dépasse les 45 000 euros. Smart propose aussi une édition spéciale limitée régulièrement.
+Le Smart #1 est proposé à partir d'environ 34 990 euros en version Pure+ avec batterie de {kwh:smart-1} kWh. La version Pro+ avec batterie de 66 kWh débute autour de 38 490 euros. La version Premium monte à environ 41 490 euros. La version Brabus avec transmission intégrale et 428 ch dépasse les 45 000 euros. Smart propose aussi une édition spéciale limitée régulièrement.
 
 Le Mini Countryman SE avec batterie de 66,45 kWh et 204 ch débute à environ 42 600 euros en finition Essential. La version Classic se situe autour de 45 100 euros. La finition Favoured monte à environ 48 600 euros. La version Mini Countryman SE ALL4 avec transmission intégrale et 313 ch dépasse les 50 000 euros. Le John Cooper Works électrique avec 308 ch est une proposition sportive autour de 52 000 euros.
 
@@ -4089,9 +4095,9 @@ Le Smart #1 est nettement moins cher que le Mini Countryman SE, avec un écart d
 
 ## Autonomie et batterie
 
-Le Smart #1 en version 49 kWh offre environ 310 km WLTP, soit environ 240 à 270 km en conditions réelles. La version 66 kWh monte à environ 440 km WLTP pour environ 350 à 380 km au quotidien. La version Brabus avec transmission intégrale se contente d'environ 400 km WLTP. La consommation moyenne est d'environ 17 kWh aux 100 km.
+Le Smart #1 en version {kwh:smart-1} kWh offre environ {wltp:smart-1} km WLTP, soit environ 240 à 270 km en conditions réelles. La version 66 kWh monte à environ 440 km WLTP pour environ 350 à 380 km au quotidien. La version Brabus avec transmission intégrale se contente d'environ 400 km WLTP. La consommation moyenne est d'environ 17 kWh aux 100 km.
 
-Le Mini Countryman SE avec sa batterie de 66,45 kWh annonce environ 462 km WLTP, soit environ 360 à 400 km en conditions réelles. La version ALL4 avec ses deux moteurs se contente d'environ 432 km WLTP. La consommation est maîtrisée autour de 16,5 kWh aux 100 km, bénéficiant de l'optimisation de la plateforme BMW.
+Le Mini Countryman SE avec sa batterie de 66,45 kWh annonce environ 462 km WLTP, soit environ 360 à {reelle:mini-countryman-se} km en conditions réelles. La version ALL4 avec ses deux moteurs se contente d'environ 432 km WLTP. La consommation est maîtrisée autour de 16,5 kWh aux 100 km, bénéficiant de l'optimisation de la plateforme BMW.
 
 Le Mini Countryman prend un avantage en autonomie grâce à sa meilleure efficience et sa batterie de taille comparable au Smart #1 en version 66 kWh. L'écart est modéré mais perceptible, surtout sur autoroute où le gabarit plus carré du Countryman est compensé par une aérodynamique active plus sophistiquée.
 
@@ -4099,15 +4105,15 @@ Le Mini Countryman prend un avantage en autonomie grâce à sa meilleure efficie
 
 Le Smart #1 accepte jusqu'à 150 kW en recharge rapide DC sur la version 66 kWh. Le temps de charge de 10 à 80 pour cent est d'environ 30 minutes. En AC, le chargeur embarqué est de 7,4 kW en version de base et 22 kW en option sur les versions supérieures. L'option 22 kW est un atout considérable.
 
-Le Mini Countryman SE accepte jusqu'à 130 kW en DC. Le temps de charge de 10 à 80 pour cent est d'environ 29 minutes. En AC, le chargeur embarqué est de 11 kW de série avec option 22 kW disponible. Le système de navigation intégré planifie les arrêts recharge et préconditionne la batterie automatiquement.
+Le Mini Countryman SE accepte jusqu'à {kw:mini-countryman-se} kW en DC. Le temps de charge de 10 à 80 pour cent est d'environ 29 minutes. En AC, le chargeur embarqué est de 11 kW de série avec option 22 kW disponible. Le système de navigation intégré planifie les arrêts recharge et préconditionne la batterie automatiquement.
 
-Le Smart #1 offre une puissance crête supérieure en DC avec 150 kW contre 130 kW. Le Mini compense par un chargeur AC de 11 kW de série, plus performant que le 7,4 kW de base du Smart. Les deux véhicules proposent l'option 22 kW qui est recommandée pour les deux.
+Le Smart #1 offre une puissance crête supérieure en DC avec 150 kW contre {kw:smart-1} kW. Le Mini compense par un chargeur AC de 11 kW de série, plus performant que le 7,4 kW de base du Smart. Les deux véhicules proposent l'option 22 kW qui est recommandée pour les deux.
 
 ## Habitabilité et coffre
 
-Le Smart #1 propose un habitacle moderne et bien aménagé malgré ses dimensions compactes. L'écran central de 12,8 pouces domine la planche de bord avec une interface colorée. Le combiné d'instrumentation de 9,2 pouces est lisible. L'espace avant est correct pour deux adultes. L'espace arrière est acceptable mais limité pour les grands gabarits en raison de l'empattement de 2,75 m. Le coffre de 313 litres est modeste, complété par un frunk de 15 litres. Le seuil de chargement est un peu haut.
+Le Smart #1 propose un habitacle moderne et bien aménagé malgré ses dimensions compactes. L'écran central de 12,8 pouces domine la planche de bord avec une interface colorée. Le combiné d'instrumentation de 9,2 pouces est lisible. L'espace avant est correct pour deux adultes. L'espace arrière est acceptable mais limité pour les grands gabarits en raison de l'empattement de 2,75 m. Le coffre de {coffre:smart-1} litres est modeste, complété par un frunk de 15 litres. Le seuil de chargement est un peu haut.
 
-Le Mini Countryman SE offre un habitacle nettement plus spacieux grâce à ses dimensions supérieures. La planche de bord arbore le nouvel écran circulaire OLED de 9,4 pouces caractéristique de Mini, un écran au design unique qui affiche des animations ludiques et des informations claires. L'espace arrière est l'un des meilleurs de la catégorie avec un bon dégagement aux jambes et en hauteur. Le coffre de 460 litres est spectaculairement plus grand que celui du Smart #1, avec 147 litres de différence. La banquette arrière est rabattable en 40/20/40, offrant une modularité supérieure.
+Le Mini Countryman SE offre un habitacle nettement plus spacieux grâce à ses dimensions supérieures. La planche de bord arbore le nouvel écran circulaire OLED de 9,4 pouces caractéristique de Mini, un écran au design unique qui affiche des animations ludiques et des informations claires. L'espace arrière est l'un des meilleurs de la catégorie avec un bon dégagement aux jambes et en hauteur. Le coffre de {coffre:mini-countryman-se} litres est spectaculairement plus grand que celui du Smart #1, avec 147 litres de différence. La banquette arrière est rabattable en 40/20/40, offrant une modularité supérieure.
 
 Le Mini Countryman écrase le Smart #1 sur l'habitabilité et le coffre. C'est la conséquence directe de la différence de gabarit entre les deux véhicules. Pour les familles, le Countryman est incomparablement plus pratique.
 
@@ -4139,7 +4145,7 @@ L'éligibilité du Countryman à la prime coup de pouce CEE, alors que le Smart 
 
 Ce comparatif entre deux SUV compacts à forte personnalité aboutit à un verdict en faveur du Mini Countryman SE pour la majorité des acheteurs. Son coffre considérablement plus grand, son habitabilité supérieure, son agrément de conduite typé go-kart, sa fabrication européenne éligible à la prime coup de pouce CEE et la force de l'écosystème BMW constituent un ensemble d'arguments massif.
 
-Le Smart #1 conserve des atouts séduisants : un prix facial inférieur, une puissance moteur supérieure en version de base, des performances de pointe avec la version Brabus et un design futuriste original. Mais son coffre de 313 litres et sa fabrication chinoise le pénalisent lourdement. Le Smart #1 est le choix du coeur pour les amateurs de design et de performances, le Mini Countryman SE est le choix de la raison pour ceux qui veulent un véhicule complet et polyvalent avec le charme unique de Mini.`,
+Le Smart #1 conserve des atouts séduisants : un prix facial inférieur, une puissance moteur supérieure en version de base, des performances de pointe avec la version Brabus et un design futuriste original. Mais son coffre de {coffre:smart-1} litres et sa fabrication chinoise le pénalisent lourdement. Le Smart #1 est le choix du coeur pour les amateurs de design et de performances, le Mini Countryman SE est le choix de la raison pour ceux qui veulent un véhicule complet et polyvalent avec le charme unique de Mini.`,
   },
 {
     slug: "tesla-model-3-vs-hyundai-ioniq-6",
@@ -4162,15 +4168,15 @@ En matière de dimensions, la Model 3 mesure 4,72 m de long contre 4,86 m pour l
 
 La Tesla Model 3 Propulsion débute aux alentours de 42 990 euros en France en 2026. La version Grande Autonomie se situe autour de 49 990 euros, tandis que la Performance atteint environ 54 990 euros. Tesla pratique une politique tarifaire fluctuante, avec des ajustements réguliers qui peuvent surprendre. Le configurateur en ligne est simple avec peu d'options, ce qui facilite le choix mais limite la personnalisation.
 
-La Hyundai Ioniq 6 démarre à environ 46 900 euros en version Propulsion avec la batterie de 77,4 kWh. La version Transmission intégrale se négocie aux alentours de 52 400 euros. Hyundai propose plusieurs niveaux de finition (Creative, Executive) qui permettent d'ajuster l'équipement à ses besoins. En termes de rapport équipement/prix, la Ioniq 6 se montre généralement plus généreuse de série, incluant notamment les sièges chauffants et ventilés, la pompe à chaleur, et un affichage tête haute dès les finitions intermédiaires.
+La Hyundai Ioniq 6 démarre à environ 46 900 euros en version Propulsion avec la batterie de {kwh:hyundai-ioniq-6} kWh. La version Transmission intégrale se négocie aux alentours de 52 400 euros. Hyundai propose plusieurs niveaux de finition (Creative, Executive) qui permettent d'ajuster l'équipement à ses besoins. En termes de rapport équipement/prix, la Ioniq 6 se montre généralement plus généreuse de série, incluant notamment les sièges chauffants et ventilés, la pompe à chaleur, et un affichage tête haute dès les finitions intermédiaires.
 
 Le rapport qualité-prix penche légèrement en faveur de la Tesla si l'on considère le prix d'entrée, mais la Ioniq 6 compense par un équipement de série plus complet.
 
 ## Autonomie et batterie
 
-La Tesla Model 3 Grande Autonomie revendique jusqu'à 629 km d'autonomie WLTP grâce à sa batterie de 79 kWh. En conditions réelles, comptez plutôt entre 450 et 520 km selon la saison et le style de conduite. La version Propulsion avec sa batterie de 60 kWh offre environ 513 km WLTP, soit 370 à 430 km en usage réel. La gestion thermique de la batterie Tesla est excellente, avec un préconditionnement intelligent qui optimise les performances en toutes circonstances.
+La Tesla Model 3 Grande Autonomie revendique jusqu'à 629 km d'autonomie WLTP grâce à sa batterie de 79 kWh. En conditions réelles, comptez plutôt entre 450 et 520 km selon la saison et le style de conduite. La version Propulsion avec sa batterie de {kwh:tesla-model-3} kWh offre environ 513 km WLTP, soit 370 à 430 km en usage réel. La gestion thermique de la batterie Tesla est excellente, avec un préconditionnement intelligent qui optimise les performances en toutes circonstances.
 
-La Hyundai Ioniq 6 avec la grande batterie de 77,4 kWh annonce jusqu'à 614 km WLTP en version Propulsion. En conditions réelles, les essais montrent des résultats entre 430 et 500 km, ce qui est très honorable. La version à transmission intégrale perd logiquement en autonomie avec environ 519 km WLTP. L'architecture 800 volts de la plateforme E-GMP est un atout technique majeur qui bénéficie autant à l'autonomie qu'à la vitesse de recharge.
+La Hyundai Ioniq 6 avec la grande batterie de {kwh:hyundai-ioniq-6} kWh annonce jusqu'à {wltp:hyundai-ioniq-6} km WLTP en version Propulsion. En conditions réelles, les essais montrent des résultats entre 430 et 500 km, ce qui est très honorable. La version à transmission intégrale perd logiquement en autonomie avec environ 519 km WLTP. L'architecture 800 volts de la plateforme E-GMP est un atout technique majeur qui bénéficie autant à l'autonomie qu'à la vitesse de recharge.
 
 Les deux véhicules offrent des autonomies comparables et figurent parmi les meilleures de leur catégorie. La Tesla conserve un léger avantage sur autoroute grâce à son aérodynamique et son efficience énergétique légendaire, tandis que l'Ioniq 6 se défend très bien en usage mixte.
 
@@ -4178,7 +4184,7 @@ Les deux véhicules offrent des autonomies comparables et figurent parmi les mei
 
 C'est ici que les différences deviennent significatives. La Tesla Model 3 bénéficie du réseau Superchargeur, le plus fiable et le plus étendu d'Europe. Avec plus de 15 000 points de charge en Europe, dont plus de 1 200 en France, l'expérience de recharge Tesla reste la référence du marché. La Model 3 Highland accepte jusqu'à 250 kW en courant continu, permettant de passer de 10 à 80 % en environ 30 minutes. La navigation intégrée planifie automatiquement les arrêts recharge et préconditionne la batterie.
 
-La Hyundai Ioniq 6, grâce à son architecture 800 volts, affiche des performances de recharge impressionnantes. Elle peut encaisser jusqu'à 233 kW en courant continu, et le passage de 10 à 80 % s'effectue en seulement 18 minutes dans des conditions optimales. C'est l'un des temps de recharge les plus rapides du marché. En revanche, la Ioniq 6 dépend du réseau de bornes publiques (Ionity, Fastned, TotalEnergies, etc.), dont la fiabilité et la disponibilité restent inférieures au réseau Tesla, même si la situation s'améliore continuellement.
+La Hyundai Ioniq 6, grâce à son architecture 800 volts, affiche des performances de recharge impressionnantes. Elle peut encaisser jusqu'à {kw:hyundai-ioniq-6} kW en courant continu, et le passage de 10 à 80 % s'effectue en seulement 18 minutes dans des conditions optimales. C'est l'un des temps de recharge les plus rapides du marché. En revanche, la Ioniq 6 dépend du réseau de bornes publiques (Ionity, Fastned, TotalEnergies, etc.), dont la fiabilité et la disponibilité restent inférieures au réseau Tesla, même si la situation s'améliore continuellement.
 
 En recharge à domicile sur une wallbox 11 kW, la Model 3 se recharge intégralement en 7 à 8 heures, contre 7 heures environ pour l'Ioniq 6 équipée du chargeur embarqué 11 kW.
 
@@ -4251,7 +4257,7 @@ L'écart tarifaire est significatif en faveur de la Tesla, et il faut en tenir c
 
 La Tesla Model 3 Grande Autonomie revendique 629 km WLTP avec sa batterie de 79 kWh. En usage réel, les autonomies constatées oscillent entre 450 et 520 km, ce qui place la Model 3 parmi les références de son segment. L'efficience énergétique de la Tesla est remarquable, avec une consommation moyenne d'environ 14,5 kWh/100 km en conditions favorables.
 
-La BMW i4 eDrive40 embarque une batterie de 83,9 kWh bruts (80,7 kWh utilisables) pour une autonomie WLTP de 590 km. En conditions réelles, comptez entre 400 et 470 km selon le parcours et la saison. La consommation est légèrement plus élevée que celle de la Tesla, autour de 16,5 kWh/100 km en moyenne, en raison d'un poids supérieur et d'une aérodynamique moins optimisée. La i4 M50, avec sa transmission intégrale et ses 544 ch, consomme davantage et voit son autonomie réelle baisser à 350-400 km.
+La BMW i4 eDrive40 embarque une batterie de 83,9 kWh bruts (80,7 kWh utilisables) pour une autonomie WLTP de 590 km. En conditions réelles, comptez entre 400 et 470 km selon le parcours et la saison. La consommation est légèrement plus élevée que celle de la Tesla, autour de 16,5 kWh/100 km en moyenne, en raison d'un poids supérieur et d'une aérodynamique moins optimisée. La i4 M50, avec sa transmission intégrale et ses 544 ch, consomme davantage et voit son autonomie réelle baisser à 350-{reelle:bmw-i4} km.
 
 La Tesla prend l'avantage sur l'autonomie grâce à sa meilleure efficience énergétique, un atout décisif pour les gros rouleurs et les adeptes des longs trajets.
 
@@ -4267,7 +4273,7 @@ Un point important : la BMW i4 est désormais compatible avec le réseau Superc
 
 L'intérieur de la Tesla Model 3 est caractérisé par son minimalisme radical. L'écran central de 15,4 pouces trône au milieu d'une planche de bord dépouillée. Les matériaux ont gagné en qualité avec la version Highland, mais l'ambiance reste froide pour certains. L'espace aux places arrière est honnête, avec 594 litres de coffre et 88 litres de frunk. La finition, bien qu'améliorée, ne peut rivaliser avec le savoir-faire allemand en matière de qualité perçue.
 
-La BMW i4 offre un intérieur nettement plus cossu et conventionnel. Le BMW Curved Display associant un écran d'instrumentation de 12,3 pouces et un écran central de 14,9 pouces est superbement intégré. Les matériaux sont flatteurs, les assemblages précis et l'ergonomie plus traditionnelle avec des commandes physiques conservées pour les fonctions essentielles (climatisation, volume). Le coffre de 470 litres est inférieur à celui de la Tesla, et il n'y a pas de frunk. L'espace aux places arrière est comparable, voire légèrement plus généreux en largeur.
+La BMW i4 offre un intérieur nettement plus cossu et conventionnel. Le BMW Curved Display associant un écran d'instrumentation de 12,3 pouces et un écran central de 14,9 pouces est superbement intégré. Les matériaux sont flatteurs, les assemblages précis et l'ergonomie plus traditionnelle avec des commandes physiques conservées pour les fonctions essentielles (climatisation, volume). Le coffre de {coffre:bmw-i4} litres est inférieur à celui de la Tesla, et il n'y a pas de frunk. L'espace aux places arrière est comparable, voire légèrement plus généreux en largeur.
 
 La BMW séduit par sa qualité de finition supérieure et son ergonomie plus intuitive, tandis que la Tesla offre davantage de volume de chargement.
 
@@ -4322,7 +4328,7 @@ Les deux berlines osent des designs forts mais dans des registres très différe
 
 ## Prix et versions disponibles
 
-La BYD Seal est commercialisée en France à partir d'environ 42 990 euros pour la version Comfort avec batterie de 82,5 kWh. La version Design, plus richement équipée, se situe autour de 46 990 euros. La version Excellence AWD avec transmission intégrale et 530 ch culmine aux alentours de 50 990 euros. BYD pratique une politique tarifaire agressive qui vise à déstabiliser la concurrence établie, avec un niveau d'équipement généreux dès la version d'entrée de gamme.
+La BYD Seal est commercialisée en France à partir d'environ 42 990 euros pour la version Comfort avec batterie de {kwh:byd-seal} kWh. La version Design, plus richement équipée, se situe autour de 46 990 euros. La version Excellence AWD avec transmission intégrale et 530 ch culmine aux alentours de 50 990 euros. BYD pratique une politique tarifaire agressive qui vise à déstabiliser la concurrence établie, avec un niveau d'équipement généreux dès la version d'entrée de gamme.
 
 La Hyundai Ioniq 6 débute à environ 46 900 euros en version Propulsion avec la grande batterie. La transmission intégrale est proposée aux alentours de 52 400 euros. Les finitions Creative et Executive structurent l'offre avec des niveaux d'équipement progressifs. Hyundai intègre de série la pompe à chaleur, les sièges chauffants, et un système multimédia complet.
 
@@ -4330,15 +4336,15 @@ La BYD Seal affiche un avantage tarifaire clair, d'environ 4 000 euros à finit
 
 ## Autonomie et batterie
 
-La BYD Seal embarque une batterie Blade de 82,5 kWh en technologie LFP (lithium fer phosphate). Cette chimie offre une excellente durabilité et une sécurité accrue, mais avec une densité énergétique inférieure aux batteries NMC. L'autonomie WLTP annoncée est de 570 km en version Propulsion. En conditions réelles, les utilisateurs rapportent entre 380 et 450 km selon l'utilisation, une valeur correcte mais en retrait par rapport aux annonces. La version AWD perd en autonomie avec environ 520 km WLTP.
+La BYD Seal embarque une batterie Blade de {kwh:byd-seal} kWh en technologie LFP (lithium fer phosphate). Cette chimie offre une excellente durabilité et une sécurité accrue, mais avec une densité énergétique inférieure aux batteries NMC. L'autonomie WLTP annoncée est de {wltp:byd-seal} km en version Propulsion. En conditions réelles, les utilisateurs rapportent entre 380 et 450 km selon l'utilisation, une valeur correcte mais en retrait par rapport aux annonces. La version AWD perd en autonomie avec environ 520 km WLTP.
 
-La Hyundai Ioniq 6 utilise une batterie NMC de 77,4 kWh couplée à l'architecture 800 volts de la plateforme E-GMP. L'autonomie WLTP atteint 614 km en Propulsion, et les tests réels confirment des valeurs entre 430 et 500 km, ce qui est supérieur à la BYD malgré une batterie de capacité inférieure. L'efficience énergétique de l'Ioniq 6, favorisée par son aérodynamique exceptionnelle et son architecture électrique avancée, constitue un avantage déterminant.
+La Hyundai Ioniq 6 utilise une batterie NMC de {kwh:hyundai-ioniq-6} kWh couplée à l'architecture 800 volts de la plateforme E-GMP. L'autonomie WLTP atteint {wltp:hyundai-ioniq-6} km en Propulsion, et les tests réels confirment des valeurs entre 430 et 500 km, ce qui est supérieur à la BYD malgré une batterie de capacité inférieure. L'efficience énergétique de l'Ioniq 6, favorisée par son aérodynamique exceptionnelle et son architecture électrique avancée, constitue un avantage déterminant.
 
 L'Ioniq 6 prend nettement l'avantage sur l'autonomie réelle, démontrant qu'une batterie plus petite peut offrir de meilleurs résultats grâce à une efficience supérieure. Un point crucial pour les conducteurs qui parcourent de longues distances régulièrement.
 
 ## Recharge et infrastructure
 
-La BYD Seal accepte une puissance maximale de charge de 150 kW en courant continu. Le passage de 10 à 80 % demande environ 33 minutes, un temps honorable mais qui ne rivalise pas avec les meilleures du marché. La courbe de charge est relativement stable, une caractéristique des batteries LFP qui maintiennent une puissance correcte sur une large plage de charge. En courant alternatif, la Seal dispose d'un chargeur embarqué de 11 kW pour la recharge à domicile. BYD ne dispose pas de réseau de recharge propriétaire en Europe.
+La BYD Seal accepte une puissance maximale de charge de {kw:byd-seal} kW en courant continu. Le passage de 10 à 80 % demande environ 33 minutes, un temps honorable mais qui ne rivalise pas avec les meilleures du marché. La courbe de charge est relativement stable, une caractéristique des batteries LFP qui maintiennent une puissance correcte sur une large plage de charge. En courant alternatif, la Seal dispose d'un chargeur embarqué de 11 kW pour la recharge à domicile. BYD ne dispose pas de réseau de recharge propriétaire en Europe.
 
 La Hyundai Ioniq 6, avec son architecture 800 volts, surclasse la BYD sur ce critère. La puissance maximale de charge atteint 233 kW, et le temps de 10 à 80 % s'établit en seulement 18 minutes dans des conditions optimales. Cette performance de charge ultra-rapide est un argument de poids pour les trajets longue distance, réduisant considérablement les temps d'arrêt. L'Ioniq 6 est également compatible avec les bornes 400 volts grâce à un convertisseur intégré.
 
@@ -4411,7 +4417,7 @@ La Polestar 2 est sensiblement moins chère que la BMW i4 à équipement compara
 
 ## Autonomie et batterie
 
-La BMW i4 eDrive40 dispose d'une batterie de 83,9 kWh bruts pour une autonomie WLTP de 590 km. En conditions réelles, les retours d'expérience indiquent des autonomies entre 400 et 470 km, une performance solide pour le segment. L'efficience se situe autour de 16,5 kWh/100 km en moyenne. La i4 M50, plus puissante et équipée de la transmission intégrale, voit son autonomie réelle tomber entre 350 et 400 km.
+La BMW i4 eDrive40 dispose d'une batterie de 83,9 kWh bruts pour une autonomie WLTP de 590 km. En conditions réelles, les retours d'expérience indiquent des autonomies entre 400 et 470 km, une performance solide pour le segment. L'efficience se situe autour de 16,5 kWh/100 km en moyenne. La i4 M50, plus puissante et équipée de la transmission intégrale, voit son autonomie réelle tomber entre 350 et {reelle:bmw-i4} km.
 
 La Polestar 2 Long Range Single Motor embarque une batterie de 82 kWh pour une autonomie WLTP d'environ 635 km après le restylage. En usage réel, comptez entre 420 et 490 km, ce qui la place au niveau de la BMW voire légèrement au-dessus. La version Standard Range avec sa batterie de 69 kWh offre environ 480 km WLTP. La Polestar 2 a fait d'importants progrès en efficience avec son restylage, bénéficiant d'un nouveau moteur arrière plus performant et d'optimisations logicielles.
 
@@ -4427,7 +4433,7 @@ Les deux véhicules sont à parité sur le plan de la recharge rapide, avec des 
 
 ## Habitabilité et coffre
 
-L'intérieur de la BMW i4 est un modèle d'ergonomie premium. Le BMW Curved Display combine harmonieusement les écrans d'instrumentation et multimédia dans un élément élégant orienté vers le conducteur. Les matériaux sont irréprochables, les assemblages précis et la qualité perçue exemplaire. L'espace arrière est correct pour deux adultes, un peu juste en garde au toit pour les grands gabarits. Le coffre de 470 litres est pratique, avec un accès convenable malgré la forme de Gran Coupé.
+L'intérieur de la BMW i4 est un modèle d'ergonomie premium. Le BMW Curved Display combine harmonieusement les écrans d'instrumentation et multimédia dans un élément élégant orienté vers le conducteur. Les matériaux sont irréprochables, les assemblages précis et la qualité perçue exemplaire. L'espace arrière est correct pour deux adultes, un peu juste en garde au toit pour les grands gabarits. Le coffre de {coffre:bmw-i4} litres est pratique, avec un accès convenable malgré la forme de Gran Coupé.
 
 La Polestar 2 adopte un intérieur typiquement scandinave : épuré, fonctionnel et élégant dans sa simplicité. L'écran central de 11,15 pouces fonctionnant sous Google Built-in offre une expérience fluide avec Google Maps, Google Assistant et le Play Store intégrés nativement. Les matériaux incluent des options vegan avec des textiles techniques WeaveTech. L'espace arrière est un peu plus limité que dans la BMW en raison du gabarit plus compact. Le coffre de 405 litres est complété par un frunk de 41 litres.
 
@@ -4502,13 +4508,13 @@ La Mercedes EQE l'emporte sur l'autonomie grâce à sa batterie de plus grande c
 
 La BMW i4 accepte jusqu'à 205 kW en charge rapide DC. Le temps de 10 à 80 % est d'environ 31 minutes. Le chargeur embarqué AC de 11 kW est de série. L'intégration avec le réseau BMW Charging et la compatibilité croissante avec les Superchargeurs Tesla offrent un écosystème de recharge complet. La planification de trajet via iDrive inclut les arrêts de recharge avec préconditionnement de la batterie.
 
-La Mercedes EQE monte jusqu'à 170 kW en charge rapide DC, une valeur inférieure à celle de la BMW. Le temps de 10 à 80 % est d'environ 32 minutes, comparable mais pour une batterie plus grande. Le chargeur embarqué AC de 11 kW est standard, avec une option à 22 kW très appréciable pour la recharge publique et à domicile. Mercedes propose le service Mercedes me Charge qui donne accès à un vaste réseau de bornes avec facturation unifiée, et le système MBUX planifie intelligemment les arrêts de recharge sur les longs trajets.
+La Mercedes EQE monte jusqu'à {kw:mercedes-eqe} kW en charge rapide DC, une valeur inférieure à celle de la BMW. Le temps de 10 à 80 % est d'environ 32 minutes, comparable mais pour une batterie plus grande. Le chargeur embarqué AC de 11 kW est standard, avec une option à 22 kW très appréciable pour la recharge publique et à domicile. Mercedes propose le service Mercedes me Charge qui donne accès à un vaste réseau de bornes avec facturation unifiée, et le système MBUX planifie intelligemment les arrêts de recharge sur les longs trajets.
 
 Sur le plan de la puissance de charge brute, la BMW a l'avantage. Mais la Mercedes compense par un chargeur AC optionnel plus puissant (22 kW) et un écosystème de services de recharge très bien intégré. La différence est marginale en pratique.
 
 ## Habitabilité et coffre
 
-L'intérieur de la BMW i4 est centré sur le conducteur avec le Curved Display qui associe instrumentation et infodivertissement dans un élément fluide. La qualité des matériaux est irréprochable, avec des cuirs soignés, des boiseries ou des garnitures en aluminium selon les finitions. L'espace aux places arrière est correct mais limité en garde au toit. Le coffre de 470 litres est fonctionnel avec un seuil de chargement raisonnable.
+L'intérieur de la BMW i4 est centré sur le conducteur avec le Curved Display qui associe instrumentation et infodivertissement dans un élément fluide. La qualité des matériaux est irréprochable, avec des cuirs soignés, des boiseries ou des garnitures en aluminium selon les finitions. L'espace aux places arrière est correct mais limité en garde au toit. Le coffre de {coffre:bmw-i4} litres est fonctionnel avec un seuil de chargement raisonnable.
 
 La Mercedes EQE joue dans une autre ligue en matière d'espace intérieur. Le plancher plat de la plateforme dédiée et l'empattement de 3,12 m libèrent un espace arrière digne d'une grande routière. Les passagers profitent d'un dégagement aux jambes et à la tête généreux. L'option Hyperscreen, avec ses trois écrans sous une seule vitre incurvée de 141 cm, crée un effet spectaculaire. Les matériaux sont somptueux, les éclairages d'ambiance sophistiqués et l'insonorisation de premier ordre. Le coffre de 430 litres est correct sans plus, légèrement inférieur à celui de la BMW en volume.
 
@@ -4565,7 +4571,7 @@ Les deux berlines proposent des designs aboutis et modernes. La NIO ET5 se déma
 
 ## Prix et versions disponibles
 
-La NIO ET5 est commercialisée en Europe selon un modèle économique original. Le prix du véhicule avoisine les 47 500 euros avec la batterie de 75 kWh en propriété. Mais NIO propose aussi un modèle BaaS (Battery as a Service) où la batterie est louée mensuellement (environ 170 à 290 euros/mois selon la capacité), ce qui réduit le prix d'achat du véhicule d'environ 12 000 à 21 000 euros. La batterie de 100 kWh est disponible moyennant un surcoût. Ce modèle de location de batterie est unique sur le marché et bouleverse les schémas traditionnels.
+La NIO ET5 est commercialisée en Europe selon un modèle économique original. Le prix du véhicule avoisine les 47 500 euros avec la batterie de {kwh:nio-et5} kWh en propriété. Mais NIO propose aussi un modèle BaaS (Battery as a Service) où la batterie est louée mensuellement (environ 170 à 290 euros/mois selon la capacité), ce qui réduit le prix d'achat du véhicule d'environ 12 000 à 21 000 euros. La batterie de 100 kWh est disponible moyennant un surcoût. Ce modèle de location de batterie est unique sur le marché et bouleverse les schémas traditionnels.
 
 La Tesla Model 3 Propulsion débute à environ 42 990 euros. La Grande Autonomie est à 49 990 euros et la Performance à 54 990 euros. Le modèle économique Tesla est classique : vous achetez la voiture complète avec sa batterie. Le configurateur simple propose peu d'options, avec des couleurs et des jantes comme principaux choix de personnalisation.
 
@@ -4573,9 +4579,9 @@ La comparaison tarifaire est complexe en raison du modèle BaaS de NIO. Avec bat
 
 ## Autonomie et batterie
 
-La NIO ET5 avec la batterie standard de 75 kWh offre une autonomie WLTP d'environ 456 km. En conditions réelles, comptez entre 320 et 380 km. Avec la grande batterie de 100 kWh, l'autonomie WLTP grimpe à 580 km, soit environ 400 à 460 km en usage réel. L'atout unique de NIO est la possibilité de passer d'une batterie 75 kWh à une batterie 100 kWh en quelques minutes dans une station d'échange, offrant une flexibilité inédite.
+La NIO ET5 avec la batterie standard de {kwh:nio-et5} kWh offre une autonomie WLTP d'environ 456 km. En conditions réelles, comptez entre 320 et 380 km. Avec la grande batterie de 100 kWh, l'autonomie WLTP grimpe à 580 km, soit environ 400 à 460 km en usage réel. L'atout unique de NIO est la possibilité de passer d'une batterie {kwh:nio-et5} kWh à une batterie 100 kWh en quelques minutes dans une station d'échange, offrant une flexibilité inédite.
 
-La Tesla Model 3 Grande Autonomie, avec sa batterie de 79 kWh, revendique 629 km WLTP et délivre entre 450 et 520 km en conditions réelles. La version Propulsion avec 60 kWh offre 513 km WLTP. L'efficience énergétique de la Tesla est supérieure, ce qui explique qu'une batterie plus petite puisse offrir une autonomie comparable voire supérieure à celle de la NIO avec sa batterie de 100 kWh.
+La Tesla Model 3 Grande Autonomie, avec sa batterie de 79 kWh, revendique 629 km WLTP et délivre entre 450 et 520 km en conditions réelles. La version Propulsion avec {kwh:tesla-model-3} kWh offre 513 km WLTP. L'efficience énergétique de la Tesla est supérieure, ce qui explique qu'une batterie plus petite puisse offrir une autonomie comparable voire supérieure à celle de la NIO avec sa batterie de 100 kWh.
 
 La Tesla Model 3 l'emporte clairement en autonomie et en efficience, un avantage significatif au quotidien. La NIO compense partiellement par la flexibilité de son système d'échange de batterie, qui élimine le temps de recharge pour ceux qui ont accès à une station Power Swap.
 
@@ -4583,13 +4589,13 @@ La Tesla Model 3 l'emporte clairement en autonomie et en efficience, un avantage
 
 La Tesla Model 3 dispose de l'avantage écrasant du réseau Superchargeur : plus de 15 000 points de charge en Europe, une fiabilité exemplaire et une intégration parfaite avec le véhicule. La puissance maximale de 250 kW et le temps de 10-80 % de 30 minutes sont des performances de référence. Le préconditionnement automatique de la batterie et la planification intelligente des arrêts rendent les voyages longue distance sans stress.
 
-La NIO ET5 accepte jusqu'à 130 kW en charge rapide DC, une performance en retrait par rapport à la concurrence. Le temps de 10 à 80 % est d'environ 40 minutes. Cependant, l'argument massue de NIO est son réseau de stations Power Swap qui permettent d'échanger une batterie vide contre une pleine en seulement 5 minutes. En 2026, NIO déploie progressivement ses stations en Europe, avec une couverture encore limitée en France. Si le réseau se développe comme prévu, cette technologie pourrait révolutionner l'usage des véhicules électriques.
+La NIO ET5 accepte jusqu'à {kw:nio-et5} kW en charge rapide DC, une performance en retrait par rapport à la concurrence. Le temps de 10 à 80 % est d'environ 40 minutes. Cependant, l'argument massue de NIO est son réseau de stations Power Swap qui permettent d'échanger une batterie vide contre une pleine en seulement 5 minutes. En 2026, NIO déploie progressivement ses stations en Europe, avec une couverture encore limitée en France. Si le réseau se développe comme prévu, cette technologie pourrait révolutionner l'usage des véhicules électriques.
 
 En l'état actuel du déploiement des stations Power Swap en France, Tesla conserve un avantage considérable en matière d'infrastructure de recharge. L'échange de batterie NIO est une promesse fascinante, mais sa couverture territoriale reste insuffisante pour rivaliser avec le maillage Superchargeur en 2026.
 
 ## Habitabilité et coffre
 
-L'intérieur de la NIO ET5 est particulièrement soigné, avec des matériaux premium, un volant gainé d'Alcantara, et un écran AMOLED de 12,8 pouces au centre. L'assistant intelligent NOMI, représenté par un petit robot rotatif sur la planche de bord, apporte une touche sympathique et interactive à l'expérience à bord. L'espace arrière est correct avec un empattement de 2,89 m. Le coffre offre environ 386 litres, complétés par un frunk de 70 litres. La qualité de finition est au niveau des marques premium européennes, ce qui impressionne pour un constructeur chinois.
+L'intérieur de la NIO ET5 est particulièrement soigné, avec des matériaux premium, un volant gainé d'Alcantara, et un écran AMOLED de 12,8 pouces au centre. L'assistant intelligent NOMI, représenté par un petit robot rotatif sur la planche de bord, apporte une touche sympathique et interactive à l'expérience à bord. L'espace arrière est correct avec un empattement de 2,89 m. Le coffre offre environ {coffre:nio-et5} litres, complétés par un frunk de 70 litres. La qualité de finition est au niveau des marques premium européennes, ce qui impressionne pour un constructeur chinois.
 
 La Tesla Model 3 Highland propose un intérieur remanié avec des matériaux améliorés et une insonorisation renforcée. L'écran central de 15,4 pouces concentre toutes les commandes dans une interface minimaliste. L'espace arrière est comparable à celui de la NIO, avec un coffre de 594 litres nettement plus généreux et un frunk de 88 litres. La banquette rabattable en 60/40 offre une modularité appréciable.
 
@@ -4623,7 +4629,7 @@ Les deux véhicules étant fabriqués en Chine, aucun ne ouvre droit à la prime
 
 Ce duel met en lumière la montée en puissance de NIO face au leader Tesla. La Tesla Model 3 reste le choix le plus sûr et le plus rationnel : meilleure autonomie, réseau de recharge incomparable, volume de coffre supérieur, écosystème logiciel mature et valeur de revente établie. Pour un acheteur pragmatique, la Model 3 coche toutes les cases.
 
-La NIO ET5 s'adresse aux technophiles curieux et aux early adopters séduits par l'innovation. Le système d'échange de batterie, le capteur LiDAR, l'assistant NOMI et la qualité de finition premium sont des arguments uniques. Cependant, le réseau d'échange de batterie encore embryonnaire en France, la charge rapide limitée à 130 kW et l'incertitude sur la valeur de revente tempèrent l'enthousiasme.
+La NIO ET5 s'adresse aux technophiles curieux et aux early adopters séduits par l'innovation. Le système d'échange de batterie, le capteur LiDAR, l'assistant NOMI et la qualité de finition premium sont des arguments uniques. Cependant, le réseau d'échange de batterie encore embryonnaire en France, la charge rapide limitée à {kw:nio-et5} kW et l'incertitude sur la valeur de revente tempèrent l'enthousiasme.
 
 Notre conseil : la Tesla Model 3 est le choix rationnel pour 2026. La NIO ET5 est une proposition fascinante qui deviendra pleinement compétitive lorsque le réseau Power Swap sera suffisamment développé en France. Surveillez l'évolution du réseau NIO avant de prendre votre décision.`,
   },
@@ -4646,7 +4652,7 @@ Les deux berlines sont esthétiquement réussies dans des registres différents.
 
 ## Prix et versions disponibles
 
-La NIO ET5 est proposée en Europe à partir d'environ 47 500 euros avec la batterie de 75 kWh en propriété. Le modèle BaaS (Battery as a Service) permet de réduire le prix d'achat en louant la batterie mensuellement. Avec la batterie en location, le prix du véhicule descend à environ 35 500 euros, auquel s'ajoutent 170 euros par mois pour la batterie 75 kWh ou 290 euros pour la 100 kWh. La personnalisation est possible avec différentes couleurs et quelques options intérieures.
+La NIO ET5 est proposée en Europe à partir d'environ 47 500 euros avec la batterie de {kwh:nio-et5} kWh en propriété. Le modèle BaaS (Battery as a Service) permet de réduire le prix d'achat en louant la batterie mensuellement. Avec la batterie en location, le prix du véhicule descend à environ 35 500 euros, auquel s'ajoutent 170 euros par mois pour la batterie {kwh:nio-et5} kWh ou 290 euros pour la 100 kWh. La personnalisation est possible avec différentes couleurs et quelques options intérieures.
 
 La BMW i4 eDrive40 est affichée à partir de 56 500 euros environ. La i4 M50, avec sa transmission intégrale et ses 544 ch, atteint 72 000 euros. Le catalogue d'options BMW est vaste, avec des packs technologiques, confort et sport qui peuvent facilement ajouter 10 000 euros au prix de base. Les finitions de base sont bien équipées mais le premium BMW se paie au prix fort.
 
@@ -4654,15 +4660,15 @@ Avec la batterie en propriété, la NIO ET5 est environ 9 000 euros moins chèr
 
 ## Autonomie et batterie
 
-La NIO ET5 offre 456 km d'autonomie WLTP avec la batterie de 75 kWh, soit environ 320 à 380 km en conditions réelles. Avec la batterie de 100 kWh, l'autonomie WLTP passe à 580 km, soit 400 à 460 km en usage réel. L'avantage unique de NIO réside dans la possibilité de passer d'une taille de batterie à l'autre via les stations Power Swap, adaptant l'autonomie à ses besoins (par exemple, louer la 100 kWh pour un long voyage puis revenir à la 75 kWh au quotidien).
+La NIO ET5 offre 456 km d'autonomie WLTP avec la batterie de {kwh:nio-et5} kWh, soit environ 320 à 380 km en conditions réelles. Avec la batterie de 100 kWh, l'autonomie WLTP passe à 580 km, soit 400 à 460 km en usage réel. L'avantage unique de NIO réside dans la possibilité de passer d'une taille de batterie à l'autre via les stations Power Swap, adaptant l'autonomie à ses besoins (par exemple, louer la 100 kWh pour un long voyage puis revenir à la {kwh:nio-et5} kWh au quotidien).
 
-La BMW i4 eDrive40 affiche 590 km WLTP avec sa batterie de 83,9 kWh, et les tests réels confirment entre 400 et 470 km. L'efficience énergétique de la BMW est bonne, autour de 16,5 kWh/100 km en moyenne. La i4 M50, plus puissante, voit son autonomie réelle descendre entre 350 et 400 km en raison de sa consommation accrue.
+La BMW i4 eDrive40 affiche 590 km WLTP avec sa batterie de 83,9 kWh, et les tests réels confirment entre 400 et 470 km. L'efficience énergétique de la BMW est bonne, autour de 16,5 kWh/100 km en moyenne. La i4 M50, plus puissante, voit son autonomie réelle descendre entre 350 et {reelle:bmw-i4} km en raison de sa consommation accrue.
 
-La BMW i4 eDrive40 offre une meilleure autonomie réelle que la NIO ET5 équipée de la batterie 75 kWh. Avec la batterie 100 kWh, les deux véhicules sont à parité. La flexibilité du système NIO est intéressante conceptuellement mais dépend de la disponibilité des stations d'échange.
+La BMW i4 eDrive40 offre une meilleure autonomie réelle que la NIO ET5 équipée de la batterie {kwh:nio-et5} kWh. Avec la batterie 100 kWh, les deux véhicules sont à parité. La flexibilité du système NIO est intéressante conceptuellement mais dépend de la disponibilité des stations d'échange.
 
 ## Recharge et infrastructure
 
-La NIO ET5 accepte jusqu'à 130 kW en charge rapide DC, avec un temps de 10 à 80 % d'environ 40 minutes. C'est en retrait par rapport à la concurrence actuelle. Cependant, la véritable innovation est le système Power Swap : un échange complet de batterie en 5 minutes dans une station dédiée. Ce système élimine virtuellement le temps d'attente de recharge, à condition d'avoir une station à proximité. En recharge AC, le chargeur embarqué de 11 kW est standard.
+La NIO ET5 accepte jusqu'à {kw:nio-et5} kW en charge rapide DC, avec un temps de 10 à 80 % d'environ 40 minutes. C'est en retrait par rapport à la concurrence actuelle. Cependant, la véritable innovation est le système Power Swap : un échange complet de batterie en 5 minutes dans une station dédiée. Ce système élimine virtuellement le temps d'attente de recharge, à condition d'avoir une station à proximité. En recharge AC, le chargeur embarqué de 11 kW est standard.
 
 La BMW i4 se recharge à une puissance maximale de 205 kW en DC, avec un temps de 10 à 80 % d'environ 31 minutes. C'est nettement plus rapide que la NIO en recharge conventionnelle. Le réseau BMW Charging offre un accès simplifié à de nombreuses bornes publiques, et la compatibilité croissante avec les Superchargeurs Tesla élargit les possibilités. L'intégration de la planification de recharge dans iDrive est efficace et intuitive.
 
@@ -4670,9 +4676,9 @@ En recharge conventionnelle, la BMW i4 surclasse la NIO ET5 avec une puissance d
 
 ## Habitabilité et coffre
 
-L'intérieur de la NIO ET5 impressionne par sa qualité de réalisation. Les matériaux sont soignés, avec de l'Alcantara, du cuir véritable et des garnitures de qualité. L'écran AMOLED central de 12,8 pouces est complété par un écran d'instrumentation de 10,2 pouces et un affichage tête haute. L'assistant NOMI, petite tête robotique sur la planche de bord, anime l'habitacle avec des interactions amusantes et utiles. L'espace arrière est correct, le coffre de 386 litres modeste, avec un frunk de 70 litres en complément.
+L'intérieur de la NIO ET5 impressionne par sa qualité de réalisation. Les matériaux sont soignés, avec de l'Alcantara, du cuir véritable et des garnitures de qualité. L'écran AMOLED central de 12,8 pouces est complété par un écran d'instrumentation de 10,2 pouces et un affichage tête haute. L'assistant NOMI, petite tête robotique sur la planche de bord, anime l'habitacle avec des interactions amusantes et utiles. L'espace arrière est correct, le coffre de {coffre:nio-et5} litres modeste, avec un frunk de 70 litres en complément.
 
-La BMW i4 propose un habitacle plus conventionnel mais d'une qualité exemplaire. Le Curved Display BMW est ergonomiquement brillant, les matériaux sont irréprochables et l'assemblage millimétrique. L'espace arrière est comparable à celui de la NIO, peut-être légèrement plus limité en garde au toit. Le coffre de 470 litres est sensiblement plus grand que celui de la NIO, offrant une praticité au quotidien supérieure. Les commandes physiques conservées pour certaines fonctions (climatisation, volume) sont appréciées.
+La BMW i4 propose un habitacle plus conventionnel mais d'une qualité exemplaire. Le Curved Display BMW est ergonomiquement brillant, les matériaux sont irréprochables et l'assemblage millimétrique. L'espace arrière est comparable à celui de la NIO, peut-être légèrement plus limité en garde au toit. Le coffre de {coffre:bmw-i4} litres est sensiblement plus grand que celui de la NIO, offrant une praticité au quotidien supérieure. Les commandes physiques conservées pour certaines fonctions (climatisation, volume) sont appréciées.
 
 La BMW i4 offre un volume de coffre supérieur et une ergonomie plus éprouvée. La NIO ET5 séduit par l'originalité de NOMI et la qualité de ses matériaux, qui rivalisent véritablement avec le standard premium allemand.
 
@@ -4751,9 +4757,9 @@ Les deux véhicules offrent des performances de recharge rapide comparables et d
 
 ## Habitabilité et coffre
 
-L'habitabilité est le domaine où l'ID.7 fait valoir sa supériorité dimensionnelle. Avec un empattement de 2,97 m et un plancher plat grâce à la plateforme MEB, l'espace intérieur est digne d'une grande routière. Les passagers arrière profitent d'un dégagement aux jambes royal et d'une garde au toit généreuse. Le coffre de 532 litres est le plus spacieux de ce comparatif, et la banquette rabattable en 40/20/40 offre une modularité exemplaire. L'ambiance intérieure a fait d'importants progrès par rapport aux premiers modèles ID, avec de meilleurs matériaux et une ergonomie affinée.
+L'habitabilité est le domaine où l'ID.7 fait valoir sa supériorité dimensionnelle. Avec un empattement de 2,97 m et un plancher plat grâce à la plateforme MEB, l'espace intérieur est digne d'une grande routière. Les passagers arrière profitent d'un dégagement aux jambes royal et d'une garde au toit généreuse. Le coffre de {coffre:volkswagen-id7} litres est le plus spacieux de ce comparatif, et la banquette rabattable en 40/20/40 offre une modularité exemplaire. L'ambiance intérieure a fait d'importants progrès par rapport aux premiers modèles ID, avec de meilleurs matériaux et une ergonomie affinée.
 
-La Polestar 2 propose un intérieur plus intimiste, adapté à ses dimensions plus compactes. L'espace arrière est correct pour deux adultes mais limité pour trois. Le coffre de 405 litres est complété par un frunk de 41 litres. L'ambiance scandinave avec les matériaux WeaveTech et les lignes épurées est séduisante. L'écran central de 11,15 pouces sous Google Built-in est réactif et bien intégré.
+La Polestar 2 propose un intérieur plus intimiste, adapté à ses dimensions plus compactes. L'espace arrière est correct pour deux adultes mais limité pour trois. Le coffre de {coffre:polestar-2} litres est complété par un frunk de 41 litres. L'ambiance scandinave avec les matériaux WeaveTech et les lignes épurées est séduisante. L'écran central de 11,15 pouces sous Google Built-in est réactif et bien intégré.
 
 L'ID.7 domine nettement en matière d'habitabilité et de volume de coffre. C'est la berline familiale par excellence, capable d'accueillir confortablement quatre ou cinq adultes avec leurs bagages. La Polestar 2 est plus adaptée aux couples ou aux familles avec enfants en bas âge.
 
@@ -4810,7 +4816,7 @@ Le Porsche Taycan surpasse la Tesla Model S en matière de design extérieur et 
 
 Le Porsche Taycan est proposé à partir d'environ 95 000 euros pour la version de base. Le Taycan 4S se situe autour de 110 000 euros, le Taycan GTS avoisine les 135 000 euros, le Turbo dépasse les 155 000 euros, et le Turbo S culmine au-delà de 195 000 euros. Le configurateur Porsche est légendaire pour sa profondeur d'options, et il est très facile de doubler le prix de base en cochant les bonnes cases. Les matériaux nobles, les couleurs spéciales et les équipements de performance sont facturés au prix fort.
 
-La Tesla Model S est affichée à partir d'environ 94 990 euros pour la version Grande Autonomie. La version Plaid, avec ses trois moteurs et ses performances hallucinantes, est proposée aux alentours de 109 990 euros. Le configurateur Tesla reste minimaliste avec peu d'options disponibles, ce qui simplifie le choix et rend le prix final plus prévisible.
+La Tesla Model S est affichée à partir d'environ {prix:tesla-model-s} euros pour la version Grande Autonomie. La version Plaid, avec ses trois moteurs et ses performances hallucinantes, est proposée aux alentours de 109 990 euros. Le configurateur Tesla reste minimaliste avec peu d'options disponibles, ce qui simplifie le choix et rend le prix final plus prévisible.
 
 Les prix d'entrée sont comparables, mais le Taycan peut rapidement devenir bien plus onéreux via les options. La Tesla Model S Plaid offre des performances supérieures à un prix inférieur au Taycan Turbo, ce qui en fait une proposition financièrement plus rationnelle pour les amateurs de performances extrêmes.
 
@@ -4818,7 +4824,7 @@ Les prix d'entrée sont comparables, mais le Taycan peut rapidement devenir bien
 
 Le Porsche Taycan restylé a considérablement amélioré son autonomie. La version de base avec la batterie Performance Plus de 105 kWh annonce jusqu'à 678 km WLTP. En conditions réelles, les retours indiquent entre 420 et 500 km selon la version et le style de conduite. Le Taycan Turbo S, avec ses performances délirantes, voit son autonomie réelle chuter à 350-400 km. L'efficience a fait un bond en avant grâce aux optimisations du groupe motopropulseur et de la gestion thermique.
 
-La Tesla Model S Grande Autonomie revendique environ 723 km WLTP avec sa batterie de 100 kWh. En conditions réelles, comptez entre 500 et 580 km, une performance qui reste la référence du segment. La version Plaid, malgré ses 1 020 ch, conserve une autonomie réelle impressionnante d'environ 450 à 520 km grâce à l'efficience légendaire de Tesla.
+La Tesla Model S Grande Autonomie revendique environ 723 km WLTP avec sa batterie de {kwh:tesla-model-s} kWh. En conditions réelles, comptez entre 500 et 580 km, une performance qui reste la référence du segment. La version Plaid, malgré ses 1 020 ch, conserve une autonomie réelle impressionnante d'environ 450 à 520 km grâce à l'efficience légendaire de Tesla.
 
 La Tesla Model S conserve l'avantage en autonomie, particulièrement dans les versions hautes performances où l'écart avec le Taycan est le plus marqué. Pour les longs trajets, cette différence est significative et se traduit par un arrêt de recharge de moins sur un trajet Paris-Marseille.
 
@@ -4832,7 +4838,7 @@ Le Taycan l'emporte sur la puissance de charge brute et la vitesse de recharge p
 
 ## Habitabilité et coffre
 
-L'intérieur du Porsche Taycan est un écrin sportif de luxe. Les sièges baquets sont magnifiques, le volant parfait, et la qualité des matériaux irréprochable. L'écran d'instrumentation incurvé de 16,8 pouces est superbe, et l'écran central de 10,9 pouces ainsi que l'écran passager optionnel créent un cockpit technologique immersif. L'espace arrière est correct pour un coupé quatre portes de cette classe, avec un coffre de 407 litres à l'arrière et 84 litres à l'avant. L'ambiance est résolument sportive et luxueuse.
+L'intérieur du Porsche Taycan est un écrin sportif de luxe. Les sièges baquets sont magnifiques, le volant parfait, et la qualité des matériaux irréprochable. L'écran d'instrumentation incurvé de 16,8 pouces est superbe, et l'écran central de 10,9 pouces ainsi que l'écran passager optionnel créent un cockpit technologique immersif. L'espace arrière est correct pour un coupé quatre portes de cette classe, avec un coffre de {coffre:porsche-taycan} litres à l'arrière et 84 litres à l'avant. L'ambiance est résolument sportive et luxueuse.
 
 La Tesla Model S offre un intérieur plus spacieux grâce à ses dimensions généreuses et l'absence de tunnel central. Le controversé volant Yoke demande une adaptation mais procure une visibilité accrue sur le tableau de bord. L'écran central de 17 pouces est le plus grand du segment et offre une expérience multimédia immersive. Les places arrière sont plus généreuses que dans le Taycan, et le coffre de 793 litres avec le sous-coffre est nettement supérieur. L'option de troisième rangée de sièges pour enfants est unique dans ce segment.
 
@@ -4899,7 +4905,7 @@ L'écart de prix est considérable et constitue la principale question de ce com
 
 Le Porsche Taycan restylé, avec sa batterie Performance Plus de 105 kWh, affiche jusqu'à 678 km WLTP en version Propulsion. En conditions réelles, les utilisateurs constatent entre 420 et 500 km, une autonomie qui a fait un bond considérable par rapport à la première génération. Les versions à haute performance consomment naturellement davantage, mais l'amélioration est notable à tous les niveaux de la gamme.
 
-La BMW i4 eDrive40 offre 590 km WLTP avec 83,9 kWh, soit 400 à 470 km en conditions réelles. La i4 M50 est moins sobre avec 350-400 km d'autonomie réelle. L'efficience de la BMW est correcte sans être exceptionnelle, autour de 16,5 kWh/100 km en moyenne.
+La BMW i4 eDrive40 offre 590 km WLTP avec 83,9 kWh, soit 400 à 470 km en conditions réelles. La i4 M50 est moins sobre avec 350-{reelle:bmw-i4} km d'autonomie réelle. L'efficience de la BMW est correcte sans être exceptionnelle, autour de 16,5 kWh/100 km en moyenne.
 
 Le Taycan rattrape et dépasse la BMW i4 en autonomie dans ses versions récentes, grâce à une batterie nettement plus grande et des optimisations d'efficience. L'écart est d'autant plus notable que le Taycan est une voiture plus puissante et plus lourde.
 
@@ -4913,7 +4919,7 @@ Le Taycan surclasse la BMW i4 en matière de recharge rapide, tant en puissance 
 
 ## Habitabilité et coffre
 
-L'intérieur du Taycan est un cockpit sportif magnifiquement réalisé. Les matériaux sont exquis, les sièges sports parfaitement dessinés et l'ambiance est résolument orientée vers le conducteur. L'écran d'instrumentation incurvé de 16,8 pouces est un bijou technologique. L'espace arrière est correct mais pas généreux, et le coffre de 407 litres plus 84 litres de frunk est raisonnable. La position de conduite basse renforce la sensation sportive.
+L'intérieur du Taycan est un cockpit sportif magnifiquement réalisé. Les matériaux sont exquis, les sièges sports parfaitement dessinés et l'ambiance est résolument orientée vers le conducteur. L'écran d'instrumentation incurvé de 16,8 pouces est un bijou technologique. L'espace arrière est correct mais pas généreux, et le coffre de {coffre:porsche-taycan} litres plus 84 litres de frunk est raisonnable. La position de conduite basse renforce la sensation sportive.
 
 La BMW i4 offre un intérieur plus polyvalent et plus spacieux. Le Curved Display est ergonomiquement excellent, les matériaux sont de haute qualité même s'ils n'atteignent pas le niveau Porsche, et l'espace arrière est comparable. Le coffre de 470 litres est plus pratique, et la position de conduite plus relevée convient mieux à un usage quotidien varié. L'ergonomie avec commandes physiques est plus intuitive au quotidien.
 
@@ -4978,7 +4984,7 @@ Le Porsche Macan Electric est plus cher que le BMW iX à équipement comparable,
 
 ## Autonomie et batterie
 
-Le Porsche Macan Electric embarque une batterie de 100 kWh sur la plateforme PPE avec architecture 800 volts. Le Macan 4 revendique jusqu'à 613 km d'autonomie WLTP. En conditions réelles, les premiers retours indiquent entre 400 et 480 km, une excellente performance pour un SUV sportif. Le Macan Turbo, plus gourmand, offre environ 380 à 440 km en usage réel. L'efficience est favorisée par l'aérodynamique soignée et la gestion thermique avancée.
+Le Porsche Macan Electric embarque une batterie de {kwh:porsche-macan-electric} kWh sur la plateforme PPE avec architecture 800 volts. Le Macan 4 revendique jusqu'à 613 km d'autonomie WLTP. En conditions réelles, les premiers retours indiquent entre 400 et 480 km, une excellente performance pour un SUV sportif. Le Macan Turbo, plus gourmand, offre environ 380 à 440 km en usage réel. L'efficience est favorisée par l'aérodynamique soignée et la gestion thermique avancée.
 
 Le BMW iX xDrive50 dispose d'une batterie de 111,5 kWh pour une autonomie WLTP de 630 km. En conditions réelles, comptez entre 420 et 500 km. Le iX xDrive40 avec sa batterie de 76,6 kWh offre environ 425 km WLTP, soit 300 à 350 km en usage réel. Le iX M60 consomme davantage, avec une autonomie réelle de 370 à 430 km.
 
@@ -4986,7 +4992,7 @@ Les autonomies sont globalement comparables entre les deux SUV dans leurs versio
 
 ## Recharge et infrastructure
 
-Le Porsche Macan Electric bénéficie de l'architecture 800 volts de la plateforme PPE, acceptant jusqu'à 270 kW en charge rapide DC. Le temps de 10 à 80 % est d'environ 21 minutes, une performance exceptionnelle héritée de la technologie Taycan. Le service Porsche Charging offre l'accès à un réseau étendu avec des tarifs préférentiels chez Ionity. Le chargeur AC embarqué de 11 kW est standard, avec une option à 22 kW.
+Le Porsche Macan Electric bénéficie de l'architecture 800 volts de la plateforme PPE, acceptant jusqu'à {kw:porsche-macan-electric} kW en charge rapide DC. Le temps de 10 à 80 % est d'environ 21 minutes, une performance exceptionnelle héritée de la technologie Taycan. Le service Porsche Charging offre l'accès à un réseau étendu avec des tarifs préférentiels chez Ionity. Le chargeur AC embarqué de 11 kW est standard, avec une option à 22 kW.
 
 Le BMW iX xDrive50 accepte jusqu'à 195 kW en charge DC, avec un temps de 10 à 80 % d'environ 35 minutes. C'est nettement plus lent que le Macan Electric. Le réseau BMW Charging et la compatibilité Superchargeur Tesla complètent l'offre. Le chargeur AC de 11 kW est standard.
 
@@ -4994,7 +5000,7 @@ Le Porsche Macan Electric domine clairement en recharge rapide, avec une puissan
 
 ## Habitabilité et coffre
 
-L'intérieur du Macan Electric est un cockpit sportif transposé en format SUV. La qualité des matériaux est exemplaire. L'écran central de 10,9 pouces et l'écran passager optionnel sont bien intégrés. L'espace avant est excellent avec une position de conduite surélevée par rapport au Taycan. L'arrière est correct pour deux adultes. Le coffre de 540 litres est pratique, complété par un frunk de 84 litres. La modularité de la banquette rabattable est appréciable pour les activités du quotidien.
+L'intérieur du Macan Electric est un cockpit sportif transposé en format SUV. La qualité des matériaux est exemplaire. L'écran central de 10,9 pouces et l'écran passager optionnel sont bien intégrés. L'espace avant est excellent avec une position de conduite surélevée par rapport au Taycan. L'arrière est correct pour deux adultes. Le coffre de {coffre:porsche-macan-electric} litres est pratique, complété par un frunk de 84 litres. La modularité de la banquette rabattable est appréciable pour les activités du quotidien.
 
 Le BMW iX offre un intérieur plus spacieux et plus luxueux dans un registre différent. Le concept Living Room de BMW crée un espace aéré et accueillant, avec un écran incurvé de grande taille, des matériaux nobles incluant du bois certifié FSC et du cristal Swarovski pour les commandes. L'espace arrière est nettement plus généreux que dans le Macan, avec un coffre de 500 litres extensible à 1 750 litres banquette rabattue. L'ambiance est plus lounge que sportive.
 
@@ -5051,7 +5057,7 @@ Le Volkswagen ID.5, de son côté, reprend la silhouette de l'ID.4 en y ajoutant
 
 Le Ford Capri EV débute autour de 46 000 euros en version Standard Range à propulsion. La version Extended Range avec batterie de 77 kWh nets grimpe vers 49 000 euros, tandis que la finition Premium ajoute encore quelques milliers d'euros. Ford propose aussi une version à transmission intégrale AWD au-delà de 53 000 euros. La stratégie tarifaire de Ford vise à se positionner légèrement en dessous de la concurrence directe tout en offrant un équipement de série généreux.
 
-Chez Volkswagen, l'ID.5 Pro démarre aux alentours de 48 000 euros avec la batterie de 77 kWh. La version GTX, dotée de deux moteurs et de la transmission intégrale, franchit aisément la barre des 55 000 euros. L'ID.5 est donc globalement un peu plus cher que le Capri EV à équipement comparable. Cependant, Volkswagen compense parfois par des offres promotionnelles ou des avantages en leasing. Dans tous les cas, les deux modèles restent éligibles à la prime coup de pouce CEE sous conditions de revenus, ce qui peut réduire sensiblement la facture finale.
+Chez Volkswagen, l'ID.5 Pro démarre aux alentours de 48 000 euros avec la batterie de {kwh:volkswagen-id5} kWh. La version GTX, dotée de deux moteurs et de la transmission intégrale, franchit aisément la barre des 55 000 euros. L'ID.5 est donc globalement un peu plus cher que le Capri EV à équipement comparable. Cependant, Volkswagen compense parfois par des offres promotionnelles ou des avantages en leasing. Dans tous les cas, les deux modèles restent éligibles à la prime coup de pouce CEE sous conditions de revenus, ce qui peut réduire sensiblement la facture finale.
 
 ## Autonomie et batterie
 
@@ -5061,13 +5067,13 @@ En conditions réelles, comptez plutôt 380 à 420 kilomètres avec la grande ba
 
 ## Recharge rapide et quotidienne
 
-Sur une borne rapide DC, le Ford Capri EV avec la grande batterie accepte jusqu'à 185 kW en crête, permettant un passage de 10 à 80 % en environ 26 minutes dans des conditions optimales. Le Volkswagen ID.5 plafonne à 175 kW avec la même batterie, pour un temps de charge de 10 à 80 % d'environ 29 minutes. L'écart est faible mais réel, et il s'explique par une gestion thermique de la batterie légèrement revue par Ford.
+Sur une borne rapide DC, le Ford Capri EV avec la grande batterie accepte jusqu'à {kw:ford-capri-ev} kW en crête, permettant un passage de 10 à 80 % en environ 26 minutes dans des conditions optimales. Le Volkswagen ID.5 plafonne à 175 kW avec la même batterie, pour un temps de charge de 10 à 80 % d'environ 29 minutes. L'écart est faible mais réel, et il s'explique par une gestion thermique de la batterie légèrement revue par Ford.
 
 En recharge domestique ou sur borne AC, les deux véhicules acceptent jusqu'à 11 kW en triphasé, ce qui permet une recharge complète en une nuit (environ 7 à 8 heures de 0 à 100 %). La compatibilité avec les bornes 22 kW AC est disponible en option sur l'ID.5 mais pas sur le Capri EV, un point à considérer si vous avez accès à ce type d'infrastructure. Le préconditionnement de la batterie via le planificateur d'itinéraire est disponible sur les deux modèles et améliore sensiblement les temps de charge en voyage.
 
 ## Habitabilité et coffre
 
-L'intérieur du Ford Capri EV mise sur une ambiance moderne avec un grand écran central de 14,6 pouces orienté à la verticale. L'espace aux places avant est généreux, avec une bonne garde au toit malgré le pavillon plongeant. Aux places arrière, l'espace aux jambes est correct pour le segment, mais la garde au toit arrière souffre logiquement de la ligne de toit fuyante. Le coffre affiche un volume de 572 litres, extensible à près de 1 510 litres en rabattant la banquette. Un frunk (coffre avant) de 64 litres est également disponible, pratique pour ranger les câbles de recharge.
+L'intérieur du Ford Capri EV mise sur une ambiance moderne avec un grand écran central de 14,6 pouces orienté à la verticale. L'espace aux places avant est généreux, avec une bonne garde au toit malgré le pavillon plongeant. Aux places arrière, l'espace aux jambes est correct pour le segment, mais la garde au toit arrière souffre logiquement de la ligne de toit fuyante. Le coffre affiche un volume de {coffre:ford-capri-ev} litres, extensible à près de 1 510 litres en rabattant la banquette. Un frunk (coffre avant) de 64 litres est également disponible, pratique pour ranger les câbles de recharge.
 
 Le Volkswagen ID.5 propose un habitacle plus conventionnel dans sa présentation, avec un petit écran de 12 pouces derrière le volant et un écran central de 12 ou 15 pouces selon la finition. L'espace habitable est similaire à celui du Capri EV, ce qui est logique vu la plateforme partagée. Le coffre est annoncé à 549 litres, soit un peu moins que le Ford. La banquette rabattue libère environ 1 561 litres. L'absence de frunk est à noter. Le Capri EV prend donc un léger avantage en termes de modularité de chargement.
 
@@ -5120,15 +5126,15 @@ Le Peugeot e-5008 est nettement plus accessible. La version d'entrée de gamme �
 
 ## Autonomie et batterie
 
-Le Volkswagen ID. Buzz est équipé d'une batterie de 77 kWh nets (79 kWh en version longue) qui permet une autonomie WLTP d'environ 420 kilomètres en version standard. La version longue à grande batterie de 86 kWh annonce jusqu'à 462 kilomètres. Cependant, le gabarit imposant et l'aérodynamisme peu favorable de ce van pèsent sur la consommation réelle. En pratique, comptez environ 350 kilomètres en usage mixte et sensiblement moins sur autoroute.
+Le Volkswagen ID. Buzz est équipé d'une batterie de {kwh:volkswagen-id-buzz} kWh nets (79 kWh en version longue) qui permet une autonomie WLTP d'environ 420 kilomètres en version standard. La version longue à grande batterie de 86 kWh annonce jusqu'à 462 kilomètres. Cependant, le gabarit imposant et l'aérodynamisme peu favorable de ce van pèsent sur la consommation réelle. En pratique, comptez environ 350 kilomètres en usage mixte et sensiblement moins sur autoroute.
 
 Le Peugeot e-5008 brille par ses autonomies annoncées. La version à batterie de 73 kWh revendique environ 502 kilomètres WLTP, tandis que la version 98 kWh promet un impressionnant 660 kilomètres. En conditions réelles, le e-5008 devrait offrir entre 400 et 500 kilomètres avec la grande batterie, un chiffre remarquable qui s'explique par la plateforme STLA Medium très efficiente et le profil aérodynamique favorable du SUV. L'avantage du e-5008 est ici incontestable et constitue un argument de poids pour les longs trajets familiaux.
 
 ## Recharge rapide et quotidienne
 
-Le Volkswagen ID. Buzz accepte une puissance de recharge rapide DC maximale de 200 kW avec la batterie de 86 kWh, permettant un passage de 10 à 80 % en environ 30 minutes. Les versions avec batterie de 77 kWh se limitent à 175 kW. C'est un progrès notable par rapport aux premières versions de la plateforme MEB, et la courbe de charge est plutôt bien maintenue au fil du remplissage.
+Le Volkswagen ID. Buzz accepte une puissance de recharge rapide DC maximale de 200 kW avec la batterie de 86 kWh, permettant un passage de 10 à 80 % en environ 30 minutes. Les versions avec batterie de {kwh:volkswagen-id-buzz} kWh se limitent à 175 kW. C'est un progrès notable par rapport aux premières versions de la plateforme MEB, et la courbe de charge est plutôt bien maintenue au fil du remplissage.
 
-Le Peugeot e-5008 avec la batterie de 98 kWh accepte jusqu'à 160 kW en DC, ce qui est un peu en retrait par rapport à l'ID. Buzz. Le temps de charge de 10 à 80 % est d'environ 30 minutes malgré la puissance inférieure, car la batterie plus grande absorbe l'énergie sur une plage plus étendue. La version 73 kWh accepte jusqu'à 160 kW également, avec un temps de 10 à 80 % d'environ 27 minutes. En recharge AC, les deux modèles acceptent 11 kW en triphasé de série. Le e-5008 propose le 22 kW en option, un avantage pour ceux qui disposent d'une borne compatible.
+Le Peugeot e-5008 avec la batterie de 98 kWh accepte jusqu'à {kw:peugeot-e-5008} kW en DC, ce qui est un peu en retrait par rapport à l'ID. Buzz. Le temps de charge de 10 à 80 % est d'environ 30 minutes malgré la puissance inférieure, car la batterie plus grande absorbe l'énergie sur une plage plus étendue. La version 73 kWh accepte jusqu'à 160 kW également, avec un temps de 10 à 80 % d'environ 27 minutes. En recharge AC, les deux modèles acceptent 11 kW en triphasé de série. Le e-5008 propose le 22 kW en option, un avantage pour ceux qui disposent d'une borne compatible.
 
 ## Habitabilité et coffre
 
@@ -5183,7 +5189,7 @@ Le BMW iX1 xDrive30 est nettement plus accessible, avec un tarif démarrant aux 
 
 ## Autonomie et batterie
 
-L'Audi Q6 e-tron embarque une batterie de 100 kWh bruts (94,9 kWh nets) développée sur la plateforme PPE. L'autonomie WLTP atteint 625 kilomètres en version Performance à propulsion, un chiffre qui place le Q6 e-tron parmi les meilleurs du segment. La version quattro annonce environ 540 kilomètres. En conditions réelles, comptez 420 à 480 kilomètres en usage mixte, et environ 350 kilomètres sur autoroute à 130 km/h. La chimie de cellules 800 volts utilisée par Audi permet une densité énergétique élevée.
+L'Audi Q6 e-tron embarque une batterie de 100 kWh bruts ({kwh:audi-q6-e-tron} kWh nets) développée sur la plateforme PPE. L'autonomie WLTP atteint 625 kilomètres en version Performance à propulsion, un chiffre qui place le Q6 e-tron parmi les meilleurs du segment. La version quattro annonce environ 540 kilomètres. En conditions réelles, comptez 420 à 480 kilomètres en usage mixte, et environ 350 kilomètres sur autoroute à 130 km/h. La chimie de cellules 800 volts utilisée par Audi permet une densité énergétique élevée.
 
 Le BMW iX1 xDrive30 dispose d'une batterie de 64,7 kWh nets qui offre environ 440 kilomètres d'autonomie WLTP. La version eDrive20 atteint environ 475 kilomètres grâce à un seul moteur moins énergivore. En pratique, comptez environ 350 kilomètres en usage mixte et 280 kilomètres sur autoroute. L'écart d'autonomie est significatif en faveur de l'Audi, qui dispose d'une batterie de capacité 50 % supérieure. Pour les longs trajets réguliers, le Q6 e-tron offre une sérénité incomparable, tandis que l'iX1 suffit amplement pour un usage périurbain et des trajets occasionnels sur autoroute.
 
@@ -5191,13 +5197,13 @@ Le BMW iX1 xDrive30 dispose d'une batterie de 64,7 kWh nets qui offre environ 44
 
 C'est sur la recharge que le Q6 e-tron fait la démonstration de sa supériorité technique. Grâce à l'architecture 800 volts de la plateforme PPE, il accepte jusqu'à 270 kW en courant continu, permettant un passage de 10 à 80 % en seulement 21 minutes. C'est l'un des temps de recharge les plus courts du marché, rivalisant avec les meilleures berlines de Porsche et Hyundai. La courbe de charge reste élevée longtemps, ce qui est tout aussi important que la puissance crête.
 
-Le BMW iX1 se limite à 130 kW en recharge rapide DC, avec un temps de 10 à 80 % d'environ 29 minutes. La puissance inférieure est compensée par une batterie plus petite, mais le temps de charge reste un peu plus long en proportion. En recharge AC, l'iX1 accepte 11 kW de série et 22 kW en option, permettant une recharge complète en environ 3 heures sur une borne 22 kW. Le Q6 e-tron accepte 11 kW de série et jusqu'à 22 kW en option. Les deux véhicules disposent du préconditionnement thermique de la batterie intégré au planificateur d'itinéraire.
+Le BMW iX1 se limite à {kw:bmw-ix1} kW en recharge rapide DC, avec un temps de 10 à 80 % d'environ 29 minutes. La puissance inférieure est compensée par une batterie plus petite, mais le temps de charge reste un peu plus long en proportion. En recharge AC, l'iX1 accepte 11 kW de série et 22 kW en option, permettant une recharge complète en environ 3 heures sur une borne 22 kW. Le Q6 e-tron accepte 11 kW de série et jusqu'à 22 kW en option. Les deux véhicules disposent du préconditionnement thermique de la batterie intégré au planificateur d'itinéraire.
 
 ## Habitabilité et coffre
 
-L'Audi Q6 e-tron profite de son gabarit supérieur pour offrir un habitacle spacieux à tous les niveaux. L'espace aux places arrière est généreux avec un plancher parfaitement plat. La garde au toit est excellente et trois adultes peuvent s'asseoir à l'arrière sans trop de compromis. Le coffre affiche 526 litres, extensibles à 1 529 litres avec la banquette rabattue. Un frunk de 64 litres complète l'offre de rangement. La qualité des matériaux est irréprochable, avec des assemblages millimétriques et des inserts décoratifs soignés.
+L'Audi Q6 e-tron profite de son gabarit supérieur pour offrir un habitacle spacieux à tous les niveaux. L'espace aux places arrière est généreux avec un plancher parfaitement plat. La garde au toit est excellente et trois adultes peuvent s'asseoir à l'arrière sans trop de compromis. Le coffre affiche {coffre:audi-q6-e-tron} litres, extensibles à 1 529 litres avec la banquette rabattue. Un frunk de 64 litres complète l'offre de rangement. La qualité des matériaux est irréprochable, avec des assemblages millimétriques et des inserts décoratifs soignés.
 
-Le BMW iX1, plus compact, offre néanmoins un espace intérieur étonnamment bien exploité. BMW a optimisé chaque centimètre carré, et l'espace aux genoux à l'arrière est tout à fait correct pour le segment. Le coffre annonce 490 litres, ce qui est très honorable pour un SUV compact. La banquette rabattue libère 1 495 litres. La qualité perçue est typique de BMW : sportive, avec une orientation conducteur marquée. Les matériaux sont de bonne facture sans atteindre le raffinement de l'Audi. L'absence de frunk est à noter pour les rangements d'appoint.
+Le BMW iX1, plus compact, offre néanmoins un espace intérieur étonnamment bien exploité. BMW a optimisé chaque centimètre carré, et l'espace aux genoux à l'arrière est tout à fait correct pour le segment. Le coffre annonce {coffre:bmw-ix1} litres, ce qui est très honorable pour un SUV compact. La banquette rabattue libère 1 495 litres. La qualité perçue est typique de BMW : sportive, avec une orientation conducteur marquée. Les matériaux sont de bonne facture sans atteindre le raffinement de l'Audi. L'absence de frunk est à noter pour les rangements d'appoint.
 
 ## Technologie et connectivité
 
@@ -5242,23 +5248,23 @@ Le Mercedes EQA mesure 4,46 mètres et adopte une silhouette plus ronde, plus do
 
 L'Audi Q4 e-tron débute à environ 43 000 euros en version 40 à propulsion avec la batterie de 77 kWh. La version 45 quattro à transmission intégrale se situe autour de 48 000 euros, et la version 50 quattro sportive avoisine les 52 000 euros. Les finitions S line et Edition apportent des équipements supplémentaires pour quelques milliers d'euros de plus. Audi positionne le Q4 e-tron de manière compétitive pour le segment premium, notamment face à Tesla.
 
-Le Mercedes EQA 250+ démarre aux alentours de 50 000 euros avec sa batterie de 70,5 kWh et son moteur de 190 ch. La version EQA 300 4MATIC à deux moteurs atteint environ 55 000 euros, et l'EQA 350 4MATIC haut de gamme dépasse les 58 000 euros. Le Mercedes est donc systématiquement plus cher que l'Audi à motorisation comparable, un écart de 5 000 à 7 000 euros qui peut surprendre compte tenu du gabarit inférieur du EQA. La marque à l'étoile facture son prestige et la qualité de ses finitions haut de gamme.
+Le Mercedes EQA 250+ démarre aux alentours de 50 000 euros avec sa batterie de {kwh:mercedes-eqa} kWh et son moteur de 190 ch. La version EQA 300 4MATIC à deux moteurs atteint environ 55 000 euros, et l'EQA 350 4MATIC haut de gamme dépasse les 58 000 euros. Le Mercedes est donc systématiquement plus cher que l'Audi à motorisation comparable, un écart de 5 000 à 7 000 euros qui peut surprendre compte tenu du gabarit inférieur du EQA. La marque à l'étoile facture son prestige et la qualité de ses finitions haut de gamme.
 
 ## Autonomie et batterie
 
 L'Audi Q4 e-tron 40 équipé de la batterie de 77 kWh nets affiche une autonomie WLTP de 528 kilomètres en version propulsion, un chiffre remarquable pour le segment. La version 45 quattro descend à environ 490 kilomètres en raison de la consommation du deuxième moteur. En usage réel, comptez 380 à 430 kilomètres en conduite mixte, ce qui couvre confortablement la plupart des besoins quotidiens et même les départs en week-end sans stress particulier.
 
-Le Mercedes EQA 250+ avec sa batterie de 70,5 kWh annonce jusqu'à 528 kilomètres WLTP, un chiffre identique à celui du Q4 e-tron malgré une capacité de batterie légèrement inférieure. Mercedes a travaillé l'efficience de la chaîne de traction pour compenser. En conditions réelles, comptez 370 à 410 kilomètres en usage mixte. Les versions 4MATIC sont logiquement plus gourmandes, avec une autonomie réelle d'environ 340 kilomètres. L'écart entre les deux modèles est modeste en pratique et ne devrait pas constituer un facteur décisif.
+Le Mercedes EQA 250+ avec sa batterie de {kwh:mercedes-eqa} kWh annonce jusqu'à 528 kilomètres WLTP, un chiffre identique à celui du Q4 e-tron malgré une capacité de batterie légèrement inférieure. Mercedes a travaillé l'efficience de la chaîne de traction pour compenser. En conditions réelles, comptez 370 à 410 kilomètres en usage mixte. Les versions 4MATIC sont logiquement plus gourmandes, avec une autonomie réelle d'environ 340 kilomètres. L'écart entre les deux modèles est modeste en pratique et ne devrait pas constituer un facteur décisif.
 
 ## Recharge rapide et quotidienne
 
-L'Audi Q4 e-tron accepte jusqu'à 175 kW en recharge rapide DC avec la batterie de 77 kWh, permettant un passage de 10 à 80 % en environ 28 minutes. La courbe de charge est relativement linéaire, ce qui est un point positif hérité de la plateforme MEB éprouvée. La compatibilité AC va jusqu'à 11 kW de série en triphasé. Le planificateur d'itinéraire intégré au système de navigation optimise les arrêts de recharge pour les longs trajets.
+L'Audi Q4 e-tron accepte jusqu'à {kw:audi-q4-e-tron} kW en recharge rapide DC avec la batterie de 77 kWh, permettant un passage de 10 à 80 % en environ 28 minutes. La courbe de charge est relativement linéaire, ce qui est un point positif hérité de la plateforme MEB éprouvée. La compatibilité AC va jusqu'à 11 kW de série en triphasé. Le planificateur d'itinéraire intégré au système de navigation optimise les arrêts de recharge pour les longs trajets.
 
-Le Mercedes EQA plafonne à 100 kW en recharge rapide DC, ce qui constitue son principal point faible technique. Le temps de charge de 10 à 80 % atteint environ 32 minutes, mais la puissance limitée allonge sensiblement la durée réelle de recharge sur les bornes rapides modernes qui peuvent délivrer bien plus. En revanche, le EQA accepte jusqu'à 11 kW en AC et jusqu'à 22 kW en option via le chargeur embarqué, un avantage pour la recharge à domicile ou au bureau. Sur les longs trajets avec plusieurs arrêts recharge, le Q4 e-tron prend un avantage cumulatif non négligeable.
+Le Mercedes EQA plafonne à {kw:mercedes-eqa} kW en recharge rapide DC, ce qui constitue son principal point faible technique. Le temps de charge de 10 à 80 % atteint environ 32 minutes, mais la puissance limitée allonge sensiblement la durée réelle de recharge sur les bornes rapides modernes qui peuvent délivrer bien plus. En revanche, le EQA accepte jusqu'à 11 kW en AC et jusqu'à 22 kW en option via le chargeur embarqué, un avantage pour la recharge à domicile ou au bureau. Sur les longs trajets avec plusieurs arrêts recharge, le Q4 e-tron prend un avantage cumulatif non négligeable.
 
 ## Habitabilité et coffre
 
-L'Audi Q4 e-tron bénéficie pleinement de sa plateforme native électrique avec un plancher parfaitement plat. L'espace aux jambes à l'arrière est impressionnant pour le segment, comparable à celui de véhicules de catégorie supérieure. La garde au toit est généreuse dans la version standard et un peu plus juste dans la Sportback. Le coffre offre 520 litres, extensibles à 1 490 litres banquette rabattue. La modularité est bonne avec une banquette fractionnée 40/20/40. L'habitacle est lumineux grâce à un pare-brise panoramique optionnel qui accentue la sensation d'espace.
+L'Audi Q4 e-tron bénéficie pleinement de sa plateforme native électrique avec un plancher parfaitement plat. L'espace aux jambes à l'arrière est impressionnant pour le segment, comparable à celui de véhicules de catégorie supérieure. La garde au toit est généreuse dans la version standard et un peu plus juste dans la Sportback. Le coffre offre {coffre:audi-q4-e-tron} litres, extensibles à 1 490 litres banquette rabattue. La modularité est bonne avec une banquette fractionnée 40/20/40. L'habitacle est lumineux grâce à un pare-brise panoramique optionnel qui accentue la sensation d'espace.
 
 Le Mercedes EQA souffre davantage des compromis liés à sa plateforme partagée. Le tunnel central, vestige de l'architecture thermique, empiète sur l'espace aux pieds des passagers arrière centraux. L'espace aux genoux est correct mais en retrait par rapport au Q4 e-tron. Le coffre affiche 340 litres, soit 180 litres de moins que l'Audi, une différence considérable. La banquette rabattue libère environ 1 320 litres. La qualité perçue de l'habitacle est en revanche exemplaire chez Mercedes, avec des matériaux moelleux et une ambiance feutrée très appréciable.
 
@@ -5305,13 +5311,13 @@ La Renault 5 E-Tech est une tout autre proposition stylistique. Elle réinterpr�
 
 La BYD Dolphin Surf est commercialisée à partir d'environ 33 000 euros en version Comfort avec la batterie de 44,9 kWh. La version Design avec batterie de 60,4 kWh est affichée aux alentours de 37 000 euros. BYD propose un équipement de série très généreux pour le prix : caméra 360 degrés, toit panoramique, sièges chauffants et système multimédia complet. La stratégie de BYD est claire : offrir le maximum pour le prix afin de conquérir des parts de marché.
 
-La Renault 5 E-Tech démarre à environ 25 000 euros en version Urban Range avec batterie de 40 kWh. La version Comfort Range avec batterie de 52 kWh atteint 28 000 euros, et la finition Iconic complète se situe autour de 33 000 euros. La Renault 5 est donc significativement moins chère en entrée de gamme, mais l'écart se réduit lorsqu'on compare les versions les mieux équipées. Le rapport prix-équipement est favorable à BYD sur les hauts de gamme, mais Renault gagne la bataille de l'accessibilité.
+La Renault 5 E-Tech démarre à {prix:renault-5-e-tech} euros en version « autonomie urbaine » avec batterie de {kwh:renault-5-e-tech} kWh. En version « autonomie confort », ${R5_52} ${R5_RELEVE}. La Renault 5 est donc significativement moins chère en entrée de gamme, mais l'écart se réduit lorsqu'on compare les versions les mieux équipées. Le rapport prix-équipement est favorable à BYD sur les hauts de gamme, mais Renault gagne la bataille de l'accessibilité.
 
 ## Autonomie et batterie
 
 La BYD Dolphin Surf en version 60,4 kWh annonce une autonomie WLTP d'environ 427 kilomètres. La version 44,9 kWh se contente d'environ 312 kilomètres. En conditions réelles, comptez respectivement 340 et 250 kilomètres en usage mixte. BYD utilise sa propre technologie de batterie Blade LFP (lithium fer phosphate), réputée pour sa durabilité et sa sécurité thermique supérieures. Cette chimie est moins sensible aux températures extrêmes et promet une dégradation plus lente au fil des cycles de charge.
 
-La Renault 5 E-Tech avec la batterie de 52 kWh revendique environ 410 kilomètres WLTP, et la version 40 kWh atteint 300 kilomètres. En usage réel, comptez 330 et 240 kilomètres respectivement. Les batteries NMC utilisées par Renault offrent une densité énergétique supérieure pour un poids inférieur, ce qui compense la capacité moindre. L'efficience de la Renault 5 est remarquable grâce à son poids contenu d'environ 1 450 kg contre environ 1 680 kg pour la Dolphin Surf. Les autonomies réelles sont donc très proches malgré des approches technologiques différentes.
+La Renault 5 E-Tech avec la batterie de 52 kWh revendique jusqu'à 430 kilomètres WLTP selon Renault, et la version {kwh:renault-5-e-tech} kWh atteint {wltp:renault-5-e-tech} kilomètres. En usage réel, comptez 330 et 240 kilomètres respectivement. Les batteries NMC utilisées par Renault offrent une densité énergétique supérieure pour un poids inférieur, ce qui compense la capacité moindre. L'efficience de la Renault 5 est remarquable grâce à son poids contenu d'environ 1 450 kg contre environ 1 680 kg pour la Dolphin Surf. Les autonomies réelles sont donc très proches malgré des approches technologiques différentes.
 
 ## Recharge rapide et quotidienne
 
@@ -5384,9 +5390,9 @@ Le Tesla Model Y Juniper conserve une architecture 400 volts mais améliore ses 
 
 ## Habitabilité et coffre
 
-Le Xpeng G6 offre un habitacle spacieux dominé par un écran central de 14,96 pouces. L'espace aux places avant est généreux, avec des sièges confortables et bien profilés. L'arrière accueille trois adultes correctement grâce à un plancher plat et un empattement long de 2,89 mètres. Le coffre affiche 571 litres, un volume remarquable qui surpasse nettement la concurrence. Un frunk de 71 litres est disponible à l'avant. La banquette rabattue libère un volume de chargement impressionnant. La qualité perçue de l'habitacle est en progrès constant chez Xpeng.
+Le Xpeng G6 offre un habitacle spacieux dominé par un écran central de 14,96 pouces. L'espace aux places avant est généreux, avec des sièges confortables et bien profilés. L'arrière accueille trois adultes correctement grâce à un plancher plat et un empattement long de 2,89 mètres. Le coffre affiche {coffre:xpeng-g6} litres, un volume remarquable qui surpasse nettement la concurrence. Un frunk de 71 litres est disponible à l'avant. La banquette rabattue libère un volume de chargement impressionnant. La qualité perçue de l'habitacle est en progrès constant chez Xpeng.
 
-Le Tesla Model Y propose un habitacle minimaliste centré sur l'écran tactile de 15,4 pouces qui contrôle la quasi-totalité des fonctions du véhicule. L'espace est bien optimisé avec un plancher plat et un empattement de 2,89 mètres également. Le coffre offre 835 litres avec le sous-coffre, un chiffre très élevé. Le frunk ajoute environ 114 litres. La banquette rabattue crée un espace de chargement quasi plat remarquable. En matière de volume utile, le Tesla Model Y reste la référence du segment. La qualité de finition s'est améliorée avec le restylage Juniper, corrigeant les critiques récurrentes des versions antérieures.
+Le Tesla Model Y propose un habitacle minimaliste centré sur l'écran tactile de 15,4 pouces qui contrôle la quasi-totalité des fonctions du véhicule. L'espace est bien optimisé avec un plancher plat et un empattement de 2,89 mètres également. Le coffre offre {coffre:tesla-model-y} litres avec le sous-coffre, un chiffre très élevé. Le frunk ajoute environ 114 litres. La banquette rabattue crée un espace de chargement quasi plat remarquable. En matière de volume utile, le Tesla Model Y reste la référence du segment. La qualité de finition s'est améliorée avec le restylage Juniper, corrigeant les critiques récurrentes des versions antérieures.
 
 ## Technologie et connectivité
 
@@ -5449,7 +5455,7 @@ Le Skoda Enyaq 85 accepte jusqu'à 175 kW en DC, soit plus du double de la puiss
 
 Le Leapmotor C10 exploite bien ses dimensions généreuses pour offrir un habitacle spacieux. L'empattement de 2,82 mètres garantit un espace aux jambes confortable à l'arrière. Les sièges sont bien rembourrés et la position de conduite est agréable. Le coffre offre 435 litres de volume utile, extensible en rabattant la banquette. La qualité des matériaux est surprenante pour le prix : les assemblages sont soignés, les revêtements sont doux au toucher et l'ambiance générale est valorisante. Le C10 donne l'impression d'un véhicule de catégorie supérieure à son tarif.
 
-Le Skoda Enyaq, fidèle à la tradition de la marque, excelle en matière de pragmatisme. Le coffre de 585 litres est l'un des plus vastes du segment, dépassant largement celui du C10. La banquette rabattue libère 1 710 litres. L'espace arrière est généreux grâce au plancher plat de la plateforme MEB. Skoda ajoute ses touches pratiques habituelles : parapluie intégré dans les portes avant, grattoir à givre dans la trappe de recharge, crochets de sac dans le coffre. L'habitacle est fonctionnel, bien assemblé et les matériaux sont durables. En volume utile et en pragmatisme, l'Enyaq domine clairement.
+Le Skoda Enyaq, fidèle à la tradition de la marque, excelle en matière de pragmatisme. Le coffre de {coffre:skoda-enyaq} litres est l'un des plus vastes du segment, dépassant largement celui du C10. La banquette rabattue libère 1 710 litres. L'espace arrière est généreux grâce au plancher plat de la plateforme MEB. Skoda ajoute ses touches pratiques habituelles : parapluie intégré dans les portes avant, grattoir à givre dans la trappe de recharge, crochets de sac dans le coffre. L'habitacle est fonctionnel, bien assemblé et les matériaux sont durables. En volume utile et en pragmatisme, l'Enyaq domine clairement.
 
 ## Technologie et connectivité
 
@@ -5492,19 +5498,19 @@ La Renault 5 E-Tech est une déclaration stylistique à elle seule. Chaque centi
 
 ## Prix et versions disponibles
 
-La MG4 est l'un des véhicules électriques les plus abordables du marché. La version Standard de 51 kWh débute autour de 29 000 euros, la Comfort de 64 kWh atteint 33 000 euros, et la Luxury en finition haute s'affiche à environ 36 000 euros. Une version Extended Range de 77 kWh est disponible au-delà de 37 000 euros. MG propose aussi une version XPOWER de 435 ch pour les amateurs de performances. Le catalogue est large et couvre un spectre de prix étendu.
+La MG4 est l'un des véhicules électriques les plus abordables du marché. La version Standard de 51 kWh débute autour de 29 000 euros, la Comfort de {kwh:mg4} kWh atteint 33 000 euros, et la Luxury en finition haute s'affiche à environ 36 000 euros. Une version Extended Range de 77 kWh est disponible au-delà de 37 000 euros. MG propose aussi une version XPOWER de 435 ch pour les amateurs de performances. Le catalogue est large et couvre un spectre de prix étendu.
 
-La Renault 5 E-Tech démarre à environ 25 000 euros en version Urban Range de 40 kWh, puis 28 000 euros en Comfort Range de 52 kWh. La finition Iconic Five complète atteint environ 33 000 euros. La gamme est plus resserrée que celle de la MG4 mais les prix sont globalement inférieurs, surtout en entrée de gamme. Cependant, la MG4 propose davantage d'espace et une batterie plus grande pour un prix similaire en milieu de gamme, ce qui nuance l'avantage tarifaire de la Renault 5 si l'on raisonne en euros par litre de coffre ou par kilomètre d'autonomie.
+La Renault 5 E-Tech démarre à {prix:renault-5-e-tech} euros en version « autonomie urbaine » de {kwh:renault-5-e-tech} kWh ; ${R5_52} ${R5_RELEVE}. Cette finition iconic cinq est le haut de la gamme courante. La gamme est plus resserrée que celle de la MG4 mais les prix sont globalement inférieurs, surtout en entrée de gamme. Cependant, la MG4 propose davantage d'espace et une batterie plus grande pour un prix similaire en milieu de gamme, ce qui nuance l'avantage tarifaire de la Renault 5 si l'on raisonne en euros par litre de coffre ou par kilomètre d'autonomie.
 
 ## Autonomie et batterie
 
-La MG4 en version 64 kWh annonce environ 450 kilomètres WLTP, tandis que la version 77 kWh atteint 520 kilomètres. La version Standard de 51 kWh se contente de 350 kilomètres. En conditions réelles, comptez environ 360 kilomètres avec la batterie de 64 kWh en usage mixte, un chiffre satisfaisant pour le segment. La chimie de batterie NMC utilisée par MG offre un bon équilibre entre densité énergétique et coût. L'efficience globale est correcte sans être exceptionnelle.
+La MG4 en version {kwh:mg4} kWh annonce environ 450 kilomètres WLTP, tandis que la version 77 kWh atteint 520 kilomètres. La version Standard de 51 kWh se contente de 350 kilomètres. En conditions réelles, comptez environ 360 kilomètres avec la batterie de {kwh:mg4} kWh en usage mixte, un chiffre satisfaisant pour le segment. La chimie de batterie NMC utilisée par MG offre un bon équilibre entre densité énergétique et coût. L'efficience globale est correcte sans être exceptionnelle.
 
-La Renault 5 E-Tech de 52 kWh revendique 410 kilomètres WLTP, et la version 40 kWh atteint 300 kilomètres. En pratique, comptez 330 kilomètres avec la grande batterie et 240 kilomètres avec la petite en usage mixte. La Renault 5 est plus légère que la MG4 d'environ 200 kg, ce qui contribue à une efficience supérieure par kWh embarqué. Cependant, la capacité de batterie inférieure limite l'autonomie absolue. Pour les longs trajets, la MG4 en version 64 ou 77 kWh offre une marge de manœuvre supérieure.
+La Renault 5 E-Tech de 52 kWh revendique jusqu'à 430 kilomètres WLTP selon Renault, et la version {kwh:renault-5-e-tech} kWh atteint {wltp:renault-5-e-tech} kilomètres. En pratique, comptez 330 kilomètres avec la grande batterie et 240 kilomètres avec la petite en usage mixte. La Renault 5 est plus légère que la MG4 d'environ 200 kg, ce qui contribue à une efficience supérieure par kWh embarqué. Cependant, la capacité de batterie inférieure limite l'autonomie absolue. Pour les longs trajets, la MG4 en version 64 ou 77 kWh offre une marge de manœuvre supérieure.
 
 ## Recharge rapide et quotidienne
 
-La MG4 en version 64 kWh accepte jusqu'à 135 kW en recharge rapide DC, permettant un passage de 10 à 80 % en environ 26 minutes. La version 77 kWh accepte 140 kW pour un temps similaire. Ces performances sont compétitives pour le segment et le prix. En recharge AC, la MG4 accepte 11 kW en triphasé, permettant une recharge nocturne complète en environ 6 à 7 heures. Le planificateur d'itinéraire intégré suggère les arrêts de recharge optimaux.
+La MG4 en version {kwh:mg4} kWh accepte jusqu'à {kw:mg4} kW en recharge rapide DC, permettant un passage de 10 à 80 % en environ 26 minutes. La version 77 kWh accepte 140 kW pour un temps similaire. Ces performances sont compétitives pour le segment et le prix. En recharge AC, la MG4 accepte 11 kW en triphasé, permettant une recharge nocturne complète en environ 6 à 7 heures. Le planificateur d'itinéraire intégré suggère les arrêts de recharge optimaux.
 
 La Renault 5 E-Tech en version 52 kWh accepte jusqu'à 100 kW en DC, avec un temps de 10 à 80 % d'environ 30 minutes. La puissance de recharge rapide est donc inférieure à celle de la MG4, mais suffisante pour les besoins courants. En AC, la Renault 5 accepte 7 kW en monophasé et 11 kW en triphasé. L'option 22 kW est disponible sur les finitions supérieures et constitue un avantage réel pour la recharge sur bornes publiques. Au global, la MG4 est un peu plus rapide en recharge DC, tandis que la Renault 5 peut briller en AC avec l'option 22 kW.
 
@@ -5522,7 +5528,7 @@ La Renault 5 E-Tech embarque le système OpenR Link sous Android Automotive avec
 
 ## Conduite et comportement routier
 
-La MG4 en version 64 kWh développe 245 ch grâce à son moteur arrière. Le 0 à 100 km/h est accompli en 7,9 secondes, et les accélérations en conduite courante sont amplement suffisantes. Le châssis à moteur arrière et propulsion offre un comportement naturel et plaisant, avec un léger caractère joueur en sortie de virage qui surprend agréablement. La direction est correctement dosée et la suspension offre un bon compromis pour des routes variées. Le poids de 1 685 kg reste contenu pour le segment.
+La MG4 en version {kwh:mg4} kWh développe 245 ch grâce à son moteur arrière. Le 0 à 100 km/h est accompli en 7,9 secondes, et les accélérations en conduite courante sont amplement suffisantes. Le châssis à moteur arrière et propulsion offre un comportement naturel et plaisant, avec un léger caractère joueur en sortie de virage qui surprend agréablement. La direction est correctement dosée et la suspension offre un bon compromis pour des routes variées. Le poids de 1 685 kg reste contenu pour le segment.
 
 La Renault 5 E-Tech de 52 kWh développe 150 ch, ce qui est suffisant pour une citadine de 1 449 kg. Le 0 à 100 km/h en 8 secondes n'impressionne pas sur papier, mais la vivacité en ville est excellente grâce au couple immédiat et au poids contenu. Le châssis est remarquablement bien réglé : vif, précis et confortable malgré l'empattement court. La direction est communicative et le rayon de braquage minimal facilite toutes les manœuvres urbaines. Pour la conduite en ville et en banlieue, la Renault 5 est sans doute la voiture électrique la plus agréable du moment.
 
@@ -5530,7 +5536,7 @@ La Renault 5 E-Tech de 52 kWh développe 150 ch, ce qui est suffisant pour une c
 
 La MG4 est fabriquée en Chine, ce qui la pénalise lourdement au niveau des aides françaises. Les droits de douane supplémentaires et un éco-score défavorable réduisent voire suppriment son éligibilité à la prime coup de pouce CEE. Sans cette aide, le prix effectif de la MG4 est nettement plus élevé que celui affiché. MG envisage une production européenne mais aucun calendrier précis n'est annoncé. C'est un handicap structurel qui érode l'avantage prix apparent du véhicule.
 
-La Renault 5 E-Tech, fabriquée à Douai en France, bénéficie du meilleur éco-score possible et de l'éligibilité à la prime coup de pouce CEE. Elle respecte également les plafonds du leasing social 2026 (${eur(LEASING_SOCIAL.loyerMaxMois)} par mois au plus, sous conditions de revenus). Avec ces aides cumulées, le prix réel de la Renault 5 peut descendre à 21 000 euros en entrée de gamme, un tarif extraordinairement compétitif pour une voiture neuve. Cette fabrication locale est l'avantage décisif de Renault dans ce comparatif.
+La Renault 5 E-Tech, fabriquée à Douai en France, bénéficie du meilleur éco-score possible et de l'éligibilité à la prime coup de pouce CEE. Elle respecte également les plafonds du leasing social 2026 (${eur(LEASING_SOCIAL.loyerMaxMois)} par mois au plus, sous conditions de revenus). Avec ces aides cumulées, le prix de la Renault 5 d'entrée de gamme est de {prix:renault-5-e-tech} euros moins la prime, que Renault affiche à ${eur(EXEMPLE_PRIME_RENAULT.montants.autre.europe)} pour un ménage au-dessus des plafonds de revenus (${EXEMPLE_PRIME_RENAULT.validite}), un tarif très compétitif pour une voiture neuve. Cette fabrication locale est l'avantage décisif de Renault dans ce comparatif.
 
 ## Verdict : MG4 ou Renault 5 E-Tech ?
 
@@ -5555,27 +5561,27 @@ Le Kia EV3 fait une impression immédiate avec son design cubique et distinctif.
 
 ## Prix et versions disponibles
 
-Le BYD Atto 3 est proposé à partir d'environ 38 000 euros en version Comfort avec batterie de 60,5 kWh. La version Design mieux équipée atteint 41 000 euros. L'équipement de série est complet : toit panoramique ouvrant, sièges chauffants, écran rotatif, caméra 360 degrés, système audio premium. BYD maintient sa stratégie de générosité d'équipement pour justifier un prix qui reste supérieur à certains concurrents chinois plus récents.
+Le BYD Atto 3 est proposé à partir d'environ 38 000 euros en version Comfort avec batterie de {kwh:byd-atto-3} kWh. La version Design mieux équipée atteint 41 000 euros. L'équipement de série est complet : toit panoramique ouvrant, sièges chauffants, écran rotatif, caméra 360 degrés, système audio premium. BYD maintient sa stratégie de générosité d'équipement pour justifier un prix qui reste supérieur à certains concurrents chinois plus récents.
 
-Le Kia EV3 débute à environ 36 500 euros en version Air avec batterie de 58,3 kWh. La version GT-Line atteint 40 000 euros et la version Long Range avec batterie de 81,4 kWh se situe autour de 41 000 euros. L'équipement est progressif mais la version Air de base est déjà bien pourvue avec l'écran double, les aides à la conduite complètes et la connectivité sans fil. Le Kia EV3 est donc légèrement moins cher que l'Atto 3 en entrée de gamme, et la version Long Range offre un surplus d'autonomie considérable.
+Le Kia EV3 débute à environ 36 500 euros en version Air avec batterie de {kwh:kia-ev3} kWh. La version GT-Line atteint 40 000 euros et la version Long Range avec batterie de 81,4 kWh se situe autour de 41 000 euros. L'équipement est progressif mais la version Air de base est déjà bien pourvue avec l'écran double, les aides à la conduite complètes et la connectivité sans fil. Le Kia EV3 est donc légèrement moins cher que l'Atto 3 en entrée de gamme, et la version Long Range offre un surplus d'autonomie considérable.
 
 ## Autonomie et batterie
 
-Le BYD Atto 3 avec sa batterie Blade LFP de 60,5 kWh annonce environ 420 kilomètres WLTP. En conditions réelles, comptez 340 kilomètres en usage mixte et environ 270 kilomètres sur autoroute à 130 km/h. La technologie LFP de BYD offre des avantages en termes de longévité et de sécurité thermique, avec une dégradation minimale au fil des cycles. Le poids de la batterie est toutefois supérieur à celui d'une équivalente NMC, ce qui pénalise légèrement l'efficience globale du véhicule.
+Le BYD Atto 3 avec sa batterie Blade LFP de {kwh:byd-atto-3} kWh annonce environ 420 kilomètres WLTP. En conditions réelles, comptez 340 kilomètres en usage mixte et environ 270 kilomètres sur autoroute à 130 km/h. La technologie LFP de BYD offre des avantages en termes de longévité et de sécurité thermique, avec une dégradation minimale au fil des cycles. Le poids de la batterie est toutefois supérieur à celui d'une équivalente NMC, ce qui pénalise légèrement l'efficience globale du véhicule.
 
-Le Kia EV3 Long Range avec sa batterie de 81,4 kWh brille avec une autonomie WLTP impressionnante de 600 kilomètres. Même la version Standard de 58,3 kWh atteint 436 kilomètres. En usage réel, la version Long Range offre environ 480 kilomètres en mixte, un chiffre exceptionnel pour le segment. L'efficience remarquable du groupe motopropulseur Kia, développé sur la plateforme E-GMP, et le poids contenu de 1 710 kg contribuent à ces résultats. L'avantage du Kia EV3 en autonomie est massif et constitue probablement l'argument le plus décisif de ce comparatif.
+Le Kia EV3 Long Range avec sa batterie de 81,4 kWh brille avec une autonomie WLTP impressionnante de 600 kilomètres. Même la version Standard de {kwh:kia-ev3} kWh atteint 436 kilomètres. En usage réel, la version Long Range offre environ 480 kilomètres en mixte, un chiffre exceptionnel pour le segment. L'efficience remarquable du groupe motopropulseur Kia, développé sur la plateforme E-GMP, et le poids contenu de 1 710 kg contribuent à ces résultats. L'avantage du Kia EV3 en autonomie est massif et constitue probablement l'argument le plus décisif de ce comparatif.
 
 ## Recharge rapide et quotidienne
 
-Le BYD Atto 3 accepte jusqu'à 88 kW en recharge rapide DC, permettant un passage de 30 à 80 % en environ 29 minutes. La puissance de recharge est modeste et constitue l'un des points faibles du véhicule. Sur les longs trajets, cette limitation se fait sentir avec des pauses plus longues que la concurrence. En AC, l'Atto 3 accepte 7 kW en monophasé de série et 11 kW en triphasé en option, ce qui implique des temps de recharge nocturne relativement longs en configuration de base.
+Le BYD Atto 3 accepte jusqu'à {kw:byd-atto-3} kW en recharge rapide DC, permettant un passage de 30 à 80 % en environ 29 minutes. La puissance de recharge est modeste et constitue l'un des points faibles du véhicule. Sur les longs trajets, cette limitation se fait sentir avec des pauses plus longues que la concurrence. En AC, l'Atto 3 accepte 7 kW en monophasé de série et 11 kW en triphasé en option, ce qui implique des temps de recharge nocturne relativement longs en configuration de base.
 
-Le Kia EV3 accepte jusqu'à 128 kW en DC avec la batterie Long Range, réalisant le 10 à 80 % en environ 31 minutes. Bien que la puissance crête soit modérée, la courbe de charge est bien gérée et le temps total reste compétitif. Le Kia offre surtout la fonction Vehicle-to-Load (V2L) qui permet d'utiliser la batterie comme source d'énergie externe pour alimenter des appareils électriques. En AC, le Kia accepte 11 kW en triphasé de série. L'expérience de recharge globale est plus aboutie chez Kia grâce au planificateur d'itinéraire intelligent et à l'application Kia Connect.
+Le Kia EV3 accepte jusqu'à {kw:kia-ev3} kW en DC avec la batterie Long Range, réalisant le 10 à 80 % en environ 31 minutes. Bien que la puissance crête soit modérée, la courbe de charge est bien gérée et le temps total reste compétitif. Le Kia offre surtout la fonction Vehicle-to-Load (V2L) qui permet d'utiliser la batterie comme source d'énergie externe pour alimenter des appareils électriques. En AC, le Kia accepte 11 kW en triphasé de série. L'expérience de recharge globale est plus aboutie chez Kia grâce au planificateur d'itinéraire intelligent et à l'application Kia Connect.
 
 ## Habitabilité et coffre
 
-Le BYD Atto 3 propose un intérieur spacieux avec un design original. Le tableau de bord intègre un écran rotatif de 12,8 pouces qui peut pivoter entre les modes portrait et paysage. L'espace aux jambes à l'arrière est correct et le plancher est plat. Le coffre affiche 440 litres, un bon volume pour le segment. La banquette rabattue offre un espace de chargement généreux. La qualité intérieure est satisfaisante avec des matériaux agréables au toucher, même si l'ergonomie de certaines commandes peut dérouter les habitués des marques européennes.
+Le BYD Atto 3 propose un intérieur spacieux avec un design original. Le tableau de bord intègre un écran rotatif de 12,8 pouces qui peut pivoter entre les modes portrait et paysage. L'espace aux jambes à l'arrière est correct et le plancher est plat. Le coffre affiche {coffre:byd-atto-3} litres, un bon volume pour le segment. La banquette rabattue offre un espace de chargement généreux. La qualité intérieure est satisfaisante avec des matériaux agréables au toucher, même si l'ergonomie de certaines commandes peut dérouter les habitués des marques européennes.
 
-Le Kia EV3 compense sa longueur inférieure par une optimisation remarquable de l'espace intérieur. Le toit plat maximise la garde au toit, et l'empattement généreux de 2,68 mètres offre un espace aux genoux surprenant à l'arrière. Le coffre propose 460 litres, soit 20 litres de plus que l'Atto 3, ce qui est impressionnant pour un véhicule plus court. Kia a travaillé chaque recoin : sous-coffre, rangements de portes, console centrale dotée d'un grand espace de rangement. La qualité perçue est un cran au-dessus du BYD, avec des matériaux durables et un assemblage soigné.
+Le Kia EV3 compense sa longueur inférieure par une optimisation remarquable de l'espace intérieur. Le toit plat maximise la garde au toit, et l'empattement généreux de 2,68 mètres offre un espace aux genoux surprenant à l'arrière. Le coffre propose {coffre:kia-ev3} litres, soit 20 litres de plus que l'Atto 3, ce qui est impressionnant pour un véhicule plus court. Kia a travaillé chaque recoin : sous-coffre, rangements de portes, console centrale dotée d'un grand espace de rangement. La qualité perçue est un cran au-dessus du BYD, avec des matériaux durables et un assemblage soigné.
 
 ## Technologie et connectivité
 
@@ -5636,7 +5642,7 @@ Le Skoda Elroq 85 accepte jusqu'à 175 kW en recharge rapide DC, plus du double 
 
 ## Habitabilité et coffre
 
-Le Leapmotor B10 offre un espace intérieur bien exploité pour son segment. L'empattement généreux devrait garantir un bon espace aux jambes à l'arrière. Le coffre est annoncé à environ 430 litres, un volume compétitif. L'intérieur devrait reprendre les codes du C10 avec un grand écran central et une ambiance moderne. La qualité des matériaux est attendue en progrès par rapport au C10, avec des retouches sur les plastiques et les garnitures. Leapmotor apprend vite et chaque nouveau modèle montre des améliorations tangibles.
+Le Leapmotor B10 offre un espace intérieur bien exploité pour son segment. L'empattement généreux devrait garantir un bon espace aux jambes à l'arrière. Le coffre est annoncé à environ {coffre:leapmotor-b10} litres, un volume compétitif. L'intérieur devrait reprendre les codes du C10 avec un grand écran central et une ambiance moderne. La qualité des matériaux est attendue en progrès par rapport au C10, avec des retouches sur les plastiques et les garnitures. Leapmotor apprend vite et chaque nouveau modèle montre des améliorations tangibles.
 
 Le Skoda Elroq, fidèle à la tradition Simply Clever de la marque, propose un coffre de 490 litres, nettement supérieur à celui du B10. La banquette rabattue libère environ 1 580 litres. L'espace arrière est confortable grâce au plancher plat de la plateforme MEB. Les astuces pratiques Skoda sont nombreuses : porte-parapluie dans les portes, grattoir à givre dans la trappe de charge, double fond de coffre, filet de séparation. La qualité de finition est solide et durable, avec des matériaux bien choisis. En matière de pragmatisme et de volume utile, Skoda reste une référence inégalée dans le segment.
 
@@ -5671,7 +5677,7 @@ Le Skoda Elroq l'emporte sur tous les autres critères : autonomie, recharge ra
     titre: "Zeekr 001 vs Porsche Taycan",
     h1: "Zeekr 001 vs Porsche Taycan : quel choix en 2026 ?",
     metaDescription: "Comparatif détaillé Zeekr 001 vs Porsche Taycan : prix, autonomie réelle, recharge, coffre, aides. Quelle voiture électrique choisir en 2026 ?",
-    contenu: `Le face-à-face entre le Zeekr 001 et le Porsche Taycan illustre la montée en gamme spectaculaire des constructeurs chinois face aux institutions du premium européen. Zeekr, marque haut de gamme du groupe Geely, propose avec le 001 un shooting brake électrique qui combine performances explosives, technologie de pointe et batterie colossale de 100 kWh. En face, le Porsche Taycan incarne la sportivité électrique à l'allemande, fruit d'un savoir-faire centenaire en matière de conduite et de châssis. Ce duel asymétrique entre le perturbateur chinois et l'aristocrate allemand est l'un des plus fascinants de 2026.
+    contenu: `Le face-à-face entre le Zeekr 001 et le Porsche Taycan illustre la montée en gamme spectaculaire des constructeurs chinois face aux institutions du premium européen. Zeekr, marque haut de gamme du groupe Geely, propose avec le 001 un shooting brake électrique qui combine performances explosives, technologie de pointe et batterie colossale de {kwh:zeekr-001} kWh. En face, le Porsche Taycan incarne la sportivité électrique à l'allemande, fruit d'un savoir-faire centenaire en matière de conduite et de châssis. Ce duel asymétrique entre le perturbateur chinois et l'aristocrate allemand est l'un des plus fascinants de 2026.
 
 ## Design et style extérieur
 
@@ -5681,19 +5687,19 @@ Le Porsche Taycan est une berline sport de 4,96 mètres (ou break Sport Turismo 
 
 ## Prix et versions disponibles
 
-Le Zeekr 001 est positionné de manière agressive pour son niveau de prestations. La version d'entrée de gamme débute à environ 50 000 euros avec un moteur arrière de 422 ch et la batterie de 100 kWh. La version Performance à deux moteurs et 544 ch atteint 58 000 euros. La version FR (Full Range) longue autonomie se situe autour de 55 000 euros. À ces tarifs, le Zeekr 001 offre un rapport prestations-prix exceptionnel qui défit la logique du marché premium européen.
+Le Zeekr 001 est positionné de manière agressive pour son niveau de prestations. La version d'entrée de gamme débute à environ 50 000 euros avec un moteur arrière de 422 ch et la batterie de {kwh:zeekr-001} kWh. La version Performance à deux moteurs et 544 ch atteint 58 000 euros. La version FR (Full Range) longue autonomie se situe autour de 55 000 euros. À ces tarifs, le Zeekr 001 offre un rapport prestations-prix exceptionnel qui défit la logique du marché premium européen.
 
 Le Porsche Taycan joue dans une tout autre catégorie tarifaire. La version de base démarre à environ 97 000 euros. Le Taycan 4S atteint 110 000 euros, le GTS dépasse 130 000 euros et le Turbo S culmine au-delà de 200 000 euros. Même en entrée de gamme, le Taycan coûte presque le double du Zeekr 001. Cet écart de prix colossal est-il justifié par l'expérience de conduite, le prestige de la marque et la qualité de fabrication ? C'est toute la question de ce comparatif.
 
 ## Autonomie et batterie
 
-Le Zeekr 001 embarque une batterie gigantesque de 100 kWh qui offre jusqu'à 620 kilomètres d'autonomie WLTP en version monomoteur. La version bimoteur descend à environ 580 kilomètres. En conditions réelles, comptez 480 à 520 kilomètres en usage mixte, un chiffre qui repousse les limites de l'anxiété liée à l'autonomie. La batterie CTP (Cell-to-Pack) de CATL utilise une chimie NMC de dernière génération avec une densité énergétique très élevée. L'efficience du Zeekr 001 est remarquable pour un véhicule de près de 5 mètres.
+Le Zeekr 001 embarque une batterie gigantesque de {kwh:zeekr-001} kWh qui offre jusqu'à 620 kilomètres d'autonomie WLTP en version monomoteur. La version bimoteur descend à environ 580 kilomètres. En conditions réelles, comptez 480 à 520 kilomètres en usage mixte, un chiffre qui repousse les limites de l'anxiété liée à l'autonomie. La batterie CTP (Cell-to-Pack) de CATL utilise une chimie NMC de dernière génération avec une densité énergétique très élevée. L'efficience du Zeekr 001 est remarquable pour un véhicule de près de 5 mètres.
 
 Le Porsche Taycan restylé dispose d'une batterie de 105 kWh bruts (97 kWh nets) en Performance Battery Plus. L'autonomie WLTP atteint 630 kilomètres pour la version de base, ce qui le place au même niveau que le Zeekr. En conditions réelles, comptez 450 à 500 kilomètres en usage mixte. La version GTS est plus gourmande avec environ 400 kilomètres réels. Porsche a considérablement amélioré l'autonomie avec le restylage, comblant le retard initial. Les deux véhicules offrent donc des autonomies très comparables, un point qui neutralise un ancien avantage du Zeekr.
 
 ## Recharge rapide et quotidienne
 
-Le Zeekr 001 utilise une architecture 800 volts qui autorise une recharge rapide DC jusqu'à 200 kW. Le passage de 10 à 80 % est réalisé en environ 30 minutes. Les performances sont solides mais pas exceptionnelles pour une architecture 800 volts, ce qui suggère que la courbe de charge pourrait être mieux optimisée. En AC, le Zeekr accepte 22 kW en triphasé, ce qui est un bon point pour la recharge quotidienne sur borne publique ou wallbox.
+Le Zeekr 001 utilise une architecture 800 volts qui autorise une recharge rapide DC jusqu'à {kw:zeekr-001} kW. Le passage de 10 à 80 % est réalisé en environ 30 minutes. Les performances sont solides mais pas exceptionnelles pour une architecture 800 volts, ce qui suggère que la courbe de charge pourrait être mieux optimisée. En AC, le Zeekr accepte 22 kW en triphasé, ce qui est un bon point pour la recharge quotidienne sur borne publique ou wallbox.
 
 Le Porsche Taycan, également en 800 volts, accepte jusqu'à 320 kW en recharge rapide DC, l'une des puissances les plus élevées du marché. Le 10 à 80 % est accompli en seulement 18 minutes, un temps record. La courbe de charge du Taycan est d'une efficacité redoutable, maintenant des puissances élevées bien au-delà de 50 % de charge. En AC, le Taycan accepte 22 kW en triphasé de série. Sur les longs trajets, la supériorité du Taycan en recharge rapide se traduit par des pauses nettement plus courtes, un avantage concret et mesurable.
 
@@ -5701,7 +5707,7 @@ Le Porsche Taycan, également en 800 volts, accepte jusqu'à 320 kW en recharge 
 
 Le Zeekr 001, grâce à son format shooting brake, offre un espace de chargement généreux. Le coffre affiche 587 litres, extensibles à plus de 1 400 litres avec la banquette rabattue. L'espace arrière est confortable pour deux adultes, un peu juste pour trois en raison du tunnel central. Les sièges avant sont larges et bien profilés, avec de multiples réglages électriques. L'ambiance intérieure est technologique avec des matériaux de bonne qualité, même si le raffinement n'atteint pas celui des meilleures berlines allemandes. Le toit panoramique de série inonde l'habitacle de lumière.
 
-Le Porsche Taycan en version berline propose un coffre de 407 litres à l'arrière et 84 litres à l'avant (frunk). La version Sport Turismo atteint 446 litres. L'espace arrière est plus contraint que celui du Zeekr, avec une garde au toit limitée pour les grands gabarits. Les sièges avant sont des modèles d'ergonomie, avec un maintien latéral exceptionnel. La qualité de finition est au sommet : cuir fin, aluminium brossé, assemblages millimétriques. Chaque détail respire la qualité artisanale. Le Zeekr offre plus d'espace, le Taycan une qualité supérieure.
+Le Porsche Taycan en version berline propose un coffre de {coffre:porsche-taycan} litres à l'arrière et 84 litres à l'avant (frunk). La version Sport Turismo atteint 446 litres. L'espace arrière est plus contraint que celui du Zeekr, avec une garde au toit limitée pour les grands gabarits. Les sièges avant sont des modèles d'ergonomie, avec un maintien latéral exceptionnel. La qualité de finition est au sommet : cuir fin, aluminium brossé, assemblages millimétriques. Chaque détail respire la qualité artisanale. Le Zeekr offre plus d'espace, le Taycan une qualité supérieure.
 
 ## Technologie et connectivité
 
@@ -5762,9 +5768,9 @@ La Cupra Born avec la batterie de 77 kWh accepte jusqu'à 175 kW en DC, réalisa
 
 ## Habitabilité et coffre
 
-Le Smart #3 profite de son format SUV pour offrir un espace intérieur généreux. La position de conduite haute permet une bonne visibilité. L'espace aux jambes à l'arrière est correct pour deux adultes. Le coffre affiche 370 litres, extensible à environ 1 160 litres avec la banquette rabattue. La hauteur de chargement est pratique et le seuil est raisonnable. L'ambiance intérieure est soignée avec des matériaux tendance et un éclairage d'ambiance configurable en 64 couleurs. Le Smart #3 mise sur l'expérience sensorielle pour créer un cocon technologique agréable.
+Le Smart #3 profite de son format SUV pour offrir un espace intérieur généreux. La position de conduite haute permet une bonne visibilité. L'espace aux jambes à l'arrière est correct pour deux adultes. Le coffre affiche {coffre:smart-3} litres, extensible à environ 1 160 litres avec la banquette rabattue. La hauteur de chargement est pratique et le seuil est raisonnable. L'ambiance intérieure est soignée avec des matériaux tendance et un éclairage d'ambiance configurable en 64 couleurs. Le Smart #3 mise sur l'expérience sensorielle pour créer un cocon technologique agréable.
 
-La Cupra Born, en format berline basse, offre un espace habitable différent. La position de conduite est plus basse et plus sportive. L'espace arrière est correct grâce au plancher plat de la plateforme MEB, mais la garde au toit est plus limitée pour les grands gabarits. Le coffre offre 385 litres, soit un peu plus que le Smart #3, mais l'accès est moins pratique en raison du seuil de chargement plus haut. La banquette rabattue libère 1 267 litres. L'intérieur est sportif avec des sièges baquet, un volant sport et des touches de cuivre omniprésentes. L'ambiance est résolument orientée plaisir de conduite.
+La Cupra Born, en format berline basse, offre un espace habitable différent. La position de conduite est plus basse et plus sportive. L'espace arrière est correct grâce au plancher plat de la plateforme MEB, mais la garde au toit est plus limitée pour les grands gabarits. Le coffre offre {coffre:cupra-born} litres, soit un peu plus que le Smart #3, mais l'accès est moins pratique en raison du seuil de chargement plus haut. La banquette rabattue libère 1 267 litres. L'intérieur est sportif avec des sièges baquet, un volant sport et des touches de cuivre omniprésentes. L'ambiance est résolument orientée plaisir de conduite.
 
 ## Technologie et connectivité
 
@@ -5807,21 +5813,21 @@ Le MG ZS EV, dans sa version restylée, arbore un design plus compact et plus ex
 
 ## Prix et versions disponibles
 
-Le Seres 5 est proposé à partir d'environ 34 000 euros en une seule version très bien équipée. Pour ce tarif, l'acheteur obtient un SUV de grande taille avec une batterie de 68 kWh, 201 ch, sellerie cuir synthétique, toit panoramique, écran central de 15,6 pouces, caméra 360 degrés, sièges chauffants et ventilés, et une suite complète d'aides à la conduite. Le rapport contenu-prix est remarquable et constitue le principal argument de vente du Seres 5.
+Le Seres 5 est proposé à partir d'environ 34 000 euros en une seule version très bien équipée. Pour ce tarif, l'acheteur obtient un SUV de grande taille avec une batterie de {kwh:seres-5} kWh, 201 ch, sellerie cuir synthétique, toit panoramique, écran central de 15,6 pouces, caméra 360 degrés, sièges chauffants et ventilés, et une suite complète d'aides à la conduite. Le rapport contenu-prix est remarquable et constitue le principal argument de vente du Seres 5.
 
-Le MG ZS EV débute à environ 30 000 euros en version Comfort avec batterie de 51 kWh. La version Luxury avec batterie de 72,6 kWh atteint 34 000 euros. L'équipement est progressif : la version de base est relativement bien pourvue avec l'écran tactile, la climatisation automatique et les aides à la conduite de base. La version Luxury ajoute le toit panoramique, les sièges chauffants et le système audio premium. Le MG ZS EV est donc légèrement moins cher en entrée de gamme, mais le Seres 5 offre nettement plus de contenu et d'espace pour un prix comparable en haut de gamme.
+Le MG ZS EV débute à environ 30 000 euros en version Comfort avec batterie de 51 kWh. La version Luxury avec batterie de {kwh:mg-zs-ev} kWh atteint 34 000 euros. L'équipement est progressif : la version de base est relativement bien pourvue avec l'écran tactile, la climatisation automatique et les aides à la conduite de base. La version Luxury ajoute le toit panoramique, les sièges chauffants et le système audio premium. Le MG ZS EV est donc légèrement moins cher en entrée de gamme, mais le Seres 5 offre nettement plus de contenu et d'espace pour un prix comparable en haut de gamme.
 
 ## Autonomie et batterie
 
-Le Seres 5 avec sa batterie de 68 kWh annonce environ 416 kilomètres d'autonomie WLTP. En conditions réelles, comptez environ 320 à 340 kilomètres en usage mixte et environ 260 kilomètres sur autoroute. L'efficience est pénalisée par un poids élevé d'environ 1 930 kg et un gabarit imposant qui ne favorise pas l'aérodynamisme. La batterie utilise une chimie NMC qui offre un bon compromis entre capacité et performance.
+Le Seres 5 avec sa batterie de {kwh:seres-5} kWh annonce environ 416 kilomètres d'autonomie WLTP. En conditions réelles, comptez environ 320 à 340 kilomètres en usage mixte et environ 260 kilomètres sur autoroute. L'efficience est pénalisée par un poids élevé d'environ 1 930 kg et un gabarit imposant qui ne favorise pas l'aérodynamisme. La batterie utilise une chimie NMC qui offre un bon compromis entre capacité et performance.
 
-Le MG ZS EV en version 72,6 kWh revendique environ 440 kilomètres WLTP, soit 24 kilomètres de plus que le Seres 5 avec une batterie plus grande. La version 51 kWh atteint 320 kilomètres WLTP. En conditions réelles, la version Long Range offre environ 350 kilomètres en mixte. Le MG ZS EV est légèrement plus efficient que le Seres 5 grâce à son gabarit compact et son poids inférieur d'environ 200 kg. L'écart d'autonomie reste modeste entre les versions comparables des deux modèles.
+Le MG ZS EV en version {kwh:mg-zs-ev} kWh revendique environ 440 kilomètres WLTP, soit 24 kilomètres de plus que le Seres 5 avec une batterie plus grande. La version 51 kWh atteint 320 kilomètres WLTP. En conditions réelles, la version Long Range offre environ 350 kilomètres en mixte. Le MG ZS EV est légèrement plus efficient que le Seres 5 grâce à son gabarit compact et son poids inférieur d'environ 200 kg. L'écart d'autonomie reste modeste entre les versions comparables des deux modèles.
 
 ## Recharge rapide et quotidienne
 
 Le Seres 5 accepte jusqu'à 100 kW en recharge rapide DC, avec un temps de charge de 30 à 80 % d'environ 26 minutes. C'est une performance correcte qui permet des pauses autoroute raisonnables. En AC, le Seres 5 accepte 11 kW en triphasé, ce qui permet une recharge complète en environ 6 heures sur une wallbox adaptée. Le planificateur d'itinéraire intégré au système de navigation suggère les bornes de recharge compatibles sur les longs trajets.
 
-Le MG ZS EV en version Long Range accepte jusqu'à 92 kW en recharge rapide DC, avec un temps de 10 à 80 % d'environ 36 minutes. La puissance de recharge est inférieure à celle du Seres 5 et se traduit par des temps de pause plus longs sur autoroute. En AC, le MG ZS EV accepte 11 kW en triphasé. La recharge nocturne à domicile est donc similaire pour les deux modèles. Le Seres 5 prend un avantage notable en recharge rapide qui sera apprécié des conducteurs effectuant régulièrement des trajets de moyenne distance.
+Le MG ZS EV en version Long Range accepte jusqu'à {kw:mg-zs-ev} kW en recharge rapide DC, avec un temps de 10 à 80 % d'environ 36 minutes. La puissance de recharge est inférieure à celle du Seres 5 et se traduit par des temps de pause plus longs sur autoroute. En AC, le MG ZS EV accepte 11 kW en triphasé. La recharge nocturne à domicile est donc similaire pour les deux modèles. Le Seres 5 prend un avantage notable en recharge rapide qui sera apprécié des conducteurs effectuant régulièrement des trajets de moyenne distance.
 
 ## Habitabilité et coffre
 
@@ -5870,13 +5876,13 @@ La Dacia Spring est la plus petite voiture électrique du marché à 3,70 mètre
 
 ## Prix et versions disponibles
 
-Le Seres 3 est proposé à partir d'environ 25 000 euros en version unique. Pour ce prix, il offre un SUV électrique avec une batterie de 53,6 kWh, un moteur de 163 ch, un écran central tactile, la climatisation automatique, les vitres électriques, les rétroviseurs réglables électriquement et les aides à la conduite de base. L'équipement est honnête pour le prix sans être pléthorique. Le positionnement du Seres 3 vise les acheteurs qui veulent un véhicule électrique de taille correcte à un prix contenu.
+Le Seres 3 est proposé à partir d'environ 25 000 euros en version unique. Pour ce prix, il offre un SUV électrique avec une batterie de {kwh:seres-3} kWh, un moteur de 163 ch, un écran central tactile, la climatisation automatique, les vitres électriques, les rétroviseurs réglables électriquement et les aides à la conduite de base. L'équipement est honnête pour le prix sans être pléthorique. Le positionnement du Seres 3 vise les acheteurs qui veulent un véhicule électrique de taille correcte à un prix contenu.
 
 La Dacia Spring est la championne incontestée du prix bas. La version Essential débute à environ 18 900 euros, tandis que la version Extreme mieux équipée atteint 20 800 euros. Produite en Chine, elle n'ouvre droit ni à la prime coup de pouce CEE ni au leasing social : son prix catalogue reste son principal argument. C'est tout simplement la voiture électrique neuve la moins chère d'Europe. L'écart de prix avec le Seres 3 est d'environ 5 000 à 6 000 euros, un montant significatif pour cette clientèle sensible au budget.
 
 ## Autonomie et batterie
 
-Le Seres 3 embarque une batterie de 53,6 kWh qui offre environ 330 kilomètres d'autonomie WLTP. En conditions réelles, comptez 250 à 280 kilomètres en usage mixte et environ 200 kilomètres sur autoroute. Cette autonomie est correcte pour un véhicule d'entrée de gamme et permet de couvrir la plupart des besoins quotidiens sans recharge intermédiaire. La batterie LFP offre une bonne durabilité dans le temps avec une dégradation lente.
+Le Seres 3 embarque une batterie de {kwh:seres-3} kWh qui offre environ 330 kilomètres d'autonomie WLTP. En conditions réelles, comptez 250 à 280 kilomètres en usage mixte et environ 200 kilomètres sur autoroute. Cette autonomie est correcte pour un véhicule d'entrée de gamme et permet de couvrir la plupart des besoins quotidiens sans recharge intermédiaire. La batterie LFP offre une bonne durabilité dans le temps avec une dégradation lente.
 
 La Dacia Spring restylée dispose d'une batterie de 26,8 kWh qui offre environ 225 kilomètres WLTP. En usage réel, comptez 150 à 170 kilomètres en mixte et environ 120 kilomètres sur autoroute. L'autonomie est clairement limitée et cantonne la Spring à un usage urbain et périurbain quotidien. Les longs trajets sont possibles mais nécessitent des arrêts de recharge fréquents. La batterie plus grande du Seres 3 offre environ le double d'autonomie réelle, un avantage décisif pour la polyvalence d'utilisation.
 
@@ -5890,7 +5896,7 @@ La Dacia Spring accepte jusqu'à 30 kW en recharge rapide DC en option, avec un 
 
 Le Seres 3, avec ses 4,38 mètres, offre un espace intérieur sensiblement supérieur à celui de la Spring. Les places avant sont confortables avec un dégagement acceptable. L'arrière accueille correctement deux adultes avec un espace aux genoux décent. Le coffre affiche environ 380 litres, un volume très satisfaisant qui permet de transporter les courses de la semaine ou des bagages pour un week-end. La qualité intérieure est correcte avec des plastiques acceptables et un tableau de bord fonctionnel.
 
-La Dacia Spring est avant tout une citadine. Les places avant sont adaptées aux trajets courts et moyens, mais l'assise est un peu ferme et l'espace limité en largeur. L'arrière est utilisable pour deux enfants ou de courts trajets pour deux adultes. Le coffre de 337 litres est correct pour le gabarit et suffit aux courses quotidiennes. L'intérieur est spartiate mais fonctionnel, avec des plastiques durs assumés et un équipement minimal en version de base. La Spring ne prétend pas rivaliser en confort avec le Seres 3, et c'est honnête.
+La Dacia Spring est avant tout une citadine. Les places avant sont adaptées aux trajets courts et moyens, mais l'assise est un peu ferme et l'espace limité en largeur. L'arrière est utilisable pour deux enfants ou de courts trajets pour deux adultes. Le coffre de {coffre:dacia-spring} litres est correct pour le gabarit et suffit aux courses quotidiennes. L'intérieur est spartiate mais fonctionnel, avec des plastiques durs assumés et un équipement minimal en version de base. La Spring ne prétend pas rivaliser en confort avec le Seres 3, et c'est honnête.
 
 ## Technologie et connectivité
 
@@ -5947,13 +5953,13 @@ Le BMW iX1 xDrive30 propose environ 440 kilomètres WLTP avec sa batterie de 64,
 
 Le Tesla Model Y Juniper accepte jusqu'à 250 kW au Superchargeur V3 ou V4, avec un temps de 10 à 80 % d'environ 25 minutes. L'avantage majeur de Tesla reste son réseau de Superchargeurs, le plus dense et le plus fiable d'Europe. Le plug-and-charge automatique, la tarification intégrée et la fiabilité exceptionnelle des bornes créent une expérience de recharge inégalée. En AC, le Model Y accepte 11 kW en triphasé.
 
-Le BMW iX1 accepte jusqu'à 130 kW en DC, avec un temps de 10 à 80 % d'environ 29 minutes. La puissance est inférieure au Tesla mais la batterie plus petite limite l'impact sur le temps total. BMW propose Charging, son propre service de recharge, avec un accès à un large réseau de bornes partenaires et une facturation unique. En AC, l'iX1 accepte 11 kW de série et 22 kW en option, ce qui est un avantage pour la recharge sur bornes publiques. L'expérience de recharge Tesla reste supérieure grâce à la fluidité du réseau Superchargeur.
+Le BMW iX1 accepte jusqu'à {kw:bmw-ix1} kW en DC, avec un temps de 10 à 80 % d'environ 29 minutes. La puissance est inférieure au Tesla mais la batterie plus petite limite l'impact sur le temps total. BMW propose Charging, son propre service de recharge, avec un accès à un large réseau de bornes partenaires et une facturation unique. En AC, l'iX1 accepte 11 kW de série et 22 kW en option, ce qui est un avantage pour la recharge sur bornes publiques. L'expérience de recharge Tesla reste supérieure grâce à la fluidité du réseau Superchargeur.
 
 ## Habitabilité et coffre
 
-Le Tesla Model Y offre l'un des espaces de chargement les plus généreux du segment. Le coffre de 835 litres (avec sous-coffre) est impressionnant, complété par un frunk de 114 litres à l'avant. La banquette rabattue crée un espace de chargement quasi plat qui peut accueillir des objets volumineux. L'espace arrière est confortable pour trois adultes grâce au plancher plat. L'habitacle est dominé par l'écran central de 15,4 pouces ; l'absence de tableau de bord traditionnel dégage une sensation d'espace unique. La qualité de finition s'est améliorée avec le restylage Juniper.
+Le Tesla Model Y offre l'un des espaces de chargement les plus généreux du segment. Le coffre de {coffre:tesla-model-y} litres (avec sous-coffre) est impressionnant, complété par un frunk de 114 litres à l'avant. La banquette rabattue crée un espace de chargement quasi plat qui peut accueillir des objets volumineux. L'espace arrière est confortable pour trois adultes grâce au plancher plat. L'habitacle est dominé par l'écran central de 15,4 pouces ; l'absence de tableau de bord traditionnel dégage une sensation d'espace unique. La qualité de finition s'est améliorée avec le restylage Juniper.
 
-Le BMW iX1 propose un coffre de 490 litres, nettement moins que le Tesla. La banquette coulissante et rabattable en 40/20/40 libère jusqu'à 1 495 litres. L'espace arrière est correct mais en retrait par rapport au Model Y. En revanche, la qualité de l'habitacle BMW est indiscutable : matériaux premium, assemblages parfaits, ergonomie travaillée. Le poste de conduite orienté vers le conducteur avec l'écran courbe est plus conventionnel mais aussi plus intuitif au premier contact. Le BMW excelle en qualité perçue, le Tesla en volume utile.
+Le BMW iX1 propose un coffre de {coffre:bmw-ix1} litres, nettement moins que le Tesla. La banquette coulissante et rabattable en 40/20/40 libère jusqu'à 1 495 litres. L'espace arrière est correct mais en retrait par rapport au Model Y. En revanche, la qualité de l'habitacle BMW est indiscutable : matériaux premium, assemblages parfaits, ergonomie travaillée. Le poste de conduite orienté vers le conducteur avec l'écran courbe est plus conventionnel mais aussi plus intuitif au premier contact. Le BMW excelle en qualité perçue, le Tesla en volume utile.
 
 ## Technologie et connectivité
 
@@ -6010,13 +6016,13 @@ L'Audi Q4 e-tron 40 avec batterie de 77 kWh annonce 528 kilomètres WLTP, très 
 
 Le Tesla Model Y accepte jusqu'à 250 kW au Superchargeur, avec un 10 à 80 % en environ 25 minutes. Le réseau de Superchargeurs Tesla reste l'avantage concurrentiel le plus significatif de la marque : plus de 15 000 points de charge en Europe, fiabilité supérieure à 99 %, plug-and-charge automatique, tarification transparente. L'expérience de recharge Tesla est fluide, sans friction et sans surprise.
 
-L'Audi Q4 e-tron accepte jusqu'à 175 kW en DC, avec un 10 à 80 % en environ 28 minutes. La différence de puissance est compensée par la qualité croissante du réseau de recharge public européen, avec des opérateurs comme Ionity, Fastned et TotalEnergies qui offrent des bornes fiables et puissantes. Audi propose le service e-tron Charging Service qui donne accès à un large réseau de bornes avec facturation unique. En AC, les deux véhicules acceptent 11 kW. L'Audi peut ajouter le 22 kW en option. Le Tesla gagne sur la recharge rapide grâce à son réseau propriétaire.
+L'Audi Q4 e-tron accepte jusqu'à {kw:audi-q4-e-tron} kW en DC, avec un 10 à 80 % en environ 28 minutes. La différence de puissance est compensée par la qualité croissante du réseau de recharge public européen, avec des opérateurs comme Ionity, Fastned et TotalEnergies qui offrent des bornes fiables et puissantes. Audi propose le service e-tron Charging Service qui donne accès à un large réseau de bornes avec facturation unique. En AC, les deux véhicules acceptent 11 kW. L'Audi peut ajouter le 22 kW en option. Le Tesla gagne sur la recharge rapide grâce à son réseau propriétaire.
 
 ## Habitabilité et coffre
 
-Le Tesla Model Y excelle en volume de chargement avec ses 835 litres de coffre (sous-coffre inclus) et 114 litres de frunk. La banquette rabattue crée un plancher quasi plat de grande dimension. L'espace arrière est confortable pour trois adultes grâce au plancher plat et à l'empattement généreux. L'habitacle est ultra-minimaliste, centré sur l'écran de 15,4 pouces. Cette approche libère de l'espace visuel mais peut dérouter au premier contact. La qualité de finition du Juniper est en progrès notable.
+Le Tesla Model Y excelle en volume de chargement avec ses {coffre:tesla-model-y} litres de coffre (sous-coffre inclus) et 114 litres de frunk. La banquette rabattue crée un plancher quasi plat de grande dimension. L'espace arrière est confortable pour trois adultes grâce au plancher plat et à l'empattement généreux. L'habitacle est ultra-minimaliste, centré sur l'écran de 15,4 pouces. Cette approche libère de l'espace visuel mais peut dérouter au premier contact. La qualité de finition du Juniper est en progrès notable.
 
-L'Audi Q4 e-tron offre 520 litres de coffre, nettement moins que le Tesla, et 1 490 litres avec la banquette rabattue. L'espace arrière est très généreux grâce au plancher plat de la plateforme MEB, avec un dégagement aux jambes digne d'un véhicule de catégorie supérieure. L'habitacle est conventionnel et raffiné, avec un combiné d'instrumentation numérique, un écran central MMI et des matériaux de qualité premium. La différence de qualité perçue entre l'intérieur de l'Audi et celui du Tesla est tangible et jouera un rôle dans le choix de nombreux acheteurs.
+L'Audi Q4 e-tron offre {coffre:audi-q4-e-tron} litres de coffre, nettement moins que le Tesla, et 1 490 litres avec la banquette rabattue. L'espace arrière est très généreux grâce au plancher plat de la plateforme MEB, avec un dégagement aux jambes digne d'un véhicule de catégorie supérieure. L'habitacle est conventionnel et raffiné, avec un combiné d'instrumentation numérique, un écran central MMI et des matériaux de qualité premium. La différence de qualité perçue entre l'intérieur de l'Audi et celui du Tesla est tangible et jouera un rôle dans le choix de nombreux acheteurs.
 
 ## Technologie et connectivité
 
@@ -6067,19 +6073,19 @@ Le Mercedes EQA 250+ débute à environ 50 000 euros, soit 6 000 euros de plus
 
 Le Tesla Model Y Grande Autonomie avec batterie de 79 kWh offre 533 kilomètres WLTP. La version Propulsion LFP atteint 455 kilomètres. En conditions réelles, le Model Y parcourt 400 à 420 kilomètres en usage mixte. L'efficience remarquable de la chaîne de traction Tesla, fruit d'années d'optimisation continue, maintient une consommation moyenne d'environ 15,5 kWh/100 km. Le Model Y est l'un des véhicules électriques les plus efficients de sa catégorie de taille.
 
-Le Mercedes EQA 250+ avec batterie de 70,5 kWh revendique 528 kilomètres WLTP, un chiffre proche du Tesla. En conditions réelles, comptez 380 à 400 kilomètres en mixte. Les versions 4MATIC sont plus gourmandes avec environ 340 kilomètres réels. L'efficience du EQA est correcte mais inférieure au Tesla, avec une consommation moyenne d'environ 17,5 kWh/100 km. L'écart d'autonomie n'est pas dramatique au quotidien, mais il se cumule sur les longs trajets où chaque kWh compte.
+Le Mercedes EQA 250+ avec batterie de {kwh:mercedes-eqa} kWh revendique 528 kilomètres WLTP, un chiffre proche du Tesla. En conditions réelles, comptez 380 à 400 kilomètres en mixte. Les versions 4MATIC sont plus gourmandes avec environ 340 kilomètres réels. L'efficience du EQA est correcte mais inférieure au Tesla, avec une consommation moyenne d'environ 17,5 kWh/100 km. L'écart d'autonomie n'est pas dramatique au quotidien, mais il se cumule sur les longs trajets où chaque kWh compte.
 
 ## Recharge rapide et quotidienne
 
 Le Tesla Model Y accepte jusqu'à 250 kW au Superchargeur, avec un 10 à 80 % en 25 minutes environ. Le réseau de Superchargeurs est le véritable atout maître de Tesla : fiabilité exceptionnelle, densité de couverture en Europe, plug-and-charge automatique et tarification compétitive. Sur un trajet Paris-Marseille, le Model Y nécessite typiquement deux arrêts de 15 à 20 minutes, une expérience fluide et presque agréable.
 
-Le Mercedes EQA plafonne à 100 kW en recharge rapide DC, un chiffre décevant pour un véhicule premium de ce prix. Le 10 à 80 % nécessite environ 32 minutes. Sur le même trajet Paris-Marseille, le EQA aura besoin de trois arrêts plus longs, ce qui allonge significativement le temps de voyage. Mercedes compense avec le service Mercedes me Charge, qui offre un accès à un large réseau de bornes publiques avec facturation unique. En AC, le EQA accepte jusqu'à 22 kW en option, un avantage pour la recharge quotidienne. Mais sur autoroute, le Tesla est très nettement plus rapide.
+Le Mercedes EQA plafonne à {kw:mercedes-eqa} kW en recharge rapide DC, un chiffre décevant pour un véhicule premium de ce prix. Le 10 à 80 % nécessite environ 32 minutes. Sur le même trajet Paris-Marseille, le EQA aura besoin de trois arrêts plus longs, ce qui allonge significativement le temps de voyage. Mercedes compense avec le service Mercedes me Charge, qui offre un accès à un large réseau de bornes publiques avec facturation unique. En AC, le EQA accepte jusqu'à 22 kW en option, un avantage pour la recharge quotidienne. Mais sur autoroute, le Tesla est très nettement plus rapide.
 
 ## Habitabilité et coffre
 
-Le Tesla Model Y domine en espace utile avec son coffre de 835 litres et son frunk de 114 litres. Le plancher de chargement plat et l'absence de seuil de chargement facilitent le transport d'objets volumineux. L'espace arrière est confortable pour trois adultes. L'intérieur minimaliste, centré sur l'écran de 15,4 pouces, libère un espace visuel qui agrandit la perception de l'habitacle. Les matériaux se sont améliorés avec le Juniper, même si la qualité reste un cran en dessous du Mercedes.
+Le Tesla Model Y domine en espace utile avec son coffre de {coffre:tesla-model-y} litres et son frunk de 114 litres. Le plancher de chargement plat et l'absence de seuil de chargement facilitent le transport d'objets volumineux. L'espace arrière est confortable pour trois adultes. L'intérieur minimaliste, centré sur l'écran de 15,4 pouces, libère un espace visuel qui agrandit la perception de l'habitacle. Les matériaux se sont améliorés avec le Juniper, même si la qualité reste un cran en dessous du Mercedes.
 
-Le Mercedes EQA propose un coffre de 340 litres, soit 514 litres de moins que le Tesla, une différence colossale. La banquette rabattue libère 1 320 litres. L'espace arrière est correct mais limité par le tunnel central résiduel. La compensation vient de la qualité de l'habitacle : cuir fin, matériaux moelleux, éclairage d'ambiance à 64 couleurs, système audio Burmester optionnel, sièges multicontours avec massage. Le EQA crée un cocon de raffinement qui fait oublier ses limitations volumétriques. L'écart de coffre est cependant trop important pour être ignoré par les familles.
+Le Mercedes EQA propose un coffre de {coffre:mercedes-eqa} litres, soit 514 litres de moins que le Tesla, une différence colossale. La banquette rabattue libère 1 320 litres. L'espace arrière est correct mais limité par le tunnel central résiduel. La compensation vient de la qualité de l'habitacle : cuir fin, matériaux moelleux, éclairage d'ambiance à 64 couleurs, système audio Burmester optionnel, sièges multicontours avec massage. Le EQA crée un cocon de raffinement qui fait oublier ses limitations volumétriques. L'écart de coffre est cependant trop important pour être ignoré par les familles.
 
 ## Technologie et connectivité
 
@@ -6130,19 +6136,19 @@ La BYD Seal Comfort débute à environ 37 990 euros, un tarif inférieur de 2 
 
 ## Autonomie et batterie
 
-La Tesla Model 3 Propulsion embarque une batterie LFP de 60 kWh pour une autonomie WLTP de 513 kilomètres. La version Grande Autonomie avec sa batterie NMC de 79 kWh atteint 678 kilomètres WLTP, un chiffre impressionnant. En conditions réelles, la Propulsion offre entre 400 et 460 kilomètres, et la Grande Autonomie entre 520 et 580 kilomètres. L'efficience énergétique remarquable de la Tesla, avec une consommation moyenne d'environ 14 kWh/100 km, explique ces performances exceptionnelles.
+La Tesla Model 3 Propulsion embarque une batterie LFP de {kwh:tesla-model-3} kWh pour une autonomie WLTP de 513 kilomètres. La version Grande Autonomie avec sa batterie NMC de 79 kWh atteint 678 kilomètres WLTP, un chiffre impressionnant. En conditions réelles, la Propulsion offre entre 400 et 460 kilomètres, et la Grande Autonomie entre 520 et 580 kilomètres. L'efficience énergétique remarquable de la Tesla, avec une consommation moyenne d'environ 14 kWh/100 km, explique ces performances exceptionnelles.
 
-La BYD Seal Comfort embarque la batterie Blade LFP de 61,4 kWh pour 510 kilomètres WLTP. La version Design avec 82,5 kWh atteint 570 kilomètres. En usage réel, comptez entre 390 et 450 kilomètres pour la version standard et entre 440 et 510 kilomètres pour la grande batterie. La consommation moyenne se situe autour de 16 kWh/100 km, légèrement supérieure à la Tesla. L'avantage en autonomie revient clairement à la Tesla Model 3, particulièrement en version Grande Autonomie où l'écart se creuse significativement.
+La BYD Seal Comfort embarque la batterie Blade LFP de 61,4 kWh pour 510 kilomètres WLTP. La version Design avec {kwh:byd-seal} kWh atteint 570 kilomètres. En usage réel, comptez entre 390 et 450 kilomètres pour la version standard et entre 440 et 510 kilomètres pour la grande batterie. La consommation moyenne se situe autour de 16 kWh/100 km, légèrement supérieure à la Tesla. L'avantage en autonomie revient clairement à la Tesla Model 3, particulièrement en version Grande Autonomie où l'écart se creuse significativement.
 
 ## Recharge et connectivité
 
 La Tesla Model 3 Highland accepte la charge rapide jusqu'à 170 kW en version Propulsion et 250 kW en version Grande Autonomie. L'accès au réseau Superchargeur Tesla, le plus dense et le plus fiable d'Europe, constitue un avantage considérable. Le passage de 10 à 80 % s'effectue en environ 25 minutes sur un Superchargeur V3. Le chargeur AC embarqué de 11 kW complète les options de recharge. La planification d'itinéraire intégrée au système de navigation gère automatiquement les arrêts Superchargeur.
 
-La BYD Seal accepte la charge rapide jusqu'à 150 kW en courant continu. Le passage de 30 à 80 % prend environ 26 minutes. Le chargeur AC embarqué de 11 kW est de série. La BYD Seal est compatible avec tous les réseaux de recharge européens mais ne bénéficie pas d'un réseau propriétaire comme Tesla. L'application BYD permet la gestion de charge à distance. L'avantage Tesla est net sur ce point, tant en puissance de charge maximale qu'en densité et fiabilité du réseau de recharge disponible.
+La BYD Seal accepte la charge rapide jusqu'à {kw:byd-seal} kW en courant continu. Le passage de 30 à 80 % prend environ 26 minutes. Le chargeur AC embarqué de 11 kW est de série. La BYD Seal est compatible avec tous les réseaux de recharge européens mais ne bénéficie pas d'un réseau propriétaire comme Tesla. L'application BYD permet la gestion de charge à distance. L'avantage Tesla est net sur ce point, tant en puissance de charge maximale qu'en densité et fiabilité du réseau de recharge disponible.
 
 ## Habitabilité et coffre
 
-La Tesla Model 3 offre un coffre arrière de 594 litres complété par un frunk de 88 litres, soit un volume total de 682 litres. L'espace arrière est correct pour deux adultes avec un plancher plat. L'intérieur Highland a été significativement amélioré avec de nouveaux matériaux, un éclairage d'ambiance et un écran arrière de 8 pouces pour les passagers. Le design reste minimaliste avec le célèbre écran central de 15,4 pouces qui regroupe toutes les commandes.
+La Tesla Model 3 offre un coffre arrière de 594 litres complété par un frunk de 88 litres, soit un volume total de {coffre:tesla-model-3} litres. L'espace arrière est correct pour deux adultes avec un plancher plat. L'intérieur Highland a été significativement amélioré avec de nouveaux matériaux, un éclairage d'ambiance et un écran arrière de 8 pouces pour les passagers. Le design reste minimaliste avec le célèbre écran central de 15,4 pouces qui regroupe toutes les commandes.
 
 La BYD Seal propose un coffre de 402 litres, nettement inférieur à la Tesla, avec un frunk de 53 litres. L'espace total de rangement est donc de 455 litres, un déficit de plus de 200 litres par rapport à la Tesla. En revanche, l'espace arrière est légèrement plus accueillant grâce à l'empattement plus long. L'habitacle est plus conventionnel avec un tableau de bord complet incluant un combiné d'instrumentation et un écran central rotatif de 15,6 pouces. La qualité des matériaux est bonne avec du cuir synthétique et des inserts soignés.
 
@@ -6189,7 +6195,7 @@ La Polestar 2 Standard Range Single Motor débute aux alentours de 47 990 euros
 
 ## Autonomie et batterie
 
-La Tesla Model 3 Propulsion avec sa batterie LFP de 60 kWh offre 513 kilomètres WLTP. La Grande Autonomie avec 79 kWh NMC atteint le chiffre impressionnant de 678 kilomètres. En conditions réelles, comptez entre 400 et 460 kilomètres pour la Propulsion et entre 520 et 580 kilomètres pour la Grande Autonomie. L'efficience de la Tesla, avec environ 14 kWh/100 km de moyenne, est tout simplement la meilleure du segment.
+La Tesla Model 3 Propulsion avec sa batterie LFP de {kwh:tesla-model-3} kWh offre 513 kilomètres WLTP. La Grande Autonomie avec 79 kWh NMC atteint le chiffre impressionnant de 678 kilomètres. En conditions réelles, comptez entre 400 et 460 kilomètres pour la Propulsion et entre 520 et 580 kilomètres pour la Grande Autonomie. L'efficience de la Tesla, avec environ 14 kWh/100 km de moyenne, est tout simplement la meilleure du segment.
 
 La Polestar 2 Standard Range embarque une batterie de 69 kWh pour 518 kilomètres WLTP. La Long Range avec 82 kWh atteint 592 kilomètres en propulsion. En usage réel, comptez entre 400 et 460 kilomètres pour la version Standard et entre 450 et 530 kilomètres pour la Long Range. La consommation moyenne se situe autour de 16 kWh/100 km. La Tesla conserve l'avantage en autonomie, particulièrement en version Grande Autonomie où l'écart est d'environ 80 kilomètres WLTP.
 
@@ -6201,9 +6207,9 @@ La Polestar 2 Long Range accepte la charge rapide jusqu'à 205 kW, un chiffre co
 
 ## Habitabilité et coffre
 
-La Tesla Model 3 offre un coffre arrière de 594 litres plus un frunk de 88 litres, soit 682 litres au total. L'espace arrière est correct avec un plancher plat. L'intérieur Highland a été considérablement amélioré avec de nouveaux matériaux, un éclairage d'ambiance et une meilleure insonorisation. L'écran central de 15,4 pouces reste le centre de commande unique du véhicule. L'écran arrière de 8 pouces pour les passagers est une nouveauté appréciée.
+La Tesla Model 3 offre un coffre arrière de 594 litres plus un frunk de 88 litres, soit {coffre:tesla-model-3} litres au total. L'espace arrière est correct avec un plancher plat. L'intérieur Highland a été considérablement amélioré avec de nouveaux matériaux, un éclairage d'ambiance et une meilleure insonorisation. L'écran central de 15,4 pouces reste le centre de commande unique du véhicule. L'écran arrière de 8 pouces pour les passagers est une nouveauté appréciée.
 
-La Polestar 2 dispose d'un coffre de 405 litres plus un frunk de 41 litres, soit 446 litres au total. L'écart de plus de 200 litres avec la Tesla est notable et peut être rédhibitoire pour les familles nombreuses. En revanche, la qualité perçue de l'habitacle Polestar est supérieure avec des matériaux durables Weave Tech ou cuir Nappa, un tableau de bord avec combiné d'instrumentation dédié et une ambiance plus chaleureuse. Le système Google Built-in avec Google Maps, Google Assistant et le Play Store est intégré nativement.
+La Polestar 2 dispose d'un coffre de {coffre:polestar-2} litres plus un frunk de 41 litres, soit 446 litres au total. L'écart de plus de 200 litres avec la Tesla est notable et peut être rédhibitoire pour les familles nombreuses. En revanche, la qualité perçue de l'habitacle Polestar est supérieure avec des matériaux durables Weave Tech ou cuir Nappa, un tableau de bord avec combiné d'instrumentation dédié et une ambiance plus chaleureuse. Le système Google Built-in avec Google Maps, Google Assistant et le Play Store est intégré nativement.
 
 ## Technologie et équipements
 
@@ -6222,231 +6228,6 @@ La Polestar 2 Long Range Single Motor développe 299 chevaux pour un 0 à 100 km
 La Tesla Model 3 et la Polestar 2 sont deux excellentes berlines électriques avec des qualités distinctes. La Tesla domine par son autonomie supérieure, son réseau Superchargeur inégalé, son coffre plus spacieux et son prix inférieur de 5 000 à 8 000 euros. C'est le choix rationnel et pragmatique pour la majorité des acheteurs de berlines électriques.
 
 La Polestar 2 séduit par sa qualité de fabrication supérieure, son design scandinave élégant, son système Google Built-in et son pack Performance pour les amateurs de conduite. Elle conviendra aux acheteurs qui privilégient le raffinement, la qualité des matériaux et une expérience de conduite plus émotionnelle. Le surcoût est significatif mais justifié par une approche premium plus affirmée. Si votre budget le permet et que l'autonomie maximale n'est pas votre priorité absolue, la Polestar 2 offre une alternative convaincante à l'omniprésente Tesla Model 3.`,
-  },
-{
-    slug: "bmw-i4-vs-mercedes-eqe",
-    modele1Slug: "bmw-i4",
-    modele2Slug: "mercedes-eqe",
-    titre: "BMW i4 vs Mercedes EQE",
-    h1: "BMW i4 vs Mercedes EQE : comparatif complet 2026",
-    metaDescription: "BMW i4 vs Mercedes EQE : deux berlines premium électriques face à face. Autonomie, performances, confort, prix. Notre verdict objectif.",
-    contenu: `<h2>Deux philosophies premium face à face</h2>
-<p>La BMW i4 et la Mercedes EQE représentent deux approches distinctes de la berline électrique premium allemande. D'un côté, BMW mise sur le dynamisme et le plaisir de conduite hérités de la Série 4, avec un gabarit contenu (4,78 m) et un caractère sportif affirmé. De l'autre, Mercedes privilégie le confort absolu et la technologie embarquée avec l'EQE, une berline de 4,95 m qui se positionne entre la Classe E et la Classe S dans la hiérarchie de la marque à l'étoile.</p>
-<p>Les deux véhicules partagent un positionnement tarifaire similaire (58 000 à 75 000 € selon les versions), mais s'adressent à des profils d'acheteurs différents. Le conducteur BMW recherche l'engagement et la précision de conduite ; le client Mercedes privilégie le raffinement, le silence et la sérénité à bord. Ce comparatif détaillé vous aidera à déterminer quelle berline correspond le mieux à vos attentes.</p>
-
-<h2>Design et habitabilité</h2>
-<p>La BMW i4 reprend la silhouette de la Série 4 Gran Coupé avec son profil de coupé 4 portes élégant. L'intérieur est typiquement BMW : orienté conducteur, avec le Curved Display (écran incurvé regroupant instrumentation 12,3" et central 14,9"), des matériaux de qualité (cuir, aluminium brossé) et une position de conduite basse et enveloppante. L'espace arrière est correct sans être généreux (la ligne de toit plongeante limite la garde au toit), et le coffre de 470 litres est pratique grâce à la banquette rabattable.</p>
-<p>La Mercedes EQE impressionne par son volume intérieur. Plus longue de 17 cm, elle offre un empattement de 3,12 m qui se traduit par un espace aux jambes arrière digne d'une limousine. L'habitacle est dominé par l'Hyperscreen optionnel (triple écran de 1,41 m de large traversant tout le tableau de bord), un spectacle technologique unique dans le segment. Les matériaux sont somptueux (bois véritable, cuir Nappa, éclairage d'ambiance 64 couleurs) et l'insonorisation est de référence absolue. Le coffre est plus modeste (430 litres) en raison de la forme aérodynamique de la poupe.</p>
-<p>Avantage design : question de goût. Avantage habitabilité : Mercedes EQE, nettement.</p>
-
-<h2>Motorisation et performances</h2>
-<p>La BMW i4 eDrive40 (version d'entrée) développe 340 ch et 430 Nm via un moteur arrière. Le 0 à 100 km/h est expédié en 5,7 secondes, un chrono plus que suffisant pour une berline de ce gabarit. La version M50 (544 ch, transmission intégrale) abat le 0-100 en 3,9 secondes avec une agilité remarquable grâce à son centre de gravité bas et sa répartition des masses 50/50.</p>
-<p>La Mercedes EQE 350+ développe 292 ch et 530 Nm (propulsion arrière). Le 0-100 est de 6,4 secondes, correct mais moins dynamique. La version AMG EQE 53 4MATIC+ pousse à 687 ch et 3,3 secondes au 0-100, mais à un prix dépassant les 130 000 €. En conduite normale, la Mercedes privilégie la douceur et la progressivité des accélérations plutôt que la brutalité.</p>
-<p>En dynamique de conduite, la BMW i4 est clairement supérieure : direction précise et communicative, châssis rigide sans être inconfortable, trains roulants parfaitement calibrés. La Mercedes EQE est plus ouatée, plus confortable sur mauvaise route, mais moins impliquante dans les virages. Avantage conduite : BMW i4. Avantage confort : Mercedes EQE.</p>
-
-<h2>Autonomie et recharge</h2>
-<p>La BMW i4 eDrive40 (83,9 kWh utile) affiche 590 km WLTP et environ 450-480 km réels sur route. La recharge rapide culmine à 205 kW permettant un 10-80 % en 31 minutes. La courbe de charge est excellente, restant au-dessus de 150 kW jusqu'à 50 % de SoC.</p>
-<p>La Mercedes EQE 350+ (90,6 kWh utile) revendique 625 km WLTP et environ 480-520 km réels. La recharge rapide atteint 170 kW avec un 10-80 % en 32 minutes. La courbe est légèrement moins agressive que celle de BMW mais la plus grande batterie compense.</p>
-<p>En consommation réelle, les deux se tiennent : 18-20 kWh/100 km sur route pour la BMW, 19-21 kWh/100 km pour la Mercedes (plus lourde et plus grande). Sur autoroute à 130 km/h, comptez 23-25 kWh/100 km pour les deux. Avantage léger : Mercedes pour l'autonomie brute, BMW pour la vitesse de recharge.</p>
-
-<h2>Technologie et équipements</h2>
-<p>La BMW i4 dispose du système iDrive 8.5, unanimement salué comme l'un des meilleurs de l'industrie : réactif, intuitif, compatible CarPlay/Android Auto sans fil, avec commande vocale performante et mises à jour OTA régulières. L'aide à la conduite Highway Assistant permet une conduite semi-autonome niveau 2+ sur autoroute.</p>
-<p>La Mercedes EQE propose le système MBUX avec l'Hyperscreen optionnel qui transforme le tableau de bord en écran géant. L'expérience est spectaculaire mais la complexité des menus peut dérouter. L'assistant de conduite DRIVE PILOT est disponible en option : c'est un système de niveau 3 homologué permettant une conduite autonome jusqu'à 60 km/h (le conducteur peut lâcher le volant et les yeux de la route dans les bouchons).</p>
-<p>Avantage technologie au quotidien : BMW (interface plus ergonomique). Avantage technologie de pointe : Mercedes (DRIVE PILOT niveau 3).</p>
-
-<h2>Confort et qualité de vie à bord</h2>
-<p>Le confort au quotidien est un domaine où ces deux berlines allemandes excellent, chacune à sa manière. La Mercedes EQE est tout simplement l'une des voitures les plus silencieuses jamais produites. L'isolation phonique est exceptionnelle : double vitrage sur toutes les vitres, joints de carrosserie multiples, et un travail acoustique méticuleux qui élimine pratiquement tous les bruits parasites. À 130 km/h sur autoroute, on peut converser à voix basse avec les passagers arrière. Les sièges multicontours avec massage et ventilation (disponibles en option) transforment les longs trajets en expérience spa. La suspension pneumatique AIRMATIC absorbe les imperfections avec une grâce qui rappelle les meilleures Classe S.</p>
-<p>La BMW i4, sans être inconfortable, adopte une philosophie différente. La suspension est plus ferme, plus connectée à la route, transmettant davantage d'informations au conducteur. C'est un choix délibéré qui renforce le dynamisme mais peut fatiguer sur de très longs trajets sur routes dégradées. L'insonorisation est bonne (double vitrage disponible en option) mais n'atteint pas le niveau quasi-irréel de la Mercedes. Les sièges sport sont bien dessinés avec un excellent maintien latéral, mais le confort moelleux des sièges Mercedes est supérieur pour les passagers qui préfèrent la détente à la conduite sportive.</p>
-
-<h2>Coût de possession et valeur résiduelle</h2>
-<p>Le coût total de possession sur cinq ans est un critère fondamental dans ce segment premium. La BMW i4 eDrive40, moins chère à l'achat de 8 450 euros, affiche aussi une consommation légèrement inférieure (18 à 20 kWh/100 km contre 19 à 21 kWh/100 km pour l'EQE). Sur 20 000 km annuels et cinq ans, cette différence de consommation représente environ 500 à 1 000 euros d'économie supplémentaire en faveur de BMW.</p>
-<p>L'entretien est comparable chez les deux constructeurs premium allemands, avec des tarifs horaires de main-d'oeuvre similaires. Les pneumatiques de l'EQE en 19 ou 20 pouces sont légèrement plus onéreux que ceux de l'i4 en 18 ou 19 pouces. L'assurance est plus chère pour l'EQE en raison de sa valeur supérieure et de sa catégorie de puissance. La valeur résiduelle est un facteur important : les deux marques conservent bien leur cote sur le marché premium, mais les BMW électriques ont historiquement subi une décote légèrement plus rapide que les Mercedes sur le segment des berlines. La garantie est de 2 ans chez les deux constructeurs, avec 8 ans pour la batterie.</p>
-
-<h2>Quel profil pour quel modèle ?</h2>
-<p>La BMW i4 est taillée pour le conducteur passionné qui refuse de sacrifier le plaisir de conduite en passant à l'électrique. Le cadre dynamique qui enchaîne les trajets urbains la semaine et les routes sinueuses le week-end trouvera dans l'i4 une compagne idéale. Son gabarit contenu (4,78 m) la rend maniable en ville, tandis que ses 590 km WLTP et sa recharge rapide à 205 kW la rendent viable pour les longs trajets. C'est aussi le choix le plus rationnel financièrement, avec un prix inférieur et une consommation moindre.</p>
-<p>La Mercedes EQE convient au conducteur qui considère sa voiture comme un salon roulant. Le chef d'entreprise qui passe trois heures par jour en voiture, le VTC haut de gamme, la famille aisée qui voyage fréquemment avec des passagers arrière exigeants : voilà le profil type de l'acheteur EQE. L'Hyperscreen, le silence de fonctionnement et l'espace arrière digne d'une limousine créent une expérience de voyage que la BMW ne peut égaler. Le surcoût de 8 450 euros se justifie par un confort de niveau supérieur et un prestige de marque accru.</p>
-
-<h2>FAQ</h2>
-<h3>La BMW i4 est-elle vraiment sportive ou est-ce du marketing ?</h3>
-<p>La BMW i4, en particulier en version M50 (544 ch), est une vraie sportive. La répartition des masses 50/50, la direction précise et communicative, et le châssis rigide sans être inconfortable créent des sensations de conduite authentiques. Même la version eDrive40 (340 ch) procure un plaisir réel grâce à la propulsion arrière et au couple instantané de 430 Nm. Ce n'est pas du marketing : c'est l'ADN BMW appliqué à l'électrique avec succès.</p>
-<h3>L'Hyperscreen de la Mercedes EQE vaut-il son prix ?</h3>
-<p>L'Hyperscreen est une option à environ 7 000 euros qui transforme radicalement l'ambiance intérieure. La triple dalle de 1,41 m de large est un spectacle visuel impressionnant. En termes de fonctionnalité, elle ajoute un écran dédié au passager avant qui peut naviguer sur internet, regarder des vidéos ou paramétrer la navigation pendant que le conducteur conduit. Si vous transportez souvent un passager avant, c'est un atout indéniable. Si vous conduisez souvent seul, l'investissement est plus discutable.</p>
-<h3>Quelle est la meilleure option pour un usage autoroutier fréquent ?</h3>
-<p>Pour un usage principalement autoroutier, la Mercedes EQE prend l'avantage grâce à son autonomie supérieure (625 km WLTP contre 590 km), son confort de suspension plus moelleux, son silence de fonctionnement exceptionnel et son système DRIVE PILOT de niveau 3 qui permet de relâcher l'attention dans les bouchons. La BMW i4 reste néanmoins très compétente sur autoroute, avec une stabilité à haute vitesse remarquable et une recharge rapide légèrement plus efficace.</p>
-<h3>Les deux modèles sont-ils éligibles à la prime coup de pouce CEE en France ?</h3>
-<p>Les deux véhicules sont fabriqués en Europe (Allemagne), ce qui leur assure un score environnemental favorable. Cependant, leur prix élevé (supérieur à ${eur(COUP_DE_POUCE.prixMaxTTC)}) les exclut de la prime coup de pouce CEE. Vérifiez les conditions actuelles avant l'achat, car les plafonds de prix évoluent régulièrement.</p>
-
-<h2>Prix et verdict</h2>
-<p>BMW i4 eDrive40 : à partir de 58 600 €. Mercedes EQE 350+ : à partir de 67 050 €. L'écart de 8 450 € en faveur de BMW se réduit à options équivalentes (l'EQE est mieux équipée de série), mais la BMW reste moins chère à finitions comparables.</p>
-<p>Notre verdict : la BMW i4 est la meilleure berline électrique pour les conducteurs passionnés qui veulent retrouver le plaisir BMW dans un package zéro émission. La Mercedes EQE est le choix des grands rouleurs qui privilégient le confort absolu, le silence et l'espace arrière pour les passagers. Deux excellentes voitures, deux philosophies. Le bon choix dépend uniquement de vos priorités personnelles.</p>`,
-  },
-  {
-    slug: "nio-et5-vs-tesla-model-3",
-    modele1Slug: "nio-et5",
-    modele2Slug: "tesla-model-3",
-    titre: "NIO ET5 vs Tesla Model 3",
-    h1: "NIO ET5 vs Tesla Model 3 : comparatif complet 2026",
-    metaDescription: "NIO ET5 vs Tesla Model 3 : la berline chinoise premium défie la référence américaine. Design, autonomie, échange de batteries, prix. Verdict.",
-    contenu: `<h2>Le défi chinois à la référence mondiale</h2>
-<p>La NIO ET5 représente l'assaut le plus ambitieux d'un constructeur chinois premium sur le segment dominé par Tesla depuis 2018. Avec un design sophistiqué, un intérieur luxueux, et surtout son système unique d'échange de batteries (Battery Swap) permettant de « recharger » en 3 minutes, NIO propose une alternative crédible à la Tesla Model 3. Mais le challenger chinois a-t-il les arguments pour détrôner le roi ?</p>
-<p>Les deux berlines se positionnent sur le même créneau : environ 4,75 m de long, propulsion ou transmission intégrale, et un prix de 42 000 à 55 000 € selon les versions. Cependant, leurs approches diffèrent radicalement sur plusieurs points clés, notamment le modèle économique (propriété vs location de batterie chez NIO) et l'écosystème de services.</p>
-
-<h2>Design et habitabilité</h2>
-<p>La NIO ET5 séduit par un design européen raffiné. Beaucoup de critiques ont noté sa ressemblance avec certaines lignes Audi/BMW, ce qui est un compliment dans ce segment. La face avant arbore le bandeau lumineux signature NIO et des proportions élégantes. L'intérieur est un cran au-dessus de Tesla en termes de matériaux : cuir Nappa de série, boiseries véritables, éclairage d'ambiance, et un écran AMOLED de 12,8 pouces en position centrale accompagné d'un bandeau numérique de 10,2 pouces devant le conducteur.</p>
-<p>L'habitabilité est comparable entre les deux : empattement similaire (2,89 m pour NIO vs 2,88 m pour Tesla), espace arrière correct sans être généreux, coffre de 386 litres pour la NIO (réduit par le plancher surélevé pour la batterie échangeable) contre 561 litres pour la Tesla. L'avantage coffre est net pour Tesla.</p>
-<p>La Tesla Model 3 « Highland » (restylée 2024) a modernisé son intérieur avec de nouveaux matériaux, un écran arrière de 8 pouces, et des clignotants intégrés au bandeau lumineux. Le design reste plus minimaliste, certains diront épuré, d'autres austère. L'ergonomie tout-écran sans bouton physique divise toujours.</p>
-
-<h2>Motorisation et autonomie</h2>
-<p>La NIO ET5 est proposée en deux configurations : propulsion arrière (360 ch) et intégrale bimotor (490 ch). Avec la batterie 75 kWh standard, l'autonomie atteint 450 km WLTP ; avec la batterie 100 kWh (en option ou via le système d'échange), elle grimpe à 580 km WLTP. Le 0-100 est de 5,9 secondes en propulsion et 4,3 secondes en intégrale.</p>
-<p>La Tesla Model 3 Propulsion (283 ch, 60 kWh) affiche 513 km WLTP et un 0-100 en 6,1 secondes. La Model 3 Grande Autonomie (intégrale, 82 kWh) pousse à 678 km WLTP et 4,4 secondes au 0-100. La version Performance (460 ch) abat le 0-100 en 3,1 secondes.</p>
-<p>En autonomie pure, Tesla domine nettement grâce à son efficience exceptionnelle (14,5 kWh/100 km pour la Propulsion sur cycle mixte, contre 17-18 kWh/100 km pour la NIO). La Model 3 Grande Autonomie offre 130 km d'autonomie de plus que la NIO 100 kWh pour un prix similaire.</p>
-
-<h2>Le Battery Swap NIO : révolution ou gadget ?</h2>
-<p>Le système d'échange de batteries NIO est unique dans l'industrie. Au lieu de recharger votre batterie, vous vous rendez dans une station NIO Power Swap où un robot extrait votre batterie déchargée et installe une batterie pleine en 3 minutes. L'expérience est plus rapide que faire le plein d'essence.</p>
-<p>En pratique en Europe (et en France), le réseau de stations d'échange NIO est encore embryonnaire : une vingtaine de stations en France fin 2026, principalement sur les axes Paris-Lyon et Paris-Lille. C'est insuffisant pour en dépendre au quotidien. Le système est un complément à la recharge classique (la NIO ET5 accepte la recharge rapide DC jusqu'à 130 kW), pas un remplacement.</p>
-<p>Autre particularité : NIO propose un modèle « Battery as a Service » (BaaS) où vous n'achetez pas la batterie. Le véhicule est vendu 12 000 à 20 000 € moins cher, et vous payez un abonnement mensuel (145 à 289 €/mois) pour la location de la batterie. Intéressant pour réduire la mise initiale, mais coûteux sur la durée (10 000 à 17 000 € sur 5 ans d'abonnement).</p>
-<p>Tesla n'a rien d'équivalent mais compense par le réseau Supercharger le plus dense et le plus fiable d'Europe (15 000+ bornes), avec des vitesses de recharge de 10-80 % en 15-25 minutes selon le modèle et la version V3/V4 du Supercharger.</p>
-
-<h2>Technologie et connectivité</h2>
-<p>La NIO ET5 intègre NOMI, un assistant vocal incarné par un petit robot expressif sur le tableau de bord, une touche de personnalité unique. Le système NAD (NIO Autonomous Driving) propose une conduite semi-autonome avec lidar intégré (capteur plus précis que les caméras seules de Tesla). L'infodivertissement est complet et réactif, avec un système audio Dolby Atmos de 23 haut-parleurs en option.</p>
-<p>Tesla répond avec l'Autopilot de série et le Full Self-Driving (FSD) en option (payant, pas encore disponible en Europe dans sa version complète). L'écosystème Tesla (application, intégration domotique, mises à jour OTA fréquentes ajoutant des fonctionnalités) reste une référence dans l'industrie. Pas de CarPlay/Android Auto, un reproche récurrent.</p>
-
-<h2>Confort et vie à bord</h2>
-<p>L'habitacle de la NIO ET5 est conçu pour offrir une expérience premium au quotidien. Les sièges en cuir Nappa sont chauffants, ventilés et dotés de fonctions massage sur les versions hautes. L'insonorisation est soignée, avec un double vitrage et des joints de portière épais qui filtrent efficacement les bruits extérieurs. Le système audio Dolby Atmos à 23 haut-parleurs (en option) propose une qualité sonore exceptionnelle qui rivalise avec les meilleures installations de l'industrie. L'éclairage d'ambiance à 256 couleurs personnalisable crée une atmosphère chaleureuse et intimiste, adaptable à l'humeur du moment.</p>
-<p>La Tesla Model 3 Highland a significativement amélioré le confort intérieur par rapport aux versions précédentes. Les nouveaux sièges sont mieux rembourrés et offrent un meilleur maintien latéral. L'insonorisation a été renforcée, même si elle reste un cran en dessous de la NIO. Le système audio de série est excellent (14 haut-parleurs), et l'écran arrière de 8 pouces permet aux passagers de contrôler la climatisation et de visionner du contenu en streaming. Cependant, l'absence de combiné d'instrumentation devant le conducteur (toutes les informations sont sur l'écran central de 15,4 pouces) continue de diviser les opinions. En termes de pur confort et de raffinement intérieur, la NIO prend clairement l'avantage.</p>
-
-<h2>Coût de possession et réseau après-vente</h2>
-<p>Le coût total de possession est un facteur déterminant dans le choix entre ces deux berlines. La Tesla Model 3 bénéficie de coûts d'entretien parmi les plus bas du marché grâce à un réseau de service Tesla dédié avec des tarifs transparents et une application mobile qui permet de planifier les interventions. Les pièces détachées sont disponibles rapidement, et le réseau de Mobile Service (techniciens se déplaçant à domicile) est un atout considérable. La valeur résiduelle de la Tesla Model 3 est l'une des meilleures du marché électrique, les Superchargeurs et la réputation de la marque soutenant la cote sur le marché de l'occasion.</p>
-<p>La NIO ET5 pose davantage de questions en matière de coût de possession à long terme. Le réseau de service après-vente NIO en France est encore limité à quelques centres dans les grandes villes. En cas de panne dans une zone rurale, le délai de prise en charge peut être significativement plus long qu'avec Tesla. Le modèle BaaS (location de batterie) présente un avantage en termes de coût initial, mais le cumul des mensualités sur 5 à 7 ans dépasse largement le prix d'achat de la batterie. La valeur résiduelle de la NIO est incertaine, la marque n'ayant pas encore l'historique suffisant en Europe pour établir une cote fiable. L'assurance est comparable entre les deux modèles, les deux étant classés dans des catégories de puissance similaires.</p>
-
-<h2>Cas d'usage : pour quel profil de conducteur ?</h2>
-<p>La Tesla Model 3 convient à un spectre très large de conducteurs. Le jeune cadre qui effectue 30 000 km par an appréciera son efficience record et le réseau Superchargeur. La famille qui part en vacances profitera du coffre de 561 litres et de la planification d'itinéraire automatique. Le technophile sera comblé par les mises à jour régulières qui ajoutent de nouvelles fonctionnalités. Et le conducteur soucieux de son budget sera rassuré par les faibles coûts d'entretien et la bonne valeur résiduelle.</p>
-<p>La NIO ET5 s'adresse à un profil plus spécifique : l'acheteur premium qui recherche le raffinement intérieur, l'originalité et qui est prêt à accepter les inconvénients d'une marque jeune en Europe. Les early adopters, les passionnés de technologie chinoise et les conducteurs qui souhaitent se démarquer de la masse des Tesla trouveront dans la NIO une proposition différenciante et attachante. La proximité d'une station Battery Swap est un plus indéniable, mais elle ne doit pas être le critère principal tant que le réseau reste limité.</p>
-
-<h2>FAQ</h2>
-<h3>Le Battery Swap NIO est-il vraiment utilisable au quotidien en France ?</h3>
-<p>En 2026, le réseau compte une vingtaine de stations en France, principalement sur les grands axes. Pour un usage quotidien, il est plus réaliste de compter sur la recharge classique (domicile, travail, bornes publiques) et de considérer le Battery Swap comme un bonus occasionnel lors de longs trajets sur les axes équipés. Le réseau est en expansion, mais il faudra encore plusieurs années avant qu'il ne rivalise avec le maillage des Superchargeurs Tesla.</p>
-<h3>La Tesla Model 3 est-elle plus fiable que la NIO ET5 ?</h3>
-<p>Tesla bénéficie d'un historique de fiabilité plus long et documenté, avec des millions de Model 3 en circulation dans le monde. Les problèmes de jeunesse (qualité de peinture, ajustements de carrosserie) sont largement résolus sur la version Highland. La NIO ET5 a des retours positifs en Chine mais son historique européen est encore trop court pour tirer des conclusions définitives. La mécanique électrique (moteur, batterie) est réputée fiable chez les deux constructeurs.</p>
-<h3>Le modèle BaaS de NIO est-il financièrement intéressant ?</h3>
-<p>Le BaaS (Battery as a Service) réduit le coût d'achat de 12 000 à 20 000 euros, mais l'abonnement mensuel de 145 à 289 euros s'accumule rapidement. Sur 5 ans, vous aurez payé entre 8 700 et 17 340 euros de location, soit un coût total proche ou supérieur à l'achat de la batterie. Le BaaS est intéressant si vous prévoyez de garder le véhicule moins de 3 ans, ou si vous souhaitez pouvoir changer de capacité de batterie au fil du temps (passer de 75 à 100 kWh selon vos besoins).</p>
-
-<h2>Prix et verdict</h2>
-<p>NIO ET5 75 kWh : 47 500 € (ou 35 500 € + 145 €/mois en BaaS). Tesla Model 3 Propulsion : 40 990 €. Tesla Model 3 Grande Autonomie : 50 990 €.</p>
-<p>Notre verdict : la Tesla Model 3 reste la référence du segment par son efficience, son réseau de recharge et sa valeur résiduelle prouvée. La NIO ET5 est une alternative séduisante pour les acheteurs qui privilégient le raffinement intérieur et l'originalité du Battery Swap, mais son réseau limité et l'incertitude sur la pérennité de NIO en Europe représentent un risque. Choix rationnel : Tesla. Choix émotionnel et premium : NIO.</p>`,
-  },
-  {
-    slug: "nio-et5-vs-bmw-i4",
-    modele1Slug: "nio-et5",
-    modele2Slug: "bmw-i4",
-    titre: "NIO ET5 vs BMW i4",
-    h1: "NIO ET5 vs BMW i4 : comparatif complet 2026",
-    metaDescription: "NIO ET5 vs BMW i4 : la berline chinoise premium face à la sportive bavaroise électrique. Dynamisme, luxe, autonomie et technologies comparés.",
-    contenu: `<h2>Premium chinois contre premium allemand établi</h2>
-<p>La confrontation entre NIO ET5 et BMW i4 illustre parfaitement le bouleversement en cours dans l'industrie automobile : un nouveau venu chinois ambitieux vient défier un constructeur premium centenaire sur son propre terrain. NIO se positionne explicitement comme le « BMW chinois », avec un prix similaire, un positionnement premium assumé, et une approche technologique audacieuse. BMW répond avec l'i4, qui combine l'expertise dynamique bavaroise historique avec une motorisation électrique performante.</p>
-<p>Les deux véhicules ciblent le même acheteur : un conducteur aisé qui veut une berline électrique alliant prestations premium, performance et technologie de pointe. Mais leurs forces respectives sont diamétralement opposées : NIO mise sur le luxe intérieur et l'innovation de services, BMW sur le plaisir de conduite et la confiance d'une marque établie.</p>
-
-<h2>Design et qualité perçue</h2>
-<p>La NIO ET5 adopte un design fluide et moderne, avec des lignes tendues et un profil de coupé fastback très réussi. Sa face avant distinctive avec le bandeau lumineux et le capot plongeant lui confère une identité forte. L'intérieur est l'un des plus qualitatifs du marché chinois : cuir Nappa souple, bois véritable d'origine durable, assemblage soigné, et une ambiance feutrée avec l'éclairage d'ambiance 256 couleurs. Le petit robot NOMI sur le tableau de bord ajoute une touche de personnalité unique.</p>
-<p>La BMW i4 Gran Coupé joue la carte du dynamisme avec son profil coupé 4 portes allongé, ses hanches marquées et sa calandre controversée mais reconnaissable. L'intérieur est typiquement BMW : sobre, fonctionnel, orienté conducteur. Le Curved Display est magnifique, les matériaux sont irréprochables (c'est BMW), et l'ergonomie mixte écran + boutons physiques (iDrive, raccourcis) reste une référence de praticité au quotidien.</p>
-<p>Question de préférence : NIO pour l'opulence et l'originalité, BMW pour la sobriété allemande et l'ergonomie éprouvée.</p>
-
-<h2>Conduite et dynamisme</h2>
-<p>C'est ici que BMW creuse l'écart de manière significative. L'i4 eDrive40 (340 ch, propulsion) offre un équilibre châssis-direction-amortissement qui rappelle les meilleures BMW thermiques. La direction est précise et remonte de l'information, le train arrière est joueur sans être piégeux, et le freinage (par récupération ou mécanique) est dosable avec une grande précision. En mode Sport, l'i4 est une vraie sportive qui fait oublier ses 2 125 kg.</p>
-<p>La NIO ET5 en bimotor (490 ch) est objectivement plus puissante, mais son comportement est plus neutre, plus confortable, moins engageant. La suspension est calibrée pour le confort plutôt que le sport, la direction est légère et peu communicative, et le poids de 2 140 kg (version 100 kWh) se fait davantage sentir dans les enchaînements de virages. C'est une excellente routière, confortable et rapide en ligne droite, mais pas une voiture de conducteur au sens BMW du terme.</p>
-<p>Pour les amateurs de conduite, le verdict est sans appel : BMW i4. Pour ceux qui privilégient le confort de roulage et la douceur, la NIO ET5 est parfaitement satisfaisante.</p>
-
-<h2>Autonomie et infrastructure de recharge</h2>
-<p>NIO ET5 75 kWh : 450 km WLTP, environ 350-380 km réels. NIO ET5 100 kWh : 580 km WLTP, environ 460-500 km réels. Recharge rapide DC : 130 kW max, 10-80 % en environ 40 minutes. Battery Swap : 3 minutes (quand disponible).</p>
-<p>BMW i4 eDrive40 : 590 km WLTP, environ 450-480 km réels. Recharge rapide DC : 205 kW max, 10-80 % en 31 minutes. Pas de Battery Swap mais réseau de bornes dense et compatible avec tous les opérateurs.</p>
-<p>BMW prend l'avantage sur deux tableaux : l'efficience (16,5 kWh/100 km réels vs 18,5 pour NIO) et la vitesse de recharge DC (205 vs 130 kW). Sur un Paris-Lyon, la BMW nécessitera un arrêt de 20 minutes, la NIO deux arrêts de 25 minutes (sauf station Battery Swap sur le trajet). L'infrastructure de recharge est universelle pour BMW ; NIO dépend de ses propres stations pour le Battery Swap, complété par les bornes publiques classiques pour la charge DC.</p>
-
-<h2>Technologie et services</h2>
-<p>NIO innove avec son écosystème de services : les NIO Houses (lounges premium dans les grandes villes), l'assistant NOMI (IA conversationnelle incarnée), le Battery Swap, le système de conduite autonome NAD avec lidar, et l'application communautaire NIO. L'expérience de marque est pensée comme un club exclusif avec événements et communauté.</p>
-<p>BMW propose un écosystème plus classique mais éprouvé : iDrive 8.5 (le meilleur infotainment du marché selon de nombreux tests), ConnectedDrive avec services connectés, mises à jour OTA, application My BMW complète, et un réseau de 4 000 concessionnaires en Europe pour le SAV. La fiabilité de l'infrastructure BMW est un argument de poids face à l'incertitude NIO.</p>
-<p>Le risque NIO est réel : la marque n'est présente en Europe que depuis 2022, son réseau de SAV est limité (quelques dizaines de points en France), et sa santé financière fait l'objet de spéculations régulières. Un acheteur BMW sait que sa marque sera là dans 10 ans ; un acheteur NIO fait un pari sur l'avenir.</p>
-
-<h2>Confort et qualité perçue au quotidien</h2>
-<p>La NIO ET5 offre un niveau de confort intérieur remarquable pour son prix. Les sièges en cuir Nappa sont chauffants, ventilés et dotés de fonctions massage sur les versions supérieures. L'éclairage d'ambiance à 256 couleurs personnalisable crée une atmosphère intimiste et chaleureuse. Le système audio Dolby Atmos à 23 haut-parleurs (en option) est l'un des meilleurs du marché, avec une spatialisation sonore qui transforme l'habitacle en salle de concert privée. L'insonorisation est soignée grâce au double vitrage et aux joints de portière épais, offrant un silence de fonctionnement qui se rapproche des standards des berlines premium européennes.</p>
-<p>La BMW i4 adopte une approche plus sobre mais tout aussi qualitative. L'intérieur est classiquement BMW : cuir de qualité, aluminium brossé, assemblage irréprochable. Le Curved Display (écran incurvé associant instrumentation de 12,3 pouces et central de 14,9 pouces) est l'un des plus réussis de l'industrie, offrant une lecture claire des informations dans toutes les conditions de luminosité. Le confort de siège est excellent, avec un maintien latéral prononcé sur les sièges sport qui convient parfaitement à la vocation dynamique du véhicule. L'insonorisation est de bon niveau, même si la NIO pousse le curseur un peu plus loin dans le raffinement acoustique. Au quotidien, la BMW offre une ergonomie supérieure grâce à la molette iDrive physique qui permet de naviguer dans les menus sans quitter les yeux de la route.</p>
-
-<h2>Coût total de possession sur cinq ans</h2>
-<p>L'analyse du coût total de possession (TCO) est essentielle pour comparer ces deux berlines premium dont l'écart de prix initial est de 11 100 euros. En consommation d'énergie, la BMW i4 est plus efficiente : 16,5 kWh/100 km réels contre 18,5 kWh/100 km pour la NIO ET5. Sur 20 000 km annuels et cinq ans, cette différence représente environ 2 000 à 3 000 euros d'économie en faveur de BMW.</p>
-<p>L'entretien chez BMW est plus onéreux que chez NIO (tarifs horaires de main-d'oeuvre premium), mais le réseau est incomparablement plus dense et les pièces sont disponibles immédiatement. La NIO, avec son réseau limité, peut imposer des délais de réparation frustrants en cas de problème. La valeur résiduelle est un paramètre crucial : la BMW i4 conserve environ 55 à 60 pour cent de sa valeur après trois ans, tandis que la NIO ET5, en tant que marque encore peu connue du grand public français, risque une décote plus rapide de l'ordre de 40 à 45 pour cent sur la même période.</p>
-<p>En additionnant prix d'achat, consommation, entretien, assurance et décote, le TCO sur cinq ans tend à se rapprocher entre les deux véhicules, réduisant l'avantage prix initial de NIO. La BMW reste le choix financièrement le plus prévisible, tandis que la NIO est un pari qui peut se révéler excellent si la marque s'installe durablement en Europe.</p>
-
-<h2>Cas d'usage et profil d'acheteur</h2>
-<p>La BMW i4 s'adresse au conducteur passionné qui ne veut pas faire de compromis entre plaisir de conduite et mobilité électrique. Le cadre supérieur qui enchaîne rendez-vous professionnels et routes sinueuses le week-end trouvera dans l'i4 la berline idéale. Son réseau de concessionnaires omniprésent, sa valeur résiduelle prouvée et sa réputation solide en font le choix le plus sûr pour un achat premium électrique. Les conducteurs qui attachent de l'importance à l'image de marque et à la reconnaissance sociale seront servis par le blason BMW.</p>
-<p>La NIO ET5 convient à un profil d'acheteur différent : le technophile curieux qui aime explorer de nouvelles marques, qui est séduit par le concept de Battery Swap et qui valorise le luxe intérieur au-dessus du dynamisme de conduite. Les early adopters, les passionnés d'innovation automobile et les conducteurs qui souhaitent afficher leur différence trouveront dans la NIO une proposition unique et attachante. La communauté NIO et l'expérience des NIO Houses ajoutent une dimension sociale et événementielle qui n'a pas d'équivalent chez BMW.</p>
-
-<h2>FAQ</h2>
-<h3>La NIO ET5 est-elle disponible dans toute la France ?</h3>
-<p>NIO est présent dans les principales métropoles françaises (Paris, Lyon, Marseille, Bordeaux) avec des centres de service et des NIO Houses. Cependant, la couverture reste limitée dans les villes moyennes et les zones rurales. Les réparations spécifiques peuvent nécessiter le transport du véhicule vers un centre agréé, avec des délais pouvant atteindre plusieurs semaines pour les interventions complexes.</p>
-<h3>La BMW i4 M50 est-elle une vraie sportive ?</h3>
-<p>Oui. Avec 544 chevaux, un 0-100 en 3,9 secondes et un châssis spécifiquement calibré pour la performance, la BMW i4 M50 est une authentique sportive qui rivalise avec des voitures thermiques bien plus chères. La répartition des masses 50/50, la direction précise et le différentiel arrière sport créent une expérience de conduite réellement enthousiasmante. C'est l'une des meilleures berlines sportives électriques du marché, toutes catégories confondues.</p>
-<h3>Le Battery Swap NIO est-il disponible pour l'ET5 en France ?</h3>
-<p>Oui, le Battery Swap est compatible avec tous les modèles NIO, y compris l'ET5. En France, le réseau compte environ 20 stations principalement situées sur les axes autoroutiers majeurs. L'échange de batterie prend environ 3 minutes et est inclus dans certains forfaits d'abonnement NIO. Cependant, pour un usage quotidien, la recharge classique reste le mode principal d'alimentation en raison de la faible densité de stations.</p>
-
-<h2>Prix et verdict final</h2>
-<p>NIO ET5 75 kWh : 47 500 € (ou 35 500 € + 145 €/mois en BaaS). BMW i4 eDrive40 : 58 600 €. L'écart de 11 100 € est conséquent en faveur de NIO, qui offre un intérieur plus luxueux pour moins cher.</p>
-<p>Cependant, la valeur résiduelle probable (BMW conservera mieux sa cote), le réseau SAV (4 000 points BMW vs quelques dizaines NIO), et la vitesse de recharge supérieure réduisent cet écart en TCO sur 5 ans. Notre verdict : BMW i4 pour la sérénité, le dynamisme et la valeur sûre. NIO ET5 pour ceux qui veulent être pionniers, apprécient le luxe intérieur, et acceptent le risque d'une marque jeune en échange d'un prix d'entrée attractif.</p>`,
-  },
-  {
-    slug: "volkswagen-id7-vs-polestar-2",
-    modele1Slug: "volkswagen-id7",
-    modele2Slug: "polestar-2",
-    titre: "Volkswagen ID.7 vs Polestar 2",
-    h1: "Volkswagen ID.7 vs Polestar 2 : comparatif complet 2026",
-    metaDescription: "VW ID.7 vs Polestar 2 : deux berlines électriques entre 48 000 et 55 000 €. Confort, autonomie, design scandinave vs allemand. Comparatif.",
-    contenu: `<h2>Deux berlines électriques aux philosophies distinctes</h2>
-<p>La Volkswagen ID.7 et la Polestar 2 s'affrontent sur le créneau des berlines électriques familiales premium accessibles, entre 48 000 et 55 000 €. Mais au-delà du positionnement tarifaire commun, ces deux véhicules incarnent des visions très différentes de l'automobile électrique. Volkswagen applique sa recette éprouvée (confort, espace, polyvalence) dans un format de grande berline familiale (4,96 m). Polestar, la marque performance de Volvo, propose une berline plus compacte (4,61 m) au caractère plus sportif et au design scandinave minimaliste.</p>
-<p>L'acheteur type de l'ID.7 est un père ou une mère de famille qui remplace une Passat ou une Skoda Superb et veut retrouver le même espace et le même confort en électrique. L'acheteur Polestar 2 est plus jeune, plus attiré par le design et la technologie, moins focalisé sur l'espace mais plus sensible au dynamisme et à l'image.</p>
-
-<h2>Design et espace intérieur</h2>
-<p>La Volkswagen ID.7 impressionne par ses dimensions : avec 4,96 m de long et un empattement de 2,97 m, c'est l'une des berlines les plus spacieuses de sa catégorie. L'espace arrière est royal (garde au toit et espace aux genoux dignes d'une Classe E), le coffre est immense (532 litres, extensible à 1 586 litres banquette rabattue), et la position de conduite haute offre une bonne visibilité. Le design est fluide et consensuel, typiquement Volkswagen. Il ne choquera personne mais ne fera battre aucun cœur.</p>
-<p>La Polestar 2 joue une partition opposée : compacte, ramassée, avec un design musclé aux lignes tendues hérité du concept-car éponyme. L'intérieur est un modèle de minimalisme scandinave : matériaux durables (options vegan avec tissu WeaveTech), interface Google Built-in épurée, et une ambiance qui rappelle un loft scandinave plutôt qu'un salon allemand. L'espace est correct pour quatre adultes mais le coffre (405 litres) et l'espace arrière sont inférieurs à l'ID.7. Choix familles nombreuses : ID.7. Choix design : Polestar 2.</p>
-
-<h2>Motorisation et conduite</h2>
-<p>La Volkswagen ID.7 Pro (286 ch, propulsion, 77 kWh net) est calibrée pour la sérénité : accélérations franches mais non brutales (6,5 s au 0-100), direction légère, suspension confortable absorbant bien les routes dégradées. La version GTX (340 ch, intégrale) ajoute du dynamisme mais l'ADN reste confortable. L'ID.7 est une routière née pour les longs trajets : stable à haute vitesse, silencieuse, reposante.</p>
-<p>La Polestar 2 Long Range Single Motor (299 ch, propulsion, 82 kWh) est plus vive : direction plus directe et plus lourde, châssis plus rigide hérité de l'expertise Volvo/Lotus, et un caractère plus nerveux qui récompense une conduite engagée. La version Long Range Dual Motor (408 ch, intégrale, 4,2 s au 0-100) transforme la berline en sportive crédible. Le pack Performance avec amortisseurs Öhlins (option) en fait un jouet pour passionnés.</p>
-<p>En résumé : l'ID.7 détend, la Polestar 2 stimule. Deux expériences valables mais fondamentalement différentes.</p>
-
-<h2>Autonomie et recharge</h2>
-<p>L'ID.7 Pro affiche une autonomie spectaculaire de 621 km WLTP (environ 500-520 km réels sur route), grâce à une aérodynamique soignée (Cx 0,23, record de la catégorie) et un groupe motopropulseur très efficient. La recharge rapide grimpe à 175 kW (10-80 % en 28 minutes), et VW a enfin optimisé la courbe de charge qui était critiquée sur les anciens modèles ID.</p>
-<p>La Polestar 2 Long Range affiche 551 km WLTP (environ 430-460 km réels). La recharge rapide atteint 205 kW en pic mais maintient une moyenne effective légèrement inférieure à VW sur l'ensemble du cycle 10-80 % (environ 33 minutes). La consommation est plus élevée (16,5-18 kWh/100 km vs 15-16 pour l'ID.7) en raison d'un Cx supérieur et d'un poids bien géré mais avec des pneumatiques plus larges.</p>
-<p>Pour les grands rouleurs et les voyages, l'ID.7 est nettement supérieure avec ses 100+ km d'autonomie supplémentaire et son efficience record. Pour un usage majoritairement urbain/périurbain avec des trajets de 200-300 km, les deux conviennent parfaitement.</p>
-
-<h2>Technologie et infotainment</h2>
-<p>La Polestar 2 se distingue par son système Google Built-in, le premier véhicule au monde à intégrer nativement Google Maps, Google Assistant et le Google Play Store. L'interface est ultraréactive (processeur Snapdragon), la navigation avec planificateur de recharge est excellente, et l'accès au Play Store permet d'installer des applications tierces. C'est le meilleur système d'infodivertissement du segment en termes de réactivité et de modernité.</p>
-<p>La Volkswagen ID.7 propose la dernière version de l'ID. Software (version 4.0 en 2025), enfin mature après des débuts catastrophiques en 2021-2022. L'écran de 15 pouces est réactif, la navigation avec planificateur de recharge fonctionne correctement, et l'intégration smartphone est complète (CarPlay/Android Auto sans fil). Les commandes tactiles de climatisation restent critiquées (pas de boutons physiques), mais l'ergonomie générale s'est nettement améliorée.</p>
-<p>Avantage Polestar sur la réactivité et la modernité du système. Avantage VW sur la taille de l'écran et la compatibilité CarPlay native.</p>
-
-<h2>Confort de conduite et vie à bord</h2>
-<p>Le confort de roulage est un domaine où l'ID.7 excelle de manière remarquable. Volkswagen a soigné l'insonorisation avec un double vitrage sur les vitres latérales avant, des joints de portière épais et un plancher de batterie qui fait office de bouclier acoustique naturel. Le résultat est un niveau de silence à bord digne d'une berline premium, même à 130 km/h sur autoroute. La suspension, qu'elle soit à ressorts classiques ou pneumatique adaptative DCC Pro (en option), absorbe les irrégularités avec une aisance qui rappelle les meilleures berlines routières. Le siège conducteur ergoActive (disponible en option) avec réglages pneumatiques et fonction massage complète l'expérience sur les longs trajets.</p>
-<p>La Polestar 2 offre un confort de suspension correct dans sa configuration standard, mais qui se dégrade sensiblement avec le pack Performance et ses amortisseurs Öhlins réglables manuellement (calibrés fermes par défaut). L'insonorisation est bonne sans atteindre le niveau de l'ID.7, avec quelques bruits aérodynamiques perceptibles aux vitesses autoroutières. Les sièges en tissu WeaveTech (option vegan) sont bien sculptés et offrent un bon maintien latéral, mais le confort moelleux des sièges ID.7 est supérieur sur les trajets de plus de deux heures. La climatisation à pompe à chaleur est disponible sur les deux véhicules, optimisant l'autonomie en hiver tout en maintenant un confort thermique optimal.</p>
-
-<h2>Coût de possession et valeur résiduelle</h2>
-<p>Le coût total de possession sur cinq ans mérite une analyse approfondie. La Polestar 2, moins chère à l'achat de 6 600 euros, consomme cependant davantage au quotidien (16,5 à 18 kWh/100 km contre 15 à 16 kWh/100 km pour l'ID.7). Sur 20 000 km annuels et cinq ans de possession, cette différence de consommation représente environ 1 500 à 2 500 euros d'économie en faveur de l'ID.7, réduisant l'écart de prix effectif.</p>
-<p>En matière de valeur résiduelle, les deux modèles se comportent différemment. La Volkswagen ID.7, produite en grands volumes et soutenue par un réseau de concessionnaires extrêmement dense en Europe, bénéficie d'une cote de revente stable et prévisible. La Polestar 2, plus confidentielle, peut subir une décote plus rapide en raison du faible nombre d'exemplaires sur le marché de l'occasion et d'une notoriété de marque encore en construction auprès du grand public. La garantie est de 2 ans chez Volkswagen (extensible) et de 3 ans chez Polestar, un léger avantage pour la marque scandinave.</p>
-<p>L'entretien est comparable entre les deux véhicules, les coûts étant réduits grâce à la motorisation électrique. Les pneumatiques de la Polestar 2, notamment en version Performance avec ses jantes de 20 pouces, sont toutefois plus onéreux que ceux de l'ID.7 en dimension standard de 19 pouces. L'assurance est légèrement moins chère pour l'ID.7 en raison de sa classification de puissance inférieure.</p>
-
-<h2>Cas d'usage détaillé</h2>
-<p>L'ID.7 est le choix naturel pour les familles avec enfants qui effectuent régulièrement de longs trajets. Son coffre de 532 litres avale les bagages de vacances sans difficulté, l'espace arrière royal permet d'installer deux sièges enfants sans comprimer les passagers, et l'autonomie de 500 km réels sur route élimine l'anxiété de la panne. Pour les professionnels qui parcourent 40 000 km par an, l'efficience de l'ID.7 et sa capacité à enchaîner les kilomètres confortablement en font une routière de premier plan.</p>
-<p>La Polestar 2 convient davantage aux couples actifs et aux célibataires qui privilégient le design et le plaisir de conduite. Son format plus compact la rend plus facile à garer en ville, son châssis sportif récompense une conduite engagée sur les routes secondaires, et son design scandinave distinctif attire les regards. Pour un usage mixte ville-route avec des trajets quotidiens de 50 à 150 km, la Polestar 2 est parfaitement adaptée sans jamais souffrir de son autonomie légèrement inférieure.</p>
-
-<h2>FAQ</h2>
-<h3>L'ID.7 est-elle vraiment spacieuse comme une Passat ?</h3>
-<p>Oui, et même davantage sur certains points. L'empattement de 2,97 m de l'ID.7 surpasse celui de la Passat (2,79 m), ce qui se traduit par un espace aux genoux arrière nettement supérieur. Le coffre de 532 litres est comparable à celui de la Passat break. La seule concession est la garde au toit arrière, légèrement réduite par la ligne de toit plongeante de la berline.</p>
-<h3>La Polestar 2 est-elle fiable ?</h3>
-<p>Les retours d'expérience après plusieurs années de commercialisation sont globalement positifs. Les problèmes logiciels des premières versions ont été corrigés par des mises à jour over-the-air, et la mécanique (moteur, batterie, transmission) s'est montrée fiable. Quelques soucis de qualité de finition ont été signalés (bruits de tableau de bord, joints de portière), mais rien de rédhibitoire. La garantie de 3 ans et la couverture batterie de 8 ans offrent une tranquillité d'esprit raisonnable.</p>
-<h3>Quel modèle est le plus adapté pour un trajet quotidien de 100 km ?</h3>
-<p>Les deux véhicules sont parfaitement adaptés à ce type de trajet. Avec une recharge nocturne à domicile sur wallbox, les deux modèles récupèrent l'intégralité de leur autonomie chaque nuit. L'ID.7 offrira simplement plus de marge en cas de trajet imprévu ou de conditions hivernales rigoureuses, tandis que la Polestar 2 proposera une expérience de conduite plus engageante au quotidien.</p>
-<h3>Lequel conservera le mieux sa valeur à la revente ?</h3>
-<p>L'ID.7 devrait mieux conserver sa valeur grâce à la notoriété de Volkswagen, la densité du réseau et les volumes de vente qui assurent une visibilité sur le marché de l'occasion. La Polestar 2 est plus risquée en termes de valeur résiduelle, mais les faibles volumes peuvent aussi limiter l'offre d'occasion et maintenir les prix. Dans les deux cas, les berlines électriques subissent une décote plus rapide que leurs équivalents thermiques sur les trois premières années.</p>
-
-<h2>Prix et verdict</h2>
-<p>Volkswagen ID.7 Pro : à partir de 55 000 €. Polestar 2 Long Range Single Motor : à partir de 48 400 €. La Polestar est 6 600 € moins chère en entrée de gamme, un avantage significatif qui compense en partie son espace inférieur.</p>
-<p>Notre verdict : l'ID.7 est le choix rationnel pour les familles et les grands rouleurs qui veulent le maximum d'espace et d'autonomie. La Polestar 2 est le choix du cœur pour les amateurs de design, de conduite engagée et de technologie (Google Built-in). Si votre priorité est le confort familial sur de longs trajets : ID.7. Si vous cherchez une berline électrique avec du caractère et un prix contenu : Polestar 2.</p>`,
   },
   {
     slug: "porsche-macan-electric-vs-audi-q8-e-tron",
@@ -6469,12 +6250,12 @@ La Polestar 2 séduit par sa qualité de fabrication supérieure, son design sca
 <p>L'Audi Q8 e-tron 55 quattro (408 ch) abat le 0-100 en 5,6 secondes. Le comportement est sûr et neutre, la transmission intégrale est efficace, mais l'engagement et le plaisir de conduite sont en retrait face au Macan. Le Q8 est plus lourd (2 595 kg vs 2 295 kg pour le Macan), plus haut, et sa plateforme non-native se fait sentir par un centre de gravité moins favorable. C'est une excellente machine à avaler les kilomètres, pas une machine à sourires en virages.</p>
 
 <h2>Autonomie et recharge : l'avantage générationnel</h2>
-<p>Le Porsche Macan Electric bénéficie de l'architecture 800V de la plateforme PPE : recharge rapide jusqu'à 270 kW, permettant un 10-80 % en seulement 21 minutes. La batterie de 100 kWh offre jusqu'à 591 km WLTP (environ 450-480 km réels). L'efficience est remarquable pour un SUV de ce gabarit : 18-20 kWh/100 km sur route.</p>
-<p>L'Audi Q8 e-tron 55 (114 kWh brut, 106 kWh utile) affiche 582 km WLTP (environ 430-460 km réels). La recharge rapide plafonne à 170 kW (architecture 400V), avec un 10-80 % en 31 minutes. L'efficience est correcte mais inférieure au Macan : 20-23 kWh/100 km sur route, pénalisé par l'aérodynamique moins favorable et le poids supérieur.</p>
+<p>Le Porsche Macan Electric bénéficie de l'architecture 800V de la plateforme PPE : recharge rapide jusqu'à {kw:porsche-macan-electric} kW, permettant un 10-80 % en seulement 21 minutes. La batterie de {kwh:porsche-macan-electric} kWh offre jusqu'à 591 km WLTP (environ 450-480 km réels). L'efficience est remarquable pour un SUV de ce gabarit : 18-20 kWh/100 km sur route.</p>
+<p>L'Audi Q8 e-tron 55 (114 kWh brut, {kwh:audi-q8-e-tron} kWh utile) affiche {wltp:audi-q8-e-tron} km WLTP (environ 430-{reelle:audi-q8-e-tron} km réels). La recharge rapide plafonne à {kw:audi-q8-e-tron} kW (architecture 400V), avec un 10-80 % en 31 minutes. L'efficience est correcte mais inférieure au Macan : 20-23 kWh/100 km sur route, pénalisé par l'aérodynamique moins favorable et le poids supérieur.</p>
 <p>L'avantage Macan est net : plus efficient, plus rapide à recharger, avec une technologie de batterie plus moderne. L'écart de génération technologique (2024 vs 2018 pour la base) se traduit concrètement dans l'expérience quotidienne.</p>
 
 <h2>Confort et espace</h2>
-<p>L'Audi Q8 e-tron prend sa revanche sur le terrain du confort et de l'espace. Plus long de 14 cm et plus large, il offre un volume habitable supérieur, un coffre de 569 litres (vs 540 pour le Macan), et surtout une insonorisation d'un niveau exceptionnel. Les passagers arrière disposent de plus d'espace aux genoux et à la tête. Pour les familles, le Q8 est objectivement plus accueillant.</p>
+<p>L'Audi Q8 e-tron prend sa revanche sur le terrain du confort et de l'espace. Plus long de 14 cm et plus large, il offre un volume habitable supérieur, un coffre de {coffre:audi-q8-e-tron} litres (vs 540 pour le Macan), et surtout une insonorisation d'un niveau exceptionnel. Les passagers arrière disposent de plus d'espace aux genoux et à la tête. Pour les familles, le Q8 est objectivement plus accueillant.</p>
 <p>La suspension pneumatique du Q8 est calibrée pour un confort maximal en mode Normal, gommant les imperfections de la route avec une aisance souveraine. Le Macan, même en mode Comfort, reste plus ferme et plus connecté à la route : c'est un choix délibéré de Porsche, mais les passagers arrière sur un long trajet préféreront le moelleux du Q8.</p>
 
 <h2>Technologie et infodivertissement</h2>
@@ -6502,7 +6283,7 @@ La Polestar 2 séduit par sa qualité de fabrication supérieure, son design sca
 <p>Pour un usage familial avec enfants et trajets quotidiens variés, l'Audi Q8 e-tron est le meilleur choix grâce à son espace arrière plus généreux, son coffre plus volumineux et son confort de suspension supérieur. Les enfants apprécieront l'espace aux jambes, et le silence de fonctionnement rend les longs trajets en famille nettement plus agréables. Le Macan est plus adapté aux couples ou aux familles avec un seul enfant qui privilégient les sensations de conduite.</p>
 
 <h2>Prix et verdict</h2>
-<p>Porsche Macan Electric 4 : à partir de 85 000 €. Audi Q8 e-tron 55 quattro : à partir de 74 000 €. L'écart de 11 000 € reflète le positionnement premium de Porsche et la technologie plus avancée (800V, PPE).</p>
+<p>Porsche Macan Electric 4 : à partir de 85 000 €. Audi Q8 e-tron 55 quattro : à partir de {prix:audi-q8-e-tron} €. L'écart de 11 000 € reflète le positionnement premium de Porsche et la technologie plus avancée (800V, PPE).</p>
 <p>Notre verdict : le Porsche Macan Electric est le meilleur SUV sportif électrique du marché en 2026. Son dynamisme, sa recharge ultra-rapide et son efficience justifient le surcoût pour les conducteurs passionnés. L'Audi Q8 e-tron est un excellent choix pour ceux qui privilégient l'espace, le confort et le raffinement à un prix inférieur, en acceptant une technologie de recharge une génération en retard. Si la prochaine génération du Q8 (sur PPE également) est annoncée, il peut être judicieux d'attendre pour le meilleur des deux mondes.</p>`,
   },
   {
@@ -6521,8 +6302,8 @@ La Polestar 2 séduit par sa qualité de fabrication supérieure, son design sca
 <p>La NIO ET7 est assemblée à Hefei (Chine) avec un niveau de qualité qui a surpris les observateurs européens lors de son lancement. L'intérieur est luxueux : cuir Nappa, Alcantara, bois de karuun (matériau durable), et un système audio 23 haut-parleurs Dolby Atmos. L'assemblage est soigné, les matériaux sont de belle facture, et l'ambiance est moderne et technologique. Cependant, un examen attentif révèle des détails qui trahissent un savoir-faire moins abouti : certains ajustements de panneaux sont moins précis, les bruits parasites apparaissent plus tôt dans la vie du véhicule, et la qualité de certains plastiques secondaires est inférieure.</p>
 
 <h2>Performances et autonomie</h2>
-<p>La Mercedes EQS 450+ (333 ch, propulsion) affiche 770 km WLTP, la meilleure autonomie de toutes les berlines électriques du marché. En conditions réelles, comptez 600-650 km sur route et 500-530 km sur autoroute. La batterie de 108,4 kWh est la plus grande du segment. La recharge rapide atteint 200 kW (10-80 % en 31 minutes). La version EQS 580 4MATIC (523 ch, intégrale) réduit l'autonomie à 676 km WLTP mais offre un 0-100 en 4,3 secondes.</p>
-<p>La NIO ET7 est proposée avec deux tailles de batterie : 75 kWh (445 km WLTP) et 100 kWh (580 km WLTP). Une batterie 150 kWh semi-solide est annoncée pour les modèles futurs (1 000+ km). Le moteur bimotor de 653 ch propulse le 0-100 en 3,8 secondes, plus rapide que toute EQS standard. La recharge DC atteint 130 kW (modeste) mais le Battery Swap offre une alternative en 3 minutes dans les stations NIO Power.</p>
+<p>La Mercedes EQS 450+ (333 ch, propulsion) affiche 770 km WLTP, la meilleure autonomie de toutes les berlines électriques du marché. En conditions réelles, comptez 600-{reelle:mercedes-eqs} km sur route et 500-530 km sur autoroute. La batterie de 108,4 kWh est la plus grande du segment. La recharge rapide atteint 200 kW (10-80 % en 31 minutes). La version EQS 580 4MATIC (523 ch, intégrale) réduit l'autonomie à 676 km WLTP mais offre un 0-100 en 4,3 secondes.</p>
+<p>La NIO ET7 est proposée avec deux tailles de batterie : 75 kWh (445 km WLTP) et {kwh:nio-et7} kWh ({wltp:nio-et7} km WLTP). Une batterie 150 kWh semi-solide est annoncée pour les modèles futurs (1 000+ km). Le moteur bimotor de 653 ch propulse le 0-100 en 3,8 secondes, plus rapide que toute EQS standard. La recharge DC atteint 130 kW (modeste) mais le Battery Swap offre une alternative en 3 minutes dans les stations NIO Power.</p>
 <p>En autonomie pure, Mercedes domine largement (+190 km en WLTP comparé au meilleur pack NIO). En recharge rapide classique, Mercedes est aussi supérieure (200 vs 130 kW). La seule carte de NIO est le Battery Swap, si vous êtes à proximité d'une station.</p>
 
 <h2>Technologie et conduite autonome</h2>
@@ -6531,127 +6312,35 @@ La Polestar 2 séduit par sa qualité de fabrication supérieure, son design sca
 <p>En fonctionnalités concrètes disponibles aujourd'hui : avantage Mercedes (niveau 3 homologué). En potentiel futur (hardware) : avantage NIO.</p>
 
 <h2>Coût de possession et services</h2>
-<p>Mercedes EQS 450+ : à partir de 110 000 €. NIO ET7 100 kWh : 69 900 € (ou 57 900 € + 289 €/mois en BaaS). L'écart est spectaculaire : 40 000 à 52 000 € selon la formule NIO choisie.</p>
+<p>Mercedes EQS 450+ : à partir de 110 000 €. NIO ET7 {kwh:nio-et7} kWh : 69 900 € (ou 57 900 € + 289 €/mois en BaaS). L'écart est spectaculaire : 40 000 à 52 000 € selon la formule NIO choisie.</p>
 <p>En coûts de possession sur 5 ans, la Mercedes sera plus chère en assurance (catégorie supérieure), en entretien (réseau Mercedes onéreux), et en décote absolue (perte de 50 000+ €). La NIO sera plus économique en acquisition mais sa valeur résiduelle est incertaine : une marque chinoise de 10 ans d'existence n'a pas l'historique de cote d'une Mercedes.</p>
 <p>Les NIO Houses (lounges exclusifs) offrent une expérience de marque unique, mais le réseau SAV reste limité en France (une poignée de centres agréés). Mercedes dispose de centaines de points de service en France avec des pièces disponibles sous 24h.</p>
 
 <h2>Verdict</h2>
 <p>La Mercedes EQS reste la reine incontestée du luxe électrique en 2026 : son autonomie record, son silence absolu, son Hyperscreen, et son système DRIVE PILOT niveau 3 sont sans équivalent. Elle justifie son prix pour les acheteurs qui considèrent la voiture comme un sanctuaire de confort et de technologie. La NIO ET7 est une proposition fascinante à 40 000 € de moins : performances supérieures (3,8 s au 0-100), technologie hardware de pointe (lidar), et Battery Swap innovant. Mais elle concède la victoire sur l'autonomie, la recharge rapide classique, le réseau SAV, et ce « quelque chose » d'indéfinissable qu'est la confiance dans une marque centenaire. Pour le prestige et la sérénité : Mercedes. Pour la performance et l'innovation au meilleur prix : NIO.</p>`,
   },
-  {
-    slug: "zeekr-001-vs-porsche-taycan",
-    modele1Slug: "zeekr-001",
-    modele2Slug: "porsche-taycan",
-    titre: "Zeekr 001 vs Porsche Taycan",
-    h1: "Zeekr 001 vs Porsche Taycan : comparatif complet 2026",
-    metaDescription: "Zeekr 001 vs Porsche Taycan : la GT chinoise de 544 ch à 60 000 € défie la sportive allemande à 95 000 €. Performances, luxe et rapport qualité-prix.",
-    contenu: `<h2>David chinois contre Goliath allemand</h2>
-<p>La confrontation Zeekr 001 vs Porsche Taycan est l'une des plus intrigantes du marché électrique 2026. D'un côté, la Zeekr 001 : une berline-shooting brake chinoise de 544 ch dotée d'une batterie de 100 kWh, d'une autonomie de 620 km WLTP, et d'un prix de 59 990 €. De l'autre, la Porsche Taycan : icône du sport automobile électrique, référence absolue de dynamique de conduite, mais affichée à partir de 95 000 €. L'écart de 35 000 € pose une question fondamentale : peut-on acheter les sensations Porsche pour 40 % de moins ?</p>
-<p>Zeekr, marque premium du groupe Geely (qui possède également Volvo et Polestar), n'est pas un constructeur sorti de nulle part. Le groupe Geely investit massivement dans la technologie électrique depuis 15 ans et possède un savoir-faire technologique réel. La Zeekr 001, déjà vendue à plus de 200 000 exemplaires en Chine depuis 2021, arrive en Europe avec des ambitions claires : bousculer le premium établi.</p>
-
-<h2>Design et présence</h2>
-<p>La Zeekr 001 adopte un format original de shooting brake (break de chasse) avec une ligne de toit fluide qui plonge vers un hayon généreux. Le résultat est un véhicule à la fois élégant et spectaculairement pratique : le coffre atteint 578 litres (2 144 banquette rabattue), une capacité que la Taycan ne peut égaler même en version Sport Turismo. Les proportions sont athlétiques, les jantes de 22 pouces remplissent les passages de roue, et le bandeau lumineux traversant donne une signature reconnaissable de nuit.</p>
-<p>La Porsche Taycan, c'est le design iconique de Stuttgart : musclée, ramassée, chaque ligne dessinée pour la performance aérodynamique. Le Cx de 0,22 est l'un des plus bas de l'industrie. L'intérieur respire le sport : volant compact, position de conduite basse (l'assise est à 10 cm du sol), compteur analogue central flanqué d'écrans, et une ergonomie pensée pour le conducteur. C'est plus intime, plus focused, mais aussi moins spacieux (coffre de 366 litres, espace arrière limité pour les grandes tailles).</p>
-
-<h2>Performances pures</h2>
-<p>La Zeekr 001 Performance Pack développe 544 ch et 686 Nm grâce à son double moteur (un par essieu). Le 0-100 km/h est annoncé en 3,8 secondes, un chrono digne d'une supersportive thermique. La puissance est délivrée avec brutalité et linéarité, la transmission intégrale gérant efficacement les 544 ch. Sur route, la Zeekr est rapide, très rapide. La vitesse maximale est de 200 km/h (bridée électroniquement).</p>
-<p>La Porsche Taycan de base (408 ch, propulsion) fait le 0-100 en 5,4 secondes. La Taycan 4S (571 ch, intégrale) passe en 4,0 secondes. La Turbo (680 ch) en 3,2 secondes. La Turbo S (761 ch) en 2,8 secondes avec Launch Control. Au-delà des chiffres, c'est la MANIÈRE dont la Porsche accélère qui la distingue : le Launch Control avec surcouple temporaire, la gestion de la motricité aux quatre roues, et la boîte à 2 rapports sur l'essieu arrière (unique dans l'industrie) offrent une expérience viscérale incomparable.</p>
-<p>En chronos purs, la Zeekr 001 rivalise avec la Taycan 4S pour 35 000 € de moins. Mais les chronos ne racontent pas toute l'histoire.</p>
-
-<h2>Dynamique de conduite : là où Porsche fait la différence</h2>
-<p>C'est sur circuit et sur routes sinueuses que l'écart se creuse. La Porsche Taycan dispose d'un châssis développé avec l'expertise de 75 ans de sport automobile : suspension pneumatique adaptative PASM, essieu arrière directionnel, différentiel vectoriel de couple, et surtout un équilibre et un feedback direction qui restent inégalés dans le monde électrique. La Taycan ne pèse pas son poids (2 295 kg minimum) en virage. Elle danse, elle communique, elle implique le conducteur.</p>
-<p>La Zeekr 001, malgré ses 544 ch, est calibrée comme une GT confortable plutôt qu'une sportive pure. La suspension double triangle avant et multi-bras arrière est compétente mais pas transcendante. La direction est précise sans être communicative. Le châssis gère correctement les transferts de masse mais n'invite pas à la conduite sportive. Les 2 200 kg se font sentir dans les changements d'appui rapides. C'est une très bonne routière GT, pas une sportive.</p>
-<p>Pour un conducteur passionné qui valorise les sensations de conduite au-delà de la pure accélération, la Porsche justifie son surcoût. Pour un conducteur qui veut de la performance en ligne droite et un confort GT au quotidien, la Zeekr est remarquable à son prix.</p>
-
-<h2>Autonomie et recharge</h2>
-<p>Zeekr 001 (100 kWh) : 620 km WLTP, environ 480-520 km réels. Recharge rapide : 200 kW, 10-80 % en 30 minutes. Architecture 800V permettant des vitesses de charge élevées et stables.</p>
-<p>Porsche Taycan (93,4 kWh, version 2024+) : 560 km WLTP (Taycan de base), environ 420-450 km réels. Recharge rapide : 270 kW avec architecture 800V native, 10-80 % en 22 minutes. La courbe de charge de la Taycan est l'une des meilleures du marché, maintenant plus de 200 kW jusqu'à 65 % de SoC.</p>
-<p>La Zeekr offre plus d'autonomie brute (+60 km réels). La Porsche recharge plus vite (8 minutes de moins pour un 10-80 %). Sur un long trajet, la Porsche rattrapera son déficit d'autonomie par des arrêts plus courts. Au quotidien, la Zeekr nécessitera moins de recharges. Match nul pragmatique.</p>
-
-<h2>Prix et verdict</h2>
-<p>Zeekr 001 Privilège (544 ch, 100 kWh) : 59 990 €. Porsche Taycan de base (408 ch, 93 kWh) : 95 000 €. Porsche Taycan 4S (571 ch) : 113 000 €.</p>
-<p>Pour le prix d'une Taycan de base, vous pouvez acheter une Zeekr 001 ET économiser 35 000 €. La Zeekr est plus puissante (544 vs 408 ch), a plus d'autonomie (620 vs 560 km), un coffre bien plus grand (578 vs 366 L), et un équipement pléthorique de série (toit panoramique, sièges ventilés, sono Yamaha, aide à la conduite complète).</p>
-<p>Mais la Porsche reste la Porsche : un blason qui vaut à lui seul quelque chose, un dynamisme de conduite sans équivalent, une recharge ultra-rapide, et une valeur résiduelle prouvée (la Taycan est l'une des électriques les mieux cotées en occasion). Notre verdict : si la conduite sportive est votre priorité absolue, économisez pour la Taycan : l'expérience est incomparable. Si vous voulez les performances GT, l'espace, l'autonomie et la technologie au meilleur rapport qualité-prix, la Zeekr 001 est un choix rationnel et enthousiasmant.</p>`,
-  },
-  {
-    slug: "seres-5-vs-mg-zs-ev",
-    modele1Slug: "seres-5",
-    modele2Slug: "mg-zs-ev",
-    titre: "Seres 5 vs MG ZS EV",
-    h1: "Seres 5 vs MG ZS EV : comparatif complet 2026",
-    metaDescription: "Seres 5 vs MG ZS EV : deux SUV électriques chinois abordables comparés. Prix, autonomie, espace, fiabilité et rapport qualité-prix en détail.",
-    contenu: `<h2>Deux SUV chinois à prix cassé : lequel choisir ?</h2>
-<p>Le segment des SUV électriques abordables est dominé en 2026 par les constructeurs chinois qui proposent des véhicules à des prix défiant toute concurrence européenne. Le Seres 5 (marque DFSK, partenaire de Huawei pour la technologie) et le MG ZS EV (marque historiquement britannique, propriété du groupe SAIC chinois) sont deux représentants emblématiques de cette offre accessible, tous deux disponibles sous les 35 000 €, un territoire où les constructeurs européens sont quasi absents en 2026 pour un SUV familial électrique.</p>
-<p>Mais un prix bas ne garantit pas un bon achat. Entre autonomie, qualité de fabrication, réseau de SAV, garantie et décote, les différences entre ces deux modèles sont significatives. Ce comparatif vous aide à faire le bon choix selon vos priorités et votre usage.</p>
-
-<h2>Présentation et positionnement</h2>
-<p>Le Seres 5 (aussi connu sous le nom DFSK Seres 5 ou anciennement SF5) est un SUV familial de 4,70 m commercialisé en France depuis 2023 via un réseau de distributeurs indépendants. Produit à Chongqing (Chine), il bénéficie de la technologie Huawei pour son système d'infodivertissement et son architecture électrique. Son positionnement est clair : offrir un maximum d'espace et d'autonomie pour un prix plancher de 33 990 €.</p>
-<p>Le MG ZS EV est un SUV compact de 4,32 m (plus petit que le Seres 5), commercialisé en France depuis 2020 via un réseau de concessionnaires MG dédié en pleine expansion. MG bénéficie de la notoriété d'une marque existante (fondée en 1924) et d'un réseau plus structuré que Seres. Son prix d'entrée est de 29 990 € (version 51 kWh), ce qui en fait l'un des SUV électriques les moins chers du marché français.</p>
-
-<h2>Espace et praticité</h2>
-<p>Le Seres 5, plus grand de 38 cm, offre logiquement plus d'espace : coffre de 515 litres (vs 470 pour le MG ZS EV), espace aux jambes arrière plus généreux, et un sentiment d'habitabilité supérieur pour les passagers. La banquette arrière coulissante (selon les versions) permet d'optimiser soit l'espace passagers soit le volume de coffre. Pour une famille de 4-5 personnes, le Seres 5 est clairement plus adapté.</p>
-<p>Le MG ZS EV, plus compact, est en revanche plus maniable en ville : rayon de braquage réduit, gabarit facile à garer, et une maniabilité qui plaira aux urbains. Son coffre de 470 litres reste correct pour le segment et suffisant pour un usage familial normal (courses, valises). C'est un bon compromis entre polyvalence et facilité d'utilisation urbaine.</p>
-
-<h2>Autonomie et recharge</h2>
-<p>Le Seres 5 dispose d'une batterie de 68 kWh offrant 450 km WLTP (environ 350-380 km réels en conditions mixtes). La recharge rapide en courant continu atteint 80 kW maximum, un chiffre modeste qui se traduit par un 10-80 % en environ 50 minutes. Ce n'est pas un foudre de guerre en recharge, et les longs trajets autoroutiers nécessiteront de la patience aux bornes.</p>
-<p>Le MG ZS EV est proposé en deux versions : 51 kWh (320 km WLTP, environ 250-270 km réels) et 72 kWh (440 km WLTP, environ 350-370 km réels). La recharge rapide atteint 92 kW sur la version 72 kWh, soit un 10-80 % en environ 38 minutes, sensiblement plus rapide que le Seres. La version 51 kWh est limitée à 76 kW en DC.</p>
-<p>En comparaison directe (versions à grande batterie) : autonomies similaires (~350-380 km réels), mais le MG ZS EV recharge plus vite et offre une meilleure courbe de charge. Avantage MG sur ce critère important pour les voyageurs.</p>
-
-<h2>Conduite et confort</h2>
-<p>Le Seres 5 développe 204 ch via un moteur électrique arrière. Les accélérations sont correctes (8,5 s au 0-100) sans être enthousiasmantes. La suspension est calibrée pour le confort avec un débattement généreux qui absorbe bien les inégalités mais génère du roulis en courbe. L'insonorisation est acceptable sans atteindre le niveau des constructeurs européens : des bruits de roulement et d'aérodynamique sont perceptibles à partir de 100 km/h.</p>
-<p>Le MG ZS EV propose 177 ch (version 72 kWh) avec un 0-100 en 8,6 secondes, très similaire au Seres. Le comportement routier est un cran en dessous : la direction est floue autour du point milieu, la suspension est ferme sans être sportive, et le freinage (surtout la transition récupération/mécanique) manque de progressivité. L'insonorisation est correcte pour le prix mais des bruits de vent apparaissent sur autoroute.</p>
-<p>Aucun des deux ne se distingue par son agrément de conduite : ce sont des véhicules utilitaires électriques, pas des machines à sensations. Le Seres est plus confortable ; le MG est plus compact et maniable en ville.</p>
-
-<h2>Fiabilité et réseau SAV</h2>
-<p>C'est un critère crucial pour ces marques encore jeunes sur le marché français. MG bénéficie d'un avantage significatif : un réseau de plus de 120 concessionnaires en France (et en croissance), une garantie de 7 ans / 150 000 km (la meilleure du marché), et un historique de 4 ans en France avec des retours globalement positifs. Les pièces détachées sont disponibles via le réseau SAIC/MG Europe basé aux Pays-Bas.</p>
-<p>Le Seres 5 est distribué via un réseau beaucoup plus restreint (environ 30-40 points de vente en France), principalement des distributeurs multimarques qui n'ont pas la même expertise dédiée. La garantie est de 5 ans / 100 000 km (correcte), mais les retours d'expérience sont encore limités et quelques problèmes de qualité ont été signalés (électronique, assemblage). L'approvisionnement en pièces peut être plus lent en cas de réparation spécifique.</p>
-<p>Avantage net MG : réseau plus dense, garantie plus longue, historique français plus établi.</p>
-
-<h2>Prix et verdict final</h2>
-<p>Seres 5 (68 kWh, 450 km) : 33 990 €. MG ZS EV (72 kWh, 440 km) : 33 990 €. MG ZS EV (51 kWh, 320 km) : 29 990 €.</p>
-<p>À prix identique pour les versions « grande batterie », le choix dépend de vos priorités. Le Seres 5 offre plus d'espace (c'est un vrai SUV familial vs un SUV compact) et convient mieux aux familles nombreuses ou aux grands gabarits. Le MG ZS EV offre un meilleur réseau SAV, une garantie plus longue, une recharge plus rapide, et une revente probablement plus facile grâce à la meilleure notoriété de MG.</p>
-<p>Notre recommandation : pour un premier véhicule électrique familial avec un budget serré, le MG ZS EV 72 kWh est le choix le plus sûr grâce à sa garantie 7 ans et son réseau. Le Seres 5 peut convenir si vous avez besoin de l'espace supplémentaire et acceptez le risque d'un réseau SAV moins étoffé. Dans les deux cas, vérifiez l'éligibilité à la prime coup de pouce CEE (score environnemental) avant de vous engager : les modèles chinois peuvent perdre cette éligibilité d'une année sur l'autre.</p>`,
-  },
-  {
-    slug: "seres-3-vs-dacia-spring",
-    modele1Slug: "seres-3",
-    modele2Slug: "dacia-spring",
-    titre: "Seres 3 vs Dacia Spring",
-    h1: "Seres 3 vs Dacia Spring : comparatif complet 2026",
-    metaDescription: "Seres 3 vs Dacia Spring : deux voitures électriques à moins de 27 000 €. Mini-SUV vs citadine, autonomie, finitions et usage quotidien comparés.",
-    contenu: `<h2>Les voitures électriques les moins chères du marché</h2>
-<p>Le segment de l'entrée de gamme électrique est crucial pour la démocratisation de la mobilité zéro émission. La Seres 3 (DFSK) et la Dacia Spring représentent deux des options les plus abordables du marché français en 2026, toutes deux disponibles sous les 27 000 € écologique. Mais à ce niveau de prix, les compromis sont nombreux et les deux véhicules font des choix très différents. Ce comparatif détaille leurs forces et faiblesses respectives pour vous aider à faire le bon choix.</p>
-<p>La Seres 3 est un petit SUV crossover de 4,39 m, positionné comme un véhicule familial compact à prix cassé. La Dacia Spring est une mini-citadine de 3,85 m, la plus petite voiture électrique du marché, pensée pour un usage exclusivement urbain et périurbain. Deux formats, deux usages. Le choix dépend fondamentalement de vos besoins quotidiens.</p>
-
-<h2>Format et espace</h2>
-<p>La Seres 3, avec ses 4,39 m de long, offre un format de SUV compact comparable à un Peugeot 2008 ou un Renault Captur. L'espace intérieur est généreux pour le segment : 5 vraies places (même si la place centrale arrière est étroite), un coffre de 425 litres correct pour une utilisation familiale, et une garde au toit suffisante pour les passagers de plus de 1,80 m. C'est un véhicule utilisable comme voiture principale d'une famille avec enfants.</p>
-<p>La Dacia Spring, à 3,85 m, est une micro-citadine. L'espace est logiquement plus contraint : les places arrière sont réservées à des enfants ou à des adultes sur des trajets courts (genoux dans le siège avant pour les plus de 1,75 m), le coffre de 337 litres suffit pour les courses quotidiennes mais pas pour les valises de vacances d'une famille. C'est un véhicule idéal comme seconde voiture ou pour un usage exclusivement urbain (célibataire, couple sans enfant, trajet domicile-travail).</p>
-
-<h2>Autonomie et motorisation</h2>
-<p>La Seres 3 embarque une batterie de 53,6 kWh offrant 329 km WLTP (environ 260-280 km réels en conditions mixtes). Le moteur de 163 ch (propulsion avant) assure des performances correctes : 0-100 en 8,9 secondes, vitesse maximale de 150 km/h. C'est suffisant pour un usage quotidien incluant voies rapides et autoroute. La recharge rapide DC est possible à 60 kW, soit un 30-80 % en environ 30 minutes.</p>
-<p>La Dacia Spring dispose d'une batterie de 26,8 kWh pour 225 km WLTP (environ 170-200 km réels). Le moteur de 65 ch (version Essentiel) ou 45 ch (version Cargo) est franchement juste : 0-100 en 13,7 secondes (version 65 ch), vitesse maximale de 125 km/h. Sur autoroute, la Spring est à la peine : l'autonomie chute à 120-140 km et le manque de puissance en côte ou pour les dépassements est palpable. La recharge rapide DC (optionnelle, 30 kW) donne un 20-80 % en environ 40 minutes.</p>
-<p>L'écart est significatif : la Seres 3 offre 100 km d'autonomie réelle de plus et des performances acceptables sur tous types de routes. La Spring est cantonnée à un usage urbain/périurbain. L'autoroute est techniquement possible mais déconseillée pour le confort et l'autonomie.</p>
-
-<h2>Qualité de fabrication et équipement</h2>
-<p>La Seres 3 propose un intérieur correct pour son prix : écran tactile de 10,25 pouces, combiné numérique, climatisation automatique, caméra de recul, aide au stationnement, et connectivité Apple CarPlay/Android Auto. Les matériaux sont plastiques mais assemblés correctement. Les sièges sont confortables pour de longs trajets. L'impression générale est celle d'un véhicule « normal », pas luxueux mais fonctionnel et complet.</p>
-<p>La Dacia Spring assume son positionnement ultra-économique : intérieur spartiate (plastiques durs omniprésents), écran tactile de 7 ou 10 pouces selon la version, pas de recharge à induction, pas de sièges chauffants (même en option), et un système multimédia basique. L'équipement de sécurité est au minimum légal (pas de radar de recul sur la version de base). C'est honnête pour le prix, mais il ne faut pas en attendre plus.</p>
-<p>La Seres 3 est objectivement mieux équipée et mieux finie. La Spring est plus basique mais assume parfaitement son rôle de voiture essentielle abordable.</p>
-
-<h2>Recharge et usage au quotidien</h2>
-<p>Pour la recharge quotidienne, les deux véhicules se rechargent facilement sur une prise domestique renforcée (Green'Up ou similaire, 2,3 kW en prise standard, 3,7 kW en renforcée). La Spring se recharge complètement en 8 à 11h sur prise renforcée (suffisant pour une nuit). La Seres 3 nécessite 15 à 18h sur prise standard. Une wallbox de 7 kW (recharge complète en 8h) est recommandée pour un confort d'usage optimal.</p>
-<p>En usage quotidien urbain (30-50 km/jour), les deux véhicules sont parfaitement adaptés : une recharge tous les 3-5 jours suffit pour la Spring, tous les 5-7 jours pour la Seres 3. C'est dans les usages plus exigeants (week-ends, vacances, trajets périurbains longs) que la Seres 3 prend l'avantage avec sa batterie deux fois plus grande et ses performances routières supérieures.</p>
-<p>Point important : la Spring est vendue comme un « objet de mobilité urbaine » et c'est exactement ce qu'elle est. Vouloir l'utiliser comme une voiture polyvalente familiale est une erreur de casting. La Seres 3, elle, peut prétendre au rôle de voiture principale dans un foyer avec des besoins modestes.</p>
-
-<h2>Garantie, SAV et valeur résiduelle</h2>
-<p>La Dacia Spring bénéficie de la garantie Dacia 3 ans (extensible à 5 ans payant) et de la garantie batterie 8 ans / 120 000 km. Le réseau Dacia/Renault est le plus dense de France (plus de 500 points de service), assurant un SAV accessible partout. La valeur résiduelle est faible en valeur absolue (le véhicule coûte peu au départ) mais le pourcentage de décote est modéré grâce à la demande soutenue d'occasion électrique pas chère.</p>
-<p>La Seres 3 propose une garantie 5 ans / 100 000 km et une garantie batterie 8 ans / 160 000 km. Cependant, le réseau SAV est limité (30-40 points en France), ce qui peut poser problème en cas de panne dans une zone non couverte. La valeur résiduelle est incertaine : Seres est une marque très peu connue en France, ce qui rend la revente plus difficile.</p>
-
-<h2>Prix et verdict</h2>
-<p>Seres 3 (53 kWh, 329 km) : 25 990 €. Dacia Spring (27 kWh, 225 km) Expression : 20 800 €. Dacia Spring Extrême : 22 300 €.</p>
-<p>L'écart de 3 700 à 5 200 € en faveur de la Dacia Spring se justifie uniquement si votre usage est exclusivement urbain (moins de 100 km/jour, pas d'autoroute, pas de trajet familial long). Dans ce cas, la Spring est un choix malin et suffisant, avec l'assurance d'un réseau Renault omniprésent.</p>
-<p>Si vous avez besoin d'une vraie voiture polyvalente capable d'affronter l'autoroute, de transporter une famille, et d'offrir une autonomie confortable, la Seres 3 justifie son surcoût de 4 000-5 000 €. Attention toutefois au réseau SAV limité et à la valeur résiduelle incertaine. Notre conseil : pour un premier VE d'appoint en ville, la Spring est parfaite. Pour un VE principal avec des besoins variés et un budget très serré, la Seres 3 ou (mieux) le MG ZS EV méritent considération.</p>`,
-  },
 ];
+
+// Une paire de modèles = un seul duel, quel que soit l'ordre (clé triée). Les quatre paires inversées
+// ci-dessous existent déjà en ligne et sont gardées telles quelles ; toute nouvelle paire en double,
+// inversée ou non, arrête le build.
+const PAIRES_INVERSEES_EXISTANTES = new Set([
+  "mg4|renault-5-e-tech",
+  "byd-dolphin-surf|renault-5-e-tech",
+  "tesla-model-y|xpeng-g6",
+  "hyundai-ioniq-5|kia-ev6",
+]);
+export const cleDuel = (a: string, b: string) => [a, b].sort().join("|");
+export function doublonsDeDuels(liste: Pick<Comparatif, "slug" | "modele1Slug" | "modele2Slug">[]): string[] {
+  const vus = new Map<string, string[]>();
+  for (const c of liste) {
+    const k = cleDuel(c.modele1Slug, c.modele2Slug);
+    vus.set(k, [...(vus.get(k) ?? []), c.slug]);
+  }
+  return [...vus].filter(([k, slugs]) => slugs.length > (PAIRES_INVERSEES_EXISTANTES.has(k) ? 2 : 1)).map(([k, slugs]) => `${k} : ${slugs.join(", ")}`);
+}
+const doublons = doublonsDeDuels(comparatifs);
+if (doublons.length) throw new Error(`Duel en double (même paire de modèles) : ${doublons.join(" ; ")}`);
 
 // Helpers
 export function getComparatifBySlug(slug: string): Comparatif | undefined {

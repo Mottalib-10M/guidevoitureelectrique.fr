@@ -76,6 +76,32 @@ export function plusRapideACharger(a: Modele, b: Modele): Modele | null {
   return Math.abs(ta - tb) < 1 ? null : ta < tb ? a : b;
 }
 
+/** Verdicts tirés des seuls chiffres du tableau : à égalité, « Égalité », jamais un gagnant arbitraire. */
+export function verdictsDuel(a: Modele, b: Modele) {
+  // Le chiffre du gagnant vient en premier (testeurs du 2026-12-12 : « 38 min contre 26 min » sous l'Enyaq se lisait à l'envers).
+  const ligne = (lbl: string, va: number, vb: number, plusPetit: boolean, f: (v: number) => string) => {
+    if (va === vb) return { lbl, val: "Égalité", detail: `${f(va)} chacune` };
+    const aGagne = plusPetit ? va < vb : va > vb;
+    return { lbl, val: aGagne ? a.modele : b.modele, detail: `${f(aGagne ? va : vb)} contre ${f(aGagne ? vb : va)}` };
+  };
+  const rapide = plusRapideACharger(a, b);
+  const ta = minutes10a80(a), tb = minutes10a80(b);
+  const gagnantCharge = rapide ?? a;
+  const autre = gagnantCharge === a ? b : a;
+  return [
+    ligne("La moins chère", a.prixBase, b.prixBase, true, euro),
+    ligne("La plus autonome", a.autonomieReelle, b.autonomieReelle, false, (v) => `${v} km réels`),
+    {
+      lbl: "Charge la plus rapide",
+      val: rapide ? rapide.modele : "Égalité",
+      detail: ta !== null && tb !== null
+        ? `≈ ${minutes10a80(gagnantCharge)} min contre ≈ ${minutes10a80(autre)} min, ramenés de 10 à 80 %`
+        : `${gagnantCharge.tempsChargeRapide} contre ${autre.tempsChargeRapide}`,
+    },
+    ligne("Le plus grand coffre", a.coffre, b.coffre, false, (v) => `${v} L`),
+  ];
+}
+
 export function resumeComparatif(a: Modele, b: Modele): string {
   const ecartPrix = Math.abs(a.prixBase - b.prixBase);
   const moinsCher = a.prixBase <= b.prixBase ? a : b;
@@ -112,19 +138,33 @@ export function resumeComparatif(a: Modele, b: Modele): string {
 import type { Marque } from "@/data/marques";
 
 export function resumeMarque(m: Marque, modeles: Modele[]): string {
-  const n = modeles.length;
-  const prix = modeles.map((x) => x.prixBase).sort((a, b) => a - b);
-  const autos = modeles.map((x) => x.autonomieReelle).sort((a, b) => a - b);
-  const eligibles = modeles.filter((x) => x.aidesEligible).length;
+  // Un modèle arrêté n'est pas « disponible » : prix et autonomies ne portent que sur ce qui se vend neuf.
+  const neufs = modeles.filter((x) => !x.statut || x.statut === "dispo");
+  const aVenir = modeles.filter((x) => x.statut === "a-venir").length;
+  const arretes = modeles.filter((x) => x.statut === "arrete").length;
+  const n = neufs.length;
+  const prix = neufs.map((x) => x.prixBase).sort((a, b) => a - b);
+  const autos = neufs.map((x) => x.autonomieReelle).sort((a, b) => a - b);
+  const eligibles = neufs.filter((x) => x.aidesEligible).length;
+  const s = (k: number) => (k > 1 ? "s" : "");
+  const autres =
+    (aVenir ? ` ${aVenir} autre${s(aVenir)} modèle${s(aVenir)} ${aVenir > 1 ? "sont annoncés" : "est annoncé"}.` : "") +
+    (arretes ? ` ${arretes} modèle${s(arretes)} ne se trouve${arretes > 1 ? "nt" : ""} plus que d'occasion.` : "");
   const gamme = n
-    ? `Sa gamme électrique compte ${n} modèle${n > 1 ? "s" : ""} disponibles en France, de ` +
-      `${euro(prix[0])} à ${euro(prix[prix.length - 1])}, avec des autonomies réelles de ` +
-      `${autos[0]} à ${autos[autos.length - 1]} km. ${eligibles} d'entre eux entrent dans le ` +
-      `champ de la prime coup de pouce CEE (ex-bonus écologique), les autres en étant exclus par leur score environnemental ou ` +
-      `leur lieu d'assemblage.`
-    : "Aucun modèle électrique de la marque n'est actuellement commercialisé en France.";
+    ? `Sa gamme électrique compte ${n} modèle${s(n)} en vente neuve en France, ` +
+      (n > 1
+        ? `de ${euro(prix[0])} à ${euro(prix[n - 1])}, avec des autonomies réelles de ${autos[0]} à ${autos[n - 1]} km.`
+        : `à ${euro(prix[0])}, avec une autonomie réelle de ${autos[0]} km.`) +
+      autres +
+      (eligibles === 0
+        ? ` Aucun n'entre dans le champ de la prime coup de pouce CEE (ex-bonus écologique), en raison du score environnemental, du prix ou du lieu d'assemblage.`
+        : eligibles === n
+          ? ` ${n > 1 ? "Tous entrent" : "Il entre"} dans le champ de la prime coup de pouce CEE (ex-bonus écologique).`
+          : ` ${eligibles} de ces ${n} modèles en vente entre${s(eligibles) ? "nt" : ""} dans le champ de la prime coup de pouce CEE (ex-bonus écologique), les autres en étant exclus par leur score environnemental ou leur lieu d'assemblage.`)
+    : `Aucun modèle électrique de la marque n'est actuellement vendu neuf en France.${autres}`;
+  const prep = /^(États|Pays)/.test(m.pays) ? "aux" : /^(Japon|Royaume)/.test(m.pays) ? "au" : "en";
   return (
-    `${m.nom} est un constructeur ${m.pays === "France" ? "français" : `implanté en ${m.pays}`} ` +
+    `${m.nom} est un constructeur ${m.pays === "France" ? "français" : `implanté ${prep} ${m.pays}`} ` +
     `fondé en ${m.anneeCreation}. ${gamme} Ce qui distingue une marque d'une autre sur ` +
     `l'électrique tient à trois choses mesurables : le prix d'entrée de gamme, l'écart entre ` +
     `l'autonomie WLTP annoncée et l'autonomie réelle, et la puissance de charge acceptée, qui ` +
