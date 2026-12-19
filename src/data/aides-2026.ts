@@ -7,7 +7,7 @@
  *  fiche TRA-EQ-117). Elle remplace le bonus écologique depuis le 1er juillet 2025. Son montant
  *  n'est pas fixé par la réglementation : il dépend de l'entreprise signataire qui la verse et du
  *  niveau de bonification (revenus du ménage, profil « gros rouleur », production européenne).
- *  Source : service-public.gouv.fr F39188, vérifiée le 9 octobre 2026. */
+ *  Source : service-public.gouv.fr F39188, page « vérifiée le 20 novembre 2026 », relue le 19 décembre 2026. */
 export const COUP_DE_POUCE = {
   depuis: "1er juillet 2025",
   prixMaxTTC: 47000,
@@ -77,6 +77,9 @@ export const ADVENIR = {
   source: "https://advenir.mobi/primes-et-montants-daides/",
 } as const;
 
+/** Dernière relecture des sources officielles des aides (service-public.gouv.fr F39188 et F39280, renault.fr). */
+export const RELEVE_AIDES = "19 décembre 2026";
+
 /** « 47 000 € », « 16 880 € » : montant entier, espace insécable avant le symbole. */
 export const eur = (n: number) => `${n.toLocaleString("fr-FR").replace(/ /g, " ")} €`;
 
@@ -109,6 +112,7 @@ export function aideLeasingSocial(prixHorsOptions: number, produitEnEurope: bool
  *  À relire après le 4 janvier 2027. */
 export const EXEMPLE_PRIME_RENAULT = {
   validite: "commande du 1er décembre 2026 au 4 janvier 2027",
+  finValidite: "2027-01-04",
   plafondPrecaire: 16880,
   grosRouleurRfrMax: 27310,
   grosRouleurKmAn: 12000,

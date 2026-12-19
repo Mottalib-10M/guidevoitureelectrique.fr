@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { useParamUrl } from "@/lib/param-url";
+import { reussite } from "@/lib/mesure";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
@@ -11,7 +13,11 @@ import AuteurBio from "@/components/AuteurBio";
 import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, eur } from "@/data/aides-2026";
 
 export default function PageFinancement() {
-  const [selectedSlug, setSelectedSlug] = useState(modeles[0].slug);
+  // Modèle venu d'un duel ou d'une fiche : /outils/financement/?modele=citroen-e-c3 ; un choix dans la liste l'emporte.
+  const slugUrl = useParamUrl("modele");
+  const [choix, setChoix] = useState<string | null>(null);
+  const selectedSlug = choix ?? (slugUrl && modeles.some((m) => m.slug === slugUrl) ? slugUrl : modeles[0].slug);
+  const setSelectedSlug = (slug: string) => { reussite("financement"); setChoix(slug); };
   const selected = modeles.find((m) => m.slug === selectedSlug) || modeles[0];
 
   return (
@@ -45,6 +51,7 @@ export default function PageFinancement() {
         {/* Sélecteur de modèle */}
         <div style={{ marginBottom: 16 }}>
           <label
+            htmlFor="fin-modele"
             style={{
               display: "block",
               fontSize: 12,
@@ -58,6 +65,7 @@ export default function PageFinancement() {
             Choisir un modèle
           </label>
           <select
+            id="fin-modele"
             value={selectedSlug}
             onChange={(e) => setSelectedSlug(e.target.value)}
             style={{
@@ -223,8 +231,8 @@ export default function PageFinancement() {
 
           <h2>Hypothèses du calculateur</h2>
           <p>
-            Notre calculateur utilisé des valeurs calibrées sur le marché français 2026 :
-            TAEG crédit de 4,9 % (taux moyen constate pour un crédit auto standard), décote VE de 48 % sur 4 ans
+            Notre calculateur utilise des valeurs calibrées sur le marché français 2026 :
+            TAEG crédit de 4,9 % (taux moyen constaté pour un crédit auto standard), décote VE de 48 % sur 4 ans
             (les véhicules électriques décotent encore plus vite que les thermiques en raison de l&apos;évolution rapide de la technologie),
             aucune aide à l&apos;achat par défaut (la prime coup de pouce CEE n&apos;a pas de montant fixe : saisissez celle de votre offre), apport de 10 % du prix du véhicule,
             12 000 km/an (moyenne française) et une durée de 48 mois.

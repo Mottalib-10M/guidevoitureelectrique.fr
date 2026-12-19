@@ -6,6 +6,7 @@ import { Wallet, Landmark, RefreshCw, KeyRound, Pencil, Check } from "lucide-rea
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { safeParseNumber } from "@/lib/parseNumericInput";
+import { reussite } from "@/lib/mesure";
 import { dec } from "@/lib/format";
 import Lexique from "@/components/Lexique";
 
@@ -81,6 +82,7 @@ export default function FinancementVE({
   }
 
   function saveEditor() {
+    reussite("financement");
     setHypo(draft);
     setEditing(false);
   }
@@ -302,6 +304,7 @@ export default function FinancementVE({
             <div className="fve-editor-field">
               <label className="fve-editor-label">Aide à l&apos;achat (prime CEE, aides locales)</label>
               <input
+                aria-label="Aide à l'achat en euros (prime CEE, aides locales)"
                 className="fve-editor-input"
                 type="text" inputMode="decimal"
                 min={0}
@@ -314,6 +317,7 @@ export default function FinancementVE({
             <div className="fve-editor-field">
               <label className="fve-editor-label">Apport</label>
               <input
+                aria-label="Apport en pourcentage du prix"
                 className="fve-editor-input"
                 type="text" inputMode="decimal"
                 min={0}
@@ -327,6 +331,7 @@ export default function FinancementVE({
             <div className="fve-editor-field">
               <label className="fve-editor-label">Kilométrage annuel</label>
               <input
+                aria-label="Kilométrage annuel en km"
                 className="fve-editor-input"
                 type="text" inputMode="decimal"
                 min={5000}
@@ -340,6 +345,7 @@ export default function FinancementVE({
             <div className="fve-editor-field">
               <label className="fve-editor-label">Durée</label>
               <input
+                aria-label="Durée en mois"
                 className="fve-editor-input"
                 type="text" inputMode="decimal"
                 min={12}
@@ -353,6 +359,7 @@ export default function FinancementVE({
             <div className="fve-editor-field">
               <label className="fve-editor-label">TAEG</label>
               <input
+                aria-label="TAEG en pourcentage"
                 className="fve-editor-input"
                 type="text" inputMode="decimal"
                 min={0}

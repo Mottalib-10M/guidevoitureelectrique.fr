@@ -10,6 +10,8 @@ import Breadcrumb from "@/components/Breadcrumb";
 import AuteurBio from "@/components/AuteurBio";
 import { safeParseNumber } from "@/lib/parseNumericInput";
 import BarreResultat from "@/components/BarreResultat";
+import { suivi } from "@/lib/mesure";
+import { useSyncExternalStore } from "react";
 import {
   COUP_DE_POUCE,
   LEASING_SOCIAL,
@@ -22,6 +24,7 @@ import {
   profilPrime,
   primeMarque,
   eur,
+  RELEVE_AIDES,
   type CategorieMenage,
 } from "@/data/aides-2026";
 
@@ -60,7 +63,9 @@ export default function SimulateurAides() {
   const modeleChoisi = slugModele ? getModeleBySlug(slugModele) : undefined;
 
   const prixVehicule = safeParseNumber(prixTxt, 0);
-  const rfr = safeParseNumber(rfrTxt, 0);
+  // Offre Renault relevée : passée sa date de fin, on le dit (lu côté client seulement, la page est construite à l'avance).
+  const offreEchue = useSyncExternalStore(() => () => {}, () => Date.now() > Date.parse(EXEMPLE_PRIME_RENAULT.finValidite) + 86400000, () => false);
+  const rfr = Math.max(0, safeParseNumber(rfrTxt, 0)); // un revenu négatif ne rend pas éligible
   const nbParts = Math.max(1, safeParseNumber(partsTxt, 1));
 
   const calc = useMemo(() => {
@@ -130,7 +135,7 @@ export default function SimulateurAides() {
           </p>
         </header>
 
-        <div className="simu-2col" style={{ maxWidth: 920 }}>
+        <div className="simu-2col" style={{ maxWidth: 920 }} {...suivi("simulateur_aides")}>
           {/* Formulaire */}
           <div>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14 }}>
@@ -181,7 +186,21 @@ export default function SimulateurAides() {
           {/* Résultats */}
           <div ref={resultat} data-resultat aria-live="polite">
             <div className="encadre-verdict">
-              <h2 style={{ fontSize: 20 }}>Vos aides en 2026</h2>
+              <h2 style={{ fontSize: 20 }}>Estimation de vos aides en 2026</h2>
+              <p style={{ fontSize: 13, color: "var(--muted)", margin: "-4px 0 12px", lineHeight: 1.5 }}>
+                {`Estimation d'après vos réponses et les règles relevées le ${RELEVE_AIDES}. Elle ne vaut pas accord : le vendeur ou le loueur vérifie votre dossier.`}
+                {modeleChoisi && (
+                  <>
+                    {" "}Calcul pour la {modeleChoisi.modele} à {euro(modeleChoisi.prixBase)} (prix catalogue) :{" "}
+                    <Link href={`/modeles/${modeleChoisi.slug}/`} style={{ color: "var(--accent-deep)" }}>revenir à sa fiche</Link>.
+                  </>
+                )}
+              </p>
+              {offreEchue && (
+                <p role="status" style={{ fontSize: 13, color: "var(--warn)", margin: "0 0 12px", lineHeight: 1.5 }}>
+                  {`L'offre Renault citée en exemple valait pour une ${EXEMPLE_PRIME_RENAULT.validite} : elle a pris fin. Les montants ci-dessous sont à vérifier sur le site de la marque.`}
+                </p>
+              )}
               <div className="encadre-verdict-grid" style={{ gridTemplateColumns: "1fr 1fr" }}>
                 <div className="encadre-verdict-item">
                   <div className="encadre-verdict-val">
@@ -199,7 +218,7 @@ export default function SimulateurAides() {
                 </div>
                 <div className="encadre-verdict-item">
                   <div className="encadre-verdict-val" style={calc.leasingSocial ? undefined : { color: "var(--muted)" }}>{calc.leasingSocial ? `jusqu'à ${eur(calc.aideLeasing)}` : "Non éligible"}</div>
-                  <div className="encadre-verdict-lbl">{calc.leasingSocial ? "Leasing social : vous y avez droit. Vous louez une électrique neuve 200 € par mois au plus, sans apport, pendant 3 ans ; l'État paie ce montant à votre place (déduit du 1er loyer)" : "Leasing social 2026"}</div>
+                  <div className="encadre-verdict-lbl">{calc.leasingSocial ? "Leasing social : d'après vos réponses, vous remplissez les conditions (à confirmer par le loueur, dans la limite des aides encore disponibles). Vous louez une électrique neuve 200 € par mois au plus, sans apport, pendant 3 ans ; l'État paie ce montant à votre place (déduit du 1er loyer)" : "Leasing social 2026"}</div>
                 </div>
               </div>
               {calc.coupDePouce && calc.prime && (

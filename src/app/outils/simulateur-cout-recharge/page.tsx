@@ -1,11 +1,13 @@
 "use client";
 
-import { useState, useMemo, useRef } from "react";
+import { useState, useRef } from "react";
 import { useParamUrl } from "@/lib/param-url";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
-import { modeles } from "@/data/modeles";
+import { modeles, minutes10a80 } from "@/data/modeles";
+import { coutRecharge, PRIX_RECHARGE } from "@/lib/cout-recharge";
+import { suivi } from "@/lib/mesure";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuteurBio from "@/components/AuteurBio";
 import { safeParseNumber } from "@/lib/parseNumericInput";
@@ -43,7 +45,13 @@ export default function SimulateurCoutRecharge() {
   const slugUrl = useParamUrl("modele");
   const [choixSlug, setSelectedSlug] = useState<string | null>(null);
   const selectedSlug = choixSlug ?? (slugUrl && modeles.some((m) => m.slug === slugUrl) ? slugUrl : "renault-5-e-tech");
-  const [kmJour, setKmJour] = useState(40);
+  // Les champs gardent le texte saisi : on peut les vider, taper « 12,5 » ou « 0 » sans que la valeur saute.
+  const [kmTxt, setKmTxt] = useState("40");
+  const kmJour = Math.max(0, safeParseNumber(kmTxt, 0));
+  const setKmJour = (n: number) => setKmTxt(String(n));
+  const [prixTxt, setPrixTxt] = useState(String(PRIX_RECHARGE.domicile).replace(".", ","));
+  const prixSaisi = safeParseNumber(prixTxt, NaN);
+  const prixDomicile = prixSaisi > 0 && prixSaisi < 5 ? prixSaisi : PRIX_RECHARGE.domicile;
   const [hasHomeCharging, setHasHomeCharging] = useState(true);
   const resultat = useRef<HTMLDivElement>(null);
 
@@ -52,57 +60,11 @@ export default function SimulateurCoutRecharge() {
   const batterieKwh = vehicule ? vehicule.batterieKwh : 52;
   const autonomieReelle = vehicule ? vehicule.autonomieReelle : 300;
 
-  // Heures creuses : Tarif Bleu EDF 6 kVA, grille applicable au 1er août 2026 (relue le 10/12/2026).
-  const prixDomicile = 0.1589;
-  const prixPublicAC = 0.35;
-  const prixRapideDC = 0.45;
-  const prixEssence = 1.75; // €/L
-  const consoThermique = 7; // L/100km
+  const { publicAC: prixPublicAC, rapideDC: prixRapideDC, essence: prixEssence, consoThermique } = PRIX_RECHARGE;
 
-  const calc = useMemo(() => {
-    const kmAn = kmJour * 365;
-    const kwhAn = (kmAn / 100) * conso;
-
-    // Scénario adapté selon situation
-    const partDomicile = hasHomeCharging ? 0.8 : 0;
-    const partPublic = hasHomeCharging ? 0.15 : 0.6;
-    const partRapide = hasHomeCharging ? 0.05 : 0.4;
-
-    const coutElecAn =
-      kwhAn * partDomicile * prixDomicile +
-      kwhAn * partPublic * prixPublicAC +
-      kwhAn * partRapide * prixRapideDC;
-
-    const coutThermiqueAn = (kmAn / 100) * consoThermique * prixEssence;
-
-    const economieAn = coutThermiqueAn - coutElecAn;
-
-    // Coût d'un plein complet
-    const pleinDomicile = batterieKwh * prixDomicile;
-    const pleinRapide = batterieKwh * prixRapideDC;
-
-    // 100% domicile (meilleur cas)
-    const coutDomicile100 = kwhAn * prixDomicile;
-    // 100% rapide (pire cas)
-    const coutRapide100 = kwhAn * prixRapideDC;
-
-    return {
-      kmAn,
-      kwhAn,
-      coutElecAn,
-      coutElecMois: coutElecAn / 12,
-      coutKm: coutElecAn / kmAn,
-      coutThermiqueAn,
-      coutThermiqueMois: coutThermiqueAn / 12,
-      economieAn,
-      economieMois: economieAn / 12,
-      pleinDomicile,
-      pleinRapide,
-      coutDomicile100,
-      coutRapide100,
-      nbRecharges: Math.ceil(kmAn / autonomieReelle),
-    };
-  }, [kmJour, conso, batterieKwh, autonomieReelle, hasHomeCharging]);
+  const calc = coutRecharge({ kmJour, conso, batterieKwh, autonomieReelle, domicile: hasHomeCharging, prixDomicile });
+  const pct = (n: number) => `${Math.round(n * 100)} %`;
+  const t1080 = vehicule ? minutes10a80(vehicule) : null;
 
   const inputStyle = {
     width: "100%",
@@ -152,7 +114,7 @@ export default function SimulateurCoutRecharge() {
           </p>
         </header>
 
-        <div className="simu-2col" style={{ marginBottom: 20 }}>
+        <div className="simu-2col" style={{ marginBottom: 20 }} {...suivi("cout_recharge")}>
           {/* ─── ÉTAPE 1 : VÉHICULE ──────────────────────────── */}
           <div>
             <div style={{ marginBottom: 28 }}>
@@ -186,6 +148,7 @@ export default function SimulateurCoutRecharge() {
                 Quel véhicule ?
               </h2>
               <select
+                aria-label="Véhicule"
                 value={selectedSlug}
                 onChange={(e) => setSelectedSlug(e.target.value)}
                 style={{ ...inputStyle, cursor: "pointer", maxWidth: 400 }}
@@ -239,6 +202,8 @@ export default function SimulateurCoutRecharge() {
                 {profiles.map((p) => (
                   <button
                     key={p.label}
+                    type="button"
+                    aria-pressed={kmJour === p.kmJour}
                     onClick={() => setKmJour(p.kmJour)}
                     style={{
                       padding: "10px 18px",
@@ -261,14 +226,13 @@ export default function SimulateurCoutRecharge() {
                 ))}
               </div>
               <div style={{ maxWidth: 200 }}>
-                <label style={labelStyle}>Ou saisir un chiffre exact</label>
+                <label htmlFor="cr-km" style={labelStyle}>Ou saisir un chiffre exact (km par jour)</label>
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                   <input
                     type="text" inputMode="decimal"
-                    value={kmJour}
-                    onChange={(e) => setKmJour(Math.max(1, safeParseNumber(e.target.value, kmJour)))}
-                    min={1}
-                    step={5}
+                    id="cr-km"
+                    value={kmTxt}
+                    onChange={(e) => setKmTxt(e.target.value)}
                     style={inputStyle}
                   />
                   <span style={{ fontSize: 14, fontWeight: 600, color: "var(--muted)", whiteSpace: "nowrap" }}>
@@ -276,7 +240,7 @@ export default function SimulateurCoutRecharge() {
                   </span>
                 </div>
                 <p style={{ fontSize: 12, color: "var(--faint)", marginTop: 4 }}>
-                  soit {(kmJour * 365).toLocaleString("fr-FR")} km/an
+                  soit {dec(calc.kmAn, 0)} km/an
                 </p>
               </div>
             </div>
@@ -314,6 +278,8 @@ export default function SimulateurCoutRecharge() {
               </h2>
               <div style={{ display: "flex", gap: 10 }}>
                 <button
+                  type="button"
+                  aria-pressed={hasHomeCharging}
                   onClick={() => setHasHomeCharging(true)}
                   style={{
                     padding: "12px 24px",
@@ -333,6 +299,8 @@ export default function SimulateurCoutRecharge() {
                   </div>
                 </button>
                 <button
+                  type="button"
+                  aria-pressed={!hasHomeCharging}
                   onClick={() => setHasHomeCharging(false)}
                   style={{
                     padding: "12px 24px",
@@ -352,6 +320,15 @@ export default function SimulateurCoutRecharge() {
                   </div>
                 </button>
               </div>
+              {hasHomeCharging && (
+                <div style={{ maxWidth: 260, marginTop: 14 }}>
+                  <label htmlFor="cr-prix" style={labelStyle}>Prix de votre kWh à domicile (€)</label>
+                  <input id="cr-prix" type="text" inputMode="decimal" value={prixTxt} onChange={(e) => setPrixTxt(e.target.value)} style={inputStyle} />
+                  <p style={{ fontSize: 12, color: "var(--faint)", marginTop: 4 }}>
+                    {`Par défaut : heures creuses du tarif réglementé, ${dec(PRIX_RECHARGE.domicile, 4)} €/kWh. Remplacez-le par le prix de votre contrat.`}
+                  </p>
+                </div>
+              )}
             </div>
           </div>
 
@@ -362,7 +339,7 @@ export default function SimulateurCoutRecharge() {
               <h2 style={{ fontSize: 20 }}>Votre budget recharge</h2>
               {vehicule && (
                 <p style={{ fontSize: 13, color: "var(--muted)", margin: "-4px 0 12px" }}>
-                  {`Calcul pour : ${vehicule.modele}, ${kmJour} km par jour, soit ${(kmJour * 365).toLocaleString("fr-FR")} km par an. Pour votre voiture ou vos kilomètres, changez les étapes 1 et 2.`}
+                  {`Calcul pour : ${vehicule.modele}, ${dec(kmJour)} km par jour, soit ${dec(calc.kmAn, 0)} km par an. Pour votre voiture ou vos kilomètres, changez les étapes 1 et 2.`}
                 </p>
               )}
               <div className="encadre-verdict-grid" style={{ gridTemplateColumns: "1fr 1fr 1fr" }}>
@@ -379,6 +356,18 @@ export default function SimulateurCoutRecharge() {
                   <div className="encadre-verdict-lbl">par km</div>
                 </div>
               </div>
+            </div>
+
+            <div className="formule-recharge" style={{ fontSize: 13, color: "var(--muted)", lineHeight: 1.55, margin: "-8px 0 20px" }}>
+              <strong style={{ color: "var(--ink)" }}>Le calcul :</strong>{" "}
+              {`${dec(calc.kmAn, 0)} km × ${dec(conso)} kWh aux 100 km = ${dec(calc.kwhAn, 1)} kWh par an. Prix moyen du kWh : ${[
+                calc.parts.domicile ? `${pct(calc.parts.domicile)} à domicile × ${dec(calc.prixDomicile, 4)} €` : "",
+                `${pct(calc.parts.publicAC)} sur borne publique × ${dec(prixPublicAC)} €`,
+                `${pct(calc.parts.rapideDC)} sur borne rapide × ${dec(prixRapideDC)} €`,
+              ].filter(Boolean).join(" + ")} = ${dec(calc.prixMoyen, 4)} €. Soit ${dec(calc.kwhAn, 1)} × ${dec(calc.prixMoyen, 4)} = ${euro(calc.coutElecAn)} par an.`}{" "}
+              La consommation est celle annoncée par la marque. Le simulateur n&apos;ajoute ni pertes de charge ni
+              surconsommation d&apos;hiver : selon la borne et la saison, l&apos;énergie facturée peut être plus élevée.
+              Les parts (domicile, borne publique, borne rapide) sont une hypothèse, pas une mesure.
             </div>
 
             {/* Comparaison essence - LE résultat clé */}
@@ -529,7 +518,7 @@ export default function SimulateurCoutRecharge() {
                 pour {autonomieReelle} km d&apos;autonomie
               </p>
               <p style={{ fontSize: 12, color: "var(--faint)", marginTop: 4 }}>
-                Tarif heures creuses {prixDomicile.toFixed(4).replace('.', ',')} €/kWh
+                {prixDomicile === PRIX_RECHARGE.domicile ? "Tarif heures creuses" : "Votre tarif"} {dec(prixDomicile, 4)} €/kWh
               </p>
             </div>
             <div
@@ -593,7 +582,7 @@ export default function SimulateurCoutRecharge() {
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }}>
                 <div>
                   <div style={{ fontSize: 12, fontWeight: 600, color: "var(--faint)", marginBottom: 2 }}>
-                    Charge rapide (10→80 %)
+                    Charge rapide (plage annoncée par la marque)
                   </div>
                   <div
                     style={{
@@ -606,12 +595,13 @@ export default function SimulateurCoutRecharge() {
                     {vehicule.tempsChargeRapide}
                   </div>
                   <div style={{ fontSize: 12, color: "var(--faint)" }}>
-                    Puissance max : {dec(vehicule.chargeRapideKw)} kW
+                    Puissance max : {dec(vehicule.chargeRapideKw)} kW
+                    {t1080 !== null && !/\(10\s*-\s*80/.test(vehicule.tempsChargeRapide) ? ` · ≈ ${t1080} min ramenés de 10 à 80 % (estimation)` : ""}
                   </div>
                 </div>
                 <div>
                   <div style={{ fontSize: 12, fontWeight: 600, color: "var(--faint)", marginBottom: 2 }}>
-                    Charge à domicile (0→100 %)
+                    Charge à domicile (plage et puissance annoncées)
                   </div>
                   <div
                     style={{
@@ -719,7 +709,7 @@ export default function SimulateurCoutRecharge() {
               Hypothèses de calcul
             </summary>
             <ul style={{ marginTop: 8, paddingLeft: 20, lineHeight: 1.8 }}>
-              <li>Électricité domicile (heures creuses, Tarif Bleu au 1er août 2026) : {prixDomicile.toFixed(4).replace('.', ',')} €/kWh</li>
+              <li>Électricité domicile (heures creuses, Tarif Bleu au 1er août 2026) : {dec(PRIX_RECHARGE.domicile, 4)} €/kWh, modifiable à l&apos;étape 3</li>
               <li>Borne publique AC : {prixPublicAC.toFixed(2).replace('.', ',')} €/kWh</li>
               <li>Borne rapide DC (autoroute) : {prixRapideDC.toFixed(2).replace('.', ',')} €/kWh</li>
               <li>
@@ -892,10 +882,10 @@ export default function SimulateurCoutRecharge() {
               Un facteur souvent sous-estimé est l&apos;impact de la température sur la consommation d&apos;un véhicule électrique. En hiver, la consommation peut augmenter de <strong>20 à 40 %</strong>{" "}par rapport à l&apos;été, principalement en raison du chauffage de l&apos;habitacle et de la moindre efficacité de la batterie par temps froid.
             </p>
             <p>
-              Concrètement, un véhicule qui consomme 15 kWh/100 km en été pourra consommer 18 à 21 kWh/100 km en hiver. L&apos;autonomie réelle est proportionnellement réduite : un véhicule affichant 350 km d&apos;autonomie en été pourra ne parcourir que 220 à 280 km en hiver. Les véhicules équipés d&apos;une pompe a chaleur (Renault, Hyundai, Kia, Tesla) sont moins affectés, avec une surconsommation hivernale limitée à 15-25 %.
+              Concrètement, un véhicule qui consomme 15 kWh/100 km en été pourra consommer 18 à 21 kWh/100 km en hiver. L&apos;autonomie réelle est proportionnellement réduite : un véhicule affichant 350 km d&apos;autonomie en été pourra ne parcourir que 220 à 280 km en hiver. Les véhicules équipés d&apos;une pompe à chaleur (Renault, Hyundai, Kia, Tesla) sont moins affectés, avec une surconsommation hivernale limitée à 15-25 %.
             </p>
             <p>
-              Pour votre budget, cela signifie que vos factures de recharge seront plus élevées de novembre a mars. Sur une année complète, la surconsommation hivernale représente en moyenne un surcoût de 10 à 15 % par rapport aux estimations basées sur la consommation WLTP. Notre simulateur intégré cette moyenne dans ses calculs.
+              Pour votre budget, cela signifie que vos factures de recharge seront plus élevées de novembre à mars. Sur une année complète, la surconsommation hivernale représente en moyenne un surcoût de 10 à 15 % par rapport aux estimations basées sur la consommation WLTP. Notre simulateur ne l&apos;ajoute pas : comptez cette marge en plus du résultat affiché.
             </p>
 
             <h2>Stratégies pour minimiser votre coût de recharge</h2>
