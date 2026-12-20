@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import SourcesOfficielles from '@/components/SourcesOfficielles';
-import { modeles } from "@/data/modeles";
+import { modeles, enVenteNeuve } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import ModelesFiltres from "@/components/ModelesFiltres";
+import { SCRIPT_ATTENTE_FILTRES } from "@/lib/attente-modele";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuteurBio from "@/components/AuteurBio";
 
@@ -29,6 +30,7 @@ export default function ModèlesIndexPage() {
           recharge et calculateur de financement intégré.
         </p>
 
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_ATTENTE_FILTRES }} />
         <ModelesFiltres modeles={modeles} />
       </section>
 
@@ -38,7 +40,7 @@ export default function ModèlesIndexPage() {
           <h2>Panorama complet des modèles de voitures électriques en France en 2026</h2>
 
           <p>
-            Le marché des voitures électriques en France a atteint un niveau de maturité et de diversité sans précédent. Avec {`${modeles.filter((m) => m.statut !== "arrete").length} des ${modeles.length} modèles de ce guide`}{" "}encore disponibles neufs, les acheteurs ont désormais un choix comparable à celui du marché thermique traditionnel. Mais cette abondance peut aussi générer de la confusion. Comment naviguer dans cet océan de modèles ? Quels sont les critères qui distinguent réellement les véhicules les uns des autres ? Comment interpréter une fiche technique électrique ? Ce guide vous donne les clés pour comprendre le paysage des modèles électriques et identifier ceux qui méritent votre attention.
+            Le marché des voitures électriques en France a atteint un niveau de maturité et de diversité sans précédent. Avec {`${modeles.filter(enVenteNeuve).length} des ${modeles.length} modèles de ce guide`}{" "}encore disponibles neufs, les acheteurs ont désormais un choix comparable à celui du marché thermique traditionnel. Mais cette abondance peut aussi générer de la confusion. Comment naviguer dans cet océan de modèles ? Quels sont les critères qui distinguent réellement les véhicules les uns des autres ? Comment interpréter une fiche technique électrique ? Ce guide vous donne les clés pour comprendre le paysage des modèles électriques et identifier ceux qui méritent votre attention.
           </p>
 
           <h2>Comprendre les segments du marché électrique</h2>

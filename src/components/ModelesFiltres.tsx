@@ -3,34 +3,10 @@
 import { useState, useMemo, useEffect, type CSSProperties } from "react";
 import { estSansPermis, type Modele } from "@/data/modeles";
 import CarteModele from "@/components/CarteModele";
+import { filtrerModeles, versionConfirmee, compterParStatut, FILTRES_VIDES, type Filtres, type PrixRange, type AutoRange, type Tri } from "@/lib/recherche-modeles";
 
-/* ─── SEGMENT → FAMILLE ───────────────────────────────────────────── */
-const FAMILLES: Record<string, string> = {
-  citadine: "Citadine",
-  "mini-citadine": "Citadine",
-  "citadine-compacte": "Citadine",
-  "citadine-sportive": "Citadine",
-  "sans-permis": "Citadine",
-  compacte: "Compacte",
-  "compacte-premium": "Compacte",
-  crossover: "Compacte",
-  berline: "Berline",
-  "berline-compacte": "Berline",
-  "berline-premium": "Berline",
-  "berline-luxe": "Berline",
-  "berline-sport": "Berline",
-  "shooting-brake": "Berline",
-  ludospace: "Autres",
-  roadster: "Autres",
-  van: "Autres",
-  utilitaire: "Autres",
-};
-
-function getFamille(segment: string): string {
-  if (FAMILLES[segment]) return FAMILLES[segment];
-  if (segment.toLowerCase().includes("suv")) return "SUV";
-  return "Autres";
-}
+/** Filtres gardés le temps de la session (retour depuis une fiche, rechargement) : rien de personnel, jamais dans l'adresse. */
+export const CLE_SESSION = "gve-filtres-catalogue";
 
 const TYPE_ICONS: Record<string, string> = {
   Citadine: "🚗",
@@ -41,10 +17,6 @@ const TYPE_ICONS: Record<string, string> = {
 };
 
 const TYPES = ["Citadine", "Compacte", "Berline", "SUV", "Autres"] as const;
-
-type PrixRange = "" | "<20000" | "<25000" | "25000-35000" | "35000-50000" | ">50000";
-type AutoRange = "" | "200" | "300" | "400" | "500";
-type Tri = "prix-asc" | "prix-desc" | "autonomie-desc" | "coffre-desc" | "note-desc";
 
 const PRIX_OPTIONS: { value: PrixRange; label: string }[] = [
   { value: "<20000", label: "< 20 000 €" },
@@ -252,14 +224,33 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
   const [avecSansPermis, setAvecSansPermis] = useState(false);
   const [filtresOuverts, setFiltresOuverts] = useState(false);
 
-  // Recherche et budget venus de la page d'accueil : /modeles/?q=zoe ou ?prix=<25000
+  // Au premier affichage : les filtres de la session s'ils ont été posés sur la même adresse, sinon ceux de
+  // l'adresse (/modeles/?q=zoe ou ?prix=<25000, venus de l'accueil). Tant que ce n'est pas appliqué, la liste prérendue (tout le catalogue) reste masquée
+  // par le script de la page (classe attente-filtres) : plus de « 271 résultats » avant les 12 du budget.
+  const [pret, setPret] = useState(false);
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
     const q = p.get("q");
     const prix = p.get("prix") as PrixRange | null;
-    if (q) setSearch(q);
-    if (prix && PRIX_OPTIONS.some((o) => o.value === prix)) setPrixRange(prix);
-  }, []);
+    const prixOk = prix && PRIX_OPTIONS.some((o) => o.value === prix);
+    // Les filtres de la session valent pour la même adresse (rechargement, retour depuis une fiche) ;
+    // une autre adresse (?prix= venu de l'accueil) repart de ses seuls paramètres.
+    let f: (Partial<Filtres> & { adresse?: string }) | null = null;
+    try { f = JSON.parse(sessionStorage.getItem(CLE_SESSION) || "null"); } catch { /* stockage indisponible ou illisible */ }
+    if (f && f.adresse === window.location.search) {
+      if (typeof f.search === "string") setSearch(f.search);
+      if (Array.isArray(f.types)) setTypes(new Set(f.types.filter((t) => (TYPES as readonly string[]).includes(t))));
+      if (typeof f.marque === "string" && modeles.some((m) => m.marque === f.marque)) setMarque(f.marque);
+      if (PRIX_OPTIONS.some((o) => o.value === f.prixRange)) setPrixRange(f.prixRange as PrixRange);
+      if (AUTO_OPTIONS.some((o) => o.value === f.autoMin)) setAutoMin(f.autoMin as AutoRange);
+      if (TRI_OPTIONS.some((o) => o.value === f.tri)) setTri(f.tri as Tri);
+      if (f.avecSansPermis === true) setAvecSansPermis(true);
+    } else {
+      if (q) setSearch(q);
+      if (prixOk) setPrixRange(prix);
+    }
+    setPret(true);
+  }, [modeles]);
 
   const marques = useMemo(
     () => [...new Set(modeles.map((m) => m.marque))].sort(),
@@ -289,56 +280,32 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
     setMarque("");
     setPrixRange("");
     setAutoMin("");
-    setTri("note-desc");
+    setTri(FILTRES_VIDES.tri);
     setAvecSansPermis(false);
   }
 
-  const filtered = useMemo(() => {
-    const sansAccent = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-    const mots = sansAccent(search).split(/\s+/).filter(Boolean);
-    // Une recherche par nom (« ami », « sans permis ») montre aussi les sans-permis.
-    const voirSansPermis = avecSansPermis || mots.length > 0;
-    let result = modeles.filter((m) => {
-      if (!voirSansPermis && estSansPermis(m)) return false;
-      // Un budget porte sur un prix neuf actuel : les modèles arrêtés n'en ont plus.
-      if (prixRange && m.statut === "arrete") return false;
-      // chaque mot doit se trouver dans la marque, le nom, le segment ou les étiquettes : « renault zoe », « 7 places »
-      const texte = sansAccent(`${m.marque} ${m.modele} ${m.segment.replace(/-/g, " ")} ${m.tags.join(" ").replace(/-/g, " ")}`);
-      if (mots.some((w) => !texte.includes(w))) return false;
-      if (types.size > 0 && !types.has(getFamille(m.segment))) return false;
-      if (marque && m.marque !== marque) return false;
-      if (prixRange === "<20000" && m.prixBase >= 20000) return false;
-      if (prixRange === "<25000" && m.prixBase >= 25000) return false;
-      if (prixRange === "25000-35000" && (m.prixBase < 25000 || m.prixBase > 35000))
-        return false;
-      if (prixRange === "35000-50000" && (m.prixBase < 35000 || m.prixBase > 50000))
-        return false;
-      if (prixRange === ">50000" && m.prixBase <= 50000) return false;
-      if (autoMin && m.autonomieReelle < Number(autoMin)) return false;
-      return true;
-    });
+  const filtres: Filtres = useMemo(
+    () => ({ search, types: [...types], marque, prixRange, autoMin, tri, avecSansPermis }),
+    [search, types, marque, prixRange, autoMin, tri, avecSansPermis],
+  );
+  const { resultats: filtered, motsRetires } = useMemo(() => filtrerModeles(modeles, filtres), [modeles, filtres]);
+  const nb = compterParStatut(filtered);
 
-    result = [...result];
-    switch (tri) {
-      case "prix-asc":
-        result.sort((a, b) => a.prixBase - b.prixBase);
-        break;
-      case "prix-desc":
-        result.sort((a, b) => b.prixBase - a.prixBase);
-        break;
-      case "autonomie-desc":
-        result.sort((a, b) => b.autonomieReelle - a.autonomieReelle);
-        break;
-      case "coffre-desc":
-        result.sort((a, b) => b.coffre - a.coffre);
-        break;
-      case "note-desc":
-        result.sort((a, b) => b.note - a.note || a.prixBase - b.prixBase);
-        break;
-    }
+  // Après l'application des filtres de départ : on montre la liste, puis on garde chaque changement pour la session.
+  useEffect(() => {
+    if (!pret) return;
+    document.documentElement.classList.remove("attente-filtres");
+    try { sessionStorage.setItem(CLE_SESSION, JSON.stringify({ ...filtres, adresse: window.location.search })); } catch { /* stockage indisponible */ }
+  }, [pret, filtres]);
 
-    return result;
-  }, [modeles, search, types, marque, prixRange, autoMin, tri, avecSansPermis]);
+  // Filtres actifs, un par un : pour en retirer un seul quand rien ne correspond.
+  const actifs: { label: string; retirer: () => void }[] = [
+    ...(search ? [{ label: `la recherche « ${search} »`, retirer: () => setSearch("") }] : []),
+    ...[...types].map((t) => ({ label: `le type ${t}`, retirer: () => toggleType(t) })),
+    ...(marque ? [{ label: `la marque ${marque}`, retirer: () => setMarque("") }] : []),
+    ...(prixRange ? [{ label: `le budget ${PRIX_OPTIONS.find((o) => o.value === prixRange)?.label}`, retirer: () => setPrixRange("") }] : []),
+    ...(autoMin ? [{ label: `l'autonomie ${AUTO_OPTIONS.find((o) => o.value === autoMin)?.label}`, retirer: () => setAutoMin("") }] : []),
+  ];
 
   const nbSansPermis = useMemo(() => modeles.filter(estSansPermis).length, [modeles]);
 
@@ -492,9 +459,18 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
       )}
 
       {/* ─── COMPTEUR + RESET ──────────────────────────────────────── */}
-      <div style={s.statusBar} data-resultat aria-live="polite">
+      <div style={s.statusBar} data-resultat data-catalogue aria-live="polite">
         <span style={s.count}>
           <span style={s.countNum}>{filtered.length}</span> modèle{filtered.length !== 1 ? "s" : ""} trouvé{filtered.length !== 1 ? "s" : ""}
+          {filtered.length > 0 && (nb.annonces > 0 || nb.arretes > 0) && (
+            <span style={{ fontWeight: 500, color: "var(--muted)" }}>
+              {` : ${[
+                `${nb.commandables} en vente neuve`,
+                nb.annonces ? `${nb.annonces} annoncé${nb.annonces > 1 ? "s" : ""} (pas encore en vente)` : "",
+                nb.arretes ? `${nb.arretes} plus vendu${nb.arretes > 1 ? "s" : ""} neuf${nb.arretes > 1 ? "s" : ""}` : "",
+              ].filter(Boolean).join(", ")}`}
+            </span>
+          )}
         </span>
         {hasFilter && (
           <button style={s.reset} onClick={resetFilters}>
@@ -508,23 +484,35 @@ export default function ModelesFiltres({ modeles }: { modeles: Modele[] }) {
       </div>
 
       {/* ─── GRILLE ────────────────────────────────────────────────── */}
+      {motsRetires.length > 0 && (
+        <p role="status" data-repli style={{ fontSize: 14, color: "var(--muted)", margin: "0 0 12px", lineHeight: 1.5 }}>
+          {`Aucun modèle ne contient « ${motsRetires.join(" ")} » : voici les résultats sans ${motsRetires.length > 1 ? "ces mots" : "ce mot"}.`}
+          {filtered.length === 1 && !versionConfirmee(filtered[0], motsRetires) &&
+            ` Version non confirmée : la fiche ${filtered[0].modele} décrit ${filtered[0].finition ? `la version ${filtered[0].finition}` : "la version d'entrée de gamme"}, ${String(filtered[0].batterieKwh).replace(".", ",")} kWh.`}
+        </p>
+      )}
       {filtered.length === 1 && (
         <p style={{ margin: "0 0 12px" }}>
           <a href={`/modeles/${filtered[0].slug}/`} className="btn-primary">{`Voir la fiche ${filtered[0].modele} →`}</a>
         </p>
       )}
       {filtered.length > 0 ? (
-        <div className="grid-modeles">
+        <div className="grid-modeles" data-catalogue>
           {filtered.map((m) => (
             <CarteModele key={m.slug} modele={m} />
           ))}
         </div>
       ) : (
-        <p style={s.empty}>
+        <div style={s.empty}>
           Aucun modèle ne correspond à vos critères.
           <br />
-          Essayez de modifier ou réinitialiser vos filtres.
-        </p>
+          {actifs.length > 0 ? "Retirez un filtre à la fois :" : "Essayez de modifier vos filtres."}
+          {actifs.map((a) => (
+            <button key={a.label} type="button" style={{ ...s.reset, margin: "10px 6px 0", display: "inline-flex" }} onClick={a.retirer}>
+              {`Retirer ${a.label}`}
+            </button>
+          ))}
+        </div>
       )}
     </div>
   );
