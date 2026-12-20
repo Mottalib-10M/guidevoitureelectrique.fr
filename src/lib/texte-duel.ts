@@ -1,7 +1,7 @@
 /**
  * Texte d'un duel : les chiffres des deux versions comparées ne sont pas écrits en dur, ils sont
  * tirés de la fiche (modeles.ts) par des jetons, pour que le texte ne contredise jamais le tableau.
- *   {prix:renault-5-e-tech} → 28 490      {kwh:slug} {wltp:slug} {reelle:slug} {kw:slug} {coffre:slug} {ch:slug}
+ *   {prix:renault-5-e-tech} → 28 490      {kwh:slug} {wltp:slug} {reelle:slug} {kw:slug} {coffre:slug} {ch:slug} {conso:slug}
  *   {tcr:slug} / {tac:slug} → temps de charge rapide / à domicile, tels qu'écrits dans la fiche (« 30 min (15-80 %) »)
  *   {ecart:prix} → écart entre les deux modèles du duel (idem ecart:kwh, ecart:wltp, ecart:reelle, ecart:coffre)
  * Le jeton rend le nombre seul (« 28 490 », « 46,3 ») : l'unité reste dans le texte.
@@ -16,6 +16,7 @@ export const CHAMPS_DUEL = {
   kw: "chargeRapideKw",
   coffre: "coffre",
   ch: "puissanceCh",
+  conso: "conso",
 } as const satisfies Record<string, keyof Modele>;
 
 const TEXTES_DUEL = { tcr: "tempsChargeRapide", tac: "tempsChargeAC" } as const satisfies Record<string, keyof Modele>;
