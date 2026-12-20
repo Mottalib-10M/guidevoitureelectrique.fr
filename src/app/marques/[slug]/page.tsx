@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { marques, getMarqueBySlug } from "@/data/marques";
-import { getModelesByMarque, kwRapide, estSansPermis, suffixePrix, noteSur10 } from "@/data/modeles";
+import { getModelesByMarque, kwRapide, estSansPermis, suffixePrix, noteSur10, primeAujourdhui } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
 import FaqSection from "@/components/FaqSection";
@@ -67,7 +67,7 @@ function getFaqs(
   const autos = modeles.map((m) => m.autonomieReelle).sort((a, b) => a - b);
   const moinsCher = modeles.find((m) => m.prixBase === prix[0])!;
   const plusEndurant = modeles.find((m) => m.autonomieReelle === autos[autos.length - 1])!;
-  const eligibles = modeles.filter((m) => m.aidesEligible);
+  const eligibles = modeles.filter(primeAujourdhui);
   const consoMoy = modeles.reduce((t, m) => t + m.conso, 0) / modeles.length;
   const chargeMax = Math.max(...modeles.map((m) => m.chargeRapideKw));
 
@@ -78,7 +78,7 @@ function getFaqs(
     },
     {
       question: `Quelle est la ${marque.nom} \u00e9lectrique la moins ch\u00e8re ?`,
-      answer: `La ${moinsCher.modele} ouvre la gamme \u00e0 ${euro(moinsCher.prixBase)}, avec ${moinsCher.autonomieReelle} km d'autonomie r\u00e9elle et une batterie de ${dec(moinsCher.batterieKwh)} kWh.${moinsCher.aidesEligible ? " Elle ouvre droit \u00e0 la prime coup de pouce CEE, qui a remplac\u00e9 le bonus \u00e9cologique et dont le montant d\u00e9pend de l'offre retenue et de vos revenus." : " Elle n'ouvre pas droit \u00e0 la prime coup de pouce CEE, qui a remplac\u00e9 le bonus \u00e9cologique."} \u00c0 ce prix s'ajoutent l'assurance et, le cas \u00e9ch\u00e9ant, l'installation d'une wallbox.`,
+      answer: `La ${moinsCher.modele} ouvre la gamme \u00e0 ${euro(moinsCher.prixBase)}, avec ${moinsCher.autonomieReelle} km d'autonomie r\u00e9elle et une batterie de ${dec(moinsCher.batterieKwh)} kWh.${primeAujourdhui(moinsCher) ? " Elle ouvre droit \u00e0 la prime coup de pouce CEE, qui a remplac\u00e9 le bonus \u00e9cologique et dont le montant d\u00e9pend de l'offre retenue et de vos revenus." : " Elle n'ouvre pas droit \u00e0 la prime coup de pouce CEE, qui a remplac\u00e9 le bonus \u00e9cologique."} \u00c0 ce prix s'ajoutent l'assurance et, le cas \u00e9ch\u00e9ant, l'installation d'une wallbox.`,
     },
     {
       question: `Quelle ${marque.nom} a la meilleure autonomie ?`,

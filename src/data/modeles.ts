@@ -13771,3 +13771,9 @@ export const noteSur10 = (m: Pick<Modele, "note">) => `${String(m.note).replace(
 export function enVenteNeuve(m: Pick<Modele, "statut">): boolean {
   return !m.statut || m.statut === "dispo";
 }
+
+/** Prime coup de pouce CEE aujourd'hui : seulement pour une voiture vendue neuve (un modèle arrêté n'y ouvre plus droit). */
+export const primeAujourdhui = (m: Pick<Modele, "statut" | "aidesEligible">) => m.aidesEligible && enVenteNeuve(m);
+/** Case « prime » d'un tableau, selon le statut actuel. */
+export const casePrime = (m: Pick<Modele, "statut" | "aidesEligible">, oui = "Oui", non = "Non") =>
+  m.statut === "arrete" ? `${non} (plus vendue neuve)` : m.statut === "a-venir" ? "À confirmer" : m.aidesEligible ? oui : non;

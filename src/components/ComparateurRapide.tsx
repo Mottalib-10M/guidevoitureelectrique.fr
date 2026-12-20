@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { modeles, type Modele, kwRapide, suffixePrix, noteSur10 } from "@/data/modeles";
+import { modeles, type Modele, kwRapide, suffixePrix, noteSur10, casePrime } from "@/data/modeles";
 import { dec } from "@/lib/format";
 
 const euro = (n: number) =>
@@ -28,7 +28,7 @@ const specs: { label: string; render: (m: Modele) => string }[] = [
   { label: "Coffre", render: (m) => `${m.coffre} L` },
   { label: "Poids", render: (m) => `${m.poids} kg` },
   { label: "Puissance", render: (m) => `${m.puissanceCh} ch (${dec(m.puissanceKw)} kW)` },
-  { label: "Prime coup de pouce CEE", render: (m) => m.aidesEligible ? "Éligible" : "Non éligible" },
+  { label: "Prime coup de pouce CEE", render: (m) => casePrime(m, "Éligible", "Non éligible") },
   { label: "Note", render: (m) => noteSur10(m) },
 ];
 

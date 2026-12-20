@@ -3,7 +3,7 @@ import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import type { Metadata } from "next";
 import { marquesChinoises, getMarqueBySlug } from "@/data/marques";
-import { modeles, kwRapide, suffixePrix, noteSur10 } from "@/data/modeles";
+import { modeles, kwRapide, suffixePrix, noteSur10, casePrime } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
 import CarteModele from "@/components/CarteModele";
@@ -212,7 +212,7 @@ export default function PageMarquesChinoises() {
                       <td>{euro(m.prixBase)}{suffixePrix(m)}</td>
                       <td>{m.autonomieReelle} km</td>
                       <td>{kwRapide(m)}</td>
-                      <td>{m.aidesEligible ? "Oui" : "Non"}</td>
+                      <td>{casePrime(m)}</td>
                       <td><strong>{noteSur10(m)}</strong></td>
                     </tr>
                   ))}

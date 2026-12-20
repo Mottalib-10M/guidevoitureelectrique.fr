@@ -3,7 +3,7 @@ import FaqSection from "@/components/FaqSection";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { categories, getCategorieBySlug } from "@/data/categories";
-import { modeles, getModelesByTag, kwRapide, suffixePrix, noteSur10 } from "@/data/modeles";
+import { modeles, getModelesByTag, kwRapide, suffixePrix, noteSur10, casePrime } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
 import CarteModele from "@/components/CarteModele";
@@ -123,7 +123,7 @@ export default async function PageCategorie({ params }: Props) {
                       <td>{m.autonomieReelle} km</td>
                       <td>{dec(m.batterieKwh)} kWh</td>
                       <td>{kwRapide(m)}</td>
-                      <td>{m.aidesEligible ? "Oui" : "Non"}</td>
+                      <td>{casePrime(m)}</td>
                       <td><strong>{noteSur10(m)}</strong></td>
                     </tr>
                   );

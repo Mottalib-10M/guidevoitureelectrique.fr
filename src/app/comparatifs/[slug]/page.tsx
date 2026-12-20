@@ -9,7 +9,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { comparatifs, getComparatifBySlug } from "@/data/comparatifs";
-import { getModeleBySlug, ORIGINE_LIBELLE, minutes10a80, chargeRapide as dcCompat, estSansPermis, kwRapide, type Modele, suffixePrix, noteSur10 } from "@/data/modeles";
+import { getModeleBySlug, ORIGINE_LIBELLE, minutes10a80, chargeRapide as dcCompat, estSansPermis, kwRapide, type Modele, suffixePrix, noteSur10, casePrime, primeAujourdhui } from "@/data/modeles";
 import { faqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -82,7 +82,7 @@ function getFaqs(
   return [
     {
       question: `Quelle est la moins chère entre la ${m1.modele} et la ${m2.modele} ?`,
-      answer: `La ${moinsCher.modele} est la moins chère à ${euro(moinsCher.prixBase)}, contre ${euro(moinsCher === m1 ? m2.prixBase : m1.prixBase)} pour la ${moinsCher === m1 ? m2.modele : m1.modele}, soit un écart de ${euro(Math.abs(m1.prixBase - m2.prixBase))}. ${m1.aidesEligible && m2.aidesEligible ? "Les deux modèles ouvrent droit à la prime coup de pouce CEE, qui a remplacé le bonus écologique ; son montant dépend de l'offre de l'entreprise qui la verse et de vos revenus." : m1.aidesEligible || m2.aidesEligible ? `Seule la ${m1.aidesEligible ? m1.modele : m2.modele} ouvre droit à la prime coup de pouce CEE, qui a remplacé le bonus écologique, ce qui peut réduire voire inverser l'écart selon le montant de l'offre obtenue.` : "Aucun des deux n'ouvre droit à la prime coup de pouce CEE, qui a remplacé le bonus écologique."} À l'achat, pensez aussi à la carte grise, gratuite pour un véhicule électrique dans la plupart des régions.`,
+      answer: `La ${moinsCher.modele} est la moins chère à ${euro(moinsCher.prixBase)}, contre ${euro(moinsCher === m1 ? m2.prixBase : m1.prixBase)} pour la ${moinsCher === m1 ? m2.modele : m1.modele}, soit un écart de ${euro(Math.abs(m1.prixBase - m2.prixBase))}. ${primeAujourdhui(m1) && primeAujourdhui(m2) ? "Les deux modèles ouvrent droit à la prime coup de pouce CEE, qui a remplacé le bonus écologique ; son montant dépend de l'offre de l'entreprise qui la verse et de vos revenus." : primeAujourdhui(m1) || primeAujourdhui(m2) ? `Seule la ${primeAujourdhui(m1) ? m1.modele : m2.modele} ouvre droit à la prime coup de pouce CEE, qui a remplacé le bonus écologique, ce qui peut réduire voire inverser l'écart selon le montant de l'offre obtenue.` : "Aucun des deux n'ouvre droit à la prime coup de pouce CEE, qui a remplacé le bonus écologique."} À l'achat, pensez aussi à la carte grise, gratuite pour un véhicule électrique dans la plupart des régions.`,
     },
     {
       question: `Laquelle à la meilleure autonomie : ${m1.modele} ou ${m2.modele} ?`,
@@ -193,8 +193,8 @@ export default async function PageComparatif({ params }: Props) {
     { label: "Segment", v1: m1.segment, v2: m2.segment },
     { label: "Origine", v1: ORIGINE_LIBELLE[m1.origine], v2: ORIGINE_LIBELLE[m2.origine] },
     {      label: "Prime à l'achat (coup de pouce CEE)",
-      v1: m1.aidesEligible ? "Oui (montant selon le vendeur)" : "Non",
-      v2: m2.aidesEligible ? "Oui (montant selon le vendeur)" : "Non",
+      v1: casePrime(m1, "Oui (montant selon le vendeur)"),
+      v2: casePrime(m2, "Oui (montant selon le vendeur)"),
     },
     { label: "Note", v1: noteSur10(m1), v2: noteSur10(m2) },
   ];
