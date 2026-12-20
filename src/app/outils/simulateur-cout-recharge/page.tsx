@@ -372,7 +372,7 @@ export default function SimulateurCoutRecharge() {
                 calc.parts.domicile ? `${pct(calc.parts.domicile)} à domicile × ${dec(calc.prixDomicile, 4)} €` : "",
                 `${pct(calc.parts.publicAC)} sur borne publique (AC) × ${dec(prixPublicAC)} €`,
                 calc.parts.rapideDC ? `${pct(calc.parts.rapideDC)} sur borne rapide × ${dec(prixRapideDC)} €` : "",
-              ].filter(Boolean).join(" + ")} = ${dec(calc.prixMoyen, 4)} € Répartition de l'énergie : ${mix}.${dc === "non" && vehicule ? ` La ${vehicule.modele} ne se recharge pas sur borne rapide : aucune part rapide n'est comptée.` : ""} Soit ${dec(calc.kwhAn, 1)} × ${dec(calc.prixMoyen, 4)} = ${euro(calc.coutElecAn)} par an.`}{" "}
+              ].filter(Boolean).join(" + ")} = ${dec(calc.prixMoyen, 4)} €. Répartition de l'énergie : ${mix}.${dc === "non" && vehicule ? ` La ${vehicule.modele} ne se recharge pas sur borne rapide : aucune part rapide n'est comptée.` : ""} Soit ${dec(calc.kwhAn, 1)} × ${dec(calc.prixMoyen, 4)} = ${euro(calc.coutElecAn)} par an.`}{" "}
               La consommation est celle annoncée par la marque. Le simulateur n&apos;ajoute ni pertes de charge ni
               surconsommation d&apos;hiver : selon la borne et la saison, l&apos;énergie facturée peut être plus élevée.
               Les parts (domicile, borne publique, borne rapide) sont une hypothèse, pas une mesure.
