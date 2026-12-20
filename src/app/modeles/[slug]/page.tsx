@@ -83,7 +83,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ` Fiche technique, alternatives et financement LOA/LLD.`,
         ` Fiche technique et alternatives.`,
       ], DESC_RANGE, "description")
-    : fit(`${m.modele} dès ${euro} : ${km} réels, batterie ${dec(m.batterieKwh)} kWh, charge rapide ${dec(m.chargeRapideKw)} kW.`, [
+    : fit(`${m.modele} dès ${euro} : ${km} réels, batterie ${dec(m.batterieKwh)} kWh, ${m.chargeRapideKw > 0 ? `charge rapide ${dec(m.chargeRapideKw)} kW` : "pas de charge rapide"}.`, [ // 0 kW = pas de borne rapide, pas une puissance
         ` Fiche technique complète, calculateur LOA/LLD et meilleures alternatives du marché.`,
         ` Fiche technique complète, calculateur LOA/LLD et meilleures alternatives en 2026.`,
         ` Fiche technique complète, simulateur LOA/LLD et les meilleures alternatives.`,
