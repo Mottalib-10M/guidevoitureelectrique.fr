@@ -160,3 +160,27 @@ export function primeMarque(slug: string, profil: ProfilPrime): { montant: numbe
   }
   return null;
 }
+
+/** L'offre Renault relevée est-elle terminée à l'instant donné ? (horloge passée en paramètre : testable) */
+export const offreRenaultEchue = (maintenant: number) => maintenant > Date.parse(EXEMPLE_PRIME_RENAULT.finValidite) + 86400000;
+/** La prime de ce modèle vient-elle de l'offre Renault datée (et non d'un relevé sans date de fin) ? */
+export const estOffreRenault = (slug: string) => slug in RENAULT_PALIER;
+
+/** Phrase « prix » du résumé du simulateur d'aides : prix catalogue et prix saisi montrés séparément,
+ *  opération complète, et renvoi au devis dès que le prix n'est plus celui de la version relevée ou que
+ *  l'offre datée a pris fin (testeur du 2026-12-20 : « calcul à 28 490 € » affiché pour 35 000 € saisis). */
+export function resumePrixAides(o: { modele?: string; prixCatalogue?: number; prixSaisi: number; prime: number | null; offreDatee: boolean; echue: boolean }): { etat: "vide" | "catalogue" | "modifie" | "libre"; texte: string } {
+  const cat = o.prixCatalogue !== undefined ? `Prix catalogue de la ${o.modele} : ${eur(o.prixCatalogue)}.` : "";
+  if (!(o.prixSaisi > 0)) return { etat: "vide", texte: `${cat} Aucun prix saisi : indiquez le prix TTC de votre devis.`.trim() };
+  const modifie = o.prixCatalogue !== undefined && o.prixSaisi !== o.prixCatalogue;
+  const etat = o.prixCatalogue === undefined ? "libre" : modifie ? "modifie" : "catalogue";
+  const base = `${cat}${modifie ? ` Prix saisi : ${eur(o.prixSaisi)}.` : ""}`;
+  if (o.prime === null) return { etat, texte: `${base}${modifie ? " Le calcul porte sur le prix saisi." : ""}`.trim() };
+  if (o.offreDatee && o.echue)
+    return { etat, texte: `${base} L'offre relevée (${EXEMPLE_PRIME_RENAULT.validite}) a pris fin : demandez le montant de la prime sur votre devis.`.trim() };
+  const operation = ` Calcul : ${eur(o.prixSaisi)} − ${eur(o.prime)} de prime = ${eur(Math.max(0, o.prixSaisi - o.prime))}.`;
+  const devis = modifie
+    ? ` Ce prix n'est pas celui de la version relevée : ${o.offreDatee ? `l'offre (${EXEMPLE_PRIME_RENAULT.validite})` : "la prime"} est à faire confirmer pour votre version, sur le devis.`
+    : "";
+  return { etat, texte: `${base}${operation}${devis}`.trim() };
+}

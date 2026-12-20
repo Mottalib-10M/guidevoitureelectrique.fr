@@ -23,6 +23,9 @@ import {
   EXEMPLE_PRIME_RENAULT,
   profilPrime,
   primeMarque,
+  offreRenaultEchue,
+  estOffreRenault,
+  resumePrixAides,
   eur,
   RELEVE_AIDES,
   type CategorieMenage,
@@ -64,7 +67,7 @@ export default function SimulateurAides() {
 
   const prixVehicule = safeParseNumber(prixTxt, 0);
   // Offre Renault relevée : passée sa date de fin, on le dit (lu côté client seulement, la page est construite à l'avance).
-  const offreEchue = useSyncExternalStore(() => () => {}, () => Date.now() > Date.parse(EXEMPLE_PRIME_RENAULT.finValidite) + 86400000, () => false);
+  const offreEchue = useSyncExternalStore(() => () => {}, () => offreRenaultEchue(Date.now()), () => false);
   const rfr = Math.max(0, safeParseNumber(rfrTxt, 0)); // un revenu négatif ne rend pas éligible
   const nbParts = Math.max(1, safeParseNumber(partsTxt, 1));
 
@@ -86,9 +89,15 @@ export default function SimulateurAides() {
     if (!trajet) refusLeasing.push("il faut plus de 10 km de trajet domicile-travail ou 8 000 km par an pour le travail");
     const profil = profilPrime(rfrParPart, grosRouleur);
     const exemple = EXEMPLE_PRIME_RENAULT.montants[profil];
-    const prime = slugModele ? primeMarque(slugModele, profil) : null;
-    return { rfrParPart, coupDePouce, categorie, decile, leasingSocial, aideLeasing, refusLeasing, profil, exemple, prime };
-  }, [prixVehicule, rfr, nbParts, eligible, trajet, europe, grosRouleur, slugModele]);
+    // Offre Renault passée : plus aucun montant daté n'est affiché, on renvoie au devis.
+    const offreDatee = estOffreRenault(slugModele);
+    const prime = slugModele && !(offreDatee && offreEchue) ? primeMarque(slugModele, profil) : null;
+    const resumePrix = resumePrixAides({
+      modele: modeleUrl?.modele, prixCatalogue: modeleUrl?.prixBase, prixSaisi: prixVehicule,
+      prime: coupDePouce ? (slugModele ? primeMarque(slugModele, profil)?.montant ?? null : null) : null, offreDatee, echue: offreEchue,
+    });
+    return { rfrParPart, coupDePouce, categorie, decile, leasingSocial, aideLeasing, refusLeasing, profil, exemple, prime, resumePrix };
+  }, [prixVehicule, rfr, nbParts, eligible, trajet, europe, grosRouleur, slugModele, offreEchue, modeleUrl]);
 
   const inputStyle = {
     width: "100%",
@@ -191,11 +200,18 @@ export default function SimulateurAides() {
                 {`Estimation d'après vos réponses et les règles relevées le ${RELEVE_AIDES}. Elle ne vaut pas accord : le vendeur ou le loueur vérifie votre dossier.`}
                 {modeleChoisi && (
                   <>
-                    {" "}Calcul pour la {modeleChoisi.modele} à {euro(modeleChoisi.prixBase)} (prix catalogue) :{" "}
-                    <Link href={`/modeles/${modeleChoisi.slug}/`} style={{ color: "var(--accent-deep)" }}>revenir à sa fiche</Link>.
+                    {" "}<span data-resume-prix>{calc.resumePrix.texte}</span>{" "}
+                    <Link href={`/modeles/${modeleChoisi.slug}/`} style={{ color: "var(--accent-deep)" }}>Revenir à la fiche</Link>.
                   </>
                 )}
               </p>
+              {modeleChoisi && (calc.resumePrix.etat === "modifie" || calc.resumePrix.etat === "vide") && (
+                <p style={{ margin: "0 0 12px" }}>
+                  <button type="button" onClick={() => setPrixTxt(null)} style={{ fontSize: 13, fontWeight: 600, color: "var(--accent-deep)", background: "none", border: "none", padding: 0, cursor: "pointer", textDecoration: "underline", fontFamily: "inherit" }}>
+                    {`Revenir au prix catalogue (${euro(modeleChoisi.prixBase)})`}
+                  </button>
+                </p>
+              )}
               {offreEchue && (
                 <p role="status" style={{ fontSize: 13, color: "var(--warn)", margin: "0 0 12px", lineHeight: 1.5 }}>
                   {`L'offre Renault citée en exemple valait pour une ${EXEMPLE_PRIME_RENAULT.validite} : elle a pris fin. Les montants ci-dessous sont à vérifier sur le site de la marque.`}
@@ -204,13 +220,15 @@ export default function SimulateurAides() {
               <div className="encadre-verdict-grid" style={{ gridTemplateColumns: "1fr 1fr" }}>
                 <div className="encadre-verdict-item">
                   <div className="encadre-verdict-val">
-                    {!calc.coupDePouce ? <span style={{ color: "var(--muted)" }}>Non éligible</span> : calc.prime ? eur(calc.prime.montant) : `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`}
+                    {!calc.coupDePouce ? <span style={{ color: "var(--muted)" }}>Non éligible</span> : calc.prime ? eur(calc.prime.montant) : offreEchue ? <span style={{ fontSize: "0.7em" }}>Montant à demander sur le devis</span> : `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`}
                   </div>
                   <div className="encadre-verdict-lbl">
                     {!calc.coupDePouce
                       ? "Prime à l'achat (coup de pouce CEE)"
                       : calc.prime && modeleChoisi
                         ? `Prime à l'achat ${calc.prime.detail}, pour la ${modeleChoisi.modele} : prix ≈ ${eur(Math.max(0, prixVehicule - calc.prime.montant))}`
+                        : offreEchue
+                          ? "Prime à l'achat : l'offre Renault relevée a pris fin, le montant dépend du vendeur"
                         : modeleChoisi
                           ? `Prime à l'achat : montant non publié par ${modeleChoisi.marque}, exemple Renault pour votre profil`
                           : "Prime à l'achat pour votre profil (exemple d'offre Renault)"}
@@ -226,7 +244,12 @@ export default function SimulateurAides() {
                   {`L'État ne fixe pas le montant : il dépend du vendeur. La prime de ${eur(calc.prime.montant)} est celle ${calc.prime.detail}. D'autres vendeurs ou fournisseurs d'énergie peuvent proposer un autre montant : comparez avant de signer.`}
                 </p>
               )}
-              {calc.coupDePouce && !calc.prime && (
+              {calc.coupDePouce && !calc.prime && offreEchue && (
+                <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 12, lineHeight: 1.5 }}>
+                  {`L'État ne fixe pas le montant : il dépend du vendeur. L'offre Renault que nous citions (${EXEMPLE_PRIME_RENAULT.validite}) a pris fin : demandez le montant de la prime au vendeur et comparez avant de signer.`}
+                </p>
+              )}
+              {calc.coupDePouce && !calc.prime && !offreEchue && (
                 <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 12, lineHeight: 1.5 }}>
                   {`L'État ne fixe pas le montant : il dépend du vendeur. Exemple publié par Renault (${EXEMPLE_PRIME_RENAULT.validite}) pour votre profil : ${eur(calc.exemple.europe)} pour une voiture fabriquée en Europe (Renault 5, Twingo, Renault 4), ${eur(calc.exemple.batterieEurope)} si la batterie l'est aussi (Mégane, Scénic). D'autres vendeurs proposent d'autres montants : comparez avant de signer.`}
                 </p>
@@ -250,7 +273,7 @@ export default function SimulateurAides() {
                 <div style={ligne}>
                   <span>Prime coup de pouce CEE (certificats d&apos;économies d&apos;énergie)</span>
                   <strong style={valeur(calc.coupDePouce)}>
-                    {calc.coupDePouce ? (calc.prime ? eur(calc.prime.montant) : `Exemple Renault : ${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`) : prixVehicule > COUP_DE_POUCE.prixMaxTTC ? `Prix au-dessus de ${euro(COUP_DE_POUCE.prixMaxTTC)}` : "Non éligible"}
+                    {calc.coupDePouce ? (calc.prime ? eur(calc.prime.montant) : offreEchue ? "Montant à demander sur le devis" : `Exemple Renault : ${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`) : prixVehicule > COUP_DE_POUCE.prixMaxTTC ? `Prix au-dessus de ${euro(COUP_DE_POUCE.prixMaxTTC)}` : "Non éligible"}
                   </strong>
                 </div>
                 <div style={ligne}>
@@ -283,7 +306,7 @@ export default function SimulateurAides() {
                 service-public.gouv.fr (leasing social)
               </a>.
             </p>
-            <BarreResultat cible={resultat} label={calc.prime && modeleChoisi ? `Prime à l'achat, ${modeleChoisi.modele}` : "Prime à l'achat (exemple Renault)"} valeur={calc.coupDePouce ? (calc.prime ? eur(calc.prime.montant) : `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`) : "Non éligible"} />
+            <BarreResultat cible={resultat} label={calc.prime && modeleChoisi ? `Prime à l'achat, ${modeleChoisi.modele}` : "Prime à l'achat (exemple Renault)"} valeur={calc.coupDePouce ? (calc.prime ? eur(calc.prime.montant) : offreEchue ? "à demander sur le devis" : `${eur(calc.exemple.europe)} à ${eur(calc.exemple.batterieEurope)}`) : "Non éligible"} />
           </div>
         </div>
 
