@@ -3,7 +3,7 @@ import FaqSection from "@/components/FaqSection";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { categories, getCategorieBySlug } from "@/data/categories";
-import { modeles, getModelesByTag } from "@/data/modeles";
+import { modeles, getModelesByTag, kwRapide, suffixePrix, noteSur10 } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
 import CarteModele from "@/components/CarteModele";
@@ -90,7 +90,8 @@ export default async function PageCategorie({ params }: Props) {
         </div>
 
         {/* Tableau comparatif */}
-        <div className="table-wrap" style={{ marginBottom: 48 }}>
+        <p className="indice-defilement">Faites glisser le tableau vers la gauche pour voir toutes les colonnes ; le nom du modèle reste affiché.</p>
+        <div className="table-wrap table-defile" style={{ marginBottom: 48 }}>
           <table>
             <thead>
               <tr>
@@ -118,12 +119,12 @@ export default async function PageCategorie({ params }: Props) {
                       <td>
                         <Link href={`/modeles/${m.slug}/`}>{m.modele}</Link>
                       </td>
-                      <td>{euro(m.prixBase)}</td>
+                      <td>{euro(m.prixBase)}{suffixePrix(m)}</td>
                       <td>{m.autonomieReelle} km</td>
                       <td>{dec(m.batterieKwh)} kWh</td>
-                      <td>{dec(m.chargeRapideKw)} kW</td>
+                      <td>{kwRapide(m)}</td>
                       <td>{m.aidesEligible ? "Oui" : "Non"}</td>
-                      <td><strong>{m.note}/10</strong></td>
+                      <td><strong>{noteSur10(m)}</strong></td>
                     </tr>
                   );
                 })}
@@ -133,7 +134,7 @@ export default async function PageCategorie({ params }: Props) {
 
         {/* Sept places : seulement ce qui a été lu sur la page de la marque ; le reste est dit « non relevé ». */}
         {(cat.slug === "familiale" || cat.slug === "7-places") && (
-          <section style={{ marginBottom: 48 }}>
+          <section id="sept-places" style={{ marginBottom: 48, scrollMarginTop: 90 }}>
             <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 24, marginBottom: 8 }}>
               Sept places : ce que disent les marques
             </h2>
@@ -141,7 +142,8 @@ export default async function PageCategorie({ params }: Props) {
               Places, prix de la version 7 places et coffre avec tous les sièges en place, tels que les affiche le site de chaque marque.
               Une case « non relevé » signifie que la marque ne publie pas le chiffre sur sa page ou que nous n&apos;avons pas pu la lire.
             </p>
-            <div className="table-wrap">
+            <p className="indice-defilement">Faites glisser le tableau vers la gauche pour voir toutes les colonnes ; le nom du modèle reste affiché.</p>
+            <div className="table-wrap table-defile">
               <table>
                 <thead>
                   <tr>

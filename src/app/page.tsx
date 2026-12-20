@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import SourcesOfficielles from '@/components/SourcesOfficielles';
 import Link from "next/link";
-import { modeles, getModeleBySlug } from "@/data/modeles";
+import { modeles, getModeleBySlug, enVenteNeuve } from "@/data/modeles";
 import { marques } from "@/data/marques";
 import { comparatifs } from "@/data/comparatifs";
 import { pagesGuides } from "@/data/guides";
@@ -22,7 +22,8 @@ const BUDGETS = [
   { href: "/modeles/?prix=25000-35000", label: "25 à 35 000 €" },
   { href: "/modeles/?prix=35000-50000", label: "35 à 50 000 €" },
   { href: "/modeles/?prix=%3E50000", label: "Plus de 50 000 €" },
-  { href: "/categories/suv-electrique/", label: "SUV familial" },
+  { href: "/categories/suv-electrique/", label: "SUV" },
+  { href: "/categories/familiale/#sept-places", label: "SUV familial, 7 places" },
   { href: "/outils/simulateur-aides/", label: "Mes aides à l'achat" },
   { href: "/recharge/bornes/", label: "Sans prise à domicile" },
   { href: "/categories/sans-permis/", label: "Sans permis" },
@@ -218,7 +219,7 @@ export default function HomePage() {
 
           <h3>L&apos;offre de modèles : une diversité sans précédent</h3>
           <p>
-            En 2026, {`${modeles.filter((m) => m.statut !== "arrete").length} des ${modeles.length} modèles 100 % électriques de notre guide`}{" "}sont encore vendus neufs en France, couvrant tous les segments du marché. Des citadines compactes comme la Citroën ë-C3 ou la Renault 5 E-Tech aux SUV familiaux comme le Tesla Model Y ou le Peugeot e-3008, en passant par les berlines premium et les utilitaires, l&apos;acheteur dispose d&apos;un choix comparable à celui du thermique. Les constructeurs chinois (BYD, MG, Leapmotor, Xpeng) jouent un rôle croissant dans cette diversification, proposant des véhicules compétitifs à des tarifs souvent inférieurs de 15 à 25 % par rapport aux marques européennes équivalentes.
+            En 2026, {`${modeles.filter(enVenteNeuve).length} des ${modeles.length} modèles 100 % électriques de notre guide`}{" "}sont encore vendus neufs en France, couvrant tous les segments du marché. Des citadines compactes comme la Citroën ë-C3 ou la Renault 5 E-Tech aux SUV familiaux comme le Tesla Model Y ou le Peugeot e-3008, en passant par les berlines premium et les utilitaires, l&apos;acheteur dispose d&apos;un choix comparable à celui du thermique. Les constructeurs chinois (BYD, MG, Leapmotor, Xpeng) jouent un rôle croissant dans cette diversification, proposant des véhicules compétitifs à des tarifs souvent inférieurs de 15 à 25 % par rapport aux marques européennes équivalentes.
           </p>
           <p>
             Fait marquant de 2026 : le seuil psychologique des 20 000 euros est désormais accessible avec des modèles neufs comme la Dacia Spring, la Citroën ë-C3 ou la Leapmotor T03. Cette démocratisation par le prix constitue le principal moteur de la croissance du marché.
