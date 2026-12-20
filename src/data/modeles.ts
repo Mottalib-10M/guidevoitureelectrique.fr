@@ -805,22 +805,22 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     autonomieWLTP: 322,
     autonomieReelle: 255,
     batterieKwh: 43.2,
-    conso: 15.5,
-    puissanceCh: 204,
-    puissanceKw: 150,
+    conso: 15.6,
+    puissanceCh: 88,
+    puissanceKw: 65,
     chargeRapideKw: 85,
     tempsChargeRapide: "30 min (10-80 %)",
-    tempsChargeAC: "6h30 (0-100 % sur 11 kW)",
+    tempsChargeAC: "4h35 (0-100 % sur 11 kW)",
     coffre: 308,
     poids: 1620,
-    longueur: 4290,
+    longueur: 3990,
     segment: "compacte",
     origine: "Chine",
     aidesEligible: false,
     note: 8,
     tags: ["pas-cher", "chinoise", "compacte"],
     annee: 2025,
-    description: `La BYD Dolphin Surf est la citadine électrique d'entrée de gamme de BYD, cinq places, posée sur l'e-Platform 3.0. La version Boost (24 490 € hors remise) reçoit une batterie Blade de 43,2 kWh pour 322 km WLTP et se recharge de 10 à 80 % en 30 minutes jusqu'à 85 kW. Son coffre de 308 L grimpe à 1 037 L sièges rabattus.`,
+    description: `La BYD Dolphin Surf est la citadine électrique d'entrée de gamme de BYD, cinq places, posée sur l'e-Platform 3.0. La version Boost (24 490 € hors remise) associe un moteur de 88 ch (65 kW) à une batterie Blade de 43,2 kWh pour 322 km WLTP (fiche technique BYD, relevé du 21 décembre 2026) et se recharge de 10 à 80 % en 30 minutes jusqu'à 85 kW. Son coffre de 308 L grimpe à 1 037 L sièges rabattus.`,
     pointsForts: [
       "Prix serré pour une citadine (24 490 € en Boost)",
       "Batterie Blade LFP (sécurité, longévité)",
@@ -834,7 +834,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Charge rapide plafonnée à 85 kW",
     ],
     source: "https://www.byd.com/fr",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
 
   // ─── BYD DOLPHIN ──────────────────────────────────────────────────
@@ -992,7 +992,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     note: 8,
     tags: ["pas-cher", "compacte", "chinoise"],
     annee: 2024,
-    description: `La MG4 est la compacte électrique best-seller de MG (SAIC Motor). Avec un prix catalogue de 33 490 € (28 490 € avec l'avantage MG en cours) et une plateforme dédiée offrant un bon comportement routier, elle a bousculé le segment en Europe. Sa version XPOWER offre 435 ch et une transmission intégrale.`,
+    description: `La MG4 est la compacte électrique best-seller de MG (SAIC Motor). Avec un prix catalogue de 33 490 € en finition Premium 64 kWh (tarif MG du 17 juillet 2026), ramené à 28 490 € par l'avantage MG de 5 000 € pour une commande de particulier jusqu'au 31 décembre 2026 (mgmotor.fr, relevé du 21 décembre 2026) et une plateforme dédiée offrant un bon comportement routier, elle a bousculé le segment en Europe. Sa version XPOWER offre 435 ch et une transmission intégrale.`,
     pointsForts: [
       "Rapport prix/prestations exceptionnel",
       "Comportement routier dynamique",
@@ -1006,7 +1006,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Infodivertissement basique",
     ],
     source: "https://www.mgmotor.fr",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
 
   // ─── MG ZS EV ─────────────────────────────────────────────────────
@@ -1059,7 +1059,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     modele: "MG S5 EV",
     marque: "MG",
     marqueSlug: "mg",
-    prixBase: 32490,
+    prixBase: 32990,
     prixOccasion: null,
     autonomieWLTP: 340,
     autonomieReelle: 265,
@@ -1081,7 +1081,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
     annee: 2025,
     description: `Le MG S5 EV est le nouveau SUV compact électrique de MG venant remplacer le ZS EV. Basé sur une plateforme plus moderne, il gagne en efficience et en charge rapide tout en conservant un prix agressif.`,
     pointsForts: [
-      "Prix catalogue de 32 490 € (27 990 € avec l'avantage MG)",
+      "Prix catalogue de 32 990 € en Comfort 49 kWh (27 990 € avec l'avantage MG de 5 000 €)",
       "Plateforme plus moderne que le ZS EV",
       "Charge 10-80 % en 24 min (49 kWh)",
       "Bon coffre (453 L)",
@@ -1092,7 +1092,7 @@ Produite en France et éligible à la prime coup de pouce CEE, dont le montant d
       "Image MG encore en construction",
     ],
     source: "https://www.mgmotor.fr",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
 
   // ─── LEAPMOTOR T03 ────────────────────────────────────────────────
@@ -2230,7 +2230,7 @@ L'intérieur de la Polestar 2 reflète l'ADN scandinave de la marque : minimali
 
 Les sièges sport, disponibles en textile recyclé WeaveTech ou en option Nappa, offrent un excellent maintien latéral sans sacrifier le confort sur les longs trajets. L'espace aux places arrière est correct pour deux adultes, avec une garde au toit un peu juste en raison de la ligne de toit plongeante. Le coffre de 405 litres, accessible par le hayon motorisé, est complété par un frunk de 41 litres sous le capot avant, un volume appréciable pour les câbles ou les petits sacs.
 
-Le millésime 2024 apporte des évolutions mécaniques significatives. La version d'entrée Standard range associe une batterie de 70 kWh à un moteur arrière de 272 chevaux (554 km WLTP) ; la Long range de 82 kWh et 299 chevaux atteint 659 km WLTP en propulsion arrière. En conditions réelles, comptez environ 450 km en usage mixte, un progrès considérable par rapport aux premières versions. La consommation moyenne de 16,5 kWh aux 100 km témoigne de l'efficience du nouveau groupe motopropulseur arrière à aimants permanents, plus efficient que l'ancienne architecture à moteur avant.
+Le millésime 2024 apporte des évolutions mécaniques significatives. La version d'entrée Standard range associe une batterie de 70 kWh à un moteur arrière de 272 chevaux (554 km WLTP), affichée 46 800 € au tarif ou 40 900 € avec la remise de 5 900 € valable pour une commande avant le 31 mars 2027 (polestar.com, relevé du 21 décembre 2026) ; la Long range de 82 kWh et 299 chevaux atteint 659 km WLTP en propulsion arrière. En conditions réelles, comptez environ 450 km en usage mixte, un progrès considérable par rapport aux premières versions. La consommation moyenne de 16,5 kWh aux 100 km témoigne de l'efficience du nouveau groupe motopropulseur arrière à aimants permanents, plus efficient que l'ancienne architecture à moteur avant.
 
 La recharge rapide en courant continu atteint 180 kW sur la Standard range et 205 kW sur les versions Long range. Le passage de 10 à 80 % s'effectue désormais en environ 28 minutes, un progrès notable qui rend les longs trajets plus fluides. La courbe de charge est bien gérée par le système de gestion thermique de la batterie, maintenant un débit élevé sur une large plage de pourcentage.
 
@@ -2253,7 +2253,7 @@ La Polestar 2 s'affirme comme la berline électrique des conducteurs exigeants, 
       "Réseau de concessionnaires et service après-vente encore limité en France",
     ],
     source: "https://www.polestar.com/fr/polestar-2/",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
   {
     slug: "polestar-3",
@@ -3441,7 +3441,7 @@ Le comportement routier de l'ID.7 est celui d'une grande routière : confortabl
     marque: "Volkswagen",
     marqueSlug: "volkswagen",
     septPlaces: { offre: "version 7 places distincte de la version 5 places", prix7Places: 59350, source: "https://www.volkswagen.fr/fr/modeles-et-configurateur/id-buzz.html", date: "2026-12-20" },
-    prixBase: 49500,
+    prixBase: 49540,
     prixOccasion: null,
     autonomieWLTP: 423,
     autonomieReelle: 340,
@@ -3457,7 +3457,7 @@ Le comportement routier de l'ID.7 est celui d'une grande routière : confortabl
     longueur: 4962,
     segment: "van",
     origine: "EU",
-    aidesEligible: true,
+    aidesEligible: false,
     note: 8,
     tags: ["van", "familiale", "7-places", "iconique"],
     annee: 2024,
@@ -3471,16 +3471,16 @@ La recharge rapide DC atteint 170 kW (batterie Pro), un bon chiffre qui permet d
 
 L'intérieur de l'ID. Buzz est son territoire de prédilection. L'espace habitable est tout simplement monumental : le plancher plat de la plateforme MEB et l'architecture de van offrent un volume intérieur sans équivalent dans l'univers des véhicules électriques. La version LWB propose 6 ou 7 places, avec une deuxième rangée de sièges individuels coulissants et pivotants (en option) et une troisième rangée pour deux passagers.
 
-Le coffre est pharaonique : 1 121 litres derrière la troisième rangée, extensible à plus de 2 200 litres en rabattant les deuxième et troisième rangées. C'est tout simplement le volume de coffre le plus important disponible dans un véhicule électrique de tourisme.
+Le coffre est pharaonique : Volkswagen annonce 1 121 litres en 5 places et 1 340 litres en version 7 places (volkswagen.fr, relevé du 21 décembre 2026). C'est tout simplement le volume de coffre le plus important disponible dans un véhicule électrique de tourisme.
 
 L'aménagement intérieur est modulable et ludique, avec des rangements astucieux, une table centrale dépliable en option et une ambiance lumineuse personnalisable avec 30 couleurs. Le système d'infodivertissement reprend l'écran de 12,9 pouces de la gamme ID avec les dernières mises à jour logicielles, compatible Apple CarPlay et Android Auto sans fil.
 
 Le comportement routier de l'ID. Buzz est étonnamment bon pour un van. La batterie dans le plancher abaisse le centre de gravité, ce qui limite le roulis en courbe et donne une stabilité inattendue. La direction est légère et le rayon de braquage de 11,1 m est contenu pour un véhicule de cette longueur. Les suspensions sont confortables et filtrent bien les défauts de la route.
 
-L'ID. Buzz est proposé à partir de 49 500 € (Pure, court, 5 places), un prix qui le rend non éligible à la prime coup de pouce CEE. Il se positionne comme un véhicule de loisirs et familial haut de gamme, concurrent du Mercedes EQV et du Hyundai Staria. Son charme rétro, son habitabilité exceptionnelle et son statut d'icône automobile en font un véhicule profondément attachant et unique sur le marché.`,
+L'ID. Buzz est proposé à partir de 49 540 € en 5 places et de 59 350 € en 7 places (volkswagen.fr, relevé du 21 décembre 2026), un prix qui dépasse le plafond de 47 000 € de la prime coup de pouce CEE : il n'y ouvre donc pas droit. Il se positionne comme un véhicule de loisirs et familial haut de gamme, concurrent du Mercedes EQV et du Hyundai Staria. Son charme rétro, son habitabilité exceptionnelle et son statut d'icône automobile en font un véhicule profondément attachant et unique sur le marché.`,
     pointsForts: [
       "Design iconique, réinterprétation moderne du Combi VW",
-      "Espace intérieur et coffre monumentaux (1 121 L en 7 places)",
+      "Espace intérieur et coffre monumentaux (1 121 L en 5 places)",
       "Modularité exceptionnelle avec sièges pivotants et table centrale",
       "Charge rapide DC jusqu'à 170 kW",
       "Centre de gravité bas malgré la silhouette de van",
@@ -3494,7 +3494,7 @@ L'ID. Buzz est proposé à partir de 49 500 € (Pure, court, 5 places), un pr
       "Gabarit imposant peu adapté aux centres-villes étroits",
     ],
     source: "https://www.volkswagen.fr/fr/modeles/id-buzz.html",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
 
   // ─── BMW iX ─────────────────────────────────────────────────────
@@ -4611,19 +4611,19 @@ La DS 4 E-Tense s'adresse aux conducteurs qui recherchent une alternative franç
     modele: "Ford Explorer EV",
     marque: "Ford",
     marqueSlug: "ford",
-    prixBase: 45000,
+    prixBase: 41490,
     prixOccasion: null,
-    autonomieWLTP: 602,
-    autonomieReelle: 480,
+    autonomieWLTP: 444,
+    autonomieReelle: 355,
     batterieKwh: 58,
-    conso: 15.8,
+    conso: 15.4,
     puissanceCh: 190,
     puissanceKw: 140,
-    chargeRapideKw: 185,
-    tempsChargeRapide: "25 min (10-80 %)",
-    tempsChargeAC: "7h45 (0-100 % sur 11 kW)",
-    coffre: 536,
-    poids: 2088,
+    chargeRapideKw: 105,
+    tempsChargeRapide: "26 min (10-80 %)",
+    tempsChargeAC: "5h40 (0-100 % sur 11 kW)",
+    coffre: 470,
+    poids: 1921,
     longueur: 4468,
     segment: "SUV-familial",
     origine: "EU",
@@ -4635,34 +4635,34 @@ La DS 4 E-Tense s'adresse aux conducteurs qui recherchent une alternative franç
 
 D'un point de vue esthétique, le Ford Explorer EV ne ressemble en rien à son homonyme américain thermique. Le design est résolument européen, avec des lignes tendues, un capot plongeant et une signature lumineuse distinctive composée de feux diurnes en C inversé. La silhouette compacte mais musclée, longue de 4 468 mm, lui confère une présence assurée sur la route sans les excès dimensionnels parfois reprochés aux SUV. Les poignées de portes affleurantes et les jantes aérodynamiques optimisent le Cx pour maximiser l'autonomie.
 
-Sous la carrosserie, la version d'entrée Standard Range associe une batterie de 58 kWh à un moteur de 190 chevaux, tandis que l'Extended Range de 79 kWh alimente un moteur électrique de 286 chevaux (210 kW) positionné sur l'essieu arrière, offrant une propulsion qui ravira les amateurs de conduite dynamique. L'autonomie WLTP atteint l'impressionnant chiffre de 602 km, plaçant le Ford Explorer parmi les SUV électriques les plus endurants du marché. En usage réel, environ 480 km sont accessibles, ce qui élimine pratiquement l'anxiété liée à l'autonomie, même lors de longs trajets autoroutiers.
+Sous la carrosserie, la version d'entrée Style Standard Range, affichée 41 490 € au tarif Ford du 2 octobre 2026, associe une batterie de 58 kWh nets à un moteur arrière de 190 chevaux (140 kW) et annonce 444 km WLTP, soit environ 355 km en usage réel. L'Extended Range de 79 kWh et 286 chevaux (210 kW), à partir de 47 990 € en finition Select, monte à 602 km WLTP, ce qui la place parmi les SUV électriques les plus endurants du marché (ford.fr, relevé du 21 décembre 2026).
 
-Sur une borne rapide de plus de 185 kW, la recharge de 10 à 80 % demande environ 28 minutes avec la batterie Extended Range de 79 kWh. C'est l'une des valeurs les plus élevées du segment grâce à l'architecture 400 V optimisée de la plateforme MEB. En courant alternatif, le chargeur embarqué de 11 kW complète une charge totale en 7 heures 45 minutes, parfait pour les recharges nocturnes.
+En courant continu, la Standard Range accepte 105 kW et passe de 10 à 80 % en 26 minutes selon Ford ; l'Extended Range monte à 183 kW, pour 29 minutes avec sa batterie plus grande. En courant alternatif, le chargeur embarqué de 11 kW refait le plein de la batterie de 58 kWh en une nuit, environ 5 heures 40.
 
 L'intérieur du Ford Explorer EV se démarque nettement de l'univers Volkswagen. Ford a développé son propre système d'infodivertissement SYNC Move, articulé autour d'un grand écran central de 14,6 pouces orientable qui peut coulisser vers le conducteur ou le passager. L'interface est intuitive et supporte Apple CarPlay et Android Auto sans fil. Le combiné d'instrumentation numérique de 5,3 pouces reste minimaliste, mais un affichage tête haute vient compléter l'information conducteur sur les versions supérieures.
 
-Le coffre de 536 litres est l'un des plus généreux du segment, surpassant largement le VW ID.4 avec lequel il partage sa plateforme. La banquette arrière coulissante permet de moduler l'espace entre les passagers et le volume de chargement. L'habitabilité arrière est confortable pour trois adultes grâce à l'empattement allongé et au plancher plat.
+Ford annonce 470 litres de coffre jusqu'à la tablette arrière et 532 litres jusqu'au pavillon. La banquette arrière coulissante permet de moduler l'espace entre les passagers et le volume de chargement. L'habitabilité arrière est confortable pour trois adultes grâce à l'empattement allongé et au plancher plat.
 
-Ford a également soigné l'expérience de conduite avec un châssis spécifiquement calibré pour le marché européen. La direction est plus directe et plus communicative que sur les modèles Volkswagen équivalents, et les suspensions offrent un excellent compromis entre confort et dynamisme. Le poids de 2 088 kg est bien maîtrisé grâce à une répartition des masses optimisée par la position basse de la batterie.
+Ford a également soigné l'expérience de conduite avec un châssis spécifiquement calibré pour le marché européen. La direction est plus directe et plus communicative que sur les modèles Volkswagen équivalents, et les suspensions offrent un excellent compromis entre confort et dynamisme. Le poids à vide de 1 921 kg en Standard Range est bien maîtrisé grâce à une répartition des masses optimisée par la position basse de la batterie.
 
 En termes de sécurité, le Ford Explorer EV embarque le pack BlueCruise 1.5 avec conduite semi-autonome de niveau 2 sur autoroute, un freinage automatique d'urgence avec détection des piétons et cyclistes, ainsi qu'un système d'évitement des collisions latérales. L'Euro NCAP lui a attribué la note maximale de 5 étoiles.
 
 Éligible à la prime coup de pouce CEE grâce à sa fabrication à Cologne, le Ford Explorer EV se positionne comme une alternative sérieuse et séduisante face au Tesla Model Y et au Hyundai Ioniq 5, avec l'avantage d'un réseau de concessionnaires Ford dense et bien établi à travers toute la France.`,
     pointsForts: [
-      "Autonomie exceptionnelle de 602 km WLTP",
-      "Recharge rapide 10-80 % en 28 min (Extended Range)",
-      "Coffre spacieux de 536 litres avec banquette coulissante",
+      "Jusqu'à 602 km WLTP en Extended Range (444 km en Standard Range)",
+      "Recharge rapide 10-80 % en 26 min (Standard Range, 105 kW)",
+      "Coffre de 470 litres, 532 litres jusqu'au pavillon",
       "Fabrication européenne (Cologne), éligible à la prime coup de pouce CEE",
       "Écran SYNC Move de 14,6 pouces coulissant et intuitif",
     ],
     pointsFaibles: [
-      "Poids élevé de 2 088 kg",
+      "Poids à vide de 1 921 kg dès la Standard Range",
       "Pas de version à transmission intégrale au lancement",
       "Design qui peut dérouter les habitués du Ford Explorer américain",
       "Tarif en hausse par rapport au VW ID.4 malgré la plateforme commune",
     ],
     source: "https://www.ford.fr",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
 
   // ─── FORD CAPRI EV ────────────────────────────────────────────────
@@ -4671,19 +4671,19 @@ En termes de sécurité, le Ford Explorer EV embarque le pack BlueCruise 1.5 ave
     modele: "Ford Capri EV",
     marque: "Ford",
     marqueSlug: "ford",
-    prixBase: 47000,
+    prixBase: 43490,
     prixOccasion: null,
-    autonomieWLTP: 627,
-    autonomieReelle: 500,
+    autonomieWLTP: 464,
+    autonomieReelle: 370,
     batterieKwh: 58,
-    conso: 15.0,
+    conso: 14.8,
     puissanceCh: 190,
     puissanceKw: 140,
-    chargeRapideKw: 185,
-    tempsChargeRapide: "25 min (10-80 %)",
-    tempsChargeAC: "7h45 (0-100 % sur 11 kW)",
+    chargeRapideKw: 105,
+    tempsChargeRapide: "26 min (10-80 %)",
+    tempsChargeAC: "5h40 (0-100 % sur 11 kW)",
     coffre: 572,
-    poids: 2060,
+    poids: 1926,
     longueur: 4634,
     segment: "SUV-coupe",
     origine: "EU",
@@ -4695,11 +4695,11 @@ En termes de sécurité, le Ford Explorer EV embarque le pack BlueCruise 1.5 ave
 
 La silhouette du Ford Capri EV est immédiatement reconnaissable avec son toit plongeant caractéristique du style coupé, qui évoque subtilement les lignes du Capri original des années 1970 sans tomber dans le passéisme. La face avant reprend les codes lumineux du Ford Explorer avec ses feux diurnes en C, tandis que l'arrière effilé et le bandeau lumineux pleine largeur confèrent au véhicule une personnalité distincte et résolument sportive. Avec ses 4 634 mm de longueur, le Capri EV est sensiblement plus long que l'Explorer, offrant des proportions allongées et dynamiques.
 
-Le groupe motopropulseur reprend l'architecture de l'Explorer avec un moteur de 286 chevaux (210 kW) positionné sur l'essieu arrière. La propulsion, alliée à une répartition des masses soignée grâce à la batterie logée dans le plancher, offre un comportement routier particulièrement engageant. Le Ford Capri EV se montre vif et agile dans les virages, avec une direction précise et un train avant incisif qui justifient pleinement l'héritage sportif de son nom.
+Le groupe motopropulseur reprend l'architecture de l'Explorer : la version d'entrée Style Standard Range, affichée 43 490 € au tarif Ford du 2 octobre 2026, associe une batterie de 58 kWh nets à un moteur arrière de 190 chevaux (140 kW), et l'Extended Range monte à 285 chevaux (210 kW) avec 79 kWh (ford.fr, relevé du 21 décembre 2026). La propulsion, alliée à une répartition des masses soignée grâce à la batterie logée dans le plancher, offre un comportement routier particulièrement engageant. Le Ford Capri EV se montre vif et agile dans les virages, avec une direction précise et un train avant incisif qui justifient pleinement l'héritage sportif de son nom.
 
-L'autonomie est le point fort majeur du Capri EV : avec 627 km WLTP, il se classe parmi les véhicules électriques les plus endurants du marché, toutes catégories confondues. La batterie Extended Range de 79 kWh bénéficie d'un Cx optimisé grâce au profil aérodynamique du toit coupé, ce qui explique les 25 km supplémentaires par rapport à l'Explorer. En conditions réelles, une autonomie d'environ 500 km est accessible, un chiffre remarquable qui rend les grands trajets confortables même en hiver.
+L'autonomie est le point fort du Capri EV : 464 km WLTP en Standard Range, soit environ 370 km en conditions réelles, et jusqu'à 627 km WLTP en Extended Range de 79 kWh. Le profil du toit coupé lui fait gagner 20 à 25 km WLTP sur l'Explorer à batterie égale (ford.fr, relevé du 21 décembre 2026).
 
-La recharge rapide en courant continu atteint 185 kW, permettant de passer de 10 à 80 % en 25 minutes. Le préconditionnement thermique de la batterie, activé automatiquement lorsque le GPS guide vers une borne rapide, garantit des temps de charge optimaux quelles que soient les conditions météorologiques. En courant alternatif sur borne 11 kW, comptez 7 heures 45 pour une charge complète.
+La recharge rapide en courant continu atteint 105 kW en Standard Range, pour un 10 à 80 % en 26 minutes selon Ford (183 kW et 29 minutes en Extended Range, 185 kW en transmission intégrale). Le préconditionnement thermique de la batterie, activé automatiquement lorsque le GPS guide vers une borne rapide, garantit des temps de charge optimaux quelles que soient les conditions météorologiques. En courant alternatif sur borne 11 kW, comptez environ 5 heures 40 pour une charge complète de la batterie de 58 kWh.
 
 L'intérieur du Capri EV hérite du système SYNC Move avec l'écran coulissant de 14,6 pouces, mais se distingue par une ambiance plus sportive. Les sièges avant offrent un maintien latéral renforcé, et les matériaux recyclés utilisés pour les garnissages témoignent de l'engagement environnemental de Ford. L'espace arrière est légèrement plus contraint que dans l'Explorer en raison du toit plongeant, mais reste acceptable pour deux adultes de taille moyenne.
 
@@ -4709,10 +4709,10 @@ La dotation en aides à la conduite est identique à celle de l'Explorer, avec l
 
 Fabriqué en Allemagne et éligible à la prime coup de pouce CEE, le Ford Capri EV s'adresse aux conducteurs qui désirent conjuguer style, performance et autonomie dans un format SUV-coupé. Il rivalise directement avec le Tesla Model Y, le Volkswagen ID.5 et le BMW iX1, mais se distingue par une identité visuelle forte et un agrément de conduite soigné qui font honneur à la légende Capri.`,
     pointsForts: [
-      "Autonomie remarquable de 627 km WLTP",
+      "Jusqu'à 627 km WLTP en Extended Range (464 km en Standard Range)",
       "Design coupé sportif à forte identité",
       "Coffre étonnamment spacieux (572 L) pour un SUV-coupé",
-      "Recharge rapide 185 kW avec préconditionnement batterie",
+      "Recharge rapide jusqu'à 185 kW (105 kW en Standard Range) avec préconditionnement batterie",
       "Fabrication européenne (Cologne), éligible à la prime coup de pouce CEE",
     ],
     pointsFaibles: [
@@ -4722,7 +4722,7 @@ Fabriqué en Allemagne et éligible à la prime coup de pouce CEE, le Ford Capri
       "Garde au sol plus basse que l'Explorer (moins tout-chemin)",
     ],
     source: "https://www.ford.fr",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
 
   // ─── PORSCHE TAYCAN ───────────────────────────────────────────────
@@ -4871,7 +4871,7 @@ Non éligible à la prime coup de pouce CEE du fait de son tarif premium, le Mac
 
 Le design du bZ4X est audacieux et polarisant, avec une face avant sans calandre traditionnelle, des phares effilés reliés par un bandeau noir et un capot en position très basse. La silhouette de SUV compact, longue de 4 690 mm, offre un empattement particulièrement long de 2 850 mm qui maximise l'espace intérieur. Les passages de roues prononcés et le traitement plastique noir de la partie inférieure de la carrosserie lui confèrent un air de robustesse qui plaira aux amateurs de véhicules tout-chemin.
 
-La version d'entrée Grande Autonomie Design, affichée 44 900 € au catalogue, développe 224 ch DIN ; une version à transmission intégrale complète la gamme. La batterie lithium-ion de 73,1 kWh est garantie pour conserver au moins 90 % de sa capacité après 10 ans ou 240 000 km, un engagement de durabilité remarquable qui témoigne de l'expertise de Toyota en matière de gestion de batteries accumulée depuis 25 ans avec ses modèles hybrides.
+La version d'entrée Grande Autonomie Design, affichée 44 900 € au tarif de Toyota (40 900 € avec la remise de 4 000 € pour une commande jusqu'au 3 janvier 2027 ; toyota.fr, relevé du 21 décembre 2026), développe 224 ch DIN ; une version à transmission intégrale complète la gamme. La batterie lithium-ion de 73,1 kWh est garantie pour conserver au moins 90 % de sa capacité après 10 ans ou 240 000 km, un engagement de durabilité remarquable qui témoigne de l'expertise de Toyota en matière de gestion de batteries accumulée depuis 25 ans avec ses modèles hybrides.
 
 L'autonomie WLTP varie de 444 à 569 km selon la finition et la transmission. Sur autoroute en hiver, comptez plutôt 300 km, un point à prendre en compte pour les longs trajets. La consommation WLTP va de 13,9 à 15,9 kWh/100 km.
 
@@ -4898,7 +4898,7 @@ Absent de la liste du score environnemental, il n'ouvre pas droit à la prime co
       "Design intérieur qui peut diviser (instrumentation haute)",
     ],
     source: "https://www.toyota.fr/new-cars/bz4x",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
 
   // ─── HONDA E:NY1 ──────────────────────────────────────────────────
@@ -4971,13 +4971,13 @@ Non éligible à la prime coup de pouce CEE en raison de sa fabrication en Chine
     autonomieWLTP: 453,
     autonomieReelle: 355,
     batterieKwh: 52,
-    conso: 17.1,
+    conso: 13.4,
     puissanceCh: 177,
     puissanceKw: 130,
     chargeRapideKw: 105,
-    tempsChargeRapide: "40 min (20-80 %)",
-    tempsChargeAC: "11h30 (0-100 % sur 6,6 kW)",
-    coffre: 435,
+    tempsChargeRapide: "30 min (20-80 %)",
+    tempsChargeAC: "6h (10-100 % sur 11 kW)",
+    coffre: 437,
     poids: 1789,
     longueur: 4350,
     segment: "compacte",
@@ -5006,7 +5006,7 @@ La recharge progresse nettement : la prise CCS accepte 105 kW en courant continu
       "Poids à vide de 1 789 kg dès la version 52 kWh",
     ],
     source: "https://www.nissan.fr/vehicules/neufs/leaf.html",
-    dateMAJ: "2026-12-11",
+    dateMAJ: "2026-12-21",
   },
 
   // ─── NISSAN ARIYA ─────────────────────────────────────────────────
@@ -8736,7 +8736,7 @@ Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare 
     origine: "FR",
     aidesEligible: false,
     note: 6,
-    tags: ["van", "familiale", "7-places", "made-in-france", "portes-coulissantes"],
+    tags: ["van", "familiale", "8-ou-9-places", "7-places", "made-in-france", "portes-coulissantes"],
     annee: 2024,
     description: `Le Toyota Proace Verso Electric est le monospace de huit ou neuf places que Toyota partage avec les Peugeot e-Traveller, Citroën ë-SpaceTourer et Opel Zafira Electric. Toyota France ne le vend plus aux particuliers qu'en version 100 % électrique, en deux longueurs (Medium de 4,96 m et Long de 5,31 m) et trois finitions : Combi, Dynamic et Executive. Le prix démarre à 59 250 € pour le Dynamic Medium à huit places avec la batterie de 50 kWh ; la batterie de 75 kWh, qui porte l'autonomie à 350 km, ajoute environ 6 000 €. Avec la petite batterie et le moteur de 136 ch, l'autonomie se limite à 230 km WLTP, car la surface frontale et les 2 027 kg pèsent sur la consommation, d'environ 26 kWh/100 km. La charge rapide accepte 100 kW et Toyota annonce 30 minutes de 0 à 80 % ; le chargeur embarqué triphasé de 11 kW et les câbles mode 2 et mode 3 sont livrés de série. Le volume de coffre derrière la troisième rangée atteint 550 litres en Medium et 950 litres en Long, les deux portes latérales coulissantes facilitent l'accès aux places arrière et les fixations Isofix équipent la deuxième rangée. À ce prix, très au-dessus du plafond de 47 000 €, il n'ouvre droit à aucune prime coup de pouce. Il s'adresse aux familles nombreuses, aux navettes d'hôtel et aux taxis qui roulent surtout en ville et en périphérie.`,
     pointsForts: [
@@ -9978,7 +9978,7 @@ Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare 
     origine: "Corée",
     aidesEligible: false,
     note: 7,
-    tags: ["ludospace", "familiale", "portes-coulissantes"],
+    tags: ["ludospace", "familiale", "7-places", "portes-coulissantes"],
     annee: 2025,
     description: `Le Kia PV5 Passenger est la version transport de personnes du premier utilitaire électrique de Kia, conçu sur une plateforme dédiée dérivée de l'E-GMP. Long de 4,70 m, il se présente comme un ludospace à porte latérale coulissante, proposé en 5 ou 7 places, face au Volkswagen ID. Buzz, plus cher, et aux ludospaces électriques de Stellantis. Kia France l'affiche à partir de 39 650 € en finition Essential avec la batterie M de 51,5 kWh et un moteur de 122 ch. Cette version annonce 295 km WLTP, environ 235 km au quotidien, pour une consommation de 19,2 kWh/100 km. La batterie L de 71,2 kWh, réservée à la finition Plus de 163 ch, porte l'autonomie à 412 km. Sur borne rapide, les deux batteries passent de 10 à 80 % en une trentaine de minutes ; à domicile, la petite batterie se recharge en 4h45 sur une wallbox de 11 kW, et en 2h45 avec le chargeur de 22 kW. Le volume est son argument principal : 1 330 litres derrière la deuxième rangée en 5 places, jusqu'à 3 615 litres banquette rabattue, avec un seuil de chargement à 399 mm. En 7 places, le coffre tombe à 318 litres. Absent de la liste ADEME, il n'ouvre pas droit à la prime coup de pouce. Il convient aux familles et aux artisans qui cherchent un grand volume à un prix contenu, sur des trajets surtout régionaux.`,
     pointsForts: [

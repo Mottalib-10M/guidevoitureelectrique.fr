@@ -2569,7 +2569,7 @@ export const marques: Marque[] = [
 <li><strong>Charge DC limitée</strong> : les 130 kW de charge DC de l'Ariya sont en retrait par rapport à Hyundai (240 kW) et Kia (240 kW), un handicap pour les longs trajets.</li>
 <li><strong>Production hors Europe</strong> : l'Ariya est produit au Japon, ce qui peut impacter l'éligibilité à la prime coup de pouce CEE selon les critères du score environnemental.</li>
 <li><strong>Gamme trop restreinte</strong> : avec un seul modèle électrique (l'Ariya), Nissan est très en retard par rapport aux constructeurs qui proposent 3 à 6 modèles électriques.</li>
-<li><strong>Image vieillissante</strong> : la Leaf, malgré son rôle de pionnière, est associée à une technologie datée (CHAdeMO, design sans éclat), ce qui peut nuire à la perception de la marque dans l'électrique.</li>
+<li><strong>Image vieillissante</strong> : la Leaf, malgré son rôle de pionnière, a longtemps été associée à une technologie datée (CHAdeMO, design sans éclat) ; la troisième génération passe à la prise CCS Combo, mais cette image peut encore nuire à la perception de la marque dans l'électrique.</li>
 <li><strong>Situation financière fragile</strong> : les difficultés financières récentes de Nissan (restructurations, baisses de ventes) limitent les investissements dans la R&D électrique.</li>
 </ul>
 
