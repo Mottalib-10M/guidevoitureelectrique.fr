@@ -4749,7 +4749,7 @@ L'ID.7 Pro S prend un avantage significatif en autonomie, tant sur le papier qu'
 
 ## Recharge et infrastructure
 
-La Volkswagen ID.7 accepte jusqu'à 200 kW en charge rapide DC. Le temps de 10 à 80 % est d'environ 28 minutes pour la version Pro S, une performance compétitive. Le chargeur AC embarqué de 11 kW est standard, avec une option à 22 kW très utile pour la recharge sur bornes publiques AC. Volkswagen donne accès au réseau We Charge qui regroupe plus de 400 000 points de charge en Europe, avec une facturation simplifiée via l'application Volkswagen.
+La Volkswagen ID.7 accepte jusqu'à {kw:volkswagen-id7} kW en charge rapide DC dans la version du tableau. Le temps de 10 à 80 % est d'environ 28 minutes, une performance compétitive. Le chargeur AC embarqué de 11 kW est standard, avec une option à 22 kW très utile pour la recharge sur bornes publiques AC. Volkswagen donne accès au réseau We Charge qui regroupe plus de 400 000 points de charge en Europe, avec une facturation simplifiée via l'application Volkswagen.
 
 La Polestar 2 peut encaisser jusqu'à {kw:polestar-2} kW en DC dans la version du tableau. Le temps de 10 à 80 % est similaire, à 28 minutes dans la version du tableau. Le chargeur AC de 11 kW est de série. L'application Polestar facilite la recherche et le paiement des sessions de charge. Le système de navigation Google Maps intégré identifie les bornes disponibles le long du trajet et planifie les arrêts optimaux.
 

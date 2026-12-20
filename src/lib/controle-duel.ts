@@ -8,7 +8,7 @@
 import type { Modele } from "@/data/modeles";
 import { COUP_DE_POUCE, LEASING_SOCIAL, EXEMPLE_PRIME_RENAULT } from "@/data/aides-2026";
 
-export type UniteDuel = "€" | "kWh" | "kWh/100 km" | "km" | "kW" | "min" | "litres" | "ch";
+export type UniteDuel = "€" | "kWh" | "kWh/100 km" | "km" | "kW" | "kW charge" | "min" | "litres" | "ch";
 export interface ChiffreHorsFiche { phrase: string; valeur: number; unite: UniteDuel }
 
 const E = "[ \\u00a0\\u202f]";
@@ -34,6 +34,7 @@ function admis(a: Modele, b: Modele): Record<UniteDuel, number[]> {
     "kWh/100 km": deux((m) => m.conso),
     km: [...deux((m) => m.autonomieWLTP), ...deux((m) => m.autonomieReelle)],
     kW: [...deux((m) => m.chargeRapideKw), ...deux((m) => m.puissanceKw)],
+    "kW charge": deux((m) => m.chargeRapideKw),
     min: [minutes(a.tempsChargeRapide), minutes(b.tempsChargeRapide)],
     litres: deux((m) => m.coffre),
     ch: deux((m) => m.puissanceCh),
@@ -57,7 +58,7 @@ export function chiffresHorsFiche(contenu: string, a: Modele, b: Modele): Chiffr
         if (new RegExp(`^${E}?(/|par${E}|du${E})?(kWh|100|mois|an\\b)`).test(suite)) continue;
         unite = "€";
       } else if (u === "kWh") unite = new RegExp(`^${E}?(/|aux${E}|par${E}|pour${E})${E}?100`).test(suite) ? "kWh/100 km" : "kWh";
-      else if (u === "kW") unite = "kW";
+      else if (u === "kW") unite = /charg|\bDC\b|courant continu|borne/i.test(phrase) && !/moteur|chevaux|\bch\b/i.test(phrase) ? "kW charge" : "kW"; // en phrase de recharge, la puissance moteur n'est pas admise
       else if (u === "km" || u.startsWith("kilom")) {
         // Pas les vitesses ni les kilométrages annuels.
         if (/^\/h|^\/|^ ?(par|de moyenne|parcourus)/.test(suite.replace(/[\u00a0\u202f]/g, " "))) continue;
@@ -76,7 +77,7 @@ export function chiffresHorsFiche(contenu: string, a: Modele, b: Modele): Chiffr
         if (unite === "kWh" && v < 15) continue; // énergie d'une recharge partielle, pas une batterie
         if (unite === "km" && (v < 100 || v >= 2000)) continue; // au-delà : kilométrage de garantie, pas une autonomie
         // Puissance des bornes (pas de la voiture) et charge en courant alternatif.
-        if (unite === "kW" && (v <= 22 || /(bornes?|stations?|chargeurs?|Superchargeurs?|Ionity|réseau|prise)[^.;,]{0,30}$/i.test(avant))) continue;
+        if ((unite === "kW" || unite === "kW charge") && (v <= 22 || /(bornes?|stations?|chargeurs?|Superchargeurs?|Ionity|réseau|prise)[^.;,]{0,30}$/i.test(avant))) continue;
         if (unite === "litres" && v < 20) continue;
         trouves.push({ phrase, valeur: v, unite });
       }
