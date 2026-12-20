@@ -1235,4 +1235,3 @@ select:not([multiple]):not([size]) {
 .version-duel dd { margin: 0; overflow-wrap: anywhere; }
 .version-duel a, .version-duel-suite a { color: var(--accent-deep); text-decoration: underline; }
 .version-duel-suite { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
-.prose .note-versions { border-left: 3px solid var(--accent); background: var(--wash); padding: 10px 14px; font-size: 14px; line-height: 1.55; }

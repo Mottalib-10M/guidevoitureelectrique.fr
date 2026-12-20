@@ -358,7 +358,7 @@ La Citroën ë-C3 affiche un tarif de départ de {prix:citroen-e-c3} euros, soit
 
 La Citroën ë-C3 du tableau embarque une batterie LFP de {kwh:citroen-e-c3} kWh, offrant une autonomie WLTP de {wltp:citroen-e-c3} kilomètres. Cette combinaison de capacité et d'efficience énergétique est particulièrement adaptée aux besoins quotidiens de la majorité des conducteurs urbains et périurbains, avec une recharge nécessaire seulement une à deux fois par semaine pour un usage moyen de 40 kilomètres par jour. La chimie LFP garantit en outre une excellente longévité de la batterie, avec une capacité maintenue au-dessus de 80 pour cent après 3 000 cycles de charge complets.
 
-La Leapmotor T03 dispose d'une batterie de {kwh:leapmotor-t03} kWh offrant {wltp:leapmotor-t03} kilomètres d'autonomie WLTP. Ce chiffre est honorable compte tenu du format miniature du véhicule et de son prix plancher. En usage urbain réel, la T03 peut atteindre 230 à 250 kilomètres entre deux recharges, un rayon d'action suffisant pour la majorité des déplacements quotidiens mais qui peut devenir contraignant lors des journées chargées en rendez-vous dispersés dans une grande agglomération. L'écart de {ecart:wltp} kilomètres d'autonomie WLTP en faveur de la Leapmotor, entre les deux versions du tableau, peut sembler modeste sur le papier, mais il représente une marge de confort appréciable au quotidien, surtout en hiver lorsque les batteries perdent une partie de leur capacité.
+La Leapmotor T03 dispose d'une batterie de {kwh:leapmotor-t03} kWh offrant {wltp:leapmotor-t03} kilomètres d'autonomie WLTP. Ce chiffre est honorable compte tenu du format miniature du véhicule et de son prix plancher. En usage réel, la T03 parcourt environ {reelle:leapmotor-t03} kilomètres entre deux recharges, un rayon d'action suffisant pour la majorité des déplacements quotidiens mais qui peut devenir contraignant lors des journées chargées en rendez-vous dispersés dans une grande agglomération. L'écart de {ecart:wltp} kilomètres d'autonomie WLTP en faveur de la Leapmotor, entre les deux versions du tableau, peut sembler modeste sur le papier, mais il représente une marge de confort appréciable au quotidien, surtout en hiver lorsque les batteries perdent une partie de leur capacité.
 
 ## Recharge
 
@@ -783,7 +783,7 @@ La Mini Cooper SE affiche un tarif de départ plus élevé, à {prix:mini-cooper
 
 ## Autonomie et batterie
 
-La Mini Cooper SE prend clairement l'avantage en matière d'autonomie grâce à sa batterie de {kwh:mini-cooper-se} kWh, qui offre {wltp:mini-cooper-se} kilomètres WLTP. C'est une progression remarquable par rapport à la génération précédente qui peinait à atteindre 200 kilomètres. La version E, dotée d'une batterie plus petite, va moins loin mais reste respectable pour une citadine premium. En conditions réelles, la consommation de la Mini s'établit à {conso:mini-cooper-se} kWh aux 100 kilomètres et varie selon le profil de conduite et les conditions climatiques.
+La Mini Cooper SE prend clairement l'avantage en matière d'autonomie grâce à sa batterie de {kwh:mini-cooper-se} kWh, qui offre {wltp:mini-cooper-se} kilomètres WLTP. C'est une progression remarquable par rapport à la génération précédente dont le rayon d'action était nettement plus court. La version E, dotée d'une batterie plus petite, va moins loin mais reste respectable pour une citadine premium. En conditions réelles, la consommation de la Mini s'établit à {conso:mini-cooper-se} kWh aux 100 kilomètres et varie selon le profil de conduite et les conditions climatiques.
 
 La Fiat 500e à grande batterie va nettement plus loin que la version du tableau, mais reste en retrait de la Mini SE. La version 24 kWh, avec ses 190 kilomètres d'autonomie, impose une discipline de recharge stricte et se destine exclusivement aux déplacements urbains courts. La consommation de la 500e est globalement contenue, à {conso:fiat-500e} kWh aux 100 kilomètres, favorisée par son poids inférieur et ses dimensions réduites. Cependant, l'absence d'une version grande batterie comparable aux {kwh:mini-cooper-se} kWh de la Mini limite sa polyvalence pour les conducteurs souhaitant effectuer des trajets interurbains sans anxiété de recharge.
 
@@ -838,7 +838,7 @@ La Cupra Born joue dans un registre radicalement opposé. Avec ses 4,32 mètres 
 
 ## Prix et positionnement
 
-L'écart de prix entre ces deux modèles reflète la différence de segment. La Renault 5 E-Tech débute à {prix:renault-5-e-tech} euros en version {kwh:renault-5-e-tech} kWh, plaçant le curseur sur l'accessibilité. En milieu de gamme, ${R5_TECHNO} ${R5_RELEVE}. En haut de gamme, ${R5_52}, un tarif très compétitif pour une citadine électrique complète et fabriquée en France.
+L'écart de prix entre ces deux modèles reflète la différence de segment. La Renault 5 E-Tech débute à {prix:renault-5-e-tech} euros en version {kwh:renault-5-e-tech} kWh, plaçant le curseur sur l'accessibilité. En milieu de gamme, ${R5_TECHNO} ${R5_RELEVE}. En haut de gamme, ${R5_52} ${R5_RELEVE}, un tarif très compétitif pour une citadine électrique complète et fabriquée en France.
 
 La Cupra Born affiche un tarif de départ sensiblement plus élevé, à {prix:cupra-born} euros en version {kwh:cupra-born} kWh. La version à grande batterie, qui maximise l'autonomie, se négocie nettement plus cher. La finition la plus sportive, avec pack performance, fait encore grimper la facture. L'écart de {ecart:prix} euros entre les deux versions du tableau est considérable et place la Born dans une catégorie de prix supérieure. Toutefois, la Born offre en contrepartie des dimensions, un espace et des performances sans commune mesure avec ceux de la R5. C'est un choix de segment autant qu'un choix de modèle.
 
@@ -1275,7 +1275,7 @@ Le Volkswagen ID.4 se positionne à partir de {prix:volkswagen-id4} euros en ver
 
 ## Autonomie et batterie
 
-L'autonomie constitue l'un des critères les plus scrutés par les acheteurs de véhicules électriques. Le Tesla Model Y du tableau revendique {wltp:tesla-model-y} kilomètres selon le cycle WLTP grâce à sa batterie de {kwh:tesla-model-y} kWh utiles. En conditions réelles, sur autoroute à 130 km/h, on peut tabler sur environ 350 à 380 kilomètres, ce qui reste une performance très honorable. Les autres versions, selon leur batterie et leur transmission, affichent une autonomie différente.
+L'autonomie constitue l'un des critères les plus scrutés par les acheteurs de véhicules électriques. Le Tesla Model Y du tableau revendique {wltp:tesla-model-y} kilomètres selon le cycle WLTP grâce à sa batterie de {kwh:tesla-model-y} kWh utiles. En conditions réelles, on peut tabler sur environ {reelle:tesla-model-y} kilomètres en usage mixte, et sensiblement moins sur autoroute à 130 km/h, ce qui reste une performance très honorable. Les autres versions, selon leur batterie et leur transmission, affichent une autonomie différente.
 
 Le Volkswagen ID.4 annonce jusqu'à 566 kilomètres d'autonomie selon la marque, un chiffre qui ne concerne pas la version du tableau (volkswagen.fr, relevé du 20 décembre 2026). Dans la pratique, l'autonomie sur autoroute reste nettement inférieure à la valeur homologuée, quelle que soit la batterie. La version d'entrée de gamme avec la batterie de {kwh:volkswagen-id4} kWh se limite à {wltp:volkswagen-id4} kilomètres WLTP, soit {reelle:volkswagen-id4} kilomètres en conditions réelles. Sur ce critère, le Tesla conserve l'avantage entre les deux versions du tableau, avec {ecart:wltp} kilomètres WLTP de plus, grâce à sa batterie plus grande et à une optimisation poussée de l'aérodynamique et de l'électronique de puissance. La consommation du Model Y s'établit à {conso:tesla-model-y} kWh/100 km, contre {conso:volkswagen-id4} kWh/100 km pour l'ID.4, un écart minime.
 
@@ -1403,7 +1403,7 @@ Le Tesla Model Y débute à {prix:tesla-model-y} euros en version d'entrée de g
 
 ## Autonomie et batterie
 
-Le Tesla Model Y du tableau revendique {wltp:tesla-model-y} kilomètres WLTP, une performance rendue possible par son excellente efficience énergétique et sa batterie de {kwh:tesla-model-y} kWh utiles. En conditions réelles et usage mixte, comptez entre 380 et 430 kilomètres selon la saison et le style de conduite.
+Le Tesla Model Y du tableau revendique {wltp:tesla-model-y} kilomètres WLTP, une performance rendue possible par son excellente efficience énergétique et sa batterie de {kwh:tesla-model-y} kWh utiles. En conditions réelles et usage mixte, comptez environ {reelle:tesla-model-y} kilomètres, un peu plus ou un peu moins selon la saison et le style de conduite.
 
 Le Kia EV6 avec la batterie de {kwh:kia-ev6} kWh affiche {wltp:kia-ev6} kilomètres WLTP en propulsion arrière, soit {ecart:wltp} kilomètres de plus que le Tesla. En pratique, l'autonomie réelle s'établit à {reelle:kia-ev6} kilomètres en usage mixte. L'écart se réduit sur autoroute où le profil plus aérodynamique du Tesla lui permet de consommer moins à haute vitesse. La consommation moyenne du Model Y est de {conso:tesla-model-y} kWh/100 km contre {conso:kia-ev6} kWh/100 km pour l'EV6. Cette différence, bien que modeste, est compensée par la batterie plus grande du Kia.
 
@@ -1529,7 +1529,7 @@ Le Tesla Model Y démarre à {prix:tesla-model-y} euros en version d'entrée de 
 
 ## Autonomie et batterie
 
-Le Tesla Model Y affiche {wltp:tesla-model-y} kilomètres WLTP dans la version du tableau, avec sa batterie de {kwh:tesla-model-y} kWh utiles, consolidant sa position de référence en matière d'efficience. En usage réel, comptez entre 380 et 430 kilomètres selon les conditions.
+Le Tesla Model Y affiche {wltp:tesla-model-y} kilomètres WLTP dans la version du tableau, avec sa batterie de {kwh:tesla-model-y} kWh utiles, consolidant sa position de référence en matière d'efficience. En usage réel, comptez environ {reelle:tesla-model-y} kilomètres, selon les conditions.
 
 Le Ford Explorer annonce {wltp:ford-explorer-ev} kilomètres WLTP dans la version du tableau, un chiffre théorique impressionnant. En conditions réelles, comptez {reelle:ford-explorer-ev} kilomètres en usage mixte, soit {ecart:reelle} kilomètres de plus que le Tesla du tableau. L'écart WLTP se retrouve donc en bonne partie dans la pratique. Sur autoroute à 130 km/h, le Tesla conserve un léger avantage grâce à sa meilleure aérodynamique. La version Standard Range du Ford, à plus petite batterie, se contente d'une autonomie suffisante pour un usage quotidien mais limitante pour les longs trajets réguliers.
 
@@ -1720,7 +1720,7 @@ Le Tesla Model Y débute à {prix:tesla-model-y} euros en version d'entrée de g
 
 Le Xpeng G6 en modèle autonomie étendue revendique jusqu'à 525 kilomètres WLTP avec sa batterie de 80 kWh (xpeng.com, relevé du 20 décembre 2026), un chiffre à rapprocher des {wltp:tesla-model-y} kilomètres WLTP du Tesla Model Y du tableau, obtenus avec {kwh:tesla-model-y} kWh. En usage réel, le G6 du tableau offre {reelle:xpeng-g6} kilomètres en conduite mixte, une performance respectable. Le modèle autonomie standard, avec {kwh:xpeng-g6} kWh, annonce {wltp:xpeng-g6} kilomètres WLTP.
 
-En conditions réelles et usage mixte, le Tesla Model Y se situe entre 380 et 430 kilomètres. Entre les deux versions du tableau, l'avantage en autonomie revient au Tesla, de {ecart:wltp} kilomètres WLTP, aidé par une meilleure efficience énergétique. Sur autoroute, les deux véhicules se tiennent en 330 à 380 kilomètres. L'écart de consommation est de {ecart:conso} kWh/100 km : {conso:tesla-model-y} kWh/100 km pour le Tesla contre {conso:xpeng-g6} kWh/100 km pour le G6.
+En conditions réelles et usage mixte, le Tesla Model Y se situe autour de {reelle:tesla-model-y} kilomètres. Entre les deux versions du tableau, l'avantage en autonomie revient au Tesla, de {ecart:wltp} kilomètres WLTP, aidé par une meilleure efficience énergétique. Sur autoroute, les deux véhicules perdent une part comparable de leur autonomie et se tiennent de près. L'écart de consommation est de {ecart:conso} kWh/100 km : {conso:tesla-model-y} kWh/100 km pour le Tesla contre {conso:xpeng-g6} kWh/100 km pour le G6.
 
 ## Recharge
 
@@ -1844,7 +1844,7 @@ Le Skoda Enyaq débute à {prix:skoda-enyaq} euros en version d'entrée de gamme
 
 ## Autonomie et batterie
 
-Le Renault Scénic E-Tech se distingue par une autonomie WLTP allant jusqu'à 642 kilomètres selon la marque, avec une capacité totale de batterie de 87 kWh, un chiffre exceptionnel dans cette gamme de prix (renault.fr, relevé du 20 décembre 2026). En usage réel, les conducteurs rapportent entre 420 et 480 kilomètres en conduite mixte, ce qui couvre sans difficulté la plupart des besoins hebdomadaires sans recharge intermédiaire.
+Le Renault Scénic E-Tech se distingue par une autonomie WLTP allant jusqu'à 642 kilomètres selon la marque, avec une capacité totale de batterie de 87 kWh, un chiffre exceptionnel dans cette gamme de prix (renault.fr, relevé du 20 décembre 2026). En usage réel, la version du tableau parcourt environ {reelle:renault-scenic-e-tech} kilomètres en conduite mixte, et la grande batterie davantage, ce qui couvre sans difficulté la plupart des besoins hebdomadaires sans recharge intermédiaire.
 
 Le Skoda Enyaq 85 peut parcourir jusqu'à 583 kilomètres WLTP, un chiffre honorable mais inférieur à celui du Scénic à grande batterie (skoda.fr, relevé du 20 décembre 2026). En conditions réelles, l'Enyaq du tableau offre {reelle:skoda-enyaq} kilomètres en usage mixte, contre {reelle:renault-scenic-e-tech} pour le Scénic. L'avantage du Scénic est net en autonomie, grâce à sa batterie plus capacitaire et une efficience énergétique comparable. La version du tableau du Scénic, avec {kwh:renault-scenic-e-tech} kWh et {wltp:renault-scenic-e-tech} km WLTP, devance de {ecart:wltp} km l'Enyaq d'entrée de gamme et ses {wltp:skoda-enyaq} km WLTP, confirmant l'avantage du Renault sur ce critère essentiel.
 
@@ -1907,7 +1907,7 @@ Le Volkswagen ID.4 débute à {prix:volkswagen-id4} euros en version d'entrée d
 
 ## Autonomie et batterie
 
-Le Skoda Elroq 85 avec la batterie de 77 kWh nets revendique jusqu'à 576 kilomètres WLTP, un chiffre impressionnant pour le segment (skoda.fr, relevé du 20 décembre 2026). En usage réel, comptez entre 380 et 420 kilomètres en conduite mixte. La version 60 du tableau, avec sa batterie de {kwh:skoda-elroq} kWh, annonce {wltp:skoda-elroq} kilomètres WLTP, pour {reelle:skoda-elroq} kilomètres en usage réel.
+Le Skoda Elroq 85 avec la batterie de 77 kWh nets revendique jusqu'à 576 kilomètres WLTP, un chiffre impressionnant pour le segment (skoda.fr, relevé du 20 décembre 2026). En usage réel, comptez environ {reelle:skoda-elroq} kilomètres en conduite mixte pour la version du tableau, et davantage avec la grande batterie. La version 60 du tableau, avec sa batterie de {kwh:skoda-elroq} kWh, annonce {wltp:skoda-elroq} kilomètres WLTP, pour {reelle:skoda-elroq} kilomètres en usage réel.
 
 Le Volkswagen ID.4 annonce jusqu'à 566 kilomètres WLTP selon la marque, soit un peu moins que l'Elroq 85 (volkswagen.fr, relevé du 20 décembre 2026). L'Elroq bénéficie de la dernière optimisation logicielle de la plateforme MEB et de son poids inférieur pour afficher une meilleure efficience. En pratique, l'ID.4 du tableau offre {reelle:volkswagen-id4} kilomètres en usage mixte. La version du tableau se limite à {wltp:volkswagen-id4} kilomètres WLTP, {ecart:wltp} de moins que l'Elroq. L'Elroq a donc un avantage d'efficience visible sur son cousin Volkswagen.
 
@@ -1970,7 +1970,7 @@ Le Skoda Elroq débute à {prix:skoda-elroq} euros en version d'entrée de gamme
 
 ## Autonomie et batterie
 
-Le Kia EV3 en version Autonomie longue, avec sa batterie de 81,4 kWh, annonce une autonomie spectaculaire de 605 kilomètres WLTP (kia.com, relevé du 20 décembre 2026), une performance remarquable pour un véhicule de ce gabarit et de ce prix. En usage réel, les premiers retours font état de 420 à 470 kilomètres en conduite mixte. La version standard avec {kwh:kia-ev3} kWh affiche 436 kilomètres WLTP.
+Le Kia EV3 en version Autonomie longue, avec sa batterie de 81,4 kWh, annonce une autonomie spectaculaire de 605 kilomètres WLTP (kia.com, relevé du 20 décembre 2026), une performance remarquable pour un véhicule de ce gabarit et de ce prix. En usage réel, la version du tableau parcourt environ {reelle:kia-ev3} kilomètres en conduite mixte, et la grande batterie nettement plus. La version standard avec {kwh:kia-ev3} kWh affiche 436 kilomètres WLTP.
 
 Le Skoda Elroq 85, avec 77 kWh nets, revendique jusqu'à 576 kilomètres WLTP (skoda.fr, relevé du 20 décembre 2026), un peu moins que le Kia à grande batterie malgré une capacité proche. L'Elroq du tableau, avec {kwh:skoda-elroq} kWh, annonce {wltp:skoda-elroq} kilomètres WLTP, soit {ecart:wltp} kilomètres de plus que l'EV3 de capacité voisine. Le Kia EV3 ne prend l'avantage en autonomie qu'avec sa grande batterie, grâce à un poids inférieur et une bonne efficience énergétique. Pour les conducteurs qui parcourent de longues distances régulièrement, cet avantage du Kia est un argument de poids dans la balance.
 
@@ -2482,7 +2482,7 @@ Le Mercedes EQB avec sa batterie de {kwh:mercedes-eqb} kWh annonce {wltp:mercede
 
 Le Mercedes EQB accepte jusqu'à {kw:mercedes-eqb} kW en charge rapide DC, avec un temps de 10 à 80 % d'environ 32 minutes. C'est la puissance de charge la plus faible de ce comparatif, et un point de faiblesse notable du modèle. La technologie de charge du EQB trahit ses origines de plateforme adaptée plutôt que native électrique.
 
-Le Peugeot e-5008 Long Range monte à {kw:peugeot-e-5008} kW en DC avec un temps de 20 à 80 % d'environ 30 minutes. C'est nettement mieux que le Mercedes, même si ce n'est pas le plus rapide du marché. L'avantage du Peugeot en puissance de charge et en autonomie signifie des arrêts recharge moins fréquents et plus courts, un double avantage appréciable pour les longs trajets familiaux. En recharge domestique, les deux véhicules chargent à 11 kW en triphasé, le Peugeot nécessitant plus de temps en raison de sa batterie plus capacitaire.
+Le Peugeot e-5008 Long Range monte à {kw:peugeot-e-5008} kW en DC avec un temps de 20 à 80 % d'environ 30 minutes. C'est nettement mieux que le Mercedes, même si ce n'est pas le plus rapide du marché. L'avantage du Peugeot en puissance de charge signifie des arrêts recharge plus courts, un atout appréciable pour les longs trajets familiaux. En recharge domestique, les deux véhicules chargent à 11 kW en triphasé, le Peugeot nécessitant plus de temps en raison de sa batterie plus capacitaire.
 
 ## Habitabilité et coffre
 
@@ -2707,9 +2707,9 @@ En termes de rapport prix-équipement, le Kona Electric offre un avantage notabl
 
 ## Autonomie et batterie
 
-Le Honda e:Ny1 est équipé d'une batterie de {kwh:honda-e-ny1} kWh qui lui confère une autonomie WLTP de 412 kilomètres. En conditions réelles, les conducteurs peuvent espérer entre 320 et 370 kilomètres selon le style de conduite et les conditions météorologiques. La gestion thermique de la batterie est assurée par un système de refroidissement liquide qui maintient les cellules dans leur plage de température optimale.
+Le Honda e:Ny1 est équipé d'une batterie de {kwh:honda-e-ny1} kWh qui lui confère une autonomie WLTP de 412 kilomètres. En conditions réelles, les conducteurs peuvent espérer environ {reelle:honda-e-ny1} kilomètres, selon le style de conduite et les conditions météorologiques. La gestion thermique de la batterie est assurée par un système de refroidissement liquide qui maintient les cellules dans leur plage de température optimale.
 
-Le Hyundai Kona Electric affiche une autonomie WLTP allant jusqu'à 514 kilomètres selon la marque, un chiffre remarquable qui place le Kona parmi les leaders de sa catégorie (hyundai.com, relevé du 20 décembre 2026). En usage réel, comptez entre 400 et 460 kilomètres, un résultat excellent. La version {kwh:hyundai-kona-electric} kWh propose une autonomie WLTP de 377 kilomètres, suffisante pour un usage quotidien. La plateforme E-GMP de Hyundai et son architecture 800 volts contribuent à cette efficience remarquable.
+Le Hyundai Kona Electric affiche une autonomie WLTP allant jusqu'à 514 kilomètres selon la marque, un chiffre remarquable qui place le Kona parmi les leaders de sa catégorie (hyundai.com, relevé du 20 décembre 2026). En usage réel, la grande batterie reste celle qui va le plus loin de la gamme, un résultat excellent. La version {kwh:hyundai-kona-electric} kWh propose une autonomie WLTP de 377 kilomètres, suffisante pour un usage quotidien. La plateforme E-GMP de Hyundai et son architecture 800 volts contribuent à cette efficience remarquable.
 
 Sur le critère de l'autonomie, le Kona Electric grande batterie devance significativement le Honda e:Ny1 en cycle WLTP, alors que le Kona du tableau, avec sa petite batterie, lui rend {ecart:wltp} kilomètres. C'est un argument de poids pour les conducteurs effectuant régulièrement de longs trajets.
 
@@ -2934,7 +2934,7 @@ La Mégane E-Tech démarre à {prix:renault-megane-e-tech} euros en version d'en
 
 ## Autonomie et batterie
 
-La Peugeot e-308 embarque une batterie de {kwh:peugeot-e-308} kWh qui offre une autonomie WLTP de {wltp:peugeot-e-308} km. En conditions réelles, comptez entre 320 et {reelle:peugeot-e-308} km en usage mixte. Sur autoroute à vitesse soutenue, l'autonomie baisse sensiblement, ce qui rapproche les arrêts recharge sur les longs trajets. La e-308 bénéficie d'un moteur électrique particulièrement efficient de 156 ch qui contribue à une consommation moyenne contenue de {conso:peugeot-e-308} kWh aux 100 km.
+La Peugeot e-308 embarque une batterie de {kwh:peugeot-e-308} kWh qui offre une autonomie WLTP de {wltp:peugeot-e-308} km. En conditions réelles, comptez environ {reelle:peugeot-e-308} km en usage mixte. Sur autoroute à vitesse soutenue, l'autonomie baisse sensiblement, ce qui rapproche les arrêts recharge sur les longs trajets. La e-308 bénéficie d'un moteur électrique particulièrement efficient de 156 ch qui contribue à une consommation moyenne contenue de {conso:peugeot-e-308} kWh aux 100 km.
 
 La Mégane E-Tech du tableau, avec sa batterie de {kwh:renault-megane-e-tech} kWh, affiche une autonomie WLTP de {wltp:renault-megane-e-tech} km, soit {ecart:wltp} km de plus que la e-308. En conditions réelles, elle offre {reelle:renault-megane-e-tech} km en usage mixte. La version à petite batterie va nettement moins loin et convient surtout aux trajets du quotidien. Le moteur de {ch:renault-megane-e-tech} ch est plus puissant que celui de la e-308 mais aussi légèrement plus gourmand, avec une consommation moyenne de {conso:renault-megane-e-tech} kWh aux 100 km.
 
@@ -3015,7 +3015,7 @@ Ce positionnement tarifaire très différent reflète les coûts de production r
 
 La MG4 à petite batterie se contente d'une autonomie plus courte, suffisante pour les trajets du quotidien. La version {kwh:mg4} kWh promet {wltp:mg4} km WLTP et offre {reelle:mg4} km au quotidien. La finition Premium 77kWh atteint jusqu'à 545 km WLTP (mgmotor.fr, relevé du 20 décembre 2026). L'efficience énergétique de la MG4 est bonne, avec {conso:mg4} kWh aux 100 km en moyenne.
 
-L'Opel Astra Electric dispose d'une unique batterie de {kwh:opel-astra-electric} kWh qui permet une autonomie WLTP de {wltp:opel-astra-electric} km. En usage réel, comptez entre 320 et 360 km en conduite mixte. Sur autoroute, l'autonomie recule nettement, comme sur toute électrique à vitesse soutenue. La consommation moyenne s'établit à {conso:opel-astra-electric} kWh aux 100 km, un peu inférieure à celle de la MG4.
+L'Opel Astra Electric dispose d'une unique batterie de {kwh:opel-astra-electric} kWh qui permet une autonomie WLTP de {wltp:opel-astra-electric} km. En usage réel, comptez environ {reelle:opel-astra-electric} km en conduite mixte. Sur autoroute, l'autonomie recule nettement, comme sur toute électrique à vitesse soutenue. La consommation moyenne s'établit à {conso:opel-astra-electric} kWh aux 100 km, un peu inférieure à celle de la MG4.
 
 La MG4 prend l'avantage grâce à sa diversité de configurations. Celui qui roule surtout au quotidien peut se contenter de la version la plus accessible, tandis que les gros rouleurs trouveront leur bonheur dans la finition Premium 77kWh, donnée pour 545 km WLTP au maximum (mgmotor.fr, relevé du 20 décembre 2026). L'Astra Electric n'offre pas cette flexibilité et se positionne dans une zone intermédiaire unique.
 
@@ -3479,7 +3479,7 @@ Comparés à la concurrence européenne et coréenne dans le même segment de ta
 
 ## Autonomie et batterie
 
-Le Toyota bZ4X avec sa batterie de {kwh:toyota-bz4x} kWh annonce {wltp:toyota-bz4x} km WLTP en version deux roues motrices, la version intégrale allant un peu moins loin. En conditions réelles, comptez environ 380 à {reelle:toyota-bz4x} km en deux roues motrices et 350 à 390 km en intégrale. La consommation moyenne se situe à {conso:toyota-bz4x} kWh aux 100 km, une valeur correcte pour un SUV de cette taille.
+Le Toyota bZ4X avec sa batterie de {kwh:toyota-bz4x} kWh annonce {wltp:toyota-bz4x} km WLTP en version deux roues motrices, la version intégrale allant un peu moins loin. En conditions réelles, comptez environ {reelle:toyota-bz4x} km en deux roues motrices, et un peu moins en intégrale. La consommation moyenne se situe à {conso:toyota-bz4x} kWh aux 100 km, une valeur correcte pour un SUV de cette taille.
 
 Le Nissan Ariya affiche {wltp:nissan-ariya} km WLTP avec la batterie de {kwh:nissan-ariya} kWh en deux roues motrices, une batterie plus petite existant aussi pour les trajets plus courts. En conditions réelles, la version {kwh:nissan-ariya} kWh offre {reelle:nissan-ariya} km, la petite batterie se contentant de nettement moins. La consommation est un peu plus élevée que celle du bZ4X.
 
@@ -3864,7 +3864,7 @@ Les deux véhicules sont positionnés dans la même zone tarifaire premium, avec
 
 Le Volvo EX40 Single Motor avec sa batterie de {kwh:volvo-ex40} kWh offre {wltp:volvo-ex40} km WLTP, soit {reelle:volvo-ex40} km en conditions réelles. La version Twin Motor avec la même batterie va un peu moins loin en raison de la consommation plus élevée des deux moteurs. La consommation moyenne s'établit à {conso:volvo-ex40} kWh aux 100 km en version à un moteur.
 
-Le BMW iX1 eDrive20 avec sa batterie de {kwh:bmw-ix1} kWh annonce {wltp:bmw-ix1} km WLTP, soit {ecart:wltp} km de plus que le Volvo malgré une batterie légèrement plus petite. En conditions réelles, comptez environ 360 à 400 km. La version xDrive30 va un peu moins loin, contrepartie de sa transmission intégrale. BMW excelle dans l'efficience énergétique avec une consommation moyenne de {conso:bmw-ix1} kWh aux 100 km, l'une des meilleures du segment.
+Le BMW iX1 eDrive20 avec sa batterie de {kwh:bmw-ix1} kWh annonce {wltp:bmw-ix1} km WLTP, soit {ecart:wltp} km de plus que le Volvo malgré une batterie légèrement plus petite. En conditions réelles, comptez environ {reelle:bmw-ix1} km. La version xDrive30 va un peu moins loin, contrepartie de sa transmission intégrale. BMW excelle dans l'efficience énergétique avec une consommation moyenne de {conso:bmw-ix1} kWh aux 100 km, l'une des meilleures du segment.
 
 Le BMW prend l'avantage en autonomie WLTP, sans creuser un écart décisif. Le BMW est légèrement plus efficient, compensant sa batterie plus petite par une consommation réduite. En conditions réelles, la différence est négligeable et ne devrait pas constituer un critère de choix déterminant.
 
@@ -4174,9 +4174,9 @@ Le rapport qualité-prix penche légèrement en faveur de la Tesla si l'on consi
 
 ## Autonomie et batterie
 
-La Tesla Model 3 Grande Autonomie va plus loin que la version du tableau grâce à sa batterie de plus grande capacité. En conditions réelles, comptez plutôt entre 450 et 520 km selon la saison et le style de conduite. La version d'entrée de gamme, avec sa batterie de {kwh:tesla-model-3} kWh, offre {wltp:tesla-model-3} km WLTP, soit {reelle:tesla-model-3} km en usage réel. La gestion thermique de la batterie Tesla est excellente, avec un préconditionnement intelligent qui optimise les performances en toutes circonstances.
+La Tesla Model 3 Grande Autonomie va plus loin que la version du tableau grâce à sa batterie de plus grande capacité. En conditions réelles, l'autonomie varie sensiblement selon la saison et le style de conduite. La version d'entrée de gamme, avec sa batterie de {kwh:tesla-model-3} kWh, offre {wltp:tesla-model-3} km WLTP, soit {reelle:tesla-model-3} km en usage réel. La gestion thermique de la batterie Tesla est excellente, avec un préconditionnement intelligent qui optimise les performances en toutes circonstances.
 
-La Hyundai Ioniq 6 avec la grande batterie de {kwh:hyundai-ioniq-6} kWh annonce jusqu'à {wltp:hyundai-ioniq-6} km WLTP en version Propulsion. En conditions réelles, les essais montrent des résultats entre 430 et 500 km, ce qui est très honorable. La version à transmission intégrale perd logiquement un peu d'autonomie. L'architecture 800 volts de la plateforme E-GMP est un atout technique majeur qui bénéficie autant à l'autonomie qu'à la vitesse de recharge.
+La Hyundai Ioniq 6 avec la grande batterie de {kwh:hyundai-ioniq-6} kWh annonce jusqu'à {wltp:hyundai-ioniq-6} km WLTP en version Propulsion. En conditions réelles, comptez environ {reelle:hyundai-ioniq-6} km, ce qui est très honorable. La version à transmission intégrale perd logiquement un peu d'autonomie. L'architecture 800 volts de la plateforme E-GMP est un atout technique majeur qui bénéficie autant à l'autonomie qu'à la vitesse de recharge.
 
 Les deux véhicules offrent des autonomies comparables et figurent parmi les meilleures de leur catégorie. La Tesla conserve un léger avantage sur autoroute grâce à son aérodynamique et son efficience énergétique légendaire, tandis que l'Ioniq 6 se défend très bien en usage mixte.
 
@@ -4336,9 +4336,9 @@ Entre les deux versions du tableau, les prix sont très proches, avec {ecart:pri
 
 ## Autonomie et batterie
 
-La BYD Seal embarque une batterie Blade de {kwh:byd-seal} kWh en technologie LFP (lithium fer phosphate). Cette chimie offre une excellente durabilité et une sécurité accrue, mais avec une densité énergétique inférieure aux batteries NMC. L'autonomie WLTP annoncée est de {wltp:byd-seal} km en version Propulsion. En conditions réelles, les utilisateurs rapportent entre 380 et 450 km selon l'utilisation, une valeur correcte mais en retrait par rapport aux annonces. La version AWD perd un peu en autonomie, contrepartie de ses quatre roues motrices.
+La BYD Seal embarque une batterie Blade de {kwh:byd-seal} kWh en technologie LFP (lithium fer phosphate). Cette chimie offre une excellente durabilité et une sécurité accrue, mais avec une densité énergétique inférieure aux batteries NMC. L'autonomie WLTP annoncée est de {wltp:byd-seal} km en version Propulsion. En conditions réelles, comptez environ {reelle:byd-seal} km selon l'utilisation, une valeur correcte mais en retrait par rapport aux annonces. La version AWD perd un peu en autonomie, contrepartie de ses quatre roues motrices.
 
-La Hyundai Ioniq 6 utilise une batterie NMC de {kwh:hyundai-ioniq-6} kWh couplée à l'architecture 800 volts de la plateforme E-GMP. L'autonomie WLTP atteint {wltp:hyundai-ioniq-6} km en Propulsion, et les tests réels confirment des valeurs entre 430 et 500 km, ce qui est supérieur à la BYD malgré une batterie de capacité inférieure. L'efficience énergétique de l'Ioniq 6, favorisée par son aérodynamique exceptionnelle et son architecture électrique avancée, constitue un avantage déterminant.
+La Hyundai Ioniq 6 utilise une batterie NMC de {kwh:hyundai-ioniq-6} kWh couplée à l'architecture 800 volts de la plateforme E-GMP. L'autonomie WLTP atteint {wltp:hyundai-ioniq-6} km en Propulsion, et l'autonomie réelle s'établit autour de {reelle:hyundai-ioniq-6} km, ce qui est supérieur à la BYD malgré une batterie de capacité inférieure. L'efficience énergétique de l'Ioniq 6, favorisée par son aérodynamique exceptionnelle et son architecture électrique avancée, constitue un avantage déterminant.
 
 L'Ioniq 6 prend nettement l'avantage sur l'autonomie réelle, démontrant qu'une batterie plus petite peut offrir de meilleurs résultats grâce à une efficience supérieure. Un point crucial pour les conducteurs qui parcourent de longues distances régulièrement.
 
@@ -4417,9 +4417,9 @@ La Polestar 2 est sensiblement moins chère que la BMW i4 à équipement compara
 
 ## Autonomie et batterie
 
-La BMW i4 du tableau dispose d'une batterie de {kwh:bmw-i4} kWh pour une autonomie WLTP de {wltp:bmw-i4} km. En conditions réelles, comptez {reelle:bmw-i4} km entre deux recharges, une performance solide pour le segment. L'efficience se situe à {conso:bmw-i4} kWh/100 km en moyenne. La i4 M50, plus puissante et équipée de la transmission intégrale, voit son autonomie réelle tomber entre 350 et {reelle:bmw-i4} km.
+La BMW i4 du tableau dispose d'une batterie de {kwh:bmw-i4} kWh pour une autonomie WLTP de {wltp:bmw-i4} km. En conditions réelles, comptez {reelle:bmw-i4} km entre deux recharges, une performance solide pour le segment. L'efficience se situe à {conso:bmw-i4} kWh/100 km en moyenne. La i4 M50, plus puissante et équipée de la transmission intégrale, voit son autonomie réelle reculer.
 
-La Polestar 2 Long range Single motor va jusqu'à 659 km d'autonomie WLTP selon la marque (polestar.com, relevé du 20 décembre 2026). En usage réel, comptez entre 420 et 490 km, ce qui la place au niveau de la BMW voire légèrement au-dessus. La version d'entrée de gamme, avec {kwh:polestar-2} kWh, offre {wltp:polestar-2} km WLTP, {ecart:wltp} km de plus que la BMW du tableau. La Polestar 2 a fait d'importants progrès en efficience avec son restylage, bénéficiant d'un nouveau moteur arrière plus performant et d'optimisations logicielles.
+La Polestar 2 Long range Single motor va jusqu'à 659 km d'autonomie WLTP selon la marque (polestar.com, relevé du 20 décembre 2026). En usage réel, cette version à grande batterie se place au niveau de la BMW, voire légèrement au-dessus. La version d'entrée de gamme, avec {kwh:polestar-2} kWh, offre {wltp:polestar-2} km WLTP, {ecart:wltp} km de plus que la BMW du tableau. La Polestar 2 a fait d'importants progrès en efficience avec son restylage, bénéficiant d'un nouveau moteur arrière plus performant et d'optimisations logicielles.
 
 Les deux berlines offrent des autonomies comparables et suffisantes pour un usage quotidien serein. La Polestar 2 Long Range tire légèrement son épingle du jeu grâce à des améliorations récentes qui ont optimisé sa consommation.
 
@@ -4662,7 +4662,7 @@ Avec la batterie en propriété, la NIO ET5 est {ecart:prix} euros moins chère 
 
 La NIO ET5 offre {wltp:nio-et5} km d'autonomie WLTP avec la batterie de {kwh:nio-et5} kWh, soit {reelle:nio-et5} km en conditions réelles. Avec la batterie de plus grande capacité, l'autonomie progresse encore, en WLTP comme en usage réel. L'avantage unique de NIO réside dans la possibilité de passer d'une taille de batterie à l'autre via les stations Power Swap, adaptant l'autonomie à ses besoins (par exemple, louer la grande batterie pour un long voyage puis revenir à la {kwh:nio-et5} kWh au quotidien).
 
-La BMW i4 du tableau affiche {wltp:bmw-i4} km WLTP avec sa batterie de {kwh:bmw-i4} kWh, soit {reelle:bmw-i4} km en conditions réelles, et la eDrive40, dotée d'une batterie plus grande, va plus loin. L'efficience énergétique de la BMW est bonne, avec {conso:bmw-i4} kWh/100 km en moyenne. La i4 M50, plus puissante, voit son autonomie réelle descendre entre 350 et {reelle:bmw-i4} km en raison de sa consommation accrue.
+La BMW i4 du tableau affiche {wltp:bmw-i4} km WLTP avec sa batterie de {kwh:bmw-i4} kWh, soit {reelle:bmw-i4} km en conditions réelles, et la eDrive40, dotée d'une batterie plus grande, va plus loin. L'efficience énergétique de la BMW est bonne, avec {conso:bmw-i4} kWh/100 km en moyenne. La i4 M50, plus puissante, voit son autonomie réelle reculer en raison de sa consommation accrue.
 
 Entre les deux versions du tableau, la NIO ET5 équipée de la batterie {kwh:nio-et5} kWh offre une meilleure autonomie réelle que la BMW i4, avec {ecart:reelle} km d'avance. La grande batterie de la NIO accentue encore cet avantage. La flexibilité du système NIO est intéressante conceptuellement mais dépend de la disponibilité des stations d'échange.
 
@@ -4741,9 +4741,9 @@ La Polestar 2 est plus accessible que l'ID.7 à la commande, mais la Volkswagen 
 
 ## Autonomie et batterie
 
-La Volkswagen ID.7 Pro S, avec sa batterie de 86 kWh, revendique une autonomie WLTP impressionnante, pouvant atteindre environ 703 km (volkswagen.fr, relevé du 20 décembre 2026). En conditions réelles, les premiers essais rapportent entre 480 et 560 km, ce qui en fait l'une des berlines électriques les plus endurantes du marché. La version du tableau, avec {kwh:volkswagen-id7} kWh, offre {wltp:volkswagen-id7} km WLTP, soit {reelle:volkswagen-id7} km estimés en usage réel. L'efficience de l'ID.7 est remarquable, avec {conso:volkswagen-id7} kWh/100 km dans la version du tableau, grâce à son aérodynamique soignée et sa gestion énergétique optimisée.
+La Volkswagen ID.7 Pro S, avec sa batterie de 86 kWh, revendique une autonomie WLTP impressionnante, pouvant atteindre environ 703 km (volkswagen.fr, relevé du 20 décembre 2026). En conditions réelles, l'autonomie reste très élevée, ce qui en fait l'une des berlines électriques les plus endurantes du marché. La version du tableau, avec {kwh:volkswagen-id7} kWh, offre {wltp:volkswagen-id7} km WLTP, soit {reelle:volkswagen-id7} km estimés en usage réel. L'efficience de l'ID.7 est remarquable, avec {conso:volkswagen-id7} kWh/100 km dans la version du tableau, grâce à son aérodynamique soignée et sa gestion énergétique optimisée.
 
-La Polestar 2 Long range Single motor affiche jusqu'à 659 km WLTP avec sa grande batterie (polestar.com, relevé du 20 décembre 2026). En usage réel, comptez entre 420 et 490 km. La version du tableau, avec {kwh:polestar-2} kWh, offre {wltp:polestar-2} km WLTP. L'efficience a progressé grâce au nouveau moteur arrière plus performant, mais reste légèrement en retrait par rapport à l'ID.7.
+La Polestar 2 Long range Single motor affiche jusqu'à 659 km WLTP avec sa grande batterie (polestar.com, relevé du 20 décembre 2026). En usage réel, elle va logiquement plus loin que la version du tableau. La version du tableau, avec {kwh:polestar-2} kWh, offre {wltp:polestar-2} km WLTP. L'efficience a progressé grâce au nouveau moteur arrière plus performant, mais reste légèrement en retrait par rapport à l'ID.7.
 
 L'ID.7 Pro S prend un avantage significatif en autonomie, tant sur le papier qu'en conditions réelles. C'est l'un de ses arguments les plus convaincants face à la concurrence. Pour les gros rouleurs, cette différence peut être déterminante dans le choix.
 
@@ -4789,7 +4789,7 @@ L'ID.7 bénéficie de l'avantage de la fabrication européenne mais pâtit d'un 
 
 ## Verdict : Volkswagen ID.7 ou Polestar 2 ?
 
-Ce comparatif oppose deux berlines aux vocations distinctes. La Volkswagen ID.7 est la grande routière familiale par excellence : spacieuse, confortable, dotée d'une autonomie record et pratique au quotidien avec son coffre généreux. Elle est le choix évident pour les familles et les conducteurs qui avalent les kilomètres dans le confort.
+Ce comparatif oppose deux berlines aux vocations distinctes. La Volkswagen ID.7 est la grande routière familiale par excellence : spacieuse, confortable, dotée d'une très grande autonomie en version Pro S et pratique au quotidien avec son coffre généreux. Elle est le choix évident pour les familles et les conducteurs qui avalent les kilomètres dans le confort.
 
 La Polestar 2 est la berline sportive du groupe : dynamique, technologique grâce à Google Built-in, et proposée à un tarif plus accessible. Elle convient aux conducteurs seuls ou en couple qui recherchent le plaisir de conduite et une identité de marque distinctive.
 
@@ -4822,9 +4822,9 @@ Le prix d'entrée de la Tesla est inférieur de {ecart:prix} euros, et le Taycan
 
 ## Autonomie et batterie
 
-Le Porsche Taycan restylé a considérablement amélioré son autonomie. La version de base annonce {wltp:porsche-taycan} km WLTP avec sa batterie de {kwh:porsche-taycan} kWh, et la batterie Performance Plus permet d'aller plus loin. En conditions réelles, les retours indiquent entre 420 et 500 km selon la version et le style de conduite. Le Taycan Turbo S, avec ses performances délirantes, voit son autonomie réelle reculer nettement. L'efficience a fait un bond en avant grâce aux optimisations du groupe motopropulseur et de la gestion thermique.
+Le Porsche Taycan restylé a considérablement amélioré son autonomie. La version de base annonce {wltp:porsche-taycan} km WLTP avec sa batterie de {kwh:porsche-taycan} kWh, et la batterie Performance Plus permet d'aller plus loin. En conditions réelles, comptez environ {reelle:porsche-taycan} km pour la version du tableau, selon le style de conduite. Le Taycan Turbo S, avec ses performances délirantes, voit son autonomie réelle reculer nettement. L'efficience a fait un bond en avant grâce aux optimisations du groupe motopropulseur et de la gestion thermique.
 
-La Tesla Model S Grande Autonomie revendique {wltp:tesla-model-s} km WLTP avec sa batterie de {kwh:tesla-model-s} kWh. En conditions réelles, comptez entre 500 et 580 km, une performance qui reste la référence du segment. La version Plaid, malgré sa puissance démesurée, conserve une autonomie réelle impressionnante grâce à l'efficience légendaire de Tesla.
+La Tesla Model S Grande Autonomie revendique {wltp:tesla-model-s} km WLTP avec sa batterie de {kwh:tesla-model-s} kWh. En conditions réelles, comptez environ {reelle:tesla-model-s} km, une performance qui reste la référence du segment. La version Plaid, malgré sa puissance démesurée, conserve une autonomie réelle impressionnante grâce à l'efficience légendaire de Tesla.
 
 La Tesla Model S conserve l'avantage en autonomie, particulièrement dans les versions hautes performances où l'écart avec le Taycan est le plus marqué. Pour les longs trajets, cette différence est significative et se traduit par un arrêt de recharge de moins sur un trajet Paris-Marseille.
 
@@ -4905,7 +4905,7 @@ L'écart de prix est considérable et constitue la principale question de ce com
 
 Le Porsche Taycan restylé affiche {wltp:porsche-taycan} km WLTP en version d'entrée de gamme, avec sa batterie de {kwh:porsche-taycan} kWh, et va plus loin encore avec la batterie Performance Plus. En conditions réelles, comptez {reelle:porsche-taycan} km avec la version du tableau, une autonomie qui a fait un bond considérable par rapport à la première génération. Les versions à haute performance consomment naturellement davantage, mais l'amélioration est notable à tous les niveaux de la gamme.
 
-La BMW i4 du tableau offre {wltp:bmw-i4} km WLTP avec {kwh:bmw-i4} kWh, soit {reelle:bmw-i4} km en conditions réelles, et la eDrive40 à plus grande batterie va plus loin. La i4 M50 est moins sobre avec 350-{reelle:bmw-i4} km d'autonomie réelle. L'efficience de la BMW est correcte sans être exceptionnelle, avec {conso:bmw-i4} kWh/100 km en moyenne.
+La BMW i4 du tableau offre {wltp:bmw-i4} km WLTP avec {kwh:bmw-i4} kWh, soit {reelle:bmw-i4} km en conditions réelles, et la eDrive40 à plus grande batterie va plus loin. La i4 M50, plus puissante, est moins sobre et va moins loin en usage réel. L'efficience de la BMW est correcte sans être exceptionnelle, avec {conso:bmw-i4} kWh/100 km en moyenne.
 
 Le Taycan rattrape et dépasse la BMW i4 en autonomie dans ses versions récentes, grâce à une batterie nettement plus grande et des optimisations d'efficience. L'écart est d'autant plus notable que le Taycan est une voiture plus puissante et plus lourde.
 
@@ -4984,9 +4984,9 @@ Le Porsche Macan Electric est plus cher que le BMW iX à équipement comparable,
 
 ## Autonomie et batterie
 
-Le Porsche Macan Electric embarque une batterie de {kwh:porsche-macan-electric} kWh sur la plateforme PPE avec architecture 800 volts. La version du tableau revendique {wltp:porsche-macan-electric} km d'autonomie WLTP. En conditions réelles, les premiers retours indiquent entre 400 et 480 km, une excellente performance pour un SUV sportif. Le Macan Turbo, plus gourmand, va un peu moins loin en usage réel. L'efficience est favorisée par l'aérodynamique soignée et la gestion thermique avancée.
+Le Porsche Macan Electric embarque une batterie de {kwh:porsche-macan-electric} kWh sur la plateforme PPE avec architecture 800 volts. La version du tableau revendique {wltp:porsche-macan-electric} km d'autonomie WLTP. En conditions réelles, comptez environ {reelle:porsche-macan-electric} km, une excellente performance pour un SUV sportif. Le Macan Turbo, plus gourmand, va un peu moins loin en usage réel. L'efficience est favorisée par l'aérodynamique soignée et la gestion thermique avancée.
 
-Le BMW iX du tableau dispose d'une batterie de {kwh:bmw-ix} kWh pour une autonomie WLTP de {wltp:bmw-ix} km. En conditions réelles, comptez entre 420 et 500 km. D'une version à l'autre, la capacité de la batterie change, et l'autonomie avec elle : un point à vérifier avant de signer. Le iX M60 consomme davantage, ce qui réduit son autonomie réelle.
+Le BMW iX du tableau dispose d'une batterie de {kwh:bmw-ix} kWh pour une autonomie WLTP de {wltp:bmw-ix} km. En conditions réelles, comptez environ {reelle:bmw-ix} km. D'une version à l'autre, la capacité de la batterie change, et l'autonomie avec elle : un point à vérifier avant de signer. Le iX M60 consomme davantage, ce qui réduit son autonomie réelle.
 
 Les autonomies sont globalement comparables entre les deux SUV dans leurs versions à grande batterie. Le BMW iX a un gabarit plus important, mais les consommations des deux versions du tableau restent très proches. Le choix d'autonomie sera rarement déterminant.
 
@@ -5063,7 +5063,7 @@ Chez Volkswagen, l'ID.5 démarre à {prix:volkswagen-id5} euros avec la batterie
 
 Les deux véhicules reposant sur la plateforme MEB, ils partagent les mêmes configurations de batterie. La batterie standard convient surtout aux trajets du quotidien, tandis que la grande batterie de {kwh:volkswagen-id5} kWh nets donne à la Volkswagen du tableau {wltp:volkswagen-id5} kilomètres d'autonomie WLTP. Le Ford Capri EV revendique jusqu'à 627 kilomètres WLTP dans sa version la plus efficiente, un chiffre impressionnant qui s'explique par un coefficient de traînée légèrement optimisé grâce à un travail aérodynamique poussé sur la partie arrière.
 
-En conditions réelles, comptez plutôt 380 à 420 kilomètres avec la grande batterie pour les deux modèles, selon la saison, le style de conduite et le type de parcours. Sur autoroute à 130 km/h, l'autonomie chute classiquement de 25 à 30 %. Le Capri EV semble conserver un léger avantage grâce à son aérodynamisme supérieur, mais l'écart en usage quotidien reste modeste. L'hiver, prévoyez une réduction supplémentaire d'environ 20 % pour les deux véhicules, un phénomène commun à toutes les voitures électriques.
+En conditions réelles, comptez sensiblement moins pour les deux modèles, selon la saison, le style de conduite et le type de parcours. Sur autoroute à 130 km/h, l'autonomie chute classiquement de 25 à 30 %. Le Capri EV semble conserver un léger avantage grâce à son aérodynamisme supérieur, mais l'écart en usage quotidien reste modeste. L'hiver, prévoyez une réduction supplémentaire d'environ 20 % pour les deux véhicules, un phénomène commun à toutes les voitures électriques.
 
 ## Recharge rapide et quotidienne
 
@@ -5693,7 +5693,7 @@ Le Porsche Taycan joue dans une tout autre catégorie tarifaire. La version de b
 
 ## Autonomie et batterie
 
-Le Zeekr 001 embarque une batterie gigantesque de {kwh:zeekr-001} kWh qui offre jusqu'à 620 kilomètres d'autonomie WLTP en version monomoteur. La version bimoteur descend à environ 580 kilomètres. En conditions réelles, comptez {reelle:zeekr-001} kilomètres en usage mixte, un chiffre qui repousse les limites de l'anxiété liée à l'autonomie. La batterie CTP (Cell-to-Pack) de CATL utilise une chimie NMC de dernière génération avec une densité énergétique très élevée. L'efficience du Zeekr 001 est remarquable pour un véhicule de près de 5 mètres.
+Le Zeekr 001 embarque une batterie gigantesque de {kwh:zeekr-001} kWh qui offre jusqu'à 620 kilomètres d'autonomie WLTP en version monomoteur. La version bimoteur, plus puissante, va un peu moins loin. En conditions réelles, comptez {reelle:zeekr-001} kilomètres en usage mixte, un chiffre qui repousse les limites de l'anxiété liée à l'autonomie. La batterie CTP (Cell-to-Pack) de CATL utilise une chimie NMC de dernière génération avec une densité énergétique très élevée. L'efficience du Zeekr 001 est remarquable pour un véhicule de près de 5 mètres.
 
 Le Porsche Taycan restylé dispose d'une batterie de {kwh:porsche-taycan} kWh dans la version du tableau, la Performance Battery Plus, plus grande, figurant aussi au catalogue. L'autonomie WLTP atteint {wltp:porsche-taycan} kilomètres pour la version de base, ce qui le place quasiment au même niveau que le Zeekr. En conditions réelles, comptez {reelle:porsche-taycan} kilomètres en usage mixte. La version GTS, plus gourmande, va moins loin entre deux recharges. Porsche a considérablement amélioré l'autonomie avec le restylage, comblant le retard initial. Les deux véhicules offrent donc des autonomies très comparables, un point qui neutralise un ancien avantage du Zeekr.
 
@@ -6195,9 +6195,9 @@ La Polestar 2 débute à {prix:polestar-2} euros en version d'entrée de gamme. 
 
 ## Autonomie et batterie
 
-La Tesla Model 3 d'entrée de gamme, avec sa batterie LFP de {kwh:tesla-model-3} kWh, offre {wltp:tesla-model-3} kilomètres WLTP. La Grande Autonomie, avec sa batterie NMC plus grande, va encore nettement plus loin entre deux recharges. En conditions réelles, comptez entre 400 et 460 kilomètres pour la Propulsion et entre 520 et 580 kilomètres pour la Grande Autonomie. L'efficience de la Tesla, avec {conso:tesla-model-3} kWh/100 km de moyenne, est tout simplement la meilleure du segment.
+La Tesla Model 3 d'entrée de gamme, avec sa batterie LFP de {kwh:tesla-model-3} kWh, offre {wltp:tesla-model-3} kilomètres WLTP. La Grande Autonomie, avec sa batterie NMC plus grande, va encore nettement plus loin entre deux recharges. En conditions réelles, comptez environ {reelle:tesla-model-3} kilomètres pour la version du tableau, et davantage pour la Grande Autonomie. L'efficience de la Tesla, avec {conso:tesla-model-3} kWh/100 km de moyenne, est tout simplement la meilleure du segment.
 
-La Polestar 2 d'entrée de gamme embarque une batterie de {kwh:polestar-2} kWh pour {wltp:polestar-2} kilomètres WLTP. La Long range Single motor va jusqu'à 659 kilomètres WLTP selon la marque (polestar.com, relevé du 20 décembre 2026). En usage réel, comptez entre 400 et 460 kilomètres pour la version Standard et entre 450 et 530 kilomètres pour la Long Range. La consommation moyenne se situe à {conso:polestar-2} kWh/100 km dans la version du tableau. La Tesla conserve l'avantage en autonomie, avec {ecart:wltp} kilomètres WLTP de plus entre les deux versions du tableau.
+La Polestar 2 d'entrée de gamme embarque une batterie de {kwh:polestar-2} kWh pour {wltp:polestar-2} kilomètres WLTP. La Long range Single motor va jusqu'à 659 kilomètres WLTP selon la marque (polestar.com, relevé du 20 décembre 2026). En usage réel, comptez environ {reelle:polestar-2} kilomètres pour la version du tableau, et davantage pour la Long range. La consommation moyenne se situe à {conso:polestar-2} kWh/100 km dans la version du tableau. La Tesla conserve l'avantage en autonomie, avec {ecart:wltp} kilomètres WLTP de plus entre les deux versions du tableau.
 
 ## Recharge et connectivité
 

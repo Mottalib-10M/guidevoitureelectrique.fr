@@ -45,6 +45,8 @@ export function chiffresHorsFiche(contenu: string, a: Modele, b: Modele): Chiffr
   const trouves: ChiffreHorsFiche[] = [];
   for (const phrase of phrasesDuel(contenu)) {
     if (/relevé du \d{1,2}(er)? \S+ 20\d\d/.test(phrase)) continue; // source et date citées dans la phrase
+    // Nombre en dur accolé à un jeton (« entre 350 et {reelle:slug} km ») : fourchette écrite à la main.
+    for (const m of phrase.matchAll(new RegExp(`(?<![A-Za-zÀ-ÿ\\d.,])(\\d+)${E}?(?:-|à|et|ou)${E}?\\{(?:wltp|reelle|prix|kwh|coffre|ch):`, "g"))) trouves.push({ phrase, valeur: Number(m[1]), unite: "km" });
     for (const m of phrase.matchAll(MOTIF)) {
       const suite = phrase.slice(m.index + m[0].length, m.index + m[0].length + 40);
       const avant = phrase.slice(Math.max(0, m.index - 45), m.index);
@@ -57,9 +59,10 @@ export function chiffresHorsFiche(contenu: string, a: Modele, b: Modele): Chiffr
       } else if (u === "kWh") unite = new RegExp(`^${E}?(/|aux${E}|par${E}|pour${E})${E}?100`).test(suite) ? "kWh/100 km" : "kWh";
       else if (u === "kW") unite = "kW";
       else if (u === "km" || u.startsWith("kilom")) {
-        // Seules les autonomies sont contrôlées : pas les vitesses, les trajets ni les kilométrages annuels.
+        // Pas les vitesses ni les kilométrages annuels.
         if (/^\/h|^\/|^ ?(par|de moyenne|parcourus)/.test(suite.replace(/[\u00a0\u202f]/g, " "))) continue;
-        if (!/^.{0,25}(WLTP|autonomie|réels?\b|en conditions réelles|sur autoroute|en usage mixte|en cycle)/.test(suite) && !/(autonomie|rayon d'action|WLTP|parcourir|parcourt|offre|promet|annonce|atteint|affiche|homologu)[^.;]{0,40}$/i.test(avant)) continue;
+        // Toute distance compte comme une autonomie, sauf « aux 100 km », « tous les 300 km » et la longueur d'un trajet.
+        if (/(aux|\/|les|par|pour|tous les)[ \u00a0\u202f]?$/.test(avant) || /trajets?[^.]{0,25}$/.test(avant)) continue;
         unite = "km";
       } else if (u === "min" || u.startsWith("minute")) {
         if (!/charg|borne|10 à 80|20 à 80|15 à 80|10-80|plein/i.test(phrase)) continue;

@@ -1,7 +1,7 @@
 /**
  * Contrôles des données partagées. Lancer avec : npx tsx scripts/test-donnees.ts
  * - duel : un prix changé dans la fiche se retrouve partout (texte, résumé, verdict, écart) et le verdict s'inverse ;
- * - duel : tous les jetons des 93 textes se résolvent ; aucune nouvelle paire inversée ;
+ * - duel : tous les jetons des 93 textes se résolvent ; aucun chiffre hors fiche ; aucune nouvelle paire inversée ;
  * - coût de recharge : exemples rejoués, zéro kilomètre, décimales, aller-retour domicile / bornes ;
  * - aides : seuil de 16 880 € par part, véhicule non éligible.
  */
@@ -9,6 +9,7 @@ import assert from "node:assert/strict";
 import { comparatifs, doublonsDeDuels } from "../src/data/comparatifs";
 import { getModeleBySlug, type Modele } from "../src/data/modeles";
 import { texteDuel } from "../src/lib/texte-duel";
+import { chiffresHorsFiche } from "../src/lib/controle-duel";
 import { resumeComparatif, verdictsDuel } from "../src/lib/resume-citable";
 import { coutRecharge } from "../src/lib/cout-recharge";
 import { safeParseNumber } from "../src/lib/parseNumericInput";
@@ -41,6 +42,15 @@ for (const c of comparatifs) {
   assert.ok(!/\{[a-z]+:[a-z0-9-]+\}/.test(texteDuel(c.contenu, a, b)), `jeton non résolu dans ${c.slug}`);
 }
 assert.throws(() => texteDuel("{prix:inconnu}", r5, ec3));
+
+// ── Duel : aucun chiffre de véhicule hors fiche dans les 93 textes ; le contrôle voit ce qu'il doit voir et rien de plus
+for (const c of comparatifs) assert.deepEqual(chiffresHorsFiche(c.contenu, getModeleBySlug(c.modele1Slug)!, getModeleBySlug(c.modele2Slug)!), [], `chiffre hors fiche dans ${c.slug}`);
+const vus = (s: string) => chiffresHorsFiche(s, r5, ec3).map((x) => `${x.valeur} ${x.unite}`).join(", ");
+assert.equal(vus("La R5 coûte 25 000 euros."), "25000 €");
+assert.equal(vus("Entre 200 et {reelle:renault-5-e-tech} km, coffre de 400 litres, 150 ch, charge à 100 kW en 25 minutes."), "200 km, 400 litres, 150 ch, 100 kW, 25 min");
+assert.equal(vus("La R5 coûte {prix:renault-5-e-tech} euros, soit 28 490 €, pour 40 kWh, 312 km WLTP et 326 litres."), "", "jetons et valeurs de la fiche admis");
+assert.equal(vus("Une batterie de 52 kWh et 430 km WLTP (renault.fr, relevé du 19 décembre 2026)."), "", "phrase qui cite sa source et sa date");
+assert.equal(vus("Borne de 150 kW, wallbox 7,4 kW, 130 km/h, 15 000 km par an, plafond de 47 000 €, trajets de 500 km, 0,25 € par kWh, 80 % en 30 minutes de charge."), "", "pas de faux positif sur les chiffres qui ne sont pas ceux d'une voiture");
 
 // ── Duel : clé de modèles triée
 assert.deepEqual(doublonsDeDuels(comparatifs), []);

@@ -2,6 +2,7 @@ import { Fragment } from "react";
 import { fit, TITLE_RANGE, DESC_RANGE } from "@/lib/snippet";
 import { resumeComparatif, plusRapideACharger, verdictsDuel } from "@/lib/resume-citable";
 import { texteDuel } from "@/lib/texte-duel";
+import { chiffresHorsFiche } from "@/lib/controle-duel";
 import { primeMarque, eur } from "@/data/aides-2026";
 import Lexique from "@/components/Lexique";
 import { notFound } from "next/navigation";
@@ -17,6 +18,10 @@ import AuteurBio from "@/components/AuteurBio";
 import { dec } from "@/lib/format";
 
 export function generateStaticParams() {
+  // Un chiffre de véhicule écrit en dur dans un texte de duel et absent des deux fiches arrête le build :
+  // utiliser un jeton ({prix:slug}…), citer la source dans la phrase « (site, relevé du 20 décembre 2026) », ou retirer le chiffre.
+  const hors = comparatifs.flatMap((c) => chiffresHorsFiche(c.contenu, getModeleBySlug(c.modele1Slug)!, getModeleBySlug(c.modele2Slug)!).map((x) => `${c.slug} : ${x.valeur} ${x.unite} dans « ${x.phrase.slice(0, 120)} »`));
+  if (hors.length) throw new Error(`Texte de duel : ${hors.length} chiffre(s) hors fiche (npx tsx scripts/check-duels.ts)\n${hors.join("\n")}`);
   return comparatifs.map((c) => ({ slug: c.slug }));
 }
 
@@ -423,11 +428,6 @@ export default async function PageComparatif({ params }: Props) {
         <div className="prose">
           {/* §21 : bloc citable, construit sur les chiffres des deux modèles. */}
           <p>{resumeComparatif(m1, m2)}</p>
-          {/* Le texte parle aussi d'autres versions que celles du tableau : on le dit avant, plutôt que de laisser croire à une contradiction. */}
-          <p className="note-versions">
-            <strong>Avant de lire :</strong>{" "}
-            {`les chiffres du tableau portent sur la version d'entrée de gamme de chaque modèle (${m1.modele} ${dec(m1.batterieKwh)} kWh à ${euro(m1.prixBase)}, ${m2.modele} ${dec(m2.batterieKwh)} kWh à ${euro(m2.prixBase)}), relevés le ${dateFr(m1.dateMAJ)}${m1.dateMAJ === m2.dateMAJ ? "" : ` et le ${dateFr(m2.dateMAJ)}`}. Le texte qui suit cite aussi d'autres batteries, d'autres finitions et des prix observés à sa rédaction, qui n'ont pas tous été relevés à nouveau : quand un chiffre du texte diffère du tableau, il s'agit d'une autre version ou d'un prix plus ancien, et c'est le tableau qui fait foi.`}
-          </p>
           {texteDuel(c.contenu, m1, m2).split("\n\n").map((p, i) => {
             if (p.startsWith("## ")) {
               return (
