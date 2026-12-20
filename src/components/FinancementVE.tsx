@@ -9,6 +9,7 @@ import { safeParseNumber } from "@/lib/parseNumericInput";
 import { reussite } from "@/lib/mesure";
 import { dec } from "@/lib/format";
 import Lexique from "@/components/Lexique";
+import { FIN, ventilationComptant } from "@/lib/financement";
 
 const euro = (n: number) =>
   new Intl.NumberFormat("fr-FR", {
@@ -29,11 +30,11 @@ const DEFAULTS = {
   taeg: 4.9,
 };
 
-const DECOTE_PCT = 48;
-const CONSO = 16; // kWh/100 km
-const PRIX_KWH = 0.2;
-const ASSUR_AN = 650;
-const ENTRETIEN_AN = 250;
+const DECOTE_PCT = FIN.decotePct;
+const CONSO = FIN.conso; // kWh/100 km
+const PRIX_KWH = FIN.prixKwh;
+const ASSUR_AN = FIN.assurAn;
+const ENTRETIEN_AN = FIN.entretienAn;
 
 interface Scenario {
   key: string;
@@ -110,7 +111,8 @@ export default function FinancementVE({
     const netCredit = totalCredit - revente + usageTotal;
 
     // COMPTANT
-    const netComptant = capitalAchat - revente + usageTotal;
+    const ventilation = ventilationComptant({ prix: prixBase, bonus, mois: n, kmAn });
+    const netComptant = ventilation.net;
 
     // LOA
     const VR = revente;
@@ -180,7 +182,7 @@ export default function FinancementVE({
       s.pct = max > 0 ? (s.net / max) * 100 : 0;
     });
 
-    return { scenarios };
+    return { scenarios, ventilation };
   }, [prixBase, bonus, apport, r, n, annees, kmAn]);
 
   return (
@@ -432,6 +434,14 @@ export default function FinancementVE({
         const best = calc.scenarios.reduce((x, y) => (y.net < x.net ? y : x));
         return <BarreResultat cible={resultat} label={`Le moins cher sur ${annees} ans : ${best.nom}`} valeur={euro(best.net)} />;
       })()}
+
+      {/* D'où vient le « coût total réel » du comptant : recalculé à chaque changement d'hypothèse. */}
+      <p className="fve-disc" data-resultat data-ventilation style={{ color: "var(--muted)", fontSize: 13 }}>
+        <strong style={{ color: "var(--ink)" }}>{`Détail du comptant, ${modele}, sur ${dec(annees)} an${annees >= 2 ? "s" : ""} :`}</strong>{" "}
+        {`prix ${euro(prixBase)}${bonus > 0 ? ` − aide ${euro(bonus)}` : ""} − revente estimée ${euro(calc.ventilation.revente)} (décote de ${DECOTE_PCT} %) = ${euro(calc.ventilation.horsFrais)} hors frais d'usage. `}
+        {`Frais d'usage : recharge ${euro(calc.ventilation.recharge)} (${kmAn.toLocaleString("fr-FR")} km par an, ${dec(CONSO)} kWh aux 100 km, ${dec(PRIX_KWH)} €/kWh) + assurance ${euro(calc.ventilation.assurance)} (${euro(ASSUR_AN)} par an) + entretien ${euro(calc.ventilation.entretien)} (${euro(ENTRETIEN_AN)} par an) = ${euro(calc.ventilation.usage)}. `}
+        {`Total : ${euro(calc.ventilation.horsFrais)} + ${euro(calc.ventilation.usage)} = ${euro(calc.ventilation.net)} (montants arrondis à l'euro).`}
+      </p>
 
       <div className="fve-ctas">
         <Link href="/acheter/loa-leasing/" className="fve-cta fve-cta-primary">

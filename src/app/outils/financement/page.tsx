@@ -8,6 +8,7 @@ import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
 import { modeles } from "@/data/modeles";
 import FinancementVE from "@/components/FinancementVE";
+import { FIN, ventilationComptant } from "@/lib/financement";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuteurBio from "@/components/AuteurBio";
 import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, eur } from "@/data/aides-2026";
@@ -19,6 +20,8 @@ export default function PageFinancement() {
   const selectedSlug = choix ?? (slugUrl && modeles.some((m) => m.slug === slugUrl) ? slugUrl : modeles[0].slug);
   const setSelectedSlug = (slug: string) => { reussite("financement"); setChoix(slug); };
   const selected = modeles.find((m) => m.slug === selectedSlug) || modeles[0];
+  // Exemple du texte : mêmes formules que le calculateur, aux hypothèses par défaut.
+  const exemple = ventilationComptant({ prix: selected.prixBase, bonus: 0, mois: 48, kmAn: 12000 });
 
   return (
     <>
@@ -122,11 +125,13 @@ export default function PageFinancement() {
           <p>
             L&apos;achat au comptant reste la solution la moins coûteuse sur le papier : vous payez le prix du véhicule en une seule fois, sans aucun intérêt ni frais de dossier. Vous êtes immédiatement propriétaire et libre de revendre le véhicule quand vous le souhaitez, sans pénalité. C&apos;est aussi la formule la plus simple administrativement : pas de mensualités a suivre, pas de contrat à gérer, pas de conditions sur le kilométrage ou l&apos;état du véhicule.
           </p>
-          <p>
-            <strong>Scénario concret :</strong>{" "}Prenons l&apos;exemple d&apos;une Renault 5 E-Tech a 25 000 euros, sans aide à l&apos;achat (la prime coup de pouce CEE, qui a remplacé le bonus écologique, n&apos;a pas de montant fixe : déduisez celle de l&apos;offre que vous recevez). Vous débourserez 25 000 euros en une seule fois. Sur 4 ans, avec une décote estimée à 48 %, la valeur résiduelle sera d&apos;environ 13 000 euros. Votre coût net de possession (hors recharge, assurance et entretien) sera donc de 12 000 euros sur 4 ans, soit 250 euros par mois. C&apos;est le scénario le plus favorable.
+          <p data-resultat>
+            <strong>Exemple avec les hypothèses par défaut du calculateur</strong>{" "}(4 ans, 12 000 km par an, aucune aide déduite : la prime coup de pouce CEE, qui a remplacé le bonus écologique, n&apos;a pas de montant fixe), pour le modèle choisi plus haut :{" "}
+            {`une ${selected.modele} à ${eur(selected.prixBase)}. Vous déboursez ${eur(selected.prixBase)} en une seule fois. Avec une décote estimée à ${FIN.decotePct} %, la voiture vaut encore environ ${eur(Math.round(exemple.revente))} au bout de 4 ans : le coût hors frais d'usage est de ${eur(Math.round(exemple.horsFrais))}, soit ${eur(Math.round(exemple.horsFrais / 48))} par mois. En ajoutant la recharge, l'assurance et l'entretien (${eur(Math.round(exemple.usage))} sur 4 ans), on arrive à ${eur(Math.round(exemple.net))} : c'est le « coût total réel » affiché sur la carte Achat comptant.`}{" "}
+            Si vous modifiez les hypothèses, le détail affiché sous le calculateur suit vos chiffres ; cet exemple, lui, reste aux valeurs par défaut.
           </p>
           <p>
-            Cependant, l&apos;achat comptant à un coût d&apos;opportunité souvent négligé. Si vous placez ces 25 000 euros à 2 % net, vous gagnerez 500 euros par an, soit 2 000 euros sur 4 ans. En intégrant ce manque à gagner, l&apos;écart avec un crédit a taux bas se réduit considérablement. C&apos;est pourquoi certains experts financiers recommandent le crédit même quand on dispose de la trésorerie, a condition de trouver un taux inférieur au rendement de son épargne.
+            Cependant, l&apos;achat comptant à un coût d&apos;opportunité souvent négligé. {`Si vous placez ces ${eur(selected.prixBase)} à 2 % net, vous gagnerez environ ${eur(Math.round(selected.prixBase * 0.02))} par an, soit ${eur(Math.round(selected.prixBase * 0.08))} sur 4 ans.`} En intégrant ce manque à gagner, l&apos;écart avec un crédit a taux bas se réduit considérablement. C&apos;est pourquoi certains experts financiers recommandent le crédit même quand on dispose de la trésorerie, a condition de trouver un taux inférieur au rendement de son épargne.
           </p>
 
           <h2>Crédit auto : devenir propriétaire a crédit, une stratégie parfois gagnante</h2>
