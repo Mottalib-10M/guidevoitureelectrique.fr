@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { marques, getMarqueBySlug } from "@/data/marques";
-import { getModelesByMarque } from "@/data/modeles";
+import { getModelesByMarque, kwRapide, estSansPermis, suffixePrix, noteSur10 } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
 import FaqSection from "@/components/FaqSection";
@@ -82,7 +82,7 @@ function getFaqs(
     },
     {
       question: `Quelle ${marque.nom} a la meilleure autonomie ?`,
-      answer: `La ${plusEndurant.modele} affiche la meilleure autonomie r\u00e9elle de la gamme, ${plusEndurant.autonomieReelle} km, pour ${plusEndurant.autonomieWLTP} km annonc\u00e9s en cycle WLTP. Sur autoroute \u00e0 130 km/h, comptez 20 \u00e0 30 % de moins, et davantage par temps froid. Sa batterie de ${dec(plusEndurant.batterieKwh)} kWh et sa consommation de ${dec(plusEndurant.conso)} kWh/100 km expliquent ce r\u00e9sultat.`,
+      answer: `La ${plusEndurant.modele} affiche la meilleure autonomie r\u00e9elle de la gamme, ${plusEndurant.autonomieReelle} km, pour ${plusEndurant.autonomieWLTP} km annonc\u00e9s en cycle WLTP.${estSansPermis(plusEndurant) ? " Par temps froid, comptez moins." : " Sur autoroute \u00e0 130 km/h, comptez 20 \u00e0 30 % de moins, et davantage par temps froid."} Sa batterie de ${dec(plusEndurant.batterieKwh)} kWh et sa consommation de ${dec(plusEndurant.conso)} kWh/100 km expliquent ce r\u00e9sultat.`,
     },
     {
       question: `Les ${marque.nom} \u00e9lectriques sont-elles \u00e9ligibles \u00e0 la prime coup de pouce CEE ?`,
@@ -94,7 +94,7 @@ function getFaqs(
     },
     {
       question: `Combien co\u00fbte la recharge d'une ${marque.nom} \u00e9lectrique ?`,
-      answer: `Avec une consommation moyenne de ${dec(Math.round(consoMoy * 10) / 10)} kWh/100 km sur la gamme, 100 km reviennent \u00e0 environ ${(consoMoy * 0.2).toFixed(2).replace(".", ",")} \u20ac en recharge \u00e0 domicile (0,20 \u20ac/kWh) et \u00e0 trois fois plus sur une borne rapide d'autoroute. Les mod\u00e8les de la marque acceptent jusqu'\u00e0 ${dec(chargeMax)} kW en courant continu.`,
+      answer: `Avec une consommation moyenne de ${dec(Math.round(consoMoy * 10) / 10)} kWh/100 km sur la gamme, 100 km reviennent \u00e0 environ ${(consoMoy * 0.2).toFixed(2).replace(".", ",")} \u20ac en recharge \u00e0 domicile (0,20 \u20ac/kWh)${chargeMax > 0 ? ` et \u00e0 trois fois plus sur une borne rapide d'autoroute. Les mod\u00e8les de la marque acceptent jusqu'\u00e0 ${dec(chargeMax)} kW en courant continu.` : ". Les mod\u00e8les de la marque ne se rechargent pas sur borne rapide."}`,
     },
     {
       question: `O\u00f9 sont fabriqu\u00e9es les ${marque.nom} \u00e9lectriques ?`,
@@ -222,7 +222,7 @@ export default async function PageMarque({ params }: Props) {
           >
             Tous les modèles {marque.nom} électriques
           </h2>
-          <div className="table-wrap">
+          <div className="table-wrap table-defile">
             <table>
               <thead>
                 <tr>
@@ -242,12 +242,12 @@ export default async function PageMarque({ params }: Props) {
                       <td>
                         <Link href={`/modeles/${m.slug}/`}>{m.modele}</Link>
                       </td>
-                      <td>{euro(m.prixBase)}</td>
+                      <td>{euro(m.prixBase)}{suffixePrix(m)}</td>
                       <td>{m.autonomieReelle} km</td>
                       <td>{dec(m.batterieKwh)} kWh</td>
-                      <td>{dec(m.chargeRapideKw)} kW</td>
+                      <td>{kwRapide(m)}</td>
                       <td>
-                        <strong>{m.note}/10</strong>
+                        <strong>{noteSur10(m)}</strong>
                       </td>
                     </tr>
                   ))}

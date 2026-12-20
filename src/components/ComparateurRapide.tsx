@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { modeles, type Modele } from "@/data/modeles";
+import { modeles, type Modele, kwRapide, suffixePrix, noteSur10 } from "@/data/modeles";
 import { dec } from "@/lib/format";
 
 const euro = (n: number) =>
@@ -17,11 +17,11 @@ const sorted = [...modeles].sort((a, b) =>
 );
 
 const specs: { label: string; render: (m: Modele) => string }[] = [
-  { label: "Prix neuf", render: (m) => euro(m.prixBase) },
+  { label: "Prix neuf", render: (m) => `${euro(m.prixBase)}${suffixePrix(m)}` },
   { label: "Autonomie réelle", render: (m) => `${m.autonomieReelle} km` },
   { label: "Autonomie WLTP", render: (m) => `${m.autonomieWLTP} km` },
   { label: "Batterie", render: (m) => `${dec(m.batterieKwh)} kWh` },
-  { label: "Charge rapide max", render: (m) => `${dec(m.chargeRapideKw)} kW` },
+  { label: "Charge rapide max", render: (m) => kwRapide(m) },
   { label: "Temps charge rapide", render: (m) => m.tempsChargeRapide },
   { label: "Charge domicile", render: (m) => m.tempsChargeAC },
   { label: "Consommation", render: (m) => `${dec(m.conso)} kWh/100 km` },
@@ -29,7 +29,7 @@ const specs: { label: string; render: (m: Modele) => string }[] = [
   { label: "Poids", render: (m) => `${m.poids} kg` },
   { label: "Puissance", render: (m) => `${m.puissanceCh} ch (${dec(m.puissanceKw)} kW)` },
   { label: "Prime coup de pouce CEE", render: (m) => m.aidesEligible ? "Éligible" : "Non éligible" },
-  { label: "Note", render: (m) => `${m.note}/10` },
+  { label: "Note", render: (m) => noteSur10(m) },
 ];
 
 const selectStyle = {

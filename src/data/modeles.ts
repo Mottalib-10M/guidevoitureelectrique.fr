@@ -4251,12 +4251,11 @@ La charge rapide en courant continu atteint 95 kW, un chiffre modeste par rappor
 
 Le coffre de 210 litres constitue la contrainte majeure de la Cooper SE, une limitation inhérente au format citadin du véhicule. Ce volume, réduit par rapport à certaines concurrentes, impose des compromis pour les bagages. Toutefois, la banquette rabattable permet de tripler pratiquement le volume disponible pour les transports occasionnels d'objets encombrants.
 
-Éligible à la prime coup de pouce CEE grâce à sa fabrication européenne, la Mini Cooper SE se positionne à 34 500 euros (30 700 euros en Cooper E de 184 ch), un tarif compétitif pour une citadine premium électrique. Elle s'adresse aux conducteurs urbains qui recherchent une voiture à forte personnalité, efficiente et plaisante à conduire, sans sacrifier l'élégance ni la modernité technologique.`,
+La Mini Cooper SE se positionne à 34 500 euros (30 700 euros en Cooper E de 184 ch), un tarif compétitif pour une citadine premium électrique. Elle s'adresse aux conducteurs urbains qui recherchent une voiture à forte personnalité, efficiente et plaisante à conduire, sans sacrifier l'élégance ni la modernité technologique.`,
     pointsForts: [
       "Consommation exemplaire de 14,7 kWh/100 km parmi les meilleures du marché",
       "Plaisir de conduite intact avec le légendaire go-kart feeling",
       "Interface OLED circulaire innovante et design intérieur avant-gardiste",
-      "Éligible à la prime coup de pouce CEE avec fabrication européenne",
       "Compacité idéale pour la ville avec 3 858 mm de longueur",
     ],
     pointsFaibles: [
@@ -4588,11 +4587,10 @@ Le coffre de 390 litres offre un volume de chargement raisonnable pour le segmen
 
 En matière de sécurité et d'aides à la conduite, la DS 4 E-Tense intègre le DS Drive Assist 2.0 avec régulateur de vitesse adaptatif, maintien actif dans la voie, freinage automatique d'urgence avec détection des piétons et des cyclistes, et surveillance des angles morts. La conduite semi-autonome de niveau 2 facilite les trajets autoroutiers.
 
-Éligible à la prime coup de pouce CEE grâce à sa production européenne, la DS 4 E-Tense s'adresse aux conducteurs qui recherchent une alternative française et premium aux modèles allemands. Elle prouve que le luxe électrique n'est pas l'apanage exclusif des constructeurs outre-Rhin et propose une expérience sensorielle unique dans le paysage automobile européen.`,
+La DS 4 E-Tense s'adresse aux conducteurs qui recherchent une alternative française et premium aux modèles allemands. Elle prouve que le luxe électrique n'est pas l'apanage exclusif des constructeurs outre-Rhin et propose une expérience sensorielle unique dans le paysage automobile européen.`,
     pointsForts: [
       "Qualité de finition et matériaux haut de gamme (cuir Nappa, surpiqûres horlogères)",
       "Suspension DS Active Scan pour un confort remarquable",
-      "Éligible à la prime coup de pouce CEE (production européenne)",
       "Habitacle raffiné avec ambiance lumineuse personnalisable",
       "Aides à la conduite avancées (DS Drive Assist 2.0)",
     ],
@@ -5051,13 +5049,12 @@ Le coffre de 468 litres est bien dimensionné pour un usage familial, avec un se
 
 Le système de conduite assistée ProPILOT 2.0 offre une assistance semi-autonome sur autoroute avec navigation, permettant de changer de voie automatiquement et de gérer les entrées et sorties d'autoroute. Le freinage automatique d'urgence, la détection des piétons et cyclistes, et le système d'aide au stationnement ProPILOT Park complètent l'arsenal technologique.
 
-Éligible à la prime coup de pouce CEE, le Nissan Ariya représente une alternative crédible et raffinée aux Volkswagen ID.4, Hyundai Ioniq 5 et Ford Explorer EV. Son ambiance intérieure zen, sa grande autonomie et la solidité du réseau Nissan en France en font un choix judicieux pour les familles qui souhaitent passer à l'électrique avec un constructeur éprouvé et une technologie de pointe.`,
+Le Nissan Ariya représente une alternative crédible et raffinée aux Volkswagen ID.4, Hyundai Ioniq 5 et Ford Explorer EV. Son ambiance intérieure zen, sa grande autonomie et la solidité du réseau Nissan en France en font un choix judicieux pour les familles qui souhaitent passer à l'électrique avec un constructeur éprouvé et une technologie de pointe.`,
     pointsForts: [
       "Grande autonomie de 530 km WLTP (batterie 87 kWh)",
       "Design intérieur minimaliste et moderne avec console coulissante",
       "ProPILOT 2.0 pour la conduite semi-autonome sur autoroute",
       "Habitabilité arrière remarquable (plancher plat, empattement long)",
-      "Éligible à la prime coup de pouce CEE",
     ],
     pointsFaibles: [
       "Consommation élevée sur autoroute (environ 22 kWh/100 km)",
@@ -5286,13 +5283,12 @@ Le coffre de 475 litres est l'un des plus généreux du segment des crossovers c
 
 La dotation en aides à la conduite est complète avec le Highway Driving Assist 2 (HDA 2) qui combine le régulateur de vitesse adaptatif avec le centrage dans la voie et la gestion des changements de voie sur autoroute. Le freinage automatique d'urgence avec détection des piétons, cyclistes et véhicules en intersection, ainsi que l'alerte de trafic arrière lors des marches arrière sont de série.
 
-La garantie Kia de 7 ans ou 150 000 km reste l'argument commercial le plus puissant du Niro EV. Elle couvre l'ensemble du véhicule, y compris la batterie, et offre une tranquillité d'esprit inégalée dans le segment. Éligible à la prime coup de pouce CEE, le Kia Niro EV s'adresse aux familles et aux conducteurs pragmatiques qui recherchent un crossover électrique fiable, spacieux et bien équipé, sans payer le prix d'un modèle premium.`,
+La garantie Kia de 7 ans ou 150 000 km reste l'argument commercial le plus puissant du Niro EV. Elle couvre l'ensemble du véhicule, y compris la batterie, et offre une tranquillité d'esprit inégalée dans le segment. Le Kia Niro EV s'adresse aux familles et aux conducteurs pragmatiques qui recherchent un crossover électrique fiable, spacieux et bien équipé, sans payer le prix d'un modèle premium.`,
     pointsForts: [
       "Garantie 7 ans / 150 000 km (batterie incluse)",
       "Coffre spacieux de 475 litres pour le segment",
       "Excellente efficience énergétique (16,2 kWh/100 km)",
       "Matériaux recyclés et biosourcés dans l'habitacle",
-      "Éligible à la prime coup de pouce CEE",
     ],
     pointsFaibles: [
       "Charge rapide DC limitée à 80 kW (45 min pour 10-80 %)",
@@ -5311,6 +5307,7 @@ La garantie Kia de 7 ans ou 150 000 km reste l'argument commercial le plus puis
     modele: "BYD Tang",
     marque: "BYD",
     marqueSlug: "byd",
+    septPlaces: { offre: "7 places", source: "https://www.byd.com/fr/voitures-electriques/tang", date: "2026-12-20" },
     prixBase: 72000,
     prixOccasion: null,
     autonomieWLTP: 530,
@@ -5746,7 +5743,7 @@ La Luce est aussi le tout premier modèle Ferrari à 5 places, avec un coffre de
     marque: "Kia",
     marqueSlug: "kia",
     finition: "Air",
-    septPlaces: { offre: "jusqu'à 7 places ; 6 sièges indépendants en option sur GT-line", source: "https://www.kia.com/fr/modeles/ev9/decouvrir/", date: "2026-12-20" },
+    septPlaces: { offre: "jusqu'à 7 places ; 6 sièges indépendants en option sur GT-line", prix7Places: 65400, source: "https://www.kia.com/fr/modeles/ev9/decouvrir/", date: "2026-12-20" },
     prixBase: 65400,
     prixOccasion: null,
     autonomieWLTP: 541,
@@ -6005,7 +6002,6 @@ Le RZ restylé s'adresse aux conducteurs qui privilégient le confort et la qual
       "Plaisir de conduite, châssis et direction Mazda",
       "Design original avec portes freestyle",
       "Poids contenu grâce à la petite batterie",
-      "Éligible à la prime coup de pouce CEE",
     ],
     pointsFaibles: [
       "Autonomie très limitée : 200 km WLTP (160 km réels)",
@@ -7300,7 +7296,7 @@ Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare 
     modele: "Skoda Peaq",
     marque: "Skoda",
     marqueSlug: "skoda",
-    septPlaces: { offre: "5 ou 7 places", source: "https://www.skoda.fr/gamme/peaq/peaq", date: "2026-12-20" },
+    septPlaces: { offre: "5 ou 7 places", coffre7Places: 299, source: "https://www.skoda.fr/gamme/peaq/peaq/peaq-interieur", date: "2026-12-20" },
     prixBase: 56460,
     prixOccasion: null,
     autonomieWLTP: 644,
@@ -9918,6 +9914,7 @@ Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare 
     modele: "Hyundai Staria Electric",
     marque: "Hyundai",
     marqueSlug: "hyundai",
+    septPlaces: { offre: "7 ou 9 places", coffre7Places: 435, source: "https://www.hyundai.com/fr/fr/modeles/staria-electric.html", date: "2026-12-20" },
     prixBase: 67400,
     prixOccasion: null,
     autonomieWLTP: 430,
@@ -10623,7 +10620,7 @@ Le coffre atteint 356 litres grâce à la banquette coulissante, un volume rare 
     modele: "Xpeng G9L",
     marque: "Xpeng",
     marqueSlug: "xpeng",
-    septPlaces: { offre: "6 ou 7 places selon la version", source: "https://www.xpeng.com/fr/model/G9L", date: "2026-12-20" },
+    septPlaces: { offre: "6 ou 7 places selon la version", prix7Places: 74990, source: "https://store.xpeng.com/fr/configurator/G9L", date: "2026-12-20" },
     prixBase: 74990,
     prixOccasion: null,
     autonomieWLTP: 591,
@@ -13727,7 +13724,7 @@ export function getModelesByTag(tag: string): Modele[] {
 
 export function getAlternatives(modele: Modele, count = 4): Modele[] {
   return modeles
-    .filter((m) => m.slug !== modele.slug && m.segment === modele.segment && m.statut !== "arrete")
+    .filter((m) => m.slug !== modele.slug && m.segment === modele.segment && enVenteNeuve(m))
     .sort((a, b) => Math.abs(a.prixBase - modele.prixBase) - Math.abs(b.prixBase - modele.prixBase))
     .slice(0, count);
 }
@@ -13751,3 +13748,26 @@ export function minutes10a80(m: Modele): number | null {
 
 /** Voiturette sans permis (45 km/h) : à part dans les listes de voitures. */
 export const estSansPermis = (m: Modele) => m.segment === "sans-permis" || m.tags.includes("sans-permis");
+
+/** Recharge sur borne rapide : « non » quand la marque l'exclut, « inconnue » quand la puissance n'est pas
+ *  relevée (0 sans la mention « Non compatible ») : une puissance inconnue n'est jamais lue comme zéro. */
+export const chargeRapide = (m: Pick<Modele, "chargeRapideKw" | "tempsChargeRapide">): "oui" | "non" | "inconnue" =>
+  m.chargeRapideKw > 0 ? "oui" : /non compatible/i.test(m.tempsChargeRapide) ? "non" : "inconnue";
+
+/** Puissance sur borne rapide telle qu'on l'affiche dans un tableau : jamais « 0 kW ». */
+export const kwRapide = (m: Pick<Modele, "chargeRapideKw" | "tempsChargeRapide">): string => {
+  const dc = chargeRapide(m);
+  return dc === "oui" ? `${new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 2 }).format(m.chargeRapideKw)} kW` : dc === "non" ? "Non compatible" : "non relevée";
+};
+
+/** Libellé du prix selon le statut : un modèle annoncé n'a qu'un prix estimé, un modèle arrêté un dernier prix neuf.
+ *  (La date du dernier tarif n'est pas dans les données : elle n'est donc pas affichée.) */
+export const libellePrix = (m: Pick<Modele, "statut">) => (m.statut === "arrete" ? "Dernier prix neuf" : m.statut === "a-venir" ? "Prix estimé" : "Prix neuf");
+export const suffixePrix = (m: Pick<Modele, "statut">) => (m.statut === "arrete" ? " (dernier prix neuf)" : m.statut === "a-venir" ? " (prix estimé)" : "");
+/** Note à la française : « 7,5/10 ». */
+export const noteSur10 = (m: Pick<Modele, "note">) => `${String(m.note).replace(".", ",")}/10`;
+
+/** Commandable aujourd'hui : ni arrêté, ni seulement annoncé. */
+export function enVenteNeuve(m: Pick<Modele, "statut">): boolean {
+  return !m.statut || m.statut === "dispo";
+}

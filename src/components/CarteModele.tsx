@@ -61,7 +61,7 @@ export default function CarteModele({ modele }: { modele: Modele }) {
       <div className="carte-modele-stats">
         <div>
           <span className="carte-modele-val">{modele.statut === "arrete" ? "Occasion" : euro(modele.prixBase)}</span>
-          <span className="carte-modele-lbl">{modele.statut === "arrete" ? `dernier prix neuf ${euro(modele.prixBase)}` : "à partir de"}</span>
+          <span className="carte-modele-lbl">{modele.statut === "arrete" ? `dernier prix neuf ${euro(modele.prixBase)}` : modele.statut === "a-venir" ? "prix estimé, pas encore en vente" : "à partir de"}</span>
         </div>
         <div>
           <span className="carte-modele-val">{modele.autonomieReelle} km</span>

@@ -4,7 +4,7 @@ import { useState } from "react";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
-import { modeles, ORIGINE_LIBELLE, type Modele } from "@/data/modeles";
+import { modeles, ORIGINE_LIBELLE, type Modele, kwRapide, suffixePrix, noteSur10 } from "@/data/modeles";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuteurBio from "@/components/AuteurBio";
 import { dec } from "@/lib/format";
@@ -45,14 +45,14 @@ export default function ComparateurModeles() {
 
   const specs: { label: string; render: (m: Modele) => string }[] = [
     { label: "Marque", render: (m) => m.marque },
-    { label: "Prix neuf", render: (m) => euro(m.prixBase) },
+    { label: "Prix neuf", render: (m) => `${euro(m.prixBase)}${suffixePrix(m)}` },
     { label: "Prix occasion", render: (m) => m.prixOccasion ? `dès ${euro(m.prixOccasion)}` : "–" },
     { label: "Autonomie WLTP", render: (m) => `${m.autonomieWLTP} km` },
     { label: "Autonomie réelle", render: (m) => `${m.autonomieReelle} km` },
     { label: "Batterie", render: (m) => `${dec(m.batterieKwh)} kWh` },
     { label: "Consommation", render: (m) => `${dec(m.conso)} kWh/100 km` },
     { label: "Puissance", render: (m) => `${m.puissanceCh} ch (${dec(m.puissanceKw)} kW)` },
-    { label: "Charge rapide", render: (m) => `${dec(m.chargeRapideKw)} kW` },
+    { label: "Charge rapide", render: (m) => kwRapide(m) },
     { label: "Temps charge rapide", render: (m) => m.tempsChargeRapide },
     { label: "Charge AC", render: (m) => m.tempsChargeAC },
     { label: "Coffre", render: (m) => `${m.coffre} L` },
@@ -62,7 +62,7 @@ export default function ComparateurModeles() {
     { label: "Origine", render: (m) => ORIGINE_LIBELLE[m.origine] },
     { label: "Prime coup de pouce CEE", render: (m) => m.aidesEligible ? "Éligible" : "Non éligible" },
     { label: "Recharge / an (12 000 km)", render: (m) => euro(Math.round((12000 / 100) * m.conso * 0.2)) },
-    { label: "Note", render: (m) => `${m.note}/10` },
+    { label: "Note", render: (m) => noteSur10(m) },
   ];
 
   return (

@@ -9,7 +9,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { comparatifs, getComparatifBySlug } from "@/data/comparatifs";
-import { getModeleBySlug, ORIGINE_LIBELLE, minutes10a80, type Modele } from "@/data/modeles";
+import { getModeleBySlug, ORIGINE_LIBELLE, minutes10a80, chargeRapide as dcCompat, estSansPermis, kwRapide, type Modele, suffixePrix, noteSur10 } from "@/data/modeles";
 import { faqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -103,10 +103,14 @@ function getFaqs(
   ];
 }
 
+/** Une voiturette sans permis (45 km/h) ne va pas sur autoroute : pas d'autonomie à 130 km/h. */
+const autoroute130 = (m: Modele) => (estSansPermis(m) ? "sans objet (45 km/h)" : `≈ ${Math.round(m.autonomieReelle * 0.7)} km`);
+
 /** Arrêts de recharge rapide (10→80 %) pour 700 km d'autoroute, départ batterie pleine : même calcul que la fiche. */
 function arrets700(m: Modele): string {
   const t = minutes10a80(m);
-  if (m.chargeRapideKw <= 0 || t === null) return "non comparable";
+  if (estSansPermis(m)) return "sans objet";
+  if (m.chargeRapideKw <= 0 || t === null) return dcCompat(m) === "non" ? "pas de charge rapide" : "non comparable";
   const auto = m.autonomieReelle * 0.7;
   const n = Math.max(0, Math.ceil((700 - auto * 0.9) / (auto * 0.7)));
   return `${n} de ≈ ${t} min`;
@@ -124,7 +128,7 @@ export default async function PageComparatif({ params }: Props) {
   const faqs = getFaqs(m1, m2);
 
   const specs: { label: string; v1: string; v2: string }[] = [
-    { label: "Prix neuf", v1: `${euro(m1.prixBase)}${m1.statut === "arrete" ? " (dernier prix, arrêtée)" : ""}`, v2: `${euro(m2.prixBase)}${m2.statut === "arrete" ? " (dernier prix, arrêtée)" : ""}` },{
+    { label: "Prix neuf", v1: `${euro(m1.prixBase)}${suffixePrix(m1)}`, v2: `${euro(m2.prixBase)}${suffixePrix(m2)}` },{
       label: "Autonomie annoncée (WLTP)",
       v1: `${m1.autonomieWLTP} km`,
       v2: `${m2.autonomieWLTP} km`,
@@ -136,8 +140,8 @@ export default async function PageComparatif({ params }: Props) {
     },
     {
       label: "Sur autoroute à 130 km/h",
-      v1: `≈ ${Math.round(m1.autonomieReelle * 0.7)} km`,
-      v2: `≈ ${Math.round(m2.autonomieReelle * 0.7)} km`,
+      v1: autoroute130(m1),
+      v2: autoroute130(m2),
     },
     {
       label: "Arrêts pour 700 km d'autoroute",
@@ -156,8 +160,8 @@ export default async function PageComparatif({ params }: Props) {
     },
     {
       label: "Puissance max sur borne rapide",
-      v1: `${dec(m1.chargeRapideKw)} kW`,
-      v2: `${dec(m2.chargeRapideKw)} kW`,
+      v1: kwRapide(m1),
+      v2: kwRapide(m2),
     },
     {
       label: "Temps sur borne rapide",
@@ -192,7 +196,7 @@ export default async function PageComparatif({ params }: Props) {
       v1: m1.aidesEligible ? "Oui (montant selon le vendeur)" : "Non",
       v2: m2.aidesEligible ? "Oui (montant selon le vendeur)" : "Non",
     },
-    { label: "Note", v1: `${m1.note}/10`, v2: `${m2.note}/10` },
+    { label: "Note", v1: noteSur10(m1), v2: noteSur10(m2) },
   ];
 
   return (
@@ -272,7 +276,7 @@ export default async function PageComparatif({ params }: Props) {
                     <span className="duel-chiffres">
                       <span><b>{euro(m.prixBase)}</b>prix</span>
                       <span><b>{m.autonomieReelle} km</b>autonomie réelle</span>
-                      <span><b>{dec(m.chargeRapideKw)} kW</b>charge rapide</span>
+                      <span><b>{kwRapide(m)}</b>charge rapide</span>
                     </span>
                     {m.photo && (
                       <span className="duel-credit">
@@ -308,7 +312,7 @@ export default async function PageComparatif({ params }: Props) {
                   <dl>
                   <div><dt>Version</dt><dd>{m.finition ?? "entrée de gamme (nom de finition non relevé)"}</dd></div>
                   <div><dt>Batterie</dt><dd>{dec(m.batterieKwh)} kWh (valeur annoncée par la marque, utile ou brute non précisée)</dd></div>
-                  <div><dt>Prix catalogue TTC</dt><dd>{euro(m.prixBase)}{m.statut === "arrete" ? " (dernier prix, modèle arrêté)" : ""}</dd></div>
+                  <div><dt>Prix catalogue TTC</dt><dd>{euro(m.prixBase)}{m.statut === "arrete" ? " (dernier prix, modèle arrêté)" : suffixePrix(m)}</dd></div>
                   <div><dt>Exemple après prime</dt><dd>{prime ? `${eur(m.prixBase - prime.montant)} avec la prime de ${eur(prime.montant)} ${prime.detail.replace("pour votre profil", "pour un ménage au-dessus des plafonds de revenus")}` : m.aidesEligible && m.statut !== "arrete" ? "montant de prime non publié par la marque" : "pas de prime coup de pouce CEE"}</dd></div>
                   <div><dt>Promotion</dt><dd>non relevée</dd></div>
                   <div><dt>Occasion</dt><dd>{m.prixOccasion ? `autour de ${euro(m.prixOccasion)}` : "cote non relevée"}</dd></div>
@@ -389,8 +393,8 @@ export default async function PageComparatif({ params }: Props) {
           </div>
           <p style={{ fontSize: 14, color: "var(--muted)", marginTop: 14, lineHeight: 1.5 }}>
             {m1.note === m2.note
-              ? `Même note globale pour les deux : ${m1.note}/10.`
-              : `Meilleure note globale : ${(m1.note > m2.note ? m1 : m2).modele} (${Math.max(m1.note, m2.note)}/10 contre ${Math.min(m1.note, m2.note)}/10).`}{" "}
+              ? `Même note globale pour les deux : ${noteSur10(m1)}.`
+              : `Meilleure note globale : ${(m1.note > m2.note ? m1 : m2).modele} (${noteSur10(m1.note > m2.note ? m1 : m2)} contre ${noteSur10(m1.note > m2.note ? m2 : m1)}).`}{" "}
             {`La note pèse aussi l'habitabilité, l'équipement et l'agrément de conduite, que les quatre chiffres ci-dessus ne mesurent pas : elle peut donc préférer la voiture qui en gagne moins.`}
           </p>
         </div>

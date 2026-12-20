@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { webApplicationJsonLd } from "@/lib/jsonld";
+import { SCRIPT_ATTENTE_MODELE } from "@/lib/attente-modele";
 
 export const metadata: Metadata = buildMetadata({
   title: "Coût de recharge voiture électrique 2026 : simulateur",
@@ -22,6 +23,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <script dangerouslySetInnerHTML={{ __html: SCRIPT_ATTENTE_MODELE }} />
       {children}
     </>
   );

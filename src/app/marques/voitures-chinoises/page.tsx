@@ -3,7 +3,7 @@ import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import type { Metadata } from "next";
 import { marquesChinoises, getMarqueBySlug } from "@/data/marques";
-import { modeles } from "@/data/modeles";
+import { modeles, kwRapide, suffixePrix, noteSur10 } from "@/data/modeles";
 import { buildMetadata } from "@/lib/seo";
 import Breadcrumb from "@/components/Breadcrumb";
 import CarteModele from "@/components/CarteModele";
@@ -189,7 +189,7 @@ export default function PageMarquesChinoises() {
           >
             Tous les modèles chinois comparés
           </h2>
-          <div className="table-wrap">
+          <div className="table-wrap table-defile">
             <table>
               <thead>
                 <tr>
@@ -209,11 +209,11 @@ export default function PageMarquesChinoises() {
                     <tr key={m.slug}>
                       <td><Link href={`/modeles/${m.slug}/`}>{m.modele}</Link></td>
                       <td>{getMarqueBySlug(m.marqueSlug) ? <Link href={`/marques/${m.marqueSlug}/`}>{m.marque}</Link> : m.marque}</td>
-                      <td>{euro(m.prixBase)}</td>
+                      <td>{euro(m.prixBase)}{suffixePrix(m)}</td>
                       <td>{m.autonomieReelle} km</td>
-                      <td>{dec(m.chargeRapideKw)} kW</td>
+                      <td>{kwRapide(m)}</td>
                       <td>{m.aidesEligible ? "Oui" : "Non"}</td>
-                      <td><strong>{m.note}/10</strong></td>
+                      <td><strong>{noteSur10(m)}</strong></td>
                     </tr>
                   ))}
               </tbody>

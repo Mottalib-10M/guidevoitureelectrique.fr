@@ -3,7 +3,7 @@ import { resumeModele } from "@/lib/resume-citable";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { modeles, getModeleBySlug, getAlternatives, ORIGINE_LIBELLE, aUnMarcheOccasion, minutes10a80 } from "@/data/modeles";
+import { modeles, getModeleBySlug, getAlternatives, ORIGINE_LIBELLE, aUnMarcheOccasion, minutes10a80, chargeRapide, estSansPermis, libellePrix, noteSur10 } from "@/data/modeles";
 import Lexique from "@/components/Lexique";
 import { getMarqueBySlug } from "@/data/marques";
 import { vehicleJsonLd, faqJsonLd } from "@/lib/jsonld";
@@ -13,6 +13,7 @@ import FinancementVE from "@/components/FinancementVE";
 import CarteModele from "@/components/CarteModele";
 import AuteurBio from "@/components/AuteurBio";
 import { dec } from "@/lib/format";
+import { PRIX_RECHARGE } from "@/lib/cout-recharge";
 import { COUP_DE_POUCE, LEASING_SOCIAL, PRIME_CONVERSION, eur, primeMarque } from "@/data/aides-2026";
 // Règle de l'éditeur : on ne retitre jamais une page existante. Titres servis au 2026-12-11, figés ;
 // une fiche ajoutée ensuite prend le titre calculé.
@@ -111,6 +112,9 @@ function getFaqs(m: ReturnType<typeof getModeleBySlug>) {
     }).format(n);
 
   const isAVenir = m.statut === "a-venir";
+  // Voiturette (45 km/h) : ni autoroute ni 130 km/h. Sans charge rapide : aucun chiffre de borne rapide.
+  const sansPermis = estSansPermis(m);
+  const dc = chargeRapide(m);
 
   return [
     {
@@ -124,28 +128,34 @@ function getFaqs(m: ReturnType<typeof getModeleBySlug>) {
     {
       question: `Quelle est l'autonomie réelle de la ${m.modele} ?`,
       answer: isAVenir
-        ? `L'autonomie WLTP annoncée est d'environ ${m.autonomieWLTP} km, une estimation constructeur. En conditions réelles, mélange de ville et de route, on peut s'attendre à environ ${m.autonomieReelle} km, soit un écart d'à peu près ${Math.round((1 - m.autonomieReelle / m.autonomieWLTP) * 100)} % avec l'homologation. Sur autoroute à 130 km/h et par temps froid, comptez encore 20 à 30 % de moins. Ces valeurs seront confirmées lors des premiers essais indépendants.`
-        : `L'autonomie WLTP annoncée est de ${m.autonomieWLTP} km. En conditions réelles, ville et route hors autoroute, comptez environ ${m.autonomieReelle} km, soit ${Math.round((1 - m.autonomieReelle / m.autonomieWLTP) * 100)} % de moins que l'homologation. Sur autoroute à 130 km/h, l'autonomie baisse encore de 20 à 30 %, et le froid en retire jusqu'à 20 % de plus. Avec ${dec(m.batterieKwh)} kWh de batterie et ${dec(m.conso)} kWh/100 km de consommation moyenne, ce chiffre reste cohérent.`,
+        ? `L'autonomie WLTP annoncée est d'environ ${m.autonomieWLTP} km, une estimation constructeur. En conditions réelles, mélange de ville et de route, on peut s'attendre à environ ${m.autonomieReelle} km, soit un écart d'à peu près ${Math.round((1 - m.autonomieReelle / m.autonomieWLTP) * 100)} % avec l'homologation.${sansPermis ? " Par temps froid, comptez moins." : " Sur autoroute à 130 km/h et par temps froid, comptez encore 20 à 30 % de moins."} Ces valeurs seront confirmées lors des premiers essais indépendants.`
+        : `L'autonomie WLTP annoncée est de ${m.autonomieWLTP} km. En conditions réelles, ${sansPermis ? "en ville et sur route" : "ville et route hors autoroute"}, comptez environ ${m.autonomieReelle} km, soit ${Math.round((1 - m.autonomieReelle / m.autonomieWLTP) * 100)} % de moins que l'homologation.${sansPermis ? " Le froid en retire jusqu'à 20 % de plus." : " Sur autoroute à 130 km/h, l'autonomie baisse encore de 20 à 30 %, et le froid en retire jusqu'à 20 % de plus."} Avec ${dec(m.batterieKwh)} kWh de batterie et ${dec(m.conso)} kWh/100 km de consommation moyenne, ce chiffre reste cohérent.`,
     },
     {
       question: `Combien de temps pour recharger la ${m.modele} ?`,
-      answer: `En charge rapide DC (${dec(m.chargeRapideKw)} kW au maximum) : ${m.tempsChargeRapide}. En charge AC sur borne publique ou wallbox domestique : ${m.tempsChargeAC}. Avec une batterie de ${dec(m.batterieKwh)} kWh, une charge complète à domicile au tarif heures creuses (0,20 €/kWh) revient à environ ${Math.round(m.batterieKwh * 0.2)} €, contre deux à trois fois plus sur une borne rapide d'autoroute, où le kilowattheure dépasse souvent 0,55 €.`,
+      answer: `${dc === "oui" ? `En charge rapide DC (${dec(m.chargeRapideKw)} kW au maximum) : ${m.tempsChargeRapide}.` : dc === "non" ? `La ${m.modele} ne se recharge pas sur borne rapide.` : "Puissance sur borne rapide : non relevée."} En charge AC sur borne publique ou wallbox domestique : ${m.tempsChargeAC}. Avec une batterie de ${dec(m.batterieKwh)} kWh, une charge complète à domicile au tarif heures creuses (0,20 €/kWh) revient à environ ${Math.round(m.batterieKwh * 0.2)} €${dc === "non" ? "." : ", contre deux à trois fois plus sur une borne rapide d'autoroute, où le kilowattheure dépasse souvent 0,55 €."}`,
     },
     {
       question: `La ${m.modele} ouvre-t-elle droit à la prime coup de pouce CEE ?`,
-      answer: m.aidesEligible
+      // Statut actuel d'abord : un modèle arrêté ne s'achète plus neuf, un modèle annoncé n'a pas encore de version vendue.
+      answer: m.statut === "arrete"
+        ? `Non : la ${m.modele} n'est plus vendue neuve, et la prime coup de pouce CEE, qui a remplacé le bonus écologique, ne vise que les voitures neuves. Achetée d'occasion, elle n'ouvre droit à aucune prime à l'achat. Seules certaines aides locales peuvent exister selon votre région.`
+        : isAVenir
+        ? `Pas encore connu : la ${m.modele} n'est pas encore en vente. Son droit à la prime coup de pouce CEE dépendra du score environnemental et du prix (au plus ${eur(COUP_DE_POUCE.prixMaxTTC)} TTC) de la version vendue en France.`
+        : m.aidesEligible
         ? `Oui, sous réserve que la version choisie figure sur la liste du score environnemental (au moins ${COUP_DE_POUCE.scoreEnvironnementalMin} points) et coûte au plus ${eur(COUP_DE_POUCE.prixMaxTTC)} TTC. Cette prime remplace le bonus écologique depuis le ${COUP_DE_POUCE.depuis}. Son montant n'est pas fixé par l'État : il dépend de l'offre de l'entreprise qui la verse et de vos revenus. Comparez les offres avant de signer.`
         : `Non, la ${m.modele} n'ouvre pas droit à la prime coup de pouce CEE, qui a remplacé le bonus écologique : son score environnemental ou son prix l'en excluent${m.origine === "Chine" ? " (voiture fabriquée en Chine)" : ""}. Le leasing social exige le même score. Seules certaines aides locales peuvent rester accessibles selon votre région et vos revenus.`,
     },
     {
       question: `Quelle est la consommation de la ${m.modele} ?`,
-      answer: `La ${m.modele} consomme en moyenne ${dec(m.conso)} kWh/100 km en cycle mixte. Pour 12 000 km par an rechargés à domicile à 0,20 €/kWh, cela représente environ ${Math.round((12000 / 100) * m.conso * 0.2)} € par an, contre à peu près ${Math.round((12000 / 100) * m.conso * 0.55)} € en ne rechargeant que sur borne rapide. Une thermique équivalente consommant 6 l/100 km coûte près de 1 300 € de carburant sur la même distance.`,
+      answer: `La ${m.modele} consomme en moyenne ${dec(m.conso)} kWh/100 km en cycle mixte. Pour 12 000 km par an rechargés à domicile à 0,20 €/kWh, cela représente environ ${Math.round((12000 / 100) * m.conso * 0.2)} € par an${dc === "non" ? `, contre à peu près ${Math.round((12000 / 100) * m.conso * PRIX_RECHARGE.publicAC)} € en ne rechargeant que sur borne publique lente (${dec(PRIX_RECHARGE.publicAC)} €/kWh)` : `, contre à peu près ${Math.round((12000 / 100) * m.conso * 0.55)} € en ne rechargeant que sur borne rapide`}. Une thermique équivalente consommant 6 l/100 km coûte près de 1 300 € de carburant sur la même distance.`,
     },
     {
       question: `Quelles sont les alternatives à la ${m.modele} ?`,
       answer: `Dans le segment ${m.segment.toLowerCase()}, les principales alternatives à la ${m.modele} sont : ${getAlternatives(m, 3).map((a) => `la ${a.modele} (${euro(a.prixBase)}, ${a.autonomieReelle} km réels)`).join(", ")}. Le bon critère de choix n'est pas l'autonomie maximale mais le coût au kilomètre sur cinq ans, qui dépend du prix d'achat, de la consommation et de la valeur de revente. Nos fiches détaillées donnent ces trois éléments pour chaque modèle.`,
     },
-  ];
+    // Segment sans autre modèle en vente : pas de question « alternatives » à liste vide.
+  ].filter((f) => getAlternatives(m, 1).length > 0 || !f.question.startsWith("Quelles sont les alternatives"));
 }
 
 export default async function PageModele({ params }: Props) {
@@ -156,6 +166,8 @@ export default async function PageModele({ params }: Props) {
   const marque = getMarqueBySlug(m.marqueSlug);
   const alternatives = getAlternatives(m);
   const faqs = getFaqs(m);
+  const sansPermis = estSansPermis(m);
+  const dc = chargeRapide(m);
   const euro = (n: number) =>
     new Intl.NumberFormat("fr-FR", {
       style: "currency",
@@ -224,9 +236,11 @@ export default async function PageModele({ params }: Props) {
           >
             {m.statut === "arrete"
               ? `${m.modele} : plus vendue neuve, elle se trouve d'occasion (dernier prix neuf ${euro(m.prixBase)}) ;`
+              : m.statut === "a-venir"
+              ? <>{m.modele} : pas encore en vente, prix estimé <strong>{euro(m.prixBase)}</strong>,</>
               : <>{m.modele} : à partir de <strong>{euro(m.prixBase)}</strong>,</>}{" "}
             {`${m.autonomieReelle} km d'autonomie réelle, batterie ${dec(m.batterieKwh)} kWh, note`}{" "}
-            <strong>{m.note}/10</strong>
+            <strong>{noteSur10(m)}</strong>
           </p>
           </div>
           {m.photo && (
@@ -316,7 +330,7 @@ export default async function PageModele({ params }: Props) {
           <div className="encadre-verdict-grid">
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val" style={m.statut === "arrete" ? { fontSize: "0.6em", color: "var(--muted)" } : undefined}>{euro(m.prixBase)}</div>
-              <div className="encadre-verdict-lbl">{m.statut === "arrete" ? "Dernier prix neuf (pas un prix d'occasion)" : "Prix neuf"}</div>
+              <div className="encadre-verdict-lbl">{m.statut === "arrete" ? "Dernier prix neuf (pas un prix d'occasion)" : m.statut === "a-venir" ? "Prix estimé (pas encore en vente)" : "Prix neuf"}</div>
             </div>
             {m.prixOccasion && (
               <div className="encadre-verdict-item">
@@ -330,10 +344,12 @@ export default async function PageModele({ params }: Props) {
               <div className="encadre-verdict-val">{m.autonomieReelle} km</div>
               <div className="encadre-verdict-lbl">Autonomie réelle</div>
             </div>
-            <div className="encadre-verdict-item">
-              <div className="encadre-verdict-val">≈ {Math.round(m.autonomieReelle * 0.7)} km</div>
-              <div className="encadre-verdict-lbl">Sur autoroute à 130 km/h</div>
-            </div>
+            {!sansPermis && (
+              <div className="encadre-verdict-item">
+                <div className="encadre-verdict-val">≈ {Math.round(m.autonomieReelle * 0.7)} km</div>
+                <div className="encadre-verdict-lbl">Sur autoroute à 130 km/h</div>
+              </div>
+            )}
             {m.statut !== "arrete" && m.chargeRapideKw > 0 && minutes10a80(m) !== null && (() => {
               // 600 km d'autoroute : départ plein (90 % utilisés), puis arrêts de 10 à 80 % (70 % de l'autonomie).
               const auto = m.autonomieReelle * 0.7;
@@ -347,21 +363,23 @@ export default async function PageModele({ params }: Props) {
               );
             })()}
             <div className="encadre-verdict-item">
-              <div className="encadre-verdict-val">{dec(m.chargeRapideKw)} kW</div>
-              <div className="encadre-verdict-lbl">{m.chargeRapideKw > 0 ? "Puissance max sur borne rapide" : "Pas de borne rapide"}</div>
+              <div className="encadre-verdict-val">{dc === "oui" ? `${dec(m.chargeRapideKw)} kW` : dc === "non" ? "Non" : "Non relevée"}</div>
+              <div className="encadre-verdict-lbl">{dc === "oui" ? "Puissance max sur borne rapide" : dc === "non" ? "Recharge sur borne rapide" : "Puissance sur borne rapide"}</div>
             </div>
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">{m.coffre} L</div>
               <div className="encadre-verdict-lbl">Coffre</div>
             </div>
             <div className="encadre-verdict-item">
-              <div className="encadre-verdict-val">{m.note}/10</div>
+              <div className="encadre-verdict-val">{noteSur10(m)}</div>
               <div className="encadre-verdict-lbl">Notre note (prix, autonomie, recharge, espace, équipement, conduite)</div>
             </div>
             <div className="encadre-verdict-item">
               <div className="encadre-verdict-val">
                 {m.statut === "arrete"
                   ? <span style={{ color: "var(--muted)", fontSize: "0.8em" }}>Pas de prime pour l&apos;occasion</span>
+                  : m.statut === "a-venir"
+                    ? <span style={{ color: "var(--muted)", fontSize: "0.8em" }}>À confirmer à la sortie</span>
                   : m.aidesEligible
                     ? (primeMarque(m.slug, "autre") ? `dès ${eur(primeMarque(m.slug, "autre")!.montant)}` : "Oui")
                     : "Non"}
@@ -370,7 +388,7 @@ export default async function PageModele({ params }: Props) {
             </div>
           </div>
           <Lexique termes={["kWh", "kW", "CEE"]} />
-          {m.aidesEligible && m.statut !== "arrete" && (
+          {m.aidesEligible && (!m.statut || m.statut === "dispo") && (
             <p className="lexique">
               Le montant de la prime dépend de vos revenus et du vendeur :{" "}
               <Link href={`/outils/simulateur-aides/?modele=${m.slug}`}>calculez le vôtre avec le simulateur d&apos;aides</Link>.
@@ -413,7 +431,7 @@ export default async function PageModele({ params }: Props) {
           </section>
         ) : (
           <details className="repli-financement" style={{ marginBottom: 48 }}>
-            <summary>{`Voir le coût du financement de la ${m.modele} (comptant, crédit, LOA, LLD)`}</summary>
+            <summary>{`Voir le coût du financement de la ${m.modele} (comptant, crédit, LOA, LLD)${m.statut === "a-venir" ? ", calculé sur le prix estimé" : ""}`}</summary>
             <FinancementVE modele={m.modele} prixBase={m.prixBase} />
           </details>
         )}
@@ -440,12 +458,17 @@ export default async function PageModele({ params }: Props) {
                   <Link href="/guides/voiture-electrique-occasion-guide/">guide de l&apos;occasion</Link>{" "}
                   donne des ordres de prix par modèle.</>
                 )}</>
+            ) : m.statut === "a-venir" ? (
+              <>La {m.modele} n&apos;est pas encore en vente en France{m.sortiePrevue ? ` (sortie annoncée : ${m.sortiePrevue})` : ""}.
+                Son prix est estimé à <strong>{euro(m.prixBase)}</strong> : le tarif définitif n&apos;est pas publié.</>
             ) : (
               <>La {m.modele} est disponible à partir de <strong>{euro(m.prixBase)}</strong>{" "}en
                 neuf (tarif constructeur, hors options).</>
             )}
-            {m.aidesEligible && (
-              <>{" "}La prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue,
+            {m.aidesEligible && m.statut !== "arrete" && (
+              m.statut === "a-venir"
+                ? <>{" "}Son droit à la prime coup de pouce CEE ne sera connu qu&apos;à la sortie, avec le prix et le score environnemental de la version vendue.</>
+                : <>{" "}La prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue,
                 vient en déduction.</>
             )}
             {m.prixOccasion && (
@@ -461,9 +484,7 @@ export default async function PageModele({ params }: Props) {
             En conditions réelles (cycle mixte ville + route, température modérée),
             comptez environ <strong>{m.autonomieReelle} km</strong>, soit environ{" "}
             {Math.round((m.autonomieReelle / m.autonomieWLTP) * 100)} % de
-            l&apos;autonomie annoncée. Sur autoroute à 130 km/h, l&apos;autonomie peut
-            descendre à environ {Math.round(m.autonomieReelle * 0.7)} km en raison de la
-            résistance aérodynamique accrue.
+            l&apos;autonomie annoncée.{!sansPermis && ` Sur autoroute à 130 km/h, l'autonomie peut descendre à environ ${Math.round(m.autonomieReelle * 0.7)} km en raison de la résistance aérodynamique accrue.`}
           </p>
           <p>
             La batterie de <strong>{dec(m.batterieKwh)} kWh</strong>{" "}permet une consommation
@@ -472,17 +493,24 @@ export default async function PageModele({ params }: Props) {
 
           <h2>Recharge : temps et coût</h2>
           <p>
-            La {m.modele} accepte la charge rapide DC jusqu&apos;à{" "}
-            <strong>{dec(m.chargeRapideKw)} kW</strong>. Temps de charge rapide :{" "}
-            <strong>{m.tempsChargeRapide}</strong>. En courant alternatif (borne domestique
+            {dc === "oui" ? (
+              <>La {m.modele} accepte la charge rapide DC jusqu&apos;à{" "}
+              <strong>{dec(m.chargeRapideKw)} kW</strong>. Temps de charge rapide :{" "}
+              <strong>{m.tempsChargeRapide}</strong>.</>
+            ) : dc === "non" ? (
+              <>La {m.modele} <strong>ne se recharge pas sur borne rapide</strong>.</>
+            ) : (
+              <>Puissance de la {m.modele} sur borne rapide : non relevée.</>
+            )}{" "}En courant alternatif (borne domestique
             ou wallbox) : <strong>{m.tempsChargeAC}</strong>.
           </p>
           <p>
             Coût de recharge estimé pour 12 000 km par an (la base de tous les coûts de cette page), à domicile (0,20 €/kWh) :{" "}
             <strong>{euro(Math.round((12000 / 100) * m.conso * 0.2))}/an</strong>, soit
             environ {euro(Math.round(((12000 / 100) * m.conso * 0.2) / 12))}/mois.
-            Sur borne rapide publique (~0,45 €/kWh), ce coût monte à environ{" "}
-            {euro(Math.round((12000 / 100) * m.conso * 0.45))}/an.{" "}
+            {dc === "non"
+              ? `Sur borne publique lente (AC, ~${dec(PRIX_RECHARGE.publicAC)} €/kWh), ce coût monte à environ ${euro(Math.round((12000 / 100) * m.conso * PRIX_RECHARGE.publicAC))}/an.`
+              : `Sur borne rapide publique (~0,45 €/kWh), ce coût monte à environ ${euro(Math.round((12000 / 100) * m.conso * 0.45))}/an.`}{" "}
             <Link href={`/outils/simulateur-cout-recharge/?modele=${m.slug}`}>
               Calculer le coût de recharge de la {m.modele} selon vos kilomètres
             </Link>.
@@ -506,7 +534,7 @@ export default async function PageModele({ params }: Props) {
                 </tr>
                 <tr>
                   <td>{m.chargeRapideKw > 0 ? `Sur borne rapide (courant continu, DC, jusqu'à ${dec(m.chargeRapideKw)} kW)` : "Sur borne rapide (courant continu, DC)"}</td>
-                  <td><strong>{m.chargeRapideKw > 0 ? m.tempsChargeRapide : "Non compatible"}</strong></td>
+                  <td><strong>{dc === "oui" ? m.tempsChargeRapide : dc === "non" ? "Non compatible" : "Non relevé"}</strong></td>
                 </tr>
               </tbody>
             </table>
@@ -580,7 +608,7 @@ export default async function PageModele({ params }: Props) {
               ? "assure des accélérations franches et suffisantes pour s'insérer sur autoroute en toute sérénité"
               : "délivre une puissance adaptée à un usage urbain et périurbain confortable"}.
             Le silence de fonctionnement et l&apos;absence de vibrations contribuent au confort
-            général, notamment sur les longs trajets.
+            général{sansPermis ? "" : ", notamment sur les longs trajets"}.
           </p>
           <p>
             Le freinage régénératif, réglable sur la plupart des modèles, permet de récupérer
@@ -591,6 +619,20 @@ export default async function PageModele({ params }: Props) {
             20 % d&apos;autonomie supplémentaire selon le profil du parcours.
           </p>
 
+          {dc === "non" ? (
+            /* Pas de charge rapide : ni arrêts d'autoroute ni trajet type ; une voiturette n'a pas de rubrique longs trajets. */
+            !sansPermis && (
+              <>
+                <h2>Sur la route des vacances</h2>
+                <p>
+                  La {m.modele} ne se recharge pas sur borne rapide : sur un long trajet, chaque recharge se
+                  fait sur borne lente (AC), soit {m.tempsChargeAC}. Elle convient aux trajets du quotidien
+                  plus qu&apos;aux longues distances.
+                </p>
+              </>
+            )
+          ) : (
+            <>
           <h2>Sur la route des vacances</h2>
           <p>
             Pour les longs trajets, la {m.modele} accepte la charge rapide DC jusqu&apos;à{" "}
@@ -614,6 +656,8 @@ export default async function PageModele({ params }: Props) {
             votre itinéraire et les temps de charge. Le réseau français compte plus de 150 000
             points de charge publics, dont plus de 12 000 bornes rapides sur autoroute.
           </p>
+            </>
+          )}
 
           <h2>Valeur résiduelle et revente</h2>
           <p>
@@ -650,7 +694,18 @@ export default async function PageModele({ params }: Props) {
 
           <h2>Aides à l&apos;achat</h2>
           <p>
-            {m.aidesEligible ? (
+            {m.statut === "arrete" ? (
+              <>
+                La {m.modele} n&apos;est plus vendue neuve : achetée d&apos;occasion, elle n&apos;ouvre droit à
+                aucune prime à l&apos;achat, la <strong>prime coup de pouce CEE</strong> ne visant que les voitures neuves.
+                La prime à la conversion, elle, a été supprimée le {PRIME_CONVERSION.supprimeeLe}.
+              </>
+            ) : m.statut === "a-venir" ? (
+              <>
+                La {m.modele} n&apos;est pas encore en vente : son droit à la <strong>prime coup de pouce CEE</strong>{" "}
+                ne sera connu qu&apos;à la sortie, avec le prix et le score environnemental de la version vendue.
+              </>
+            ) : m.aidesEligible ? (
               <>
                 La {m.modele} ouvre droit à la <strong>prime coup de pouce CEE</strong>, qui
                 remplace le bonus écologique depuis le {COUP_DE_POUCE.depuis}, si la version
@@ -711,20 +766,20 @@ export default async function PageModele({ params }: Props) {
                 <tr><td>Année</td><td>{m.annee}</td></tr>
                 <tr><td>Segment</td><td>{m.segment}</td></tr>
                 <tr><td>Origine</td><td>{ORIGINE_LIBELLE[m.origine]}</td></tr>
-                <tr><td>Prix neuf</td><td><strong>{euro(m.prixBase)}</strong></td></tr>
+                <tr><td>{libellePrix(m)}</td><td><strong>{euro(m.prixBase)}</strong></td></tr>
                 {m.prixOccasion && <tr><td>Prix occasion (dès)</td><td>{euro(m.prixOccasion)}</td></tr>}
                 <tr><td>Autonomie WLTP</td><td>{m.autonomieWLTP} km</td></tr>
                 <tr><td>Autonomie réelle</td><td><strong>{m.autonomieReelle} km</strong></td></tr>
                 <tr><td>Batterie</td><td>{dec(m.batterieKwh)} kWh</td></tr>
                 <tr><td>Consommation</td><td>{dec(m.conso)} kWh/100 km</td></tr>
                 <tr><td>Puissance</td><td>{m.puissanceCh} ch ({dec(m.puissanceKw)} kW)</td></tr>
-                <tr><td>Charge sur borne rapide (DC)</td><td>{dec(m.chargeRapideKw)} kW, {m.tempsChargeRapide}</td></tr>
+                <tr><td>Charge sur borne rapide (DC)</td><td>{dc === "oui" ? `${dec(m.chargeRapideKw)} kW, ${m.tempsChargeRapide}` : dc === "non" ? "Non compatible" : "Non relevée"}</td></tr>
                 <tr><td>Charge à la maison (AC)</td><td>{m.tempsChargeAC}</td></tr>
                 <tr><td>Coffre</td><td>{m.coffre} litres</td></tr>
                 <tr><td>Poids</td><td>{m.poids} kg</td></tr>
                 <tr><td>Longueur</td><td>{(m.longueur / 1000).toFixed(2).replace('.', ',')} m</td></tr>
-                <tr><td>Prime à l&apos;achat (coup de pouce CEE)</td><td>{m.aidesEligible ? "Oui (montant selon le vendeur)" : "Non"}</td></tr>
-                <tr><td>Note</td><td><strong>{m.note}/10</strong></td></tr>
+                <tr><td>Prime à l&apos;achat (coup de pouce CEE)</td><td>{m.statut === "arrete" ? "Non : plus vendue neuve (pas de prime pour l'occasion)" : m.statut === "a-venir" ? "À confirmer à la sortie" : m.aidesEligible ? "Oui (montant selon le vendeur)" : "Non"}</td></tr>
+                <tr><td>Note</td><td><strong>{noteSur10(m)}</strong></td></tr>
               </tbody>
             </table>
           </div>

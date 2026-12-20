@@ -1235,3 +1235,22 @@ select:not([multiple]):not([size]) {
 .version-duel dd { margin: 0; overflow-wrap: anywhere; }
 .version-duel a, .version-duel-suite a { color: var(--accent-deep); text-decoration: underline; }
 .version-duel-suite { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+
+/* Outil ouvert avec ?modele=… : le résultat prérendu (modèle par défaut) reste masqué jusqu'à l'hydratation
+   (src/lib/attente-modele.ts). Si le script de la page ne démarre pas, il réapparaît après 5 s. */
+html.attente-modele [data-resultat],
+html.attente-filtres [data-catalogue] { visibility: hidden; animation: fin-attente-modele 0s 5s forwards; }
+@keyframes fin-attente-modele { to { visibility: visible; } }
+
+/* Tableaux larges sur téléphone : la première colonne (le modèle) reste visible pendant le défilement,
+   et une phrase dit que le tableau se fait glisser (testeur du 2026-12-20). */
+.indice-defilement { display: none; }
+@media (max-width: 640px) {
+  .indice-defilement { display: block; font-size: 12px; color: var(--muted); margin: 0 0 6px; }
+  .table-defile th:first-child,
+  .table-defile td:first-child {
+    position: sticky; left: 0; z-index: 1; background: var(--paper);
+    box-shadow: 1px 0 0 var(--line); max-width: 40vw;
+  }
+  .table-defile th:first-child { background: var(--wash); }
+}

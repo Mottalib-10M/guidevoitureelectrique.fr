@@ -5,7 +5,7 @@ import { useParamUrl } from "@/lib/param-url";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
-import { modeles, minutes10a80 } from "@/data/modeles";
+import { modeles, minutes10a80, chargeRapide, kwRapide } from "@/data/modeles";
 import { coutRecharge, PRIX_RECHARGE } from "@/lib/cout-recharge";
 import { suivi } from "@/lib/mesure";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -62,8 +62,16 @@ export default function SimulateurCoutRecharge() {
 
   const { publicAC: prixPublicAC, rapideDC: prixRapideDC, essence: prixEssence, consoThermique } = PRIX_RECHARGE;
 
-  const calc = coutRecharge({ kmJour, conso, batterieKwh, autonomieReelle, domicile: hasHomeCharging, prixDomicile });
+  // Borne rapide : « non » retire toute part rapide du calcul ; « inconnue » (puissance non relevée) n'est pas un zéro.
+  const dc = vehicule ? chargeRapide(vehicule) : "oui";
+  const calc = coutRecharge({ kmJour, conso, batterieKwh, autonomieReelle, domicile: hasHomeCharging, prixDomicile, rapide: dc !== "non" });
   const pct = (n: number) => `${Math.round(n * 100)} %`;
+  // Le mix affiché : seulement les modes compatibles, et leur somme (toujours 100 %).
+  const mix = `${[
+    calc.parts.domicile ? `${pct(calc.parts.domicile)} domicile` : "",
+    calc.parts.publicAC ? `${pct(calc.parts.publicAC)} borne publique (AC)` : "",
+    calc.parts.rapideDC ? `${pct(calc.parts.rapideDC)} borne rapide` : "",
+  ].filter(Boolean).join(" + ")} = ${pct(calc.parts.domicile + calc.parts.publicAC + calc.parts.rapideDC)}`;
   const t1080 = vehicule ? minutes10a80(vehicule) : null;
 
   const inputStyle = {
@@ -362,9 +370,9 @@ export default function SimulateurCoutRecharge() {
               <strong style={{ color: "var(--ink)" }}>Le calcul :</strong>{" "}
               {`${dec(calc.kmAn, 0)} km × ${dec(conso)} kWh aux 100 km = ${dec(calc.kwhAn, 1)} kWh par an. Prix moyen du kWh : ${[
                 calc.parts.domicile ? `${pct(calc.parts.domicile)} à domicile × ${dec(calc.prixDomicile, 4)} €` : "",
-                `${pct(calc.parts.publicAC)} sur borne publique × ${dec(prixPublicAC)} €`,
-                `${pct(calc.parts.rapideDC)} sur borne rapide × ${dec(prixRapideDC)} €`,
-              ].filter(Boolean).join(" + ")} = ${dec(calc.prixMoyen, 4)} €. Soit ${dec(calc.kwhAn, 1)} × ${dec(calc.prixMoyen, 4)} = ${euro(calc.coutElecAn)} par an.`}{" "}
+                `${pct(calc.parts.publicAC)} sur borne publique (AC) × ${dec(prixPublicAC)} €`,
+                calc.parts.rapideDC ? `${pct(calc.parts.rapideDC)} sur borne rapide × ${dec(prixRapideDC)} €` : "",
+              ].filter(Boolean).join(" + ")} = ${dec(calc.prixMoyen, 4)} € Répartition de l'énergie : ${mix}.${dc === "non" && vehicule ? ` La ${vehicule.modele} ne se recharge pas sur borne rapide : aucune part rapide n'est comptée.` : ""} Soit ${dec(calc.kwhAn, 1)} × ${dec(calc.prixMoyen, 4)} = ${euro(calc.coutElecAn)} par an.`}{" "}
               La consommation est celle annoncée par la marque. Le simulateur n&apos;ajoute ni pertes de charge ni
               surconsommation d&apos;hiver : selon la borne et la saison, l&apos;énergie facturée peut être plus élevée.
               Les parts (domicile, borne publique, borne rapide) sont une hypothèse, pas une mesure.
@@ -477,8 +485,9 @@ export default function SimulateurCoutRecharge() {
         </div>
 
         <div>
-          {/* Coût concret d'un "plein" */}
+          {/* Coût concret d'un "plein" ; data-resultat : masqué tant que le modèle de l'adresse n'est pas appliqué */}
           <div
+            data-resultat
             style={{
               display: "grid",
               gridTemplateColumns: "1fr 1fr",
@@ -536,7 +545,7 @@ export default function SimulateurCoutRecharge() {
                   marginBottom: 12,
                 }}
               >
-                Recharge rapide (autoroute)
+                {calc.rapide ? "Recharge rapide (autoroute)" : "Recharge rapide"}
               </h3>
               <div
                 style={{
@@ -547,20 +556,30 @@ export default function SimulateurCoutRecharge() {
                   marginBottom: 4,
                 }}
               >
-                {euroCents(calc.pleinRapide * 0.7)}
+                {calc.pleinRapide === null ? "Non compatible" : euroCents(calc.pleinRapide * 0.7)}
               </div>
-              <p style={{ fontSize: 13, color: "var(--muted)", margin: 0 }}>
-                {`par arrêt sur l'autoroute (de 10 à 80 %), soit ≈ ${Math.round(autonomieReelle * 0.7 * 0.7)} km de plus à 130 km/h ; ${euroCents(calc.pleinRapide)} de 0 à 100 %`}
-              </p>
-              <p style={{ fontSize: 12, color: "var(--faint)", marginTop: 4 }}>
-                Borne rapide DC à {prixRapideDC.toFixed(2).replace('.', ',')} €/kWh
-              </p>
+              {calc.pleinRapide === null ? (
+                <p style={{ fontSize: 13, color: "var(--muted)", margin: 0 }}>
+                  {`${vehicule ? `La ${vehicule.modele}` : "Ce véhicule"} ne se recharge pas sur borne rapide : aucun arrêt rapide n'est compté. Sur borne publique lente (AC, ${dec(prixPublicAC)} €/kWh), une charge de 0 à 100 % revient à ${euroCents(batterieKwh * prixPublicAC)}. Vérifiez la prise acceptée par le véhicule avant de compter sur une borne publique.`}
+                </p>
+              ) : (
+                <>
+                  <p style={{ fontSize: 13, color: "var(--muted)", margin: 0 }}>
+                    {`par arrêt sur l'autoroute (de 10 à 80 %), soit ≈ ${Math.round(autonomieReelle * 0.7 * 0.7)} km de plus à 130 km/h ; ${euroCents(calc.pleinRapide)} de 0 à 100 %`}
+                    {dc === "inconnue" ? " (puissance sur borne rapide non relevée : à vérifier auprès de la marque)" : ""}
+                  </p>
+                  <p style={{ fontSize: 12, color: "var(--faint)", marginTop: 4 }}>
+                    Borne rapide DC à {prixRapideDC.toFixed(2).replace('.', ',')} €/kWh
+                  </p>
+                </>
+              )}
             </div>
           </div>
 
           {/* Infos recharge du véhicule */}
           {vehicule && (
             <div
+              data-resultat
               style={{
                 padding: 20,
                 border: "1.5px solid var(--line)",
@@ -592,10 +611,10 @@ export default function SimulateurCoutRecharge() {
                       color: "var(--ink)",
                     }}
                   >
-                    {vehicule.tempsChargeRapide}
+                    {dc === "oui" ? vehicule.tempsChargeRapide : dc === "non" ? "Non compatible" : "Non relevé"}
                   </div>
                   <div style={{ fontSize: 12, color: "var(--faint)" }}>
-                    Puissance max : {dec(vehicule.chargeRapideKw)} kW
+                    {dc === "oui" ? `Puissance max : ${kwRapide(vehicule)}` : dc === "non" ? "Pas de recharge sur borne rapide" : "Puissance max : non relevée"}
                     {t1080 !== null && !/\(10\s*-\s*80/.test(vehicule.tempsChargeRapide) ? ` · ≈ ${t1080} min ramenés de 10 à 80 % (estimation)` : ""}
                   </div>
                 </div>
@@ -620,6 +639,7 @@ export default function SimulateurCoutRecharge() {
 
           {/* Scénarios extrêmes */}
           <div
+            data-resultat
             style={{
               padding: 20,
               border: "1.5px solid var(--line)",
@@ -663,22 +683,22 @@ export default function SimulateurCoutRecharge() {
                     height: "100%",
                     borderRadius: 4,
                     background: "linear-gradient(90deg, var(--accent), var(--warn))",
-                    width: `${Math.min(100, (calc.coutElecAn / calc.coutRapide100) * 100)}%`,
+                    width: `${calc.coutPire100 > 0 ? Math.min(100, (calc.coutElecAn / calc.coutPire100) * 100) : 0}%`,
                   }}
                 />
               </div>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                 <span>
                   <strong>Votre estimation</strong> :{" "}
-                  {hasHomeCharging ? "80 % domicile + bornes" : "bornes publiques"}
+                  {hasHomeCharging ? "80 % domicile + bornes" : dc === "non" ? "bornes publiques lentes (AC)" : "bornes publiques"}
                 </span>
                 <strong style={{ color: "var(--ink)" }}>{euro(calc.coutElecAn)}/an</strong>
               </div>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                 <span>
-                  <strong>Pire cas</strong> : 100 % bornes rapides
+                  <strong>Pire cas</strong> : {calc.rapide ? "100 % bornes rapides" : "100 % bornes publiques lentes (AC)"}
                 </span>
-                <strong style={{ color: "var(--warn)" }}>{euro(calc.coutRapide100)}/an</strong>
+                <strong style={{ color: "var(--warn)" }}>{euro(calc.coutPire100)}/an</strong>
               </div>
               <div
                 style={{
@@ -716,7 +736,11 @@ export default function SimulateurCoutRecharge() {
                 Avec domicile : 80 % domicile, 15 % borne publique, 5 % rapide
               </li>
               <li>
-                Sans domicile : 60 % borne publique, 40 % rapide
+                Sans domicile : 60 % borne publique, 40 % rapide
+              </li>
+              <li>
+                Véhicule non compatible avec les bornes rapides : la part rapide passe sur borne publique AC
+                (80 % domicile et 20 % borne publique, ou 100 % borne publique sans domicile)
               </li>
               <li>Essence : {dec(consoThermique)} L/100 km à {prixEssence.toFixed(2).replace('.', ',')} €/L</li>
               <li>Consommation VE : {dec(conso)} kWh/100 km (autonomie réelle)</li>

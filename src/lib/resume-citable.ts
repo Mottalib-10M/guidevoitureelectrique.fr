@@ -4,7 +4,7 @@
  * et faire au moins 120 mots. Il est construit à partir des données de la page :
  * deux modèles ne peuvent pas produire le même texte.
  */
-import { aUnMarcheOccasion, minutes10a80, type Modele } from "@/data/modeles";
+import { aUnMarcheOccasion, minutes10a80, estSansPermis, type Modele } from "@/data/modeles";
 
 const euro = (n: number) => `${n.toLocaleString("fr-FR")} €`;
 
@@ -22,6 +22,8 @@ export function resumeModele(m: Modele): string {
       : " Les exemplaires d'occasion sont encore rares : sa cote n'est pas encore établie.";
   const aides = m.statut === "arrete"
     ? " Achetée d'occasion, elle n'ouvre droit à aucune prime à l'achat : la prime coup de pouce CEE ne vise que les voitures neuves."
+    : m.statut === "a-venir"
+    ? " Son droit à la prime coup de pouce CEE, qui remplace le bonus écologique, ne sera connu qu'à la sortie."
     : m.aidesEligible
     ? " Elle entre dans le champ de la prime coup de pouce CEE, qui remplace le bonus écologique, sous réserve du score environnemental de la version choisie."
     : " Elle n'ouvre pas droit à la prime coup de pouce CEE, qui remplace le bonus écologique, son score environnemental ou son prix l'en excluant.";
@@ -30,7 +32,7 @@ export function resumeModele(m: Modele): string {
     `La ${m.modele} (${m.segment.replace(/-/g, " ").replace(/^suv\b/i, "SUV")}) est une voiture électrique de ${m.puissanceCh} ch ` +
     `annoncée à ${m.autonomieWLTP} km d'autonomie WLTP (le test officiel d'homologation). En usage réel, comptez plutôt ` +
     `${m.autonomieReelle} km, soit ${ecart} % de moins que l'homologation : l'écart vient du ` +
-    `chauffage, de l'autoroute et du froid, que le cycle WLTP ne reproduit pas. Sa batterie de ` +
+    `${estSansPermis(m) ? "chauffage et du froid" : "chauffage, de l'autoroute et du froid"}, que le cycle WLTP ne reproduit pas. Sa batterie de ` +
     `${m.batterieKwh} kWh (l'énergie qu'elle stocke, l'équivalent d'un réservoir) et sa consommation de ${conso100} kWh aux 100 km situent le coût au ` +
     `tarif réglementé unique (option Base) à environ ${coutAuxCent.toLocaleString("fr-FR")} € aux 100 km, et ` +
     `${coutRecharge.toLocaleString("fr-FR")} € pour une charge complète à domicile au tarif unique ` +
@@ -41,6 +43,8 @@ export function resumeModele(m: Modele): string {
     `à la maison ou sur borne lente (courant alternatif, dit AC), ${m.tempsChargeAC}. ` +
     (m.statut === "arrete"
       ? `Elle n'est plus vendue neuve ; son dernier prix catalogue était de ${euro(m.prixBase)} hors options.`
+      : m.statut === "a-venir"
+      ? `Elle n'est pas encore en vente en France${m.sortiePrevue ? ` (sortie annoncée : ${m.sortiePrevue})` : ""} ; son prix est estimé à ${euro(m.prixBase)} hors options.`
       : `Le prix neuf démarre à ${euro(m.prixBase)} hors options.`) +
     occasion + aides
   );
