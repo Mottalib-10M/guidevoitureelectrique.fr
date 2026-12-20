@@ -131,6 +131,54 @@ export default async function PageCategorie({ params }: Props) {
           </table>
         </div>
 
+        {/* Sept places : seulement ce qui a été lu sur la page de la marque ; le reste est dit « non relevé ». */}
+        {(cat.slug === "familiale" || cat.slug === "7-places") && (
+          <section style={{ marginBottom: 48 }}>
+            <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 24, marginBottom: 8 }}>
+              Sept places : ce que disent les marques
+            </h2>
+            <p style={{ color: "var(--muted)", marginBottom: 16, maxWidth: 720, lineHeight: 1.5 }}>
+              Places, prix de la version 7 places et coffre avec tous les sièges en place, tels que les affiche le site de chaque marque.
+              Une case « non relevé » signifie que la marque ne publie pas le chiffre sur sa page ou que nous n&apos;avons pas pu la lire.
+            </p>
+            <div className="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Modèle</th>
+                    <th>Places</th>
+                    <th>Prix en 7 places</th>
+                    <th>Coffre, 7 sièges en place</th>
+                    <th>Vente neuve</th>
+                    <th>Relevé</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {modeles
+                    .filter((m) => m.septPlaces || m.tags.some((t) => t.startsWith("7-places")))
+                    .sort((a, b) => a.prixBase - b.prixBase)
+                    .map((m) => (
+                      <tr key={m.slug}>
+                        <td><Link href={`/modeles/${m.slug}/`}>{m.modele}</Link></td>
+                        <td>{m.septPlaces?.offre ?? "non relevé"}</td>
+                        <td>{m.septPlaces?.prix7Places ? `à partir de ${m.septPlaces.prix7Places.toLocaleString("fr-FR")} €` : "non relevé"}</td>
+                        <td>{m.septPlaces?.coffre7Places ? `${m.septPlaces.coffre7Places} litres` : "non relevé"}</td>
+                        <td>{m.statut === "arrete" ? "plus vendue neuve" : m.statut === "a-venir" ? "à venir" : "oui"}</td>
+                        <td>
+                          {m.septPlaces ? (
+                            <a href={m.septPlaces.source} target="_blank" rel="noopener noreferrer">
+                              site de {m.marque}, {new Date(m.septPlaces.date).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}
+                            </a>
+                          ) : "non relevé"}
+                        </td>
+                      </tr>
+                    ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
+
         {/* Contenu rédactionnel */}
         <div className="prose">
           {renderContenu(cat.contenu)}
