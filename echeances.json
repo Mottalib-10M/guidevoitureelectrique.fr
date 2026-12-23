@@ -10,5 +10,7 @@
   {"page": "/acheter/leasing-social-100-euros/", "chiffre": "Liste des modèles éligibles au leasing social pour 2027", "source": "ecologie.gouv.fr/leasing-social", "relireLe": "2027-01-15"},
   {"page": "/modeles/smart-2/", "chiffre": "Homologation WLTP, début des livraisons (annoncé au premier semestre 2027) et tarif définitif", "source": "fr.smart.com", "relireLe": "2027-03-01"},
   {"page": "/modeles/lucid-air/", "chiffre": "Ouverture des points de vente en France (annoncée début 2027), tarif et capacité de batterie", "source": "lucidmotors.com/fr-fr", "relireLe": "2027-02-15"},
-  {"page": "/modeles/lucid-gravity/", "chiffre": "Ouverture des points de vente en France (annoncée début 2027), tarif et capacité de batterie", "source": "lucidmotors.com/fr-fr", "relireLe": "2027-02-15"}
+  {"page": "/modeles/lucid-gravity/", "chiffre": "Ouverture des points de vente en France (annoncée début 2027), tarif et capacité de batterie", "source": "lucidmotors.com/fr-fr", "relireLe": "2027-02-15"},
+  {"page": "/outils/simulateur-aides/", "chiffre": "Fin de la bonification gros rouleurs pour les commandes à partir du 1er janvier 2027 (retirer ou limiter la case du simulateur) ; fin de l'offre Renault le 4 janvier 2027", "source": "service-public.gouv.fr F39188, renault.fr/prime-conversion.html", "relireLe": "2027-01-02"},
+  {"page": "/acheter/prix-et-cout-reel/", "chiffre": "Barèmes 2027 du malus CO2 et du malus au poids (le site donne le barème 2026 lu le 2026-12-23 : 108 g/km, 80 000 €, 1 500 kg) ; règle d'exonération des véhicules électriques selon la date d'immatriculation", "source": "service-public.gouv.fr F35947 et F35950, legifrance (CIBS)", "relireLe": "2027-01-05"}
 ]

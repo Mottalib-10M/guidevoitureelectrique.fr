@@ -300,7 +300,7 @@ export const marques: Marque[] = [
     origine: "EU",
     logo: "/images/marques/dacia.svg",
     description: `<h2>Dacia : la voiture électrique au prix le plus bas d'Europe</h2>
-<p>Dacia, filiale roumaine du groupe Renault, est la marque qui a redéfini les standards du rapport qualité-prix dans l'automobile européenne. Avec la Spring, Dacia propose la voiture électrique la moins chère d'Europe, fidèle à sa philosophie de proposer l'essentiel à petit prix. Si la fabrication chinoise de la Spring pose des questions d'éligibilité aux aides françaises, la marque n'en reste pas moins un acteur important de la démocratisation de la mobilité électrique pour les budgets les plus serrés.</p>
+<p>Dacia, filiale roumaine du groupe Renault, est la marque qui a redéfini les standards du rapport qualité-prix dans l'automobile européenne. Avec la Spring, Dacia propose la voiture électrique la moins chère d'Europe, fidèle à sa philosophie de proposer l'essentiel à petit prix. Si la fabrication chinoise de la première Spring l'a longtemps privée des aides françaises, la Nouvelle Spring est fabriquée en Europe et la marque n'en reste pas moins un acteur important de la démocratisation de la mobilité électrique pour les budgets les plus serrés.</p>
 
 <h3>Histoire et ADN de la marque</h3>
 <p>Fondée en 1966 à Mioveni en Roumanie, Dacia a d'abord produit des véhicules sous licence Renault (la Dacia 1300, dérivée de la Renault 12) pour le marché roumain sous le régime communiste. Après la chute du mur de Berlin et les difficultés économiques des années 1990, Dacia a été rachetée par Renault en 1999 pour un montant symbolique. Le groupe français a alors entrepris de transformer Dacia en une marque low-cost à vocation internationale. Le lancement de la Logan en 2004, berline familiale proposée à 7 500 € en Roumanie et à environ 7 600 € en France, a été un coup de tonnerre dans l'industrie automobile. Renault a prouvé qu'il était possible de fabriquer une voiture neuve, fiable et garantie, pour le prix d'une voiture d'occasion. Le succès de la Logan a été suivi par celui du Duster (SUV low-cost devenu phénomène mondial), de la Sandero (citadine la moins chère d'Europe) et du Jogger (ludospace familial 7 places).</p>
@@ -309,25 +309,25 @@ export const marques: Marque[] = [
 <h3>La Spring : première voiture électrique de Dacia</h3>
 <p>La Dacia Spring, lancée en 2021, est l'incarnation de la philosophie Dacia appliquée à l'électrique. Mini-SUV compact de 3,85 m, la Spring est la voiture électrique la moins chère du marché européen :</p>
 <ul>
-<li><strong>Motorisation</strong> : moteur électrique de 45 ch (65 ch sur la version Extreme), suffisant pour un usage strictement urbain et périurbain.</li>
-<li><strong>Batterie</strong> : pack LFP de 26,8 kWh, offrant une autonomie de 225 km WLTP (version 65 ch). L'autonomie réelle en conditions mixtes se situe généralement entre 150 et 200 km.</li>
-<li><strong>Recharge</strong> : charge DC jusqu'à 30 kW (en option), permettant un passage de 20 à 80 % en environ 45 minutes. Charge AC jusqu'à 7 kW de série. Les vitesses de charge sont parmi les plus lentes du marché, reflétant le positionnement entrée de gamme.</li>
+<li><strong>Motorisation</strong> : moteur électrique de 80 ch sur la Nouvelle Spring ; la première génération se contentait de 45 ch (65 ch sur la version Extreme). De quoi couvrir un usage urbain et périurbain.</li>
+<li><strong>Batterie et autonomie</strong> : jusqu'à 250 km d'autonomie WLTP pour la Nouvelle Spring, contre 225 km pour la génération précédente et son pack de 26,8 kWh. L'autonomie réelle en conditions mixtes se situe généralement entre 150 et 200 km.</li>
+<li><strong>Recharge</strong> : sur la Nouvelle Spring, charge rapide DC jusqu'à 50 kW (en option), soit 15 à 80 % en environ 28 minutes ; sur une wallbox de 7 kW, 15 à 80 % en environ 2 h 55 (dacia.fr). La génération précédente plafonnait à 30 kW en courant continu.</li>
 <li><strong>Équipements</strong> : écran multimédia 7 pouces avec réplication smartphone (Apple CarPlay, Android Auto), climatisation manuelle, radar de recul, aide au maintien dans la voie. Équipement volontairement simple mais suffisant pour l'usage quotidien.</li>
-<li><strong>Prix</strong> : à partir d'environ 18 900 € (version Essential), ce qui en fait la voiture électrique la moins chère d'Europe. Le prix est encore plus attractif en Location avec Option d'Achat (LOA), à partir d'environ 125 €/mois.</li>
+<li><strong>Prix</strong> : Nouvelle Spring Expression à partir de 14 280 €, prime coup de pouce de 3 620 € déduite, soit 17 900 € hors prime (dacia.fr, relevé du 23 décembre 2026), ce qui en fait l'une des voitures électriques neuves les moins chères du marché.</li>
 </ul>
 
 <h3>Le problème de la fabrication chinoise</h3>
 <p>Jusqu'à la nouvelle génération de 2026, la Spring était fabriquée en Chine par Dongfeng (partenaire historique de Renault en Chine) sur la base de la Dongfeng Nano Box. Cette fabrication chinoise posait un problème majeur sur le marché français :</p>
 <ul>
-<li><strong>Non-éligibilité à la prime coup de pouce CEE</strong> : depuis l'instauration du score environnemental en 2024, les véhicules électriques fabriqués en Chine ne sont pas éligibles à la prime coup de pouce CEE, qui a remplacé le bonus écologique. La Spring est donc privée de cette aide, ce qui réduit son avantage prix par rapport aux concurrents produits en Europe.</li>
-<li><strong>Non-éligibilité au leasing social</strong> : le leasing social 2026 exige le même score environnemental et exclut donc également la Spring.</li>
-<li><strong>Droits de douane européens</strong> : les droits de douane additionnels imposés par l'UE sur les véhicules électriques importés de Chine (jusqu'à 35,3 %) augmentent le coût d'import de la Spring, limitant la marge de Dacia sur ce modèle.</li>
+<li><strong>Non-éligibilité à la prime coup de pouce CEE</strong> : depuis l'instauration du score environnemental en 2024, les véhicules électriques fabriqués en Chine ne sont pas éligibles à la prime coup de pouce CEE, qui a remplacé le bonus écologique. La Spring fabriquée en Chine était donc privée de cette aide, ce qui réduisait son avantage prix par rapport aux concurrents produits en Europe.</li>
+<li><strong>Non-éligibilité au leasing social</strong> : le leasing social exige le même score environnemental et excluait donc également la Spring fabriquée en Chine.</li>
+<li><strong>Droits de douane européens</strong> : les droits de douane additionnels imposés par l'UE sur les véhicules électriques importés de Chine (jusqu'à 35,3 %) augmentaient le coût d'import de cette Spring, limitant la marge de Dacia sur ce modèle.</li>
 </ul>
 <p>La Nouvelle Spring, commandable depuis septembre 2026, lève ce handicap : elle est produite en Europe, à l'usine de Novo Mesto en Slovénie, et Dacia l'affiche prime coup de pouce de 3 620 € déduite.</p>
 
 <h3>Gamme électrique et hybride actuelle (2025-2026)</h3>
 <ul>
-<li><strong>Dacia Spring (2025)</strong> : version restylée avec un design extérieur rafraîchi (nouvelle face avant), un intérieur amélioré et une motorisation portée à 65 ch de série. L'autonomie reste modeste (225 km WLTP) mais suffisante pour l'usage urbain ciblé. Prix à partir d'environ 18 900 €.</li>
+<li><strong>Nouvelle Dacia Spring (2026)</strong> : fabriquée en Europe, moteur de 80 ch, jusqu'à 250 km d'autonomie WLTP, coffre de 337 L. Prix à partir de 14 280 € prime coup de pouce de 3 620 € déduite, soit 17 900 € hors prime (dacia.fr, décembre 2026). L'ancienne Spring (225 km WLTP) figure encore au catalogue Dacia parmi les anciens modèles.</li>
 <li><strong>Dacia Duster Hybrid</strong> : bien que non 100 % électrique, le nouveau Duster est disponible en version hybride (140 ch, consommation réduite) qui constitue une étape intermédiaire vers l'électrification pour les clients Dacia.</li>
 <li><strong>Dacia Jogger Hybrid</strong> : le ludospace familial 7 places est également disponible en version hybride, offrant une consommation réduite sans le surcoût d'une motorisation 100 % électrique.</li>
 </ul>
@@ -336,7 +336,7 @@ export const marques: Marque[] = [
 <p>La philosophie technique de Dacia dans l'électrique est cohérente avec son ADN de marque :</p>
 <ul>
 <li><strong>Batterie LFP</strong> : le choix de la chimie lithium-fer-phosphate pour la Spring privilégie la durabilité et le coût bas au détriment de la densité énergétique. Les batteries LFP sont réputées pour leur longévité (plus de 3 000 cycles de charge) et leur stabilité thermique.</li>
-<li><strong>Motorisation modeste</strong> : avec 45-65 ch, la Spring ne prétend pas aux performances mais offre une motorisation suffisante pour les trajets urbains et périurbains (vitesse maximale de 125 km/h).</li>
+<li><strong>Motorisation modeste</strong> : avec 80 ch sur la Nouvelle Spring (45 à 65 ch sur la première génération), la Spring ne prétend pas aux performances mais offre une motorisation suffisante pour les trajets urbains et périurbains.</li>
 <li><strong>Poids contenu</strong> : avec environ 970 kg à vide, la Spring est l'une des voitures électriques les plus légères du marché, ce qui contribue à limiter la consommation malgré la petite batterie.</li>
 <li><strong>Simplicité mécanique</strong> : peu de composants électroniques avancés, ce qui réduit les coûts de production et potentiellement les coûts de maintenance.</li>
 </ul>
@@ -361,10 +361,10 @@ export const marques: Marque[] = [
 </ul>
 <p><strong>Faiblesses de Dacia dans l'électrique :</strong></p>
 <ul>
-<li><strong>Non-éligibilité à la prime coup de pouce CEE</strong> : la fabrication chinoise prive la Spring de la prime coup de pouce CEE et du leasing social, réduisant considérablement son avantage prix.</li>
-<li><strong>Autonomie très limitée</strong> : 225 km WLTP (150-200 km réels) ne conviennent qu'à un usage strictement urbain/périurbain.</li>
-<li><strong>Charge lente</strong> : 30 kW maximum en DC, parmi les vitesses de charge les plus lentes du marché. Les longs trajets sont de fait exclus.</li>
-<li><strong>Performances modestes</strong> : 45-65 ch et une vitesse maximale de 125 km/h limitent la polyvalence du véhicule.</li>
+<li><strong>Ancienne génération sans prime coup de pouce</strong> : la fabrication chinoise privait la première Spring de la prime coup de pouce CEE et du leasing social ; seule la Nouvelle Spring, fabriquée en Europe, est affichée par Dacia prime déduite.</li>
+<li><strong>Autonomie très limitée</strong> : 250 km WLTP au mieux sur la Nouvelle Spring (225 km sur l'ancienne) ne conviennent qu'à un usage urbain/périurbain.</li>
+<li><strong>Charge lente</strong> : 50 kW maximum en DC sur la Nouvelle Spring, et seulement en option (30 kW sur l'ancienne), parmi les vitesses de charge les plus lentes du marché. Les longs trajets restent difficiles.</li>
+<li><strong>Performances modestes</strong> : 80 ch sur la Nouvelle Spring (45 à 65 ch auparavant) limitent la polyvalence du véhicule.</li>
 <li><strong>Finitions basiques</strong> : plastiques durs omniprésents, insonorisation minimale, équipements limités au strict nécessaire.</li>
 <li><strong>Sécurité en retrait</strong> : la Spring a obtenu une note d'une seule étoile au test Euro NCAP (2021), la plus basse du marché. Bien que la version 2024 ait été améliorée, cette note reste un point de vigilance.</li>
 <li><strong>Gamme électrique limitée à un seul modèle</strong> : Dacia ne propose qu'un seul véhicule 100 % électrique, sans alternative pour les clients qui souhaiteraient un véhicule plus grand ou plus performant.</li>
@@ -377,7 +377,7 @@ export const marques: Marque[] = [
 <h3>Perspectives et modèles à venir</h3>
 <p>Dacia fait face à un dilemme stratégique pour l'avenir de sa gamme électrique :</p>
 <ul>
-<li><strong>Production européenne</strong> : pour rester compétitive face aux concurrents éligibles aux aides, Dacia pourrait être contrainte de rapatrier la production de la Spring en Europe, ce qui augmenterait les coûts de production mais ouvrirait l'accès à la prime coup de pouce CEE.</li>
+<li><strong>Production européenne</strong> : pour rester compétitive face aux concurrents éligibles aux aides, c'est chose faite avec la Nouvelle Spring, désormais fabriquée en Europe, ce qui lui ouvre l'accès à la prime coup de pouce CEE.</li>
 <li><strong>Nouveau modèle électrique</strong> : Dacia travaille sur un futur modèle électrique de segment B (type Sandero électrique) qui pourrait être produit en Roumanie sur une plateforme du groupe Renault, garantissant l'éligibilité aux aides.</li>
 <li><strong>Hybridation progressive</strong> : en attendant la démocratisation de l'électrique à bas prix, Dacia mise sur l'hybridation de sa gamme (Duster Hybrid, Jogger Hybrid) comme étape intermédiaire.</li>
 <li><strong>Spring améliorée (2026-2027)</strong> : une prochaine génération de Spring avec une batterie de plus grande capacité, une charge plus rapide et une éventuelle production européenne est attendue à moyen terme.</li>

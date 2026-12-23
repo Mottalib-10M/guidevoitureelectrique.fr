@@ -252,9 +252,9 @@ export const pagesAcheter: PageAcheter[] = [
 
 <p><strong>La carte grise</strong> : gratuite dans quasiment toutes les régions pour les véhicules électriques (coût résiduel de 13,76 euros seulement), contre 200 à 600 euros pour un thermique selon la puissance fiscale et la région. Sur la durée de vie du véhicule, si vous le revendez, l'économie se répète à chaque changement de propriétaire.</p>
 
-<p><strong>Le malus écologique</strong> : nul pour les VE (0 g/km de CO2). En 2026, le malus peut atteindre 60 000 euros pour les modèles thermiques les plus émetteurs. Même un modèle thermique modeste de 120 g/km paie un malus de 50 euros, et à 150 g/km le malus grimpe à 1 504 euros.</p>
+<p><strong>Le malus écologique</strong> : nul pour les VE (0 g/km de CO2). En 2026, le malus commence à 108 g/km (50 euros) et atteint 80 000 euros au-delà de 191 g/km. Un modèle thermique modeste de 120 g/km paie un malus de 310 euros, et à 150 g/km le malus grimpe à 4 279 euros (barème 2026, service-public.gouv.fr, fiche F35947).</p>
 
-<p><strong>Le malus au poids</strong> : les VE bénéficient d'un abattement de 200 kg et sont totalement exemptés jusqu'à fin 2025. Un SUV thermique de 1 900 kg paie un malus au poids de 1 000 euros ; son équivalent électrique de 2 100 kg ne paie rien.</p>
+<p><strong>Le malus au poids</strong> : en 2026, il s'applique à partir de 1 500 kg, de 10 à 30 euros par kilo selon la tranche. Les véhicules dont la source d'énergie est exclusivement l'électricité en sont exonérés, selon la date de première immatriculation. Une voiture thermique de 1 950 kg immatriculée en 2026 paie un malus au poids de 6 775 euros (exemple de service-public.gouv.fr, fiche F35950).</p>
 
 <p><strong>La TVS (Taxe sur les Véhicules de Société)</strong> : nulle pour les VE. Pour les entreprises, c'est un avantage considérable qui peut représenter 1 000 à 4 000 euros par an et par véhicule.</p>
 
@@ -262,7 +262,7 @@ export const pagesAcheter: PageAcheter[] = [
 
 <h3>Scénario 1 : citadines, Renault 5 E-Tech vs Renault Clio TCe 100</h3>
 
-<p>Pour 15 000 km par an sur 4 ans. <strong>Renault 5 E-Tech</strong> (25 000 euros, 15 kWh/100 km) : prix catalogue de 25 000 euros, recharge domestique de 1 800 euros sur 4 ans, assurance de 2 600 euros, entretien de 1 000 euros, carte grise 14 euros, malus 0 euro, décote 11 500 euros. <strong>TCO total : 41 914 euros, soit 0,70 euro/km</strong>. <strong>Renault Clio TCe 100</strong> (20 000 euros, 6 L/100 km) : carburant de 6 480 euros, assurance de 3 000 euros, entretien de 3 600 euros, carte grise 250 euros, malus 0 euro, décote 8 500 euros. <strong>TCO total : 41 830 euros, soit 0,70 euro/km</strong>. Résultat quasi identique au prix catalogue (84 euros d'écart) : la prime coup de pouce CEE obtenue fait pencher la balance vers l'électrique.</p>
+<p>Pour 15 000 km par an sur 4 ans. <strong>Renault 5 E-Tech</strong> (28 490 euros, 15 kWh/100 km) : prix catalogue de 28 490 euros (24 870 euros une fois déduite la prime coup de pouce de 3 620 euros affichée par Renault), recharge domestique de 1 800 euros sur 4 ans, assurance de 2 600 euros, entretien de 1 000 euros, carte grise 14 euros, malus 0 euro, décote 11 500 euros. <strong>TCO total : 45 404 euros au prix catalogue, soit 0,76 euro/km ; 41 784 euros prime déduite, soit 0,70 euro/km</strong>. <strong>Renault Clio TCe 100</strong> (20 000 euros, 6 L/100 km) : carburant de 6 480 euros, assurance de 3 000 euros, entretien de 3 600 euros, carte grise 250 euros, malus 0 euro, décote 8 500 euros. <strong>TCO total : 41 830 euros, soit 0,70 euro/km</strong>. Au prix catalogue, la Clio reste moins chère de 3 574 euros ; prime coup de pouce déduite, le résultat est quasi identique (46 euros d'écart en faveur de l'électrique) : c'est la prime qui fait pencher la balance.</p>
 
 <h3>Scénario 2 : SUV compacts, Tesla Model Y vs Peugeot 3008 PureTech 130</h3>
 
@@ -537,7 +537,7 @@ export const pagesAcheter: PageAcheter[] = [
 <h3>Offres citadines (moins de 200 euros/mois)</h3>
 <ul>
 <li><strong>Citroën e-C3</strong> : dès 130 à 160 euros/mois en LOA sur 48 mois avec 2 000 à 3 000 euros d'apport. L'offre la plus accessible du marché pour un VE complet.</li>
-<li><strong>Dacia Spring</strong> : dès 100 à 130 euros/mois en LOA sur 48 mois. Mensualités ultra-basses mais autonomie limitée (225 km WLTP).</li>
+<li><strong>Dacia Spring</strong> : dès 100 à 130 euros/mois en LOA sur 48 mois. Mensualités ultra-basses mais autonomie limitée (250 km WLTP pour la Nouvelle Spring).</li>
 <li><strong>Fiat 500e</strong> : dès 160 à 200 euros/mois en LOA sur 48 mois avec apport. Le style italien à prix contenu.</li>
 </ul>
 
@@ -880,7 +880,7 @@ export const pagesAcheter: PageAcheter[] = [
 
 <h3>La réalité des trajets quotidiens</h3>
 
-<p>Le Français moyen parcourt 37 km par jour (source : INSEE). Même le 95e percentile ne dépasse pas 80 km quotidiens. Or, le modèle électrique le plus modeste du marché (Dacia Spring, 225 km WLTP, environ 180 km réels) couvre ces besoins avec une marge confortable. Les modèles populaires (Renault 5 E-Tech, 400 km WLTP ; Tesla Model 3, 513 km WLTP) offrent 3 à 5 jours d'autonomie sans recharger pour un usage urbain et périurbain standard.</p>
+<p>Le Français moyen parcourt 37 km par jour (source : INSEE). Même le 95e percentile ne dépasse pas 80 km quotidiens. Or, le modèle électrique le plus modeste du marché (Dacia Spring, 250 km WLTP, environ 190 km réels) couvre ces besoins avec une marge confortable. Les modèles populaires (Renault 5 E-Tech, 400 km WLTP ; Tesla Model 3, 513 km WLTP) offrent 3 à 5 jours d'autonomie sans recharger pour un usage urbain et périurbain standard.</p>
 
 <p>La recharge quotidienne se fait à domicile pendant la nuit, comme un smartphone. Vous partez chaque matin avec un « plein » sans avoir fait de détour ni attendu une seule seconde à la pompe. Cet aspect est souvent sous-estimé par ceux qui n'ont jamais possédé de VE : le confort de ne jamais aller à la station-service est un gain de temps considérable sur l'année (estimé à 20 à 30 heures par an pour un conducteur moyen faisant un plein par semaine).</p>
 
@@ -948,8 +948,8 @@ export const pagesAcheter: PageAcheter[] = [
 <p>La fiscalité est devenue un paramètre décisif dans le comparatif, et l'écart ne cesse de se creuser en faveur de l'électrique :</p>
 
 <ul>
-<li><strong>Malus écologique</strong> : 0 euro pour un VE ; de 50 euros (118 g/km) à 60 000 euros (plus de 225 g/km) pour un thermique. Un SUV thermique de 180 g/km paie un malus de 17 000 euros. Son équivalent électrique : 0 euro.</li>
-<li><strong>Malus au poids</strong> : les VE sont exemptés jusqu'à fin 2025, et bénéficient d'un abattement de 200 kg ensuite. Un thermique de 1 900 kg paie 1 000 euros ; un VE de 2 100 kg paie 0 euro.</li>
+<li><strong>Malus écologique</strong> : 0 euro pour un VE ; de 50 euros (108 g/km) à 80 000 euros (plus de 191 g/km) pour un thermique, selon le barème 2026. Un SUV thermique de 180 g/km paie un malus de 45 990 euros. Son équivalent électrique : 0 euro.</li>
+<li><strong>Malus au poids</strong> : en 2026, il démarre à 1 500 kg (10 à 30 euros par kilo selon la tranche). Un thermique de 1 950 kg paie 6 775 euros ; les véhicules exclusivement électriques en sont exonérés, selon la date de première immatriculation (service-public.gouv.fr, fiche F35950).</li>
 <li><strong>Carte grise</strong> : gratuite pour les VE dans toutes les régions (coût résiduel de 13,76 euros). Un thermique de 7 CV en Île-de-France paie 385 euros.</li>
 <li><strong>TVS</strong> (entreprises) : 0 euro pour les VE ; 1 000 à 4 000 euros/an pour un thermique selon les émissions.</li>
 <li><strong>ZFE</strong> : les VE (Crit'Air 0) circulent librement partout, sans restriction. Les thermiques Crit'Air 3 et plus sont progressivement exclus des 43 agglomérations concernées.</li>
@@ -1267,8 +1267,8 @@ export const pagesAcheter: PageAcheter[] = [
 <p>Concrètement, pour un Tesla Model Y (9 CV fiscaux) en Île-de-France, la taxe régionale qui serait de 9 × 55 = 495 € pour un véhicule thermique est réduite à 0 € pour la version électrique. Cette économie s'applique à chaque changement de propriétaire, un avantage supplémentaire à la revente.</p>
 
 <h2>Autres exonérations pour les VE</h2>
-<p><strong>Malus écologique (taxe CO₂) :</strong> Les véhicules 100 % électriques émettant 0 g/km de CO₂ sont naturellement exemptés du malus écologique. En 2026, le malus peut atteindre 60 000 € pour les véhicules les plus émetteurs (à partir de 118 g/km), ce qui rend l'exonération particulièrement significative pour les véhicules puissants comme les SUV électriques qui auraient été lourdement taxés en version thermique.</p>
-<p><strong>Malus au poids :</strong> Depuis 2022, un malus au poids s'applique aux véhicules dépassant 1 800 kg. Bonne nouvelle : les véhicules électriques bénéficient d'un abattement de 200 kg dans le calcul. Un véhicule électrique de 2 000 kg est donc considéré comme pesant 1 800 kg, soit juste au seuil. De plus, jusqu'à fin 2025, les véhicules électriques sont totalement exemptés de ce malus au poids.</p>
+<p><strong>Malus écologique (taxe CO₂) :</strong> Les véhicules 100 % électriques émettant 0 g/km de CO₂ sont naturellement exemptés du malus écologique. En 2026, le malus commence à 108 g/km (50 €) et atteint 80 000 € pour les véhicules les plus émetteurs (au-delà de 191 g/km), ce qui rend l'exonération particulièrement significative pour les véhicules puissants comme les SUV électriques qui auraient été lourdement taxés en version thermique.</p>
+<p><strong>Malus au poids :</strong> Le malus au poids (taxe sur la masse en ordre de marche) s'applique en 2026 à partir de 1 500 kg : 10 € par kilo de 1 500 à 1 699 kg, 15 € de 1 700 à 1 799 kg, 20 € de 1 800 à 1 899 kg, 25 € de 1 900 à 1 999 kg et 30 € à partir de 2 000 kg. Un véhicule dont la source d'énergie est exclusivement l'électricité en est exonéré, selon sa date de première immatriculation. Les hybrides rechargeables de plus de 50 km d'autonomie électrique bénéficient d'une réduction de 200 kg, dans la limite de 15 % de leur masse (service-public.gouv.fr, fiche F35950).</p>
 <p><strong>Taxe de gestion et redevance d'acheminement :</strong> La taxe fixe de gestion de 11 € et la redevance d'acheminement de 2,76 € restent dues quel que soit le type de motorisation. Ce sont les seuls frais incompressibles pour une carte grise de véhicule électrique.</p>
 <p>Au total, le coût d'une carte grise pour un véhicule électrique neuf se résume donc à <strong>13,76 €</strong> (11 € + 2,76 €) dans les régions avec exonération totale, contre 500 à 1 500 € pour un véhicule thermique équivalent.</p>
 
@@ -1322,7 +1322,7 @@ export const pagesAcheter: PageAcheter[] = [
     faq: [
       { question: "Comment fonctionne la carte grise d'un véhicule électrique ?", answer: "L'un des avantages les plus concrets mais souvent ignoré de la voiture électrique est l'exonération totale ou partielle de la taxe régionale sur le certificat d'immatriculation, autrement dit, la carte grise est gratuite ou quasi gratuite pour un véhicule électrique dans la majorité des régions françaises." },
       { question: "Que faut-il savoir sur exonération de la taxe régionale ?", answer: "La taxe régionale (ligne Y1 du certificat d'immatriculation) est calculée en multipliant la puissance fiscale du véhicule (en chevaux fiscaux, CV) par le tarif unitaire fixé annuellement par chaque conseil régional. En 2026, ce tarif varie de 27 € (Corse) à 55 € (Île-de-France, Centre-Val de Loire, PACA) par cheval fiscal." },
-      { question: "Que faut-il savoir sur autres exonérations pour les VE ?", answer: "Malus écologique (taxe CO₂) : Les véhicules 100 % électriques émettant 0 g/km de CO₂ sont naturellement exemptés du malus écologique. En 2026, le malus peut atteindre 60 000 € pour les véhicules les plus émetteurs (à partir de 118 g/km), ce qui rend l'exonération particulièrement significative pour les véhicules puissants comme les SUV électriques qui auraient été lourdement taxés en version thermique." },
+      { question: "Que faut-il savoir sur autres exonérations pour les VE ?", answer: "Malus écologique (taxe CO₂) : Les véhicules 100 % électriques émettant 0 g/km de CO₂ sont naturellement exemptés du malus écologique. En 2026, le malus commence à 108 g/km (50 €) et atteint 80 000 € pour les véhicules les plus émetteurs (au-delà de 191 g/km), ce qui rend l'exonération particulièrement significative pour les véhicules puissants comme les SUV électriques qui auraient été lourdement taxés en version thermique." },
       { question: "Que faut-il savoir sur procédure en ligne sur le site ANTS ?", answer: "Depuis 2017, toutes les demandes de certificat d'immatriculation se font exclusivement sur le site de l'ANTS (Agence Nationale des Titres Sécurisés) à l'adresse immatriculation.ants.gouv.fr. Voici la procédure détaillée : 1. Création de compte ANTS : Si vous n'en avez pas déjà un, créez votre compte sur ants.gouv.fr." },
       { question: "Que faut-il savoir sur délais de traitement et cas particuliers ?", answer: "Le délai moyen de réception de la carte grise définitive est de 7 à 15 jours ouvrés après validation du dossier. Toutefois, des retards de 3 à 6 semaines sont fréquemment signalés lors des périodes de forte affluence (janvier, septembre). Le CPI vous permet de circuler légalement pendant ce délai." },
       { question: "La carte grise est-elle utile pour obtenir une aide à l'achat ?", answer: "Oui : elle fait partie des justificatifs demandés pour la prime coup de pouce CEE, qui a remplacé le bonus écologique. Les délais et pièces à fournir dépendent de l'offre de l'entreprise qui verse la prime. En leasing social, le professionnel monte le dossier et déduit l'aide du premier loyer." },

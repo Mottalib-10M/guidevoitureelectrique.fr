@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { PRIX_RECHARGE } from "@/lib/cout-recharge";
 import FaqSection from "@/components/FaqSection";
 import { faqParPage } from "@/data/faq-pages";
 import Link from "next/link";
@@ -189,7 +190,7 @@ export default function ComparateurModeles() {
             Les véhicules les plus efficients du marché consomment entre 12 et 14 kWh/100 km (Tesla Model 3, Hyundai Ioniq 6, Fiat 500e). Les SUV et les véhicules lourds peuvent atteindre 20 à 25 kWh/100 km (Mercedes EQS SUV, BMW iX xDrive50). La moyenne du marché se situe autour de 16 kWh/100 km en 2026.
           </p>
           <p>
-            <strong>Pourquoi c&apos;est crucial :</strong> sur 15 000 km/an avec une recharge à domicile à 0,21 euro/kWh, la différence entre un véhicule consommant 13 kWh/100 km et un autre a 20 kWh/100 km représente un écart de <strong>220 euros par an</strong>. Sur 5 ans, c&apos;est plus de 1 100 euros d&apos;économie en faveur du véhicule le plus efficient.
+            <strong>Pourquoi c&apos;est crucial :</strong> sur 15 000 km/an avec une recharge à domicile en heures creuses à {PRIX_RECHARGE.domicile.toString().replace(".", ",")} euro/kWh, la différence entre un véhicule consommant 13 kWh/100 km et un autre a 20 kWh/100 km représente un écart de <strong>{Math.round(7 * 150 * PRIX_RECHARGE.domicile)} euros par an</strong>. Sur 5 ans, c&apos;est plus de 800 euros d&apos;économie en faveur du véhicule le plus efficient.
           </p>
 
           <h2>La charge rapide : puissance maximale et courbe de charge</h2>
@@ -224,7 +225,7 @@ export default function ComparateurModeles() {
             Les véhicules électriques sont significativement plus lourds que leurs équivalents thermiques : une batterie de 60 kWh pèse environ 400 kg. Ce surpoids à des conséquences directes sur la consommation (plus le véhicule est lourd, plus il consomme d&apos;énergie, surtout en ville avec les accélérations et freinages fréquents), sur le confort de conduite (un centre de gravité plus bas améliore la tenue de route mais les suspensions doivent gérer une masse supérieure), et sur l&apos;usure des pneumatiques (les pneus de VE s&apos;usent 20 à 30 % plus vite que ceux d&apos;un thermique).
           </p>
           <p>
-            Le poids est aussi un critère réglementaire. Depuis 2025, les véhicules de plus de 1 800 kg sont soumis à un <strong>malus au poids</strong>{" "}en France (10 euros par kg supplémentaire au-delà du seuil). Ce malus concerne principalement les SUV électriques lourds (Tesla Model X, Mercedes EQS SUV, BMW iX). Les véhicules 100 % électriques bénéficient cependant d&apos;un abattement de 200 kg sur le seuil.
+            Le poids est aussi un critère réglementaire. En 2026, les véhicules de 1 500 kg et plus sont soumis à un <strong>malus au poids</strong>{" "}en France (de 10 à 30 euros par kilo selon la tranche). Les véhicules dont la source d&apos;énergie est exclusivement l&apos;électricité en sont exonérés, selon leur date de première immatriculation (service-public.gouv.fr, fiche F35950).
           </p>
 
           <h2>Le coffre : un critère souvent sous-estime</h2>

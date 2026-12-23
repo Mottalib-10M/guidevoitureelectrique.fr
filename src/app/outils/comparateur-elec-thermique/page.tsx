@@ -9,6 +9,7 @@ import AuteurBio from "@/components/AuteurBio";
 import { safeParseNumber } from "@/lib/parseNumericInput";
 import BarreResultat from "@/components/BarreResultat";
 import { COUP_DE_POUCE } from "@/data/aides-2026";
+import { PRIX_RECHARGE } from "@/lib/cout-recharge";
 
 const euro = (n: number) =>
   new Intl.NumberFormat("fr-FR", {
@@ -246,15 +247,15 @@ export default function ComparateurElecThermique() {
           <ul>
             <li><strong>Voiture thermique essence :</strong> 7 L/100 km x 1,75 euro/L = <strong>12,25 centimes/km</strong></li>
             <li><strong>Voiture thermique diesel :</strong> 5,5 L/100 km x 1,65 euro/L = <strong>9,08 centimes/km</strong></li>
-            <li><strong>Voiture électrique (recharge domicile HC) :</strong> 15 kWh/100 km x 0,21 euro/kWh = <strong>3,15 centimes/km</strong></li>
+            <li><strong>Voiture électrique (recharge domicile HC) :</strong> 15 kWh/100 km x {PRIX_RECHARGE.domicile.toString().replace(".", ",")} euro/kWh = <strong>{(15 * PRIX_RECHARGE.domicile).toFixed(2).replace(".", ",")} centimes/km</strong></li>
             <li><strong>Voiture électrique (mix domicile + bornes) :</strong> 15 kWh/100 km x 0,25 euro/kWh = <strong>3,75 centimes/km</strong></li>
             <li><strong>Voiture électrique (100 % bornes publiques) :</strong> 15 kWh/100 km x 0,40 euro/kWh = <strong>6,00 centimes/km</strong></li>
           </ul>
           <p>
-            Même dans le pire scénario (recharge exclusive sur bornes publiques), l&apos;électrique reste <strong>deux fois moins cher</strong> que l&apos;essence au kilomètre. Et dans le meilleur cas (recharge à domicile en heures creuses), c&apos;est <strong>quatre fois moins cher</strong>.
+            Même dans le pire scénario (recharge exclusive sur bornes publiques), l&apos;électrique reste <strong>deux fois moins cher</strong> que l&apos;essence au kilomètre. Et dans le meilleur cas (recharge à domicile en heures creuses), c&apos;est <strong>cinq fois moins cher</strong>.
           </p>
           <p>
-            Sur 15 000 km/an, cela représente une économie de <strong>1 200 à 1 400 euros par an</strong>{" "}par rapport à l&apos;essence. Sur 5 ans, c&apos;est 6 000 à 7 000 euros d&apos;économie rien que sur l&apos;énergie. De quoi largement compenser le surplix d&apos;achat initial.
+            Sur 15 000 km/an, cela représente une économie de <strong>1 250 à 1 500 euros par an</strong>{" "}par rapport à l&apos;essence. Sur 5 ans, c&apos;est 6 000 à 7 500 euros d&apos;économie rien que sur l&apos;énergie. De quoi largement compenser le surplix d&apos;achat initial.
           </p>
 
           <h2>Mythe n°3 : &quot;L&apos;entretien d&apos;un VE coûte aussi cher qu&apos;un thermique&quot;</h2>
