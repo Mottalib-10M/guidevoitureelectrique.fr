@@ -24,6 +24,7 @@ import {
   profilPrime,
   primeMarque,
   offreRenaultEchue,
+  grosRouleurFini,
   estOffreRenault,
   resumePrixAides,
   eur,
@@ -54,7 +55,7 @@ export default function SimulateurAides() {
   const [trajet, setTrajet] = useState(true); // condition de trajet du leasing social
   // véhicule et batterie produits en Europe : non par défaut (on ne le sait pas pour le visiteur), sauf modèle venu d'une fiche
   const [europeChoisi, setEurope] = useState<boolean | null>(null);
-  const [grosRouleur, setGrosRouleur] = useState(false); // plus de 12 000 km par an pour le travail
+  const [grosRouleurCoche, setGrosRouleur] = useState(false); // plus de 12 000 km par an pour le travail
   const resultat = useRef<HTMLDivElement>(null);
   // Modèle venu d'une fiche : /outils/simulateur-aides/?modele=dacia-spring (prix et origine repris),
   // ou prix seul (?prix=17900) ; ce que la personne tape l'emporte.
@@ -68,6 +69,9 @@ export default function SimulateurAides() {
   const prixVehicule = safeParseNumber(prixTxt, 0);
   // Offre Renault relevée : passée sa date de fin, on le dit (lu côté client seulement, la page est construite à l'avance).
   const offreEchue = useSyncExternalStore(() => () => {}, () => offreRenaultEchue(Date.now()), () => false);
+  // Bonification « gros rouleurs » : plus accordée aux commandes à partir du 1er janvier 2027 (la case disparaît ce jour-là).
+  const grosRouleurClos = useSyncExternalStore(() => () => {}, () => grosRouleurFini(Date.now()), () => false);
+  const grosRouleur = grosRouleurCoche && !grosRouleurClos;
   const rfr = Math.max(0, safeParseNumber(rfrTxt, 0)); // un revenu négatif ne rend pas éligible
   const nbParts = Math.max(1, safeParseNumber(partsTxt, 1));
 
@@ -184,12 +188,18 @@ export default function SimulateurAides() {
                 Véhicule et batterie produits en Europe (l&apos;origine figure dans la fiche de chaque modèle)
               </label>
             </div>
+            {grosRouleurClos ? (
+              <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 12, lineHeight: 1.5 }}>
+                Le bonus « gros rouleur » ne vaut plus pour une commande passée depuis le 1er janvier 2027 (service-public.gouv.fr, fiche F39188).
+              </p>
+            ) : (
             <div style={{ marginTop: 12 }}>
               <label style={caseStyle}>
                 <input type="checkbox" checked={grosRouleur} onChange={(e) => setGrosRouleur(e.target.checked)} style={{ width: 18, height: 18 }} />
                 Plus de {EXEMPLE_PRIME_RENAULT.grosRouleurKmAn.toLocaleString("fr-FR")} km par an pour le travail (bonus « gros rouleur »)
               </label>
             </div>
+            )}
           </div>
 
           {/* Résultats */}

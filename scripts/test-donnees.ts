@@ -15,7 +15,7 @@ import { coutRecharge, partsRecharge, PRIX_RECHARGE } from "../src/lib/cout-rech
 import { ventilationComptant } from "../src/lib/financement";
 import { filtrerModeles, versionConfirmee, compterParStatut, FILTRES_VIDES } from "../src/lib/recherche-modeles";
 import { safeParseNumber } from "../src/lib/parseNumericInput";
-import { categorieCoupDePouce, profilPrime, LEASING_SOCIAL, EXEMPLE_PRIME_RENAULT, offreRenaultEchue, estOffreRenault, resumePrixAides, primeMarque } from "../src/data/aides-2026";
+import { categorieCoupDePouce, profilPrime, LEASING_SOCIAL, EXEMPLE_PRIME_RENAULT, offreRenaultEchue, grosRouleurFini, estOffreRenault, resumePrixAides, primeMarque } from "../src/data/aides-2026";
 
 const nb = (s: string) => s.replace(/[\u202f\u00a0]/g, " ");
 
@@ -139,6 +139,7 @@ assert.equal(noteSur10({ note: 7.5 }), "7,5/10");
 // ── Aides : prix catalogue et prix saisi séparés, opération complète, offre datée (horloge passée en paramètre)
 const avant4janv = Date.parse("2026-12-20T12:00:00Z"), apres4janv = Date.parse("2027-01-06T12:00:00Z");
 assert.ok(!offreRenaultEchue(avant4janv) && offreRenaultEchue(apres4janv) && !offreRenaultEchue(Date.parse("2027-01-04T22:00:00Z")));
+assert.ok(!grosRouleurFini(Date.parse("2026-12-31T22:59:00Z")) && grosRouleurFini(Date.parse("2026-12-31T23:00:00Z")) && grosRouleurFini(apres4janv), "gros rouleur : fin au 1er janvier 2027, heure de Paris");
 const res = (prixSaisi: number, echue = false, m = r5) => nb(resumePrixAides({ modele: m.modele, prixCatalogue: m.prixBase, prixSaisi, prime: primeMarque(m.slug, "autre")?.montant ?? null, offreDatee: estOffreRenault(m.slug), echue }).texte);
 assert.ok(res(35000).includes("Prix catalogue de la Renault 5 E-Tech : 28 490 €. Prix saisi : 35 000 €. Calcul : 35 000 € − 3 620 € de prime = 31 380 €."), res(35000));
 assert.ok(/à faire confirmer pour votre version, sur le devis/.test(res(35000)), "prix modifié : renvoi au devis");

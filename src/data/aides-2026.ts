@@ -163,6 +163,9 @@ export function primeMarque(slug: string, profil: ProfilPrime): { montant: numbe
 
 /** L'offre Renault relevée est-elle terminée à l'instant donné ? (horloge passée en paramètre : testable) */
 export const offreRenaultEchue = (maintenant: number) => maintenant > Date.parse(EXEMPLE_PRIME_RENAULT.finValidite) + 86400000;
+/** Bonification « gros rouleurs » : réservée aux achats ou locations engagés avant le 1er janvier 2027
+ *  (service-public.gouv.fr F39188, relue le 24 décembre 2026). Minuit, heure de Paris. */
+export const grosRouleurFini = (maintenant: number) => maintenant >= Date.parse("2027-01-01T00:00:00+01:00");
 /** La prime de ce modèle vient-elle de l'offre Renault datée (et non d'un relevé sans date de fin) ? */
 export const estOffreRenault = (slug: string) => slug in RENAULT_PALIER;
 
