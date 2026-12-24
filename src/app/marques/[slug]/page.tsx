@@ -28,7 +28,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!m) return {};
 
   return buildMetadata({
-    title: fit(`${m.nom} électrique ${new Date().getFullYear()}`, [
+    // Millésime écrit en dur : un titre ne change pas tout seul au 1er janvier.
+    title: fit(`${m.nom} électrique 2026`, [
       " : modèles, prix et autonomie réelle",
       " : tous les modèles, prix et autonomie",
       " : modèles, prix et autonomie",

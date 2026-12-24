@@ -511,14 +511,6 @@ export default async function PageComparatif({ params }: Props) {
               </a>
             </li>
           </ul>
-          <p className="date-maj">
-            Dernière mise à jour :{" "}
-            {new Date().toLocaleDateString("fr-FR", {
-              year: "numeric",
-              month: "long",
-              day: "numeric",
-            })}
-          </p>
         </div>
       </article>
     </>
