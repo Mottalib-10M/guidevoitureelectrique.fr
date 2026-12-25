@@ -199,7 +199,7 @@ export default function RechargeIndexPage() {
 
           <h3>Les temps de recharge : ce qui les influence</h3>
           <p>
-            Le temps de recharge dépend de nombreux facteurs : la puissance de la borne, la puissance maximale acceptée par le véhicule (le facteur limitant), la température de la batterie, le niveau de charge initial, et l&apos;état de santé de la batterie. Un véhicule capable d&apos;accepter 150 kW de puissance ne rechargera à cette puissance maximale que pendant une fraction de la session, généralement entre 10 et 50 % de la capacité de la batterie. Au-dessus, la puissance diminué progressivement pour préserver la santé de la batterie.
+            Le temps de recharge dépend de nombreux facteurs : la puissance de la borne, la puissance maximale acceptée par le véhicule (le facteur limitant), la température de la batterie, le niveau de charge initial, et l&apos;état de santé de la batterie. Un véhicule capable d&apos;accepter 150 kW de puissance ne rechargera à cette puissance maximale que pendant une fraction de la session, généralement entre 10 et 50 % de la capacité de la batterie. Au-dessus, la puissance diminue progressivement pour préserver la santé de la batterie.
           </p>
           <p>
             La température est un facteur souvent sous-estimé. Par temps froid (en dessous de 5 degrés), la batterie doit être préchauffée pour accepter la recharge rapide a pleine puissance. Les véhicules modernes sont équipés de systèmes de préconditionnement qui chauffent la batterie automatiquement lorsque vous programmez un arrêt de recharge rapide dans le GPS. Ce mécanisme est crucial pour obtenir les meilleurs temps de recharge en hiver.
@@ -227,7 +227,7 @@ export default function RechargeIndexPage() {
 
           <h3>Le Plug &amp; Charge : brancher suffit</h3>
           <p>
-            La technologie Plug &amp; Charge (norme ISO 15118) simplifié radicalement l&apos;expérience de recharge publique. Plus besoin de badge, de carte bancaire ou d&apos;application : il suffit de brancher le câble et la borne identifié automatiquement le véhicule, authentifie le paiement et lance la recharge. Cette technologie est déjà supportée par de nombreux véhicules (Tesla, BMW, Mercedes, Ford) et se généralise sur les réseaux de recharge les plus récents.
+            La technologie Plug &amp; Charge (norme ISO 15118) simplifié radicalement l&apos;expérience de recharge publique. Plus besoin de badge, de carte bancaire ou d&apos;application : il suffit de brancher le câble et la borne identifie automatiquement le véhicule, authentifie le paiement et lance la recharge. Cette technologie est déjà supportée par de nombreux véhicules (Tesla, BMW, Mercedes, Ford) et se généralise sur les réseaux de recharge les plus récents.
           </p>
 
           <h3>La recharge bidirectionnelle (V2H et V2G)</h3>

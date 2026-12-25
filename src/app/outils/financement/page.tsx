@@ -117,7 +117,7 @@ export default function PageFinancement() {
           <ul>
             <li><strong>Disposez-vous de la trésorerie nécessaire ?</strong> Si vous avez les fonds, l&apos;achat comptant est mathématiquement le moins coûteux. Mais immobiliser 25 000 à 40 000 euros à un coût d&apos;opportunité : cet argent pourrait être placé et générer des rendements.</li>
             <li><strong>Souhaitez-vous être propriétaire du véhicule ?</strong> Si oui, orientez-vous vers l&apos;achat comptant ou le crédit. Si non, la LOA ou la LLD vous permettent de changer régulièrement de véhicule sans vous soucier de la revente.</li>
-            <li><strong>Combien de kilomètres parcourez-vous par an ?</strong> Les contrats de location (LOA/LLD) fixent un forfait kilométrique. Au-delà, chaque kilomètre supplémentaire est facture entre 5 et 15 centimes. Les gros rouleurs (plus de 20 000 km/an) ont donc intérêt à devenir propriétaires.</li>
+            <li><strong>Combien de kilomètres parcourez-vous par an ?</strong> Les contrats de location (LOA/LLD) fixent un forfait kilométrique. Au-delà, chaque kilomètre supplémentaire est facturé entre 5 et 15 centimes. Les gros rouleurs (plus de 20 000 km/an) ont donc intérêt à devenir propriétaires.</li>
             <li><strong>Quelle est votre sensibilité au risque de décote ?</strong> Les véhicules électriques décotent actuellement plus vite que les thermiques (environ 48 % sur 4 ans contre 40 % pour un thermique). En LOA ou LLD, ce risque est transféré au loueur.</li>
           </ul>
 
@@ -167,7 +167,7 @@ export default function PageFinancement() {
             <li><strong>Enchaîner sur un nouveau contrat</strong> avec un véhicule plus récent</li>
           </ul>
           <p>
-            L&apos;avantage principal de la LOA pour les véhicules électriques est la <strong>protection contre le risque de décote</strong>. La technologie des batteries évolue rapidement, et un véhicule acheté aujourd&apos;hui pourrait être nettement surpassé dans 3 ou 4 ans par de nouveaux modèles offrant plus d&apos;autonomie et une charge plus rapide. Avec la LOA, ce risque est porte par le loueur, pas par vous.
+            L&apos;avantage principal de la LOA pour les véhicules électriques est la <strong>protection contre le risque de décote</strong>. La technologie des batteries évolue rapidement, et un véhicule acheté aujourd&apos;hui pourrait être nettement surpassé dans 3 ou 4 ans par de nouveaux modèles offrant plus d&apos;autonomie et une charge plus rapide. Avec la LOA, ce risque est porté par le loueur, pas par vous.
           </p>
           <p>
             <strong>Scénario concret :</strong>{" "}Pour un Hyundai Ioniq 5 à 45 000 euros, une LOA typique sur 48 mois avec 15 000 km/an pourrait se présenter ainsi : premier loyer de 6 000 euros, puis 47 mensualités de 450 euros, option d&apos;achat finale de 18 000 euros. Coût total si vous restituez : 6 000 + (47 x 450) = 27 150 euros. Coût total si vous levez l&apos;option : 45 150 euros.
@@ -175,7 +175,7 @@ export default function PageFinancement() {
 
           <h3>Les points de vigilance en LOA</h3>
           <p>
-            Le contrat de LOA fixe un <strong>forfait kilométrique annuel</strong>{" "}(souvent 10 000, 15 000 ou 20 000 km/an). Chaque kilomètre excédentaire est facture à la restitution, généralement entre 8 et 15 centimes. Sur un contrat de 4 ans, une sous-estimation de 5 000 km/an peut engendrer un surcoût de 4 000 à 12 000 euros à la restitution. Estimez soigneusement votre kilométrage réel avant de signer.
+            Le contrat de LOA fixe un <strong>forfait kilométrique annuel</strong>{" "}(souvent 10 000, 15 000 ou 20 000 km/an). Chaque kilomètre excédentaire est facturé à la restitution, généralement entre 8 et 15 centimes. Sur un contrat de 4 ans, une sous-estimation de 5 000 km/an peut engendrer un surcoût de 4 000 à 12 000 euros à la restitution. Estimez soigneusement votre kilométrage réel avant de signer.
           </p>
           <p>
             Attention également aux <strong>frais de remise en état</strong>. Lors de la restitution, le véhicule est inspecté selon une grille d&apos;usure. Les rayures dépassant 5 cm, les impacts sur le pare-brise, les sièges tachés ou déchirés, les jantes endommagées : tout écart par rapport à l&apos;usure normale est facture. Prévoyez un budget de remise en état de 500 à 1 500 euros en fin de contrat pour éviter les mauvaises surprises.

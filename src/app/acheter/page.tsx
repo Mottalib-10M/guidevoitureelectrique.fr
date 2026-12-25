@@ -169,7 +169,7 @@ export default function AcheterIndexPage() {
 
           <h2>L&apos;achat en concession vs en ligne</h2>
           <p>
-            La vente de voitures électriques a accélére la transformation des modes de distribution automobile. Tesla a popularisé la vente directe en ligne, sans concession physique traditionnelle. D&apos;autres constructeurs comme Polestar, Aiways ou Smart suivent ce modèle. Les constructeurs traditionnels adoptent quant à eux des approches hybrides, combinant configuration en ligne et livraison en concession.
+            La vente de voitures électriques a accéléré la transformation des modes de distribution automobile. Tesla a popularisé la vente directe en ligne, sans concession physique traditionnelle. D&apos;autres constructeurs comme Polestar, Aiways ou Smart suivent ce modèle. Les constructeurs traditionnels adoptent quant à eux des approches hybrides, combinant configuration en ligne et livraison en concession.
           </p>
           <p>
             Quelle que soit la méthode d&apos;achat, nous vous recommandons systématiquement un essai routier avant de vous engager. La conduite électrique est une expérience unique, et les différences de comportement, de bruit, de réponse de l&apos;accélérateur et de freinage régénératif entre les modèles sont significatives. Un essai de 30 minutes dans des conditions variées (ville, route, autoroute si possible) vous en apprendra plus que des heures de lecture de fiches techniques.

@@ -292,7 +292,7 @@ export default function ComparateurElecThermique() {
 
           <h2>Mythe n°5 : &quot;Les VE décotent trop vite, on perd tout à la revente&quot;</h2>
           <p>
-            <strong>Verdict : En partie vrai, mais le marché se stabilise.</strong>{" "}C&apos;est le point le plus complexe du débat TCO. Les véhicules électriques ont effectivement connu une décote plus rapide que les thermiques entre 2022 et 2024, principalement a cause de la baisse des prix du neuf (effet Tesla) et de l&apos;évolution rapide de la technologie (un VE de 2022 offre moins d&apos;autonomie qu&apos;un modèle 2025 au même prix).
+            <strong>Verdict : En partie vrai, mais le marché se stabilise.</strong>{" "}C&apos;est le point le plus complexe du débat TCO. Les véhicules électriques ont effectivement connu une décote plus rapide que les thermiques entre 2022 et 2024, principalement à cause de la baisse des prix du neuf (effet Tesla) et de l&apos;évolution rapide de la technologie (un VE de 2022 offre moins d&apos;autonomie qu&apos;un modèle 2025 au même prix).
           </p>
           <p>
             En 2026, la décote moyenne d&apos;un VE sur 4 ans est estimée a <strong>45 à 50 %</strong>, contre 35 à 40 % pour un thermique équivalent. Concrètement :

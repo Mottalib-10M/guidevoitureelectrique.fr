@@ -106,7 +106,7 @@ export default function ModèlesIndexPage() {
 
           <h3>La montée en gamme des modèles accessibles</h3>
           <p>
-            L&apos;une des tendances les plus marquantes de 2026 est l&apos;amélioration significative des modèles d&apos;entrée et de milieu de gamme. Les citadines électriques offrent désormais des niveaux d&apos;équipement, d&apos;autonomie et de finition qui auraient été considéres comme premium il y a seulement deux ou trois ans. Cette montée en gamme est rendue possible par la baisse des coûts des composants (batteries, électronique de puissance, systèmes d&apos;info-divertissement) et par l&apos;intensification de la concurrence qui pousse chaque constructeur à en offrir davantage.
+            L&apos;une des tendances les plus marquantes de 2026 est l&apos;amélioration significative des modèles d&apos;entrée et de milieu de gamme. Les citadines électriques offrent désormais des niveaux d&apos;équipement, d&apos;autonomie et de finition qui auraient été considérés comme premium il y a seulement deux ou trois ans. Cette montée en gamme est rendue possible par la baisse des coûts des composants (batteries, électronique de puissance, systèmes d&apos;info-divertissement) et par l&apos;intensification de la concurrence qui pousse chaque constructeur à en offrir davantage.
           </p>
 
           <h3>L&apos;électrification des segments manquants</h3>
@@ -131,7 +131,7 @@ export default function ModèlesIndexPage() {
             <li><strong>Notre analyse :</strong> points forts, points faibles, profil d&apos;acheteur recommandé et verdict.</li>
           </ul>
           <p>
-            Parcourez nos fiches, comparez les modèles qui vous intéressent et utilisez nos outils de financement pour concrétiser votre projet. Le véhicule électrique qui vous correspond est probablement parmi ceux que nous avons références. Et si vous hésitez entre deux modèles, nos comparatifs détaillés sont la pour vous aider à trancher.
+            Parcourez nos fiches, comparez les modèles qui vous intéressent et utilisez nos outils de financement pour concrétiser votre projet. Le véhicule électrique qui vous correspond est probablement parmi ceux que nous avons référencés. Et si vous hésitez entre deux modèles, nos comparatifs détaillés sont la pour vous aider à trancher.
           </p>
 
           <AuteurBio />

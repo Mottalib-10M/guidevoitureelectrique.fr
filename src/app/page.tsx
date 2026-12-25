@@ -311,7 +311,7 @@ export default function HomePage() {
 
           <h3>Un réseau en pleine expansion</h3>
           <p>
-            La France a dépasse l&apos;objectif des 100 000 bornes publiques fixe pour fin 2023 avec un an de retard, mais la dynamique s&apos;est considérablement accéléree depuis. En 2026, le pays compte plus de 180 000 points de charge accessibles au public, places sur les parkings de supermarchés, les aires d&apos;autoroute, les parkings relais et les centres-villes. L&apos;objectif gouvernemental de 400 000 bornes a horizon 2030 semble désormais atteignable.
+            La France a dépassé l&apos;objectif des 100 000 bornes publiques fixe pour fin 2023 avec un an de retard, mais la dynamique s&apos;est considérablement accéléree depuis. En 2026, le pays compte plus de 180 000 points de charge accessibles au public, places sur les parkings de supermarchés, les aires d&apos;autoroute, les parkings relais et les centres-villes. L&apos;objectif gouvernemental de 400 000 bornes a horizon 2030 semble désormais atteignable.
           </p>
           <p>
             La recharge rapide connaît une croissance particulièrement soutenue. Les stations de 150 à 350 kW se multiplient le long des grands axes : toutes les aires de services du réseau autoroutier dispose désormais de bornes ultra-rapides, et les distances entre stations de charge rapide dépassent rarement 80 km sur les grands itinéraires. Des opérateurs comme Ionity, Fastned, Electra, TotalEnergies et Tesla (dont le réseau Supercharger est désormais ouvert à toutes les marques) contribuent à cette densification.

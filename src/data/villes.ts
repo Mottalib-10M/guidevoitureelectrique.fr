@@ -3799,7 +3799,7 @@ Le jardin Darcy, premier jardin public de Dijon avec son bassin orné de l'ours 
 
 La gare TGV de Dijon, qui relie la ville à Paris en 1h35 et à Lyon en 1h40, dispose de bornes dans ses parkings. Dijon est un carrefour ferroviaire qui connecte le nord et le sud, l'est et l'ouest de la France.
 
-Dijon, ville de la moutarde, du vin et des ducs, assaisonné la mobilité électrique d'un zeste de gastronomie et d'une larme de grand cru bourguignon.`,
+Dijon, ville de la moutarde, du vin et des ducs, assaisonne la mobilité électrique d'un zeste de gastronomie et d'une larme de grand cru bourguignon.`,
     dateMAJ: "2026-06-22",
   },
   {
@@ -3814,7 +3814,7 @@ Dijon, ville de la moutarde, du vin et des ducs, assaisonné la mobilité élect
 
 La citadelle de Besançon, chef-d'œuvre de Vauban inscrit au patrimoine mondial de l'UNESCO, surplombe la boucle du Doubs. Ce site exceptionnel abrite un musée de la Résistance, un muséum avec un insectarium et un aquarium, et un jardin zoologique. Le parking de la citadelle dispose de bornes, permettant de recharger pendant les heures de visite de ce monument majeur.
 
-La boucle du Doubs, méandre spectaculaire qui enserré la vieille ville, crée un amphithéâtre naturel unique. Les quais du Doubs, aménagés en promenade, offrent des vues sur les façades colorées et les toits de la ville. Les parkings à l'intérieur de la boucle, comme le parking Battant et le parking de la Mairie, disposent de bornes.
+La boucle du Doubs, méandre spectaculaire qui enserre la vieille ville, crée un amphithéâtre naturel unique. Les quais du Doubs, aménagés en promenade, offrent des vues sur les façades colorées et les toits de la ville. Les parkings à l'intérieur de la boucle, comme le parking Battant et le parking de la Mairie, disposent de bornes.
 
 Grand Besançon Métropole coordonne le déploiement des bornes sur les 68 communes de la métropole. Le réseau couvre la ville et les premiers contreforts du Jura. Les bornes sont interopérables et acceptent les principaux badges de recharge.
 

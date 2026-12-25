@@ -3434,7 +3434,7 @@ Les deux systèmes sont compétents, chacun avec ses forces. L'EX30 brille par l
 
 ## Conduite et comportement routier
 
-Le Volvo EX30 surprend par ses performances. Le moteur de 272 ch propulsé ce SUV compact de 0 à 100 km/h en 5,3 secondes, une valeur digne d'une sportive. Le châssis est bien équilibré et offre un bon compromis entre confort et dynamisme. La direction est précise et bien pondérée. Le freinage régénératif est paramétrable avec un mode One Pedal Drive efficace. L'insonorisation est d'un excellent niveau pour le segment.
+Le Volvo EX30 surprend par ses performances. Le moteur de 272 ch propulse ce SUV compact de 0 à 100 km/h en 5,3 secondes, une valeur digne d'une sportive. Le châssis est bien équilibré et offre un bon compromis entre confort et dynamisme. La direction est précise et bien pondérée. Le freinage régénératif est paramétrable avec un mode One Pedal Drive efficace. L'insonorisation est d'un excellent niveau pour le segment.
 
 Le Hyundai Kona Electric développe {ch:hyundai-kona-electric} ch dans la version du tableau, et la version à grande batterie, plus puissante, réalise le 0 à 100 km/h en 7,8 secondes. La conduite est orientée vers le confort et l'efficience plutôt que vers le dynamisme. La suspension absorbe bien les irrégularités et le comportement routier est stable et rassurant. La direction est légère et agréable en ville. Les palettes au volant permettent de moduler le freinage régénératif sur plusieurs niveaux, incluant un mode i-Pedal qui permet la conduite à une pédale.
 

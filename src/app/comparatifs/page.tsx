@@ -165,7 +165,7 @@ export default function ComparatifsIndexPage() {
 
           <h3>Des comparaisons structurées et objectives</h3>
           <p>
-            Chacun de nos comparatifs suit une méthodologie rigoureuse. Nous comparons les véhicules sur une grille de critères identiques : prix et financement, autonomie (WLTP et estimée réelle), recharge (puissance maximale, temps 10-80 %, km récupéres en 10 min), performances (0-100 km/h, vitesse maximale), habitabilité (volume coffre, espace arrière), équipement de série, et coût de possession sur 5 ans. Chaque critère est évalue objectivement, avec des données chiffrées et des sources vérifiables.
+            Chacun de nos comparatifs suit une méthodologie rigoureuse. Nous comparons les véhicules sur une grille de critères identiques : prix et financement, autonomie (WLTP et estimée réelle), recharge (puissance maximale, temps 10-80 %, km récupéres en 10 min), performances (0-100 km/h, vitesse maximale), habitabilité (volume coffre, espace arrière), équipement de série, et coût de possession sur 5 ans. Chaque critère est évalué objectivement, avec des données chiffrées et des sources vérifiables.
           </p>
           <p>
             Nous ne désignons pas systématiquement un gagnant unique, car le meilleur véhicule dépend de votre profil et de vos priorités. Un célibataire urbain et un couple avec deux enfants n&apos;auront pas les mêmes critères déterminants. Nous identifions plutôt le profil d&apos;acheteur pour lequel chaque modèle est le plus adapté, vous permettant de vous projeter dans la comparaison.
