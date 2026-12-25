@@ -178,7 +178,7 @@ export default function PageFinancement() {
             Le contrat de LOA fixe un <strong>forfait kilométrique annuel</strong>{" "}(souvent 10 000, 15 000 ou 20 000 km/an). Chaque kilomètre excédentaire est facturé à la restitution, généralement entre 8 et 15 centimes. Sur un contrat de 4 ans, une sous-estimation de 5 000 km/an peut engendrer un surcoût de 4 000 à 12 000 euros à la restitution. Estimez soigneusement votre kilométrage réel avant de signer.
           </p>
           <p>
-            Attention également aux <strong>frais de remise en état</strong>. Lors de la restitution, le véhicule est inspecté selon une grille d&apos;usure. Les rayures dépassant 5 cm, les impacts sur le pare-brise, les sièges tachés ou déchirés, les jantes endommagées : tout écart par rapport à l&apos;usure normale est facture. Prévoyez un budget de remise en état de 500 à 1 500 euros en fin de contrat pour éviter les mauvaises surprises.
+            Attention également aux <strong>frais de remise en état</strong>. Lors de la restitution, le véhicule est inspecté selon une grille d&apos;usure. Les rayures dépassant 5 cm, les impacts sur le pare-brise, les sièges tachés ou déchirés, les jantes endommagées : tout écart par rapport à l&apos;usure normale est facturé. Prévoyez un budget de remise en état de 500 à 1 500 euros en fin de contrat pour éviter les mauvaises surprises.
           </p>
 
           <h2>LLD (Location Longue Durée) : la tranquillité d&apos;esprit maximale</h2>
