@@ -72,30 +72,30 @@ export default function AcheterIndexPage() {
           <h2>Acheter une voiture électrique en 2026 : le parcours de l&apos;acheteur</h2>
 
           <p>
-            L&apos;achat d&apos;une voiture électrique est un projet qui mérite une préparation méthodique. Si la technologie est aujourd&apos;hui mature et les modèles nombreux, les paramètres a prendre en compte différent sensiblement de ceux d&apos;un achat automobile classique. Entre le choix du modèle, les formules de financement, les aides de l&apos;État, les options de recharge et les subtilités du marché de l&apos;occasion électrique, chaque étape de votre parcours d&apos;achat mérite une attention particulière. Nos guides sont la pour vous accompagner à chaque moment de cette démarche.
+            L&apos;achat d&apos;une voiture électrique est un projet qui mérite une préparation méthodique. Si la technologie est aujourd&apos;hui mature et les modèles nombreux, les paramètres à prendre en compte différent sensiblement de ceux d&apos;un achat automobile classique. Entre le choix du modèle, les formules de financement, les aides de l&apos;État, les options de recharge et les subtilités du marché de l&apos;occasion électrique, chaque étape de votre parcours d&apos;achat mérite une attention particulière. Nos guides sont la pour vous accompagner à chaque moment de cette démarche.
           </p>
 
           <h2>État du marché en France : un moment propice pour acheter</h2>
 
           <h3>Une offre de modèles au plus haut historique</h3>
-          <p>Le marché français de la voiture électrique n&apos;a jamais été aussi riche qu&apos;en 2026. Plus de 120 modèles sont désormais disponibles à la vente, couvrant l&apos;intégralite du spectre automobile : des micro-citadines sans permis aux SUV familiaux sept places, en passant par les berlines compactes, les breaks, les monospaces électriques et même les utilitaires transformes en véhicules particuliers. Cette diversité signifie que, quel que soit votre profil, vos besoins ou votre budget, il existe un véhicule électrique fait pour vous. Les constructeurs français sont particulièrement actifs dans cette transition. Renault, avec sa gamme E-Tech comprenant la R5 et la R4, Peugeot avec les e-208, e-308 et e-3008, Citroën avec la e-C3 et la e-C4, et Dacia avec la Spring proposent des véhicules conçus pour le marché européen et adaptés aux attentes des automobilistes français. En parallèle, les constructeurs chinois (BYD, MG, Leapmotor, Xpeng) enrichissent l&apos;offre avec des véhicules souvent très compétitifs en termes de rapport qualité-prix, contribuant a une saine pression concurrentielle qui bénéficie au consommateur.</p>
+          <p>Le marché français de la voiture électrique n&apos;a jamais été aussi riche qu&apos;en 2026. Plus de 120 modèles sont désormais disponibles à la vente, couvrant l&apos;intégralite du spectre automobile : des micro-citadines sans permis aux SUV familiaux sept places, en passant par les berlines compactes, les breaks, les monospaces électriques et même les utilitaires transformés en véhicules particuliers. Cette diversité signifie que, quel que soit votre profil, vos besoins ou votre budget, il existe un véhicule électrique fait pour vous. Les constructeurs français sont particulièrement actifs dans cette transition. Renault, avec sa gamme E-Tech comprenant la R5 et la R4, Peugeot avec les e-208, e-308 et e-3008, Citroën avec la e-C3 et la e-C4, et Dacia avec la Spring proposent des véhicules conçus pour le marché européen et adaptés aux attentes des automobilistes français. En parallèle, les constructeurs chinois (BYD, MG, Leapmotor, Xpeng) enrichissent l&apos;offre avec des véhicules souvent très compétitifs en termes de rapport qualité-prix, contribuant à une saine pression concurrentielle qui bénéficie au consommateur.</p>
 
           <h3>Des prix en baissé constante</h3>
           <p>
-            L&apos;un des freins historiques a l&apos;adoption de la voiture électrique (le prix d&apos;achat élevé) s&apos;estompe progressivement. La baissé du coût des batteries (qui représentent 30 à 40 % du prix du véhicule) se répercuté sur les tarifs. Entre 2022 et 2026, le prix moyen d&apos;une voiture électrique neuve en France a diminué d&apos;environ 18 %, passant de 38 000 euros a environ 31 000 euros. Et ce prix moyen masque la réalité des modèles d&apos;entrée de gamme : plusieurs véhicules neufs sont désormais affichés sous la barre des 20 000 euros dès le prix catalogue, avant toute prime.
+            L&apos;un des freins historiques à l&apos;adoption de la voiture électrique (le prix d&apos;achat élevé) s&apos;estompe progressivement. La baissé du coût des batteries (qui représentent 30 à 40 % du prix du véhicule) se répercute sur les tarifs. Entre 2022 et 2026, le prix moyen d&apos;une voiture électrique neuve en France a diminué d&apos;environ 18 %, passant de 38 000 euros à environ 31 000 euros. Et ce prix moyen masque la réalité des modèles d&apos;entrée de gamme : plusieurs véhicules neufs sont désormais affichés sous la barre des 20 000 euros dès le prix catalogue, avant toute prime.
           </p>
           <p>
-            Cette tendance à la baissé devrait se poursuivre dans les années a venir, portée par les économies d&apos;échelle des gigafactories européennes, l&apos;adoption de chimies de batteries moins coûteuses (LFP, sodium-ion) et l&apos;intensification de la concurrence. Les analystes prévoient que la parité de prix entre véhicules électriques et thermiques sera atteinte d&apos;ici 2027-2028 pour la plupart des segments.
+            Cette tendance à la baissé devrait se poursuivre dans les années à venir, portée par les économies d&apos;échelle des gigafactories européennes, l&apos;adoption de chimies de batteries moins coûteuses (LFP, sodium-ion) et l&apos;intensification de la concurrence. Les analystes prévoient que la parité de prix entre véhicules électriques et thermiques sera atteinte d&apos;ici 2027-2028 pour la plupart des segments.
           </p>
 
-          <h2>Les questions clés a se poser avant d&apos;acheter</h2>
+          <h2>Les questions clés à se poser avant d&apos;acheter</h2>
 
           <h3>Quel est mon usage quotidien réel ?</h3>
           <p>
-            Avant de vous plonger dans les catalogues, prenez le temps d&apos;analyser vos habitudes de déplacement. Notez pendant une semaine vos distances quotidiennes, les types de trajets (urbain, périurbain, autoroute), la fréquence de vos longs trajets et le nombre de passagers habituels. Cette analyse vous évitera deux écueils courants : acheter un véhicule a trop grande autonomie (et donc plus cher) pour un usage principalement urbain, ou a l&apos;inverse choisir un modèle dont l&apos;autonomie serait insuffisante pour vos déplacements réguliers.
+            Avant de vous plonger dans les catalogues, prenez le temps d&apos;analyser vos habitudes de déplacement. Notez pendant une semaine vos distances quotidiennes, les types de trajets (urbain, périurbain, autoroute), la fréquence de vos longs trajets et le nombre de passagers habituels. Cette analyse vous évitera deux écueils courants : acheter un véhicule à trop grande autonomie (et donc plus cher) pour un usage principalement urbain, ou a l&apos;inverse choisir un modèle dont l&apos;autonomie serait insuffisante pour vos déplacements réguliers.
           </p>
           <p>
-            Les statistiques montrent que 85 % des automobilistes français parcourent moins de 80 km par jour. Pour ces usages, une voiture électrique de 250 à 300 km d&apos;autonomie WLTP est largement suffisante, avec une recharge seulement tous les deux a trois jours en utilisation normale. Si vous effectuez régulièrement des trajets de plus de 200 km en une journée, orientez-vous vers des modèles offrant 400 km et plus, avec une capacité de recharge rapide élevée (100 kW minimum).
+            Les statistiques montrent que 85 % des automobilistes français parcourent moins de 80 km par jour. Pour ces usages, une voiture électrique de 250 à 300 km d&apos;autonomie WLTP est largement suffisante, avec une recharge seulement tous les deux à trois jours en utilisation normale. Si vous effectuez régulièrement des trajets de plus de 200 km en une journée, orientez-vous vers des modèles offrant 400 km et plus, avec une capacité de recharge rapide élevée (100 kW minimum).
           </p>
 
           <h3>Ou vais-je recharger ?</h3>
@@ -103,7 +103,7 @@ export default function AcheterIndexPage() {
             La question de la recharge est déterminante dans le choix de votre véhicule. Si vous avez la possibilité d&apos;installer une borne à domicile (maison individuelle ou parking de copropriété), vous bénéficierez du confort ultime : brancher votre voiture en rentrant le soir et la retrouver chargée le matin. La recharge nocturne en heures creuses est aussi la solution la plus économique, avec un coût de 2 à 3 euros pour 100 km.
           </p>
           <p>
-            Si la recharge à domicile n&apos;est pas possible, évaluez les alternatives : borne au travail, bornes publiques de proximité, stations de supermarché (de plus en plus nombreuses et souvent gratuites ou a bas coût). Certaines habitudes de recharge s&apos;avèrent très compatibles avec le quotidien : par exemple, recharger pendant vos courses hebdomadaires sur la borne du supermarché suffit largement pour de nombreux conducteurs a faible kilométrage.
+            Si la recharge à domicile n&apos;est pas possible, évaluez les alternatives : borne au travail, bornes publiques de proximité, stations de supermarché (de plus en plus nombreuses et souvent gratuites ou à bas coût). Certaines habitudes de recharge s&apos;avèrent très compatibles avec le quotidien : par exemple, recharger pendant vos courses hebdomadaires sur la borne du supermarché suffit largement pour de nombreux conducteurs à faible kilométrage.
           </p>
 
           <h3>Neuf ou occasion : que choisir ?</h3>
@@ -111,10 +111,10 @@ export default function AcheterIndexPage() {
             Le marché de l&apos;occasion électrique s&apos;est considérablement structure depuis 2024. On trouve désormais de très bonnes affaires sur des modèles de 2 à 4 ans, avec des batteries en excellent état et des prix 30 à 50 % inférieurs au neuf. Les Renault Zoe, Peugeot e-208, Tesla Model 3, Hyundai Kona Electric et Volkswagen ID.3 constituent les meilleures opportunités sur le marché de la seconde main.
           </p>
           <p>
-            L&apos;achat d&apos;occasion nécessité toutefois quelques précautions spécifiques. La vérification de l&apos;état de santé de la batterie (SOH, State of Health) est indispensable. La plupart des constructeurs proposent un diagnostic batterie officiel, et des outils tiers comme les dongles OBD permettent également d&apos;obtenir cette information. Un SOH supérieur a 85 % après 50 000 à 80 000 km est tout a fait normal et ne doit pas vous inquiéter. En dessous de 75 %, négociez le prix en conséquence.
+            L&apos;achat d&apos;occasion nécessité toutefois quelques précautions spécifiques. La vérification de l&apos;état de santé de la batterie (SOH, State of Health) est indispensable. La plupart des constructeurs proposent un diagnostic batterie officiel, et des outils tiers comme les dongles OBD permettent également d&apos;obtenir cette information. Un SOH supérieur à 85 % après 50 000 à 80 000 km est tout a fait normal et ne doit pas vous inquiéter. En dessous de 75 %, négociez le prix en conséquence.
           </p>
           <p>
-            Attention également à la transférabilité de la garantie batterie : vérifiez qu&apos;elle est bien attachée au véhicule et non au premier propriétaire. Enfin, renseignez-vous sur la disponibilité des mises à jour logicielles pour le modèle envisage, car elles peuvent significativement améliorer les performances et l&apos;autonomie.
+            Attention également à la transférabilité de la garantie batterie : vérifiez qu&apos;elle est bien attachée au véhicule et non au premier propriétaire. Enfin, renseignez-vous sur la disponibilité des mises à jour logicielles pour le modèle envisagé, car elles peuvent significativement améliorer les performances et l&apos;autonomie.
           </p>
 
           <h2>Financement : quelle formule choisir ?</h2>
@@ -131,7 +131,7 @@ export default function AcheterIndexPage() {
 
           <h3>LOA (Location avec Option d&apos;Achat)</h3>
           <p>
-            La LOA est la formule de financement la plus populaire pour les voitures électriques en France. Elle vous permet de disposer d&apos;un véhicule contre un loyer mensuel, avec la possibilité de l&apos;acheter en fin de contrat (en payant la valeur résiduelle) ou de le rendre et d&apos;en prendre un nouveau. La prime coup de pouce CEE peut aussi s&apos;appliquer à une location d&apos;au moins deux ans. La LOA est particulièrement adaptée à la voiture électrique car elle vous protège contre le risque de dépréciation lie aux évolutions technologiques rapides des batteries.
+            La LOA est la formule de financement la plus populaire pour les voitures électriques en France. Elle vous permet de disposer d&apos;un véhicule contre un loyer mensuel, avec la possibilité de l&apos;acheter en fin de contrat (en payant la valeur résiduelle) ou de le rendre et d&apos;en prendre un nouveau. La prime coup de pouce CEE peut aussi s&apos;appliquer à une location d&apos;au moins deux ans. La LOA est particulièrement adaptée à la voiture électrique car elle vous protège contre le risque de dépréciation lié aux évolutions technologiques rapides des batteries.
           </p>
 
           <h3>LLD (Location Longue Durée)</h3>
@@ -161,7 +161,7 @@ export default function AcheterIndexPage() {
 
           <h2>L&apos;assurance d&apos;une voiture électrique</h2>
           <p>
-            L&apos;assurance automobile pour un véhicule électrique présente quelques spécificités par rapport aux véhicules thermiques. La bonne nouvelle, c&apos;est que les primes d&apos;assurance sont généralement 5 à 15 % moins élevées pour les voitures électriques. Plusieurs facteurs l&apos;expliquent : profil de conducteur statistiquement plus prudent, moindre sinistralité, encouragement des assureurs à la mobilité verte. De nombreux assureurs proposent désormais des formules dédiées aux véhicules électriques, incluant des garanties spécifiques comme la couverture de la batterie, l&apos;assistance en cas de panne sèche électrique, ou le remboursement des frais de remorquage jusqu&apos;a une borne de recharge.
+            L&apos;assurance automobile pour un véhicule électrique présente quelques spécificités par rapport aux véhicules thermiques. La bonne nouvelle, c&apos;est que les primes d&apos;assurance sont généralement 5 à 15 % moins élevées pour les voitures électriques. Plusieurs facteurs l&apos;expliquent : profil de conducteur statistiquement plus prudent, moindre sinistralité, encouragement des assureurs à la mobilité verte. De nombreux assureurs proposent désormais des formules dédiées aux véhicules électriques, incluant des garanties spécifiques comme la couverture de la batterie, l&apos;assistance en cas de panne sèche électrique, ou le remboursement des frais de remorquage jusqu&apos;à une borne de recharge.
           </p>
           <p>
             Un point d&apos;attention : assurez-vous que votre contrat couvre adéquatement la batterie, qui représente le composant le plus coûteux du véhicule. En cas de sinistre majeur endommageant la batterie, le coût de remplacement peut dépasser la valeur résiduelle du véhicule. Certains contrats en tous risques incluent automatiquement cette couverture ; d&apos;autres la proposent en option. Comparez attentivement les offres et n&apos;hésitez pas à utiliser un comparateur spécialise.
@@ -169,7 +169,7 @@ export default function AcheterIndexPage() {
 
           <h2>L&apos;achat en concession vs en ligne</h2>
           <p>
-            La vente de voitures électriques a accélére la transformation des modes de distribution automobile. Tesla a popularise la vente directe en ligne, sans concession physique traditionnelle. D&apos;autres constructeurs comme Polestar, Aiways ou Smart suivent ce modèle. Les constructeurs traditionnels adoptent quant à eux des approches hybrides, combinant configuration en ligne et livraison en concession.
+            La vente de voitures électriques a accélére la transformation des modes de distribution automobile. Tesla a popularisé la vente directe en ligne, sans concession physique traditionnelle. D&apos;autres constructeurs comme Polestar, Aiways ou Smart suivent ce modèle. Les constructeurs traditionnels adoptent quant à eux des approches hybrides, combinant configuration en ligne et livraison en concession.
           </p>
           <p>
             Quelle que soit la méthode d&apos;achat, nous vous recommandons systématiquement un essai routier avant de vous engager. La conduite électrique est une expérience unique, et les différences de comportement, de bruit, de réponse de l&apos;accélérateur et de freinage régénératif entre les modèles sont significatives. Un essai de 30 minutes dans des conditions variées (ville, route, autoroute si possible) vous en apprendra plus que des heures de lecture de fiches techniques.

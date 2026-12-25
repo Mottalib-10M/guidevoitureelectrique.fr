@@ -69,12 +69,12 @@ export default function ModèlesIndexPage() {
             Le segment des berlines électriques premium regroupe des véhicules de prestige comme la Tesla Model S, la Mercedes EQS, la BMW i5, la Porsche Taycan et la Audi e-tron GT. Ces modèles combinent des performances élevées (accélération, vitesse de pointe, tenue de route), une autonomie généreuse (500 à 770 km WLTP), une recharge rapide performante et un niveau de luxe et de technologie au sommet. Les prix débutent autour de 50 000 euros pour la Tesla Model S d&apos;occasion et dépassent 150 000 euros pour les configurations les plus haut de gamme.
           </p>
           <p>
-            Ce segment est celui ou l&apos;électrique prend le plus d&apos;avance sur le thermique en termes d&apos;expérience de conduite. Le silence de fonctionnement, le couple instantané et la douceur de la transmission créent une expérience de luxe que même les meilleures berlines thermiques ne peuvent égaler. La Mercedes EQS, avec son habitacle inspire de l&apos;aviation et son Hyperscreen, redéfinit les standards du segment. La Porsche Taycan, avec son châssis et ses performances dynamiques, prouve que sport et électrique sont parfaitement compatibles.
+            Ce segment est celui ou l&apos;électrique prend le plus d&apos;avance sur le thermique en termes d&apos;expérience de conduite. Le silence de fonctionnement, le couple instantané et la douceur de la transmission créent une expérience de luxe que même les meilleures berlines thermiques ne peuvent égaler. La Mercedes EQS, avec son habitacle inspiré de l&apos;aviation et son Hyperscreen, redéfinit les standards du segment. La Porsche Taycan, avec son châssis et ses performances dynamiques, prouve que sport et électrique sont parfaitement compatibles.
           </p>
 
           <h3>Les micro-citadines et sans permis : la mobilité ultra-urbaine</h3>
           <p>
-            A l&apos;autre extrémité du spectre, les micro-citadines et véhicules sans permis électriques répondent à un besoin de mobilité urbaine minimaliste et économique. La Citroën Ami, la Mobilize Duo, la Fiat Topolino et les quadricycles Aixam électriques offrent une alternative pratique et économique aux deux-roues et aux transports en commun pour les déplacements urbains courts. Avec des prix débutant à moins de 8 000 euros et des coûts de possession quasi négligeables, ces véhicules représentent l&apos;accès le plus démocratique à la mobilité électrique individuelle.
+            À l&apos;autre extrémité du spectre, les micro-citadines et véhicules sans permis électriques répondent à un besoin de mobilité urbaine minimaliste et économique. La Citroën Ami, la Mobilize Duo, la Fiat Topolino et les quadricycles Aixam électriques offrent une alternative pratique et économique aux deux-roues et aux transports en commun pour les déplacements urbains courts. Avec des prix débutant à moins de 8 000 euros et des coûts de possession quasi négligeables, ces véhicules représentent l&apos;accès le plus démocratique à la mobilité électrique individuelle.
           </p>
 
           <h2>Comment lire une fiche technique de voiture électrique</h2>
@@ -86,7 +86,7 @@ export default function ModèlesIndexPage() {
 
           <h3>La puissance du moteur : kW et chevaux</h3>
           <p>
-            La puissance d&apos;un moteur électrique est exprimée en kilowatts (kW), convertible en chevaux (1 kW = 1,36 ch). Les véhicules électriques proposent généralement une puissance comprise entre 44 kW (60 ch) pour les modèles d&apos;entrée de gamme et plus de 500 kW (680 ch) pour les sportives haut de gamme. Mais la puissance pure est moins déterminante pour la sensation de conduite que dans un véhicule thermique. Ce qui fait la différence, c&apos;est le couple, disponible instantanément des le démarrage, qui offre des accélérations vives même avec des puissances modestes.
+            La puissance d&apos;un moteur électrique est exprimée en kilowatts (kW), convertible en chevaux (1 kW = 1,36 ch). Les véhicules électriques proposent généralement une puissance comprise entre 44 kW (60 ch) pour les modèles d&apos;entrée de gamme et plus de 500 kW (680 ch) pour les sportives haut de gamme. Mais la puissance pure est moins déterminante pour la sensation de conduite que dans un véhicule thermique. Ce qui fait la différence, c&apos;est le couple, disponible instantanément dès le démarrage, qui offre des accélérations vives même avec des puissances modestes.
           </p>
 
           <h3>Les types de motorisation : traction, propulsion et intégrale</h3>
@@ -106,17 +106,17 @@ export default function ModèlesIndexPage() {
 
           <h3>La montée en gamme des modèles accessibles</h3>
           <p>
-            L&apos;une des tendances les plus marquantes de 2026 est l&apos;amélioration significative des modèles d&apos;entrée et de milieu de gamme. Les citadines électriques offrent désormais des niveaux d&apos;équipement, d&apos;autonomie et de finition qui auraient été considéres comme premium il y a seulement deux ou trois ans. Cette montée en gamme est rendue possible par la baisse des coûts des composants (batteries, électronique de puissance, systèmes d&apos;info-divertissement) et par l&apos;intensification de la concurrence qui pousse chaque constructeur a en offrir davantage.
+            L&apos;une des tendances les plus marquantes de 2026 est l&apos;amélioration significative des modèles d&apos;entrée et de milieu de gamme. Les citadines électriques offrent désormais des niveaux d&apos;équipement, d&apos;autonomie et de finition qui auraient été considéres comme premium il y a seulement deux ou trois ans. Cette montée en gamme est rendue possible par la baisse des coûts des composants (batteries, électronique de puissance, systèmes d&apos;info-divertissement) et par l&apos;intensification de la concurrence qui pousse chaque constructeur à en offrir davantage.
           </p>
 
           <h3>L&apos;électrification des segments manquants</h3>
           <p>
-            Quelques segments restaient jusqu&apos;ici peu couverts par l&apos;offre électrique : les breaks, les monospaces, les sportives accessibles et les utilitaires derives VP. En 2026, ces lacunes se comblent progressivement. Les breaks électriques (Peugeot e-308 SW, Volkswagen ID.7 Tourer) apportent enfin une alternative aux familles qui privilégient le format berline allongée. Les sportives électriques accessibles (MG Cyberster, Alpine A290) réconcilie plaisir de conduite et mobilité propre.
+            Quelques segments restaient jusqu&apos;ici peu couverts par l&apos;offre électrique : les breaks, les monospaces, les sportives accessibles et les utilitaires dérivés VP. En 2026, ces lacunes se comblent progressivement. Les breaks électriques (Peugeot e-308 SW, Volkswagen ID.7 Tourer) apportent enfin une alternative aux familles qui privilégient le format berline allongée. Les sportives électriques accessibles (MG Cyberster, Alpine A290) réconcilie plaisir de conduite et mobilité propre.
           </p>
 
           <h3>Les mises à jour mi-vie et les nouvelles générations</h3>
           <p>
-            Plusieurs modèles populaires reçoivent des mises à jour significatives en 2026 : nouvelle Tesla Model Y avec intérieur renove, Volkswagen ID.3 restylisee avec interface améliorée, Hyundai Ioniq 5 de deuxième génération avec autonomie accrue. Ces mises à jour portent généralement sur trois axes : amélioration de l&apos;autonomie (grâce à des batteries plus denses ou une meilleure efficience), modernisation du système d&apos;info-divertissement, et ajout de fonctionnalités de confort et d&apos;aide à la conduite.
+            Plusieurs modèles populaires reçoivent des mises à jour significatives en 2026 : nouvelle Tesla Model Y avec intérieur rénové, Volkswagen ID.3 restylisee avec interface améliorée, Hyundai Ioniq 5 de deuxième génération avec autonomie accrue. Ces mises à jour portent généralement sur trois axes : amélioration de l&apos;autonomie (grâce à des batteries plus denses ou une meilleure efficience), modernisation du système d&apos;info-divertissement, et ajout de fonctionnalités de confort et d&apos;aide à la conduite.
           </p>
 
           <h2>Comment utiliser nos fiches modèles</h2>
@@ -128,7 +128,7 @@ export default function ModèlesIndexPage() {
             <li><strong>Les informations de recharge :</strong> puissance maximale AC et DC, temps de charge 10-80 %, km récupéres en 10 minutes de charge rapide, type de connecteur.</li>
             <li><strong>Le prix et les aides :</strong> prix catalogue, éligibilité à la prime coup de pouce CEE, estimation des loyers LOA/LLD.</li>
             <li><strong>Le calculateur de financement intégre :</strong> simulez votre financement (comptant, crédit, LOA, LLD) directement sur la fiche du modèle qui vous intéresse.</li>
-            <li><strong>Notre analyse :</strong> points forts, points faibles, profil d&apos;acheteur recommande et verdict.</li>
+            <li><strong>Notre analyse :</strong> points forts, points faibles, profil d&apos;acheteur recommandé et verdict.</li>
           </ul>
           <p>
             Parcourez nos fiches, comparez les modèles qui vous intéressent et utilisez nos outils de financement pour concrétiser votre projet. Le véhicule électrique qui vous correspond est probablement parmi ceux que nous avons références. Et si vous hésitez entre deux modèles, nos comparatifs détaillés sont la pour vous aider à trancher.

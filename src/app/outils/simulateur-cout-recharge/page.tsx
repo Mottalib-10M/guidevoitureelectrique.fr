@@ -796,7 +796,7 @@ export default function SimulateurCoutRecharge() {
               <li><strong>Jours Rouges (22 jours/an) :</strong> environ 0,76 euro/kWh en heures pleines, très cher, à éviter absolument pour la recharge</li>
             </ul>
             <p>
-              En évitant de recharger les jours rouges en heures pleines (ce qui est tout a fait faisable avec un minimum d&apos;organisation et les alertes Tempo disponibles via l&apos;application EDF ou les notifications de votre wallbox), le coût moyen peut descendre a environ <strong>0,16 euro/kWh</strong>. Sur notre exemple : (15 000 / 100) x 15 x 0,16 = <strong>360 euros par an</strong>, soit seulement 30 euros par mois. C&apos;est <strong>cinq fois moins cher que l&apos;essence</strong>.
+              En évitant de recharger les jours rouges en heures pleines (ce qui est tout a fait faisable avec un minimum d&apos;organisation et les alertes Tempo disponibles via l&apos;application EDF ou les notifications de votre wallbox), le coût moyen peut descendre à environ <strong>0,16 euro/kWh</strong>. Sur notre exemple : (15 000 / 100) x 15 x 0,16 = <strong>360 euros par an</strong>, soit seulement 30 euros par mois. C&apos;est <strong>cinq fois moins cher que l&apos;essence</strong>.
             </p>
 
             <h3>Offres fournisseurs alternatifs</h3>
@@ -811,7 +811,7 @@ export default function SimulateurCoutRecharge() {
 
             <h2>Le coût de la wallbox : un investissement vite amorti</h2>
             <p>
-              Pour recharger à domicile dans les meilleures conditions, l&apos;installation d&apos;une wallbox (borne de recharge domestique) est fortement recommandée. Contrairement à la prise domestique standard (qui limite la charge a 2,3 kW et peut présenter des risques de surchauffe), la wallbox délivre entre 7 et 22 kW en toute sécurité.
+              Pour recharger à domicile dans les meilleures conditions, l&apos;installation d&apos;une wallbox (borne de recharge domestique) est fortement recommandée. Contrairement à la prise domestique standard (qui limite la charge à 2,3 kW et peut présenter des risques de surchauffe), la wallbox délivre entre 7 et 22 kW en toute sécurité.
             </p>
             <p>
               Le coût d&apos;une wallbox installée varie entre <strong>1 200 et 2 500 euros</strong> selon le modèle, la puissance et la complexité de l&apos;installation. Le crédit d&apos;impôt borne ({Math.round(CREDIT_IMPOT_BORNE.taux * 100)} %, au plus {eur(CREDIT_IMPOT_BORNE.plafond)}) ne concerne plus que les dépenses payées jusqu&apos;au {CREDIT_IMPOT_BORNE.finDepenses} ; pour des travaux payés en 2026, reste le taux de TVA réduit à 5,5 % si votre logement à plus de 2 ans.
@@ -842,7 +842,7 @@ export default function SimulateurCoutRecharge() {
             <ul>
               <li><strong>Ionity :</strong> 0,39 euro/kWh avec un abonnement Ionity Passport (12,99 euros/mois), 0,79 euro/kWh sans abonnement</li>
               <li><strong>TotalEnergies :</strong> 0,40 à 0,55 euro/kWh selon la puissance et l&apos;abonnement</li>
-              <li><strong>Fastned :</strong> 0,59 euro/kWh (tarif standard), 0,45 euro/kWh (avec Gold Member a 12,99 euros/mois)</li>
+              <li><strong>Fastned :</strong> 0,59 euro/kWh (tarif standard), 0,45 euro/kWh (avec Gold Member à 12,99 euros/mois)</li>
               <li><strong>Tesla Superchargers :</strong> 0,36 à 0,44 euro/kWh pour les Tesla, 0,48 à 0,55 euro/kWh pour les autres marques</li>
               <li><strong>Réseaux autoroute (Engie, VINCI) :</strong> 0,45 à 0,65 euro/kWh, souvent les plus chers</li>
             </ul>
@@ -927,7 +927,7 @@ export default function SimulateurCoutRecharge() {
 
             <h2>Le cas particulier des copropriétés</h2>
             <p>
-              Si vous habitez en appartement avec un parking en copropriété, la situation est différente mais pas insurmontable. Le <strong>droit à la prise</strong>, inscrit dans la loi depuis 2014, vous permet d&apos;installer une borne de recharge individuelle dans votre place de parking, a vos frais, même si la copropriété s&apos;y oppose. La procédure est simplifiée : vous notifiez le syndic par lettre recommandée, et il dispose de 6 mois pour s&apos;opposer (uniquement pour des motifs techniques légitimes).
+              Si vous habitez en appartement avec un parking en copropriété, la situation est différente mais pas insurmontable. Le <strong>droit à la prise</strong>, inscrit dans la loi depuis 2014, vous permet d&apos;installer une borne de recharge individuelle dans votre place de parking, à vos frais, même si la copropriété s&apos;y oppose. La procédure est simplifiée : vous notifiez le syndic par lettre recommandée, et il dispose de 6 mois pour s&apos;opposer (uniquement pour des motifs techniques légitimes).
             </p>
             <p>
               Le coût d&apos;installation en copropriété est généralement plus élevé qu&apos;en maison individuelle (2 000 à 4 000 euros) en raison du tirage de câble et de la mise en place d&apos;un compteur dédié. Pour des travaux payés en 2026, les aides sont la prime Advenir (50 % du coût, plafonnée à {eur(ADVENIR.plafondIndividuel)} HT pour une solution individuelle), la TVA à 5,5 % dans un logement de plus de 2 ans, et parfois des aides locales ; le crédit d&apos;impôt borne a pris fin pour les dépenses payées après le {CREDIT_IMPOT_BORNE.finDepenses}.
@@ -943,7 +943,7 @@ export default function SimulateurCoutRecharge() {
 
             <h2>Recharge au travail : un avantage non négligeable</h2>
             <p>
-              De plus en plus d&apos;employeurs installent des bornes de recharge sur leur parking d&apos;entreprise. C&apos;est un avantage considérable : la recharge au travail est généralement gratuite ou a un tarif très réduit (l&apos;employeur bénéficie de tarifs pro sur l&apos;électricité), et elle se fait pendant vos heures de travail, sans immobilisation supplémentaire du véhicule.
+              De plus en plus d&apos;employeurs installent des bornes de recharge sur leur parking d&apos;entreprise. C&apos;est un avantage considérable : la recharge au travail est généralement gratuite ou à un tarif très réduit (l&apos;employeur bénéficie de tarifs pro sur l&apos;électricité), et elle se fait pendant vos heures de travail, sans immobilisation supplémentaire du véhicule.
             </p>
             <p>
               Fiscalement, la prise en charge de la recharge par l&apos;employeur constitue un avantage en nature exonéré d&apos;impôt sur le revenu et de cotisations sociales jusqu&apos;au 31 décembre 2027. Pour l&apos;employeur, les bornes de recharge bénéficient d&apos;un amortissement accéléré et contribuent à ses objectifs RSE. Depuis 2025, les entreprises de plus de 20 salariés disposant de parkings de plus de 20 places sont tenues de pré-equiper au moins 5 % des places en vue de l&apos;installation de bornes.

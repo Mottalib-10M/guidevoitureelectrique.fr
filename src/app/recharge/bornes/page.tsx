@@ -84,7 +84,7 @@ export default function BornesIndexPage() {
           </p>
 
           <h2>L&apos;état du réseau de recharge public français</h2>
-          <p>Le déploiement des bornes de recharge en France a connu une accélération spectaculaire depuis 2022. En trois ans, le nombre de points de charge publics a triple. Cette croissance est portée par plusieurs facteurs : les obligations réglementaires pour les parkings publics et les immeubles neufs, les subventions du programme ADVENIR, les investissements massifs des opérateurs prives, et la demande croissante liée à l&apos;augmentation du parc de véhicules électriques (plus de 2 millions de véhicules électriques et hybrides rechargeables en circulation en France en 2026). La répartition géographique n&apos;est cependant pas uniforme. L&apos;Île-de-France, la région Auvergne-Rhone-Alpes et l&apos;Occitanie concentrent le plus grand nombre de bornes. Les zones rurales et certaines régions comme le Centre-Val de Loire ou la Bourgogne-Franche-Comte sont encore sous-equipees, bien que la situation s&apos;améliore rapidement grâce aux programmes de déploiement portes par les syndicats d&apos;énergie locaux.</p>
+          <p>Le déploiement des bornes de recharge en France a connu une accélération spectaculaire depuis 2022. En trois ans, le nombre de points de charge publics a triplé. Cette croissance est portée par plusieurs facteurs : les obligations réglementaires pour les parkings publics et les immeubles neufs, les subventions du programme ADVENIR, les investissements massifs des opérateurs privés, et la demande croissante liée à l&apos;augmentation du parc de véhicules électriques (plus de 2 millions de véhicules électriques et hybrides rechargeables en circulation en France en 2026). La répartition géographique n&apos;est cependant pas uniforme. L&apos;Île-de-France, la région Auvergne-Rhône-Alpes et l&apos;Occitanie concentrent le plus grand nombre de bornes. Les zones rurales et certaines régions comme le Centre-Val de Loire ou la Bourgogne-Franche-Comté sont encore sous-équipées, bien que la situation s&apos;améliore rapidement grâce aux programmes de déploiement portes par les syndicats d&apos;énergie locaux.</p>
 
           <h3>Les différents types de bornes</h3>
           <p>
@@ -93,8 +93,8 @@ export default function BornesIndexPage() {
           <ul>
             <li><strong>Bornes AC lentes (3,7 à 7,4 kW) :</strong> Ce sont les bornes les plus basiques, souvent installées sur la voirie en ville ou dans les petits parkings publics. Elles délivrent du courant alternatif monophasé et rechargent complètement un véhicule en 6 à 12 heures. Adaptées au stationnement de longue durée (nuit, journée de travail).</li>
             <li><strong>Bornes AC accélérées (11 à 22 kW) :</strong> Plus puissantes, elles utilisent le courant triphasé et permettent une recharge complète en 2 à 5 heures. On les trouve dans les parkings de supermarchés, les centres commerciaux, les parkings relais et les zones d&apos;activité. C&apos;est le type de borne le plus répandu en France.</li>
-            <li><strong>Bornes DC rapides (50 kW) :</strong> Elles délivrent du courant continu directement dans la batterie, contournant le chargeur embarque du véhicule. Une recharge de 20 à 80 % prend environ 40 à 60 minutes. On les trouve principalement en périphérie des villes et dans les stations-service.</li>
-            <li><strong>Bornes DC ultra-rapides (150 à 350 kW) :</strong> Les bornes haut de gamme, essentiellement présentes sur les aires d&apos;autoroute et les hubs de recharge. Elles permettent de récupérer 200 km d&apos;autonomie en 15 à 20 minutes. Tous les véhicules ne peuvent pas profiter de la puissance maximale : cela dépend du chargeur embarque DC du véhicule.</li>
+            <li><strong>Bornes DC rapides (50 kW) :</strong> Elles délivrent du courant continu directement dans la batterie, contournant le chargeur embarqué du véhicule. Une recharge de 20 à 80 % prend environ 40 à 60 minutes. On les trouve principalement en périphérie des villes et dans les stations-service.</li>
+            <li><strong>Bornes DC ultra-rapides (150 à 350 kW) :</strong> Les bornes haut de gamme, essentiellement présentes sur les aires d&apos;autoroute et les hubs de recharge. Elles permettent de récupérer 200 km d&apos;autonomie en 15 à 20 minutes. Tous les véhicules ne peuvent pas profiter de la puissance maximale : cela dépend du chargeur embarqué DC du véhicule.</li>
           </ul>
 
           <h3>Les connecteurs : CCS, Type 2 et CHAdeMO</h3>
@@ -107,22 +107,22 @@ export default function BornesIndexPage() {
             <li><strong>CHAdeMO :</strong> Un ancien standard japonais en voie de disparition en Europe. Seuls les Nissan Leaf et quelques anciens modèles l&apos;utilisent encore. Les nouvelles bornes ne l&apos;intègrent plus systématiquement.</li>
           </ul>
           <p>
-            En pratique, si votre véhicule est équipé d&apos;une prise CCS Combo 2 (ce qui est le cas de tous les modèles vendus depuis 2020), vous pouvez vous connecter a n&apos;importe quelle borne publique en France. La question de la compatibilité des connecteurs est quasiment résolue.
+            En pratique, si votre véhicule est équipé d&apos;une prise CCS Combo 2 (ce qui est le cas de tous les modèles vendus depuis 2020), vous pouvez vous connecter à n&apos;importe quelle borne publique en France. La question de la compatibilité des connecteurs est quasiment résolue.
           </p>
 
           <h2>Les principaux opérateurs de recharge en France</h2>
           <p>
-            Le marche de la recharge publique en France est anime par une multitude d&apos;opérateurs, des grands groupes énergétiques aux start-ups spécialisées. Voici les principaux acteurs a connaître :
+            Le marché de la recharge publique en France est animé par une multitude d&apos;opérateurs, des grands groupes énergétiques aux start-ups spécialisées. Voici les principaux acteurs à connaître :
           </p>
 
           <h3>TotalEnergies</h3>
           <p>
-            Le géant pétrolier français s&apos;est massivement positionne sur la recharge électrique, déployant son réseau <strong>TotalEnergies Charge</strong>{" "}sur les stations-service du groupe ainsi que dans des hubs de recharge dédiés. TotalEnergies opère plus de 30 000 points de charge en France et vise 150 000 en Europe d&apos;ici 2030. Les bornes rapides TotalEnergies (50 à 300 kW) sont présentes sur de nombreuses aires d&apos;autoroute. Tarifs : 0,40 à 0,55 euros/kWh selon la puissance, avec des réductions pour les détenteurs de la carte Total Recharge.
+            Le géant pétrolier français s&apos;est massivement positionné sur la recharge électrique, déployant son réseau <strong>TotalEnergies Charge</strong>{" "}sur les stations-service du groupe ainsi que dans des hubs de recharge dédiés. TotalEnergies opère plus de 30 000 points de charge en France et vise 150 000 en Europe d&apos;ici 2030. Les bornes rapides TotalEnergies (50 à 300 kW) sont présentes sur de nombreuses aires d&apos;autoroute. Tarifs : 0,40 à 0,55 euros/kWh selon la puissance, avec des réductions pour les détenteurs de la carte Total Recharge.
           </p>
 
           <h3>Ionity</h3>
           <p>
-            Consortium européen fonde par BMW, Ford, Hyundai, Mercedes et Volkswagen, <strong>Ionity</strong>{" "}opère un réseau de bornes ultra-rapides (350 kW) sur les autoroutes européennes. En France, Ionity compte environ 100 stations réparties sur les grands axes. Les bornes Ionity offrent une puissance maximale de 350 kW, permettant aux véhicules compatibles (Porsche Taycan, Hyundai Ioniq 5, Kia EV6) de recharger à une vitesse exceptionnelle. Tarifs : 0,39 euros/kWh avec l&apos;abonnement Ionity Passport (12,99 euros/mois), 0,79 euros/kWh sans abonnement.
+            Consortium européen fondé par BMW, Ford, Hyundai, Mercedes et Volkswagen, <strong>Ionity</strong>{" "}opère un réseau de bornes ultra-rapides (350 kW) sur les autoroutes européennes. En France, Ionity compte environ 100 stations réparties sur les grands axes. Les bornes Ionity offrent une puissance maximale de 350 kW, permettant aux véhicules compatibles (Porsche Taycan, Hyundai Ioniq 5, Kia EV6) de recharger à une vitesse exceptionnelle. Tarifs : 0,39 euros/kWh avec l&apos;abonnement Ionity Passport (12,99 euros/mois), 0,79 euros/kWh sans abonnement.
           </p>
 
           <h3>Tesla Superchargers</h3>
@@ -132,7 +132,7 @@ export default function BornesIndexPage() {
 
           <h3>Fastned</h3>
           <p>
-            Opérateur néerlandais en croissance rapide, <strong>Fastned</strong>{" "}déploie des stations de recharge rapide reconnaissables à leur toiture jaune avec panneaux solaires. Les stations Fastned, situées le long des autoroutes et en périphérie des villes, offrent des bornes de 150 à 300 kW. Tarifs : 0,59 euros/kWh (standard), 0,45 euros/kWh (abonnement Gold Member a 12,99 euros/mois). Fastned se distingue par la fiabilité de ses bornes (taux de disponibilité supérieur a 98 %) et ses stations toujours éclairées et sécurisées.
+            Opérateur néerlandais en croissance rapide, <strong>Fastned</strong>{" "}déploie des stations de recharge rapide reconnaissables à leur toiture jaune avec panneaux solaires. Les stations Fastned, situées le long des autoroutes et en périphérie des villes, offrent des bornes de 150 à 300 kW. Tarifs : 0,59 euros/kWh (standard), 0,45 euros/kWh (abonnement Gold Member à 12,99 euros/mois). Fastned se distingue par la fiabilité de ses bornes (taux de disponibilité supérieur à 98 %) et ses stations toujours éclairées et sécurisées.
           </p>
 
           <h3>Réseaux publics locaux</h3>
@@ -152,8 +152,8 @@ export default function BornesIndexPage() {
           <ul>
             <li><strong>Chargemap :</strong> L&apos;application française de référence, créée en 2011. Base de données collaborative de plus de 700 000 bornes en Europe, avec des avis d&apos;utilisateurs, des photos, et la disponibilité en temps réel pour de nombreux réseaux. Le badge Chargemap Pass donne accès à la majorité des réseaux en France et en Europe.</li>
             <li><strong>ABRP (A Better Route Planner) :</strong> L&apos;application de planification d&apos;itinéraire la plus performante pour les véhicules électriques. Elle calcule automatiquement les arrêts de recharge nécessaires pour un trajet donne, en tenant compte de la consommation réelle du véhicule, de la météo, du relief et des tarifs. Indispensable pour les longs trajets.</li>
-            <li><strong>Application constructeur :</strong> Tesla, Renault, Peugeot, BMW et la plupart des constructeurs intègrent un planificateur de trajet avec bornes de recharge dans leur système de navigation embarque. Ces systèmes prechauffent automatiquement la batterie avant l&apos;arrivée à la borne pour optimiser la vitesse de charge.</li>
-            <li><strong>Google Maps et Apple Plans :</strong> Les deux navigateurs les plus utilises intègrent désormais les bornes de recharge avec des filtres par puissance et par réseau. La disponibilité en temps réel est encore inégalé mais s&apos;améliore continuellement.</li>
+            <li><strong>Application constructeur :</strong> Tesla, Renault, Peugeot, BMW et la plupart des constructeurs intègrent un planificateur de trajet avec bornes de recharge dans leur système de navigation embarqué. Ces systèmes préchauffent automatiquement la batterie avant l&apos;arrivée à la borne pour optimiser la vitesse de charge.</li>
+            <li><strong>Google Maps et Apple Plans :</strong> Les deux navigateurs les plus utilisés intègrent désormais les bornes de recharge avec des filtres par puissance et par réseau. La disponibilité en temps réel est encore inégalé mais s&apos;améliore continuellement.</li>
             <li><strong>PlugShare :</strong> Application internationale avec une communauté active. Particulièrement utile pour les voyages a l&apos;étranger.</li>
           </ul>
 
@@ -164,18 +164,18 @@ export default function BornesIndexPage() {
 
           <h3>Le paiement par badge (RFID)</h3>
           <p>
-            La méthode la plus répandue et la plus pratique. Vous obtenez un badge physique (carte ou porte-cles) associe a un compte client, et vous le présentez sur le lecteur de la borne pour démarrer la recharge. La facturation est automatique et la facture est envoyée par email. Les principaux badges multi-reseaux :
+            La méthode la plus répandue et la plus pratique. Vous obtenez un badge physique (carte ou porte-clés) associe à un compte client, et vous le présentez sur le lecteur de la borne pour démarrer la recharge. La facturation est automatique et la facture est envoyée par email. Les principaux badges multi-réseaux :
           </p>
           <ul>
-            <li><strong>Chargemap Pass :</strong> Accès a plus de 600 000 bornes en Europe. Pas d&apos;abonnement, badge a 19,90 euros (achat unique). Tarification transparente affichée dans l&apos;application avant la recharge. C&apos;est le badge le plus polyvalent en France.</li>
-            <li><strong>Shell Recharge :</strong> Accès a un large réseau, facturation mensuelle. Intégration avec la carte Shell pour centraliser les dépenses énergétiques (carburant + électricité).</li>
-            <li><strong>Electroverse (Octopus Energy) :</strong> Tarifs souvent inférieurs à la moyenne grâce au modèle économique d&apos;Octopus. Facturation mensuelle avec un releve détaillé.</li>
+            <li><strong>Chargemap Pass :</strong> Accès à plus de 600 000 bornes en Europe. Pas d&apos;abonnement, badge à 19,90 euros (achat unique). Tarification transparente affichée dans l&apos;application avant la recharge. C&apos;est le badge le plus polyvalent en France.</li>
+            <li><strong>Shell Recharge :</strong> Accès à un large réseau, facturation mensuelle. Intégration avec la carte Shell pour centraliser les dépenses énergétiques (carburant + électricité).</li>
+            <li><strong>Electroverse (Octopus Energy) :</strong> Tarifs souvent inférieurs à la moyenne grâce au modèle économique d&apos;Octopus. Facturation mensuelle avec un relevé détaillé.</li>
             <li><strong>Badge constructeur :</strong> Mercedes me Charge, BMW Charging, Kia Charge, Hyundai Bluelink... Chaque constructeur propose son badge avec des tarifs négociés sur certains réseaux.</li>
           </ul>
 
           <h3>Le paiement par carte bancaire</h3>
           <p>
-            Depuis le 13 avril 2024, la réglementation européenne impose a toutes les bornes de recharge rapide (plus de 50 kW) nouvellement installées de proposer un <strong>terminal de paiement par carte bancaire</strong>{" "}(TPE). Cette obligation sera étendue a toutes les bornes rapides existantes d&apos;ici 2027. Le paiement par carte bancaire est généralement plus cher que le paiement par badge (le tarif ad hoc sans abonnement est majore), mais il offre l&apos;avantage de ne nécessiter aucune inscription préalable.
+            Depuis le 13 avril 2024, la réglementation européenne impose à toutes les bornes de recharge rapide (plus de 50 kW) nouvellement installées de proposer un <strong>terminal de paiement par carte bancaire</strong>{" "}(TPE). Cette obligation sera étendue à toutes les bornes rapides existantes d&apos;ici 2027. Le paiement par carte bancaire est généralement plus cher que le paiement par badge (le tarif ad hoc sans abonnement est majoré), mais il offre l&apos;avantage de ne nécessiter aucune inscription préalable.
           </p>
 
           <h3>Le paiement par application mobile</h3>
@@ -200,8 +200,8 @@ export default function BornesIndexPage() {
             Avec l&apos;augmentation du nombre de véhicules électriques, l&apos;accès aux bornes publiques peut parfois être tendu, surtout sur les aires d&apos;autoroute pendant les périodes de vacances. Quelques règles de savoir-vivre s&apos;imposent :
           </p>
           <ul>
-            <li><strong>Ne chargez que si vous en avez besoin :</strong> Ne monopolisez pas une borne rapide si votre batterie est a 80 % et que vous pouvez atteindre votre destination ou une borne plus loin.</li>
-            <li><strong>Libérez la borne des que la charge est terminée :</strong> La charge de 80 à 100 % est beaucoup plus lente que de 10 à 80 %. Déplacez votre véhicule des que vous atteignez 80 %, surtout si d&apos;autres conducteurs attendent.</li>
+            <li><strong>Ne chargez que si vous en avez besoin :</strong> Ne monopolisez pas une borne rapide si votre batterie est à 80 % et que vous pouvez atteindre votre destination ou une borne plus loin.</li>
+            <li><strong>Libérez la borne dès que la charge est terminée :</strong> La charge de 80 à 100 % est beaucoup plus lente que de 10 à 80 %. Déplacez votre véhicule dès que vous atteignez 80 %, surtout si d&apos;autres conducteurs attendent.</li>
             <li><strong>Ne stationnez jamais sur un emplacement de recharge sans brancher votre véhicule :</strong> C&apos;est interdit par le Code de la route depuis 2023 et passible d&apos;une amende de 135 euros.</li>
             <li><strong>Rangez le câble correctement après utilisation :</strong> Rebranchez le câble sur son support et ne le laissez pas traîner au sol.</li>
             <li><strong>Signalez les bornes en panne :</strong> Utilisez l&apos;application de l&apos;opérateur ou Chargemap pour signaler un dysfonctionnement. Cela aide la communauté et accélère les réparations.</li>
@@ -210,31 +210,31 @@ export default function BornesIndexPage() {
 
           <h2>Les longs trajets en électrique : comment planifier</h2>
           <p>
-            Voyager sur de longues distances en voiture électrique en 2026 est devenu parfaitement viable, a condition de planifier un minimum. Voici la méthode recommandée :
+            Voyager sur de longues distances en voiture électrique en 2026 est devenu parfaitement viable, à condition de planifier un minimum. Voici la méthode recommandée :
           </p>
           <ul>
             <li><strong>Avant le départ :</strong> Utilisez ABRP ou le planificateur de votre véhicule pour calculer l&apos;itinéraire avec les arrêts de recharge. Prévoyez une marge de sécurité de 10 à 15 % sur l&apos;autonomie annoncée.</li>
-            <li><strong>Pendant le trajet :</strong> Arrêtez-vous pour recharger lorsque la batterie descend a 10-15 %. Chargez jusqu&apos;a 80 % maximum (au-delà, la vitesse de charge chute significativement). Profitez de la pause pour vous restaurer ou vous dégourdir les jambes.</li>
-            <li><strong>En cas de borne occupée ou en panne :</strong> Ayez toujours une station alternative a proximité. Les applications affichent la disponibilité en temps réel pour les principaux réseaux.</li>
+            <li><strong>Pendant le trajet :</strong> Arrêtez-vous pour recharger lorsque la batterie descend à 10-15 %. Chargez jusqu&apos;à 80 % maximum (au-delà, la vitesse de charge chute significativement). Profitez de la pause pour vous restaurer ou vous dégourdir les jambes.</li>
+            <li><strong>En cas de borne occupée ou en panne :</strong> Ayez toujours une station alternative à proximité. Les applications affichent la disponibilité en temps réel pour les principaux réseaux.</li>
             <li><strong>Les jours de grand départ :</strong> Partez tôt le matin, quand les aires de recharge sont moins fréquentées. Évitez les samedis de juillet et août sur l&apos;axe Paris-Lyon-Marseille, ou l&apos;attente aux bornes peut dépasser 30 minutes.</li>
           </ul>
           <p>
-            En pratique, un trajet Paris-Lyon (460 km) nécessite un seul arrêt de recharge de 25 à 35 minutes pour la plupart des véhicules électriques modernes. Un trajet Paris-Marseille (780 km) nécessite deux arrêts. Le temps total est donc allonge de 50 à 70 minutes par rapport à un véhicule thermique, ce qui reste tout a fait acceptable pour la majorité des conducteurs.
+            En pratique, un trajet Paris-Lyon (460 km) nécessite un seul arrêt de recharge de 25 à 35 minutes pour la plupart des véhicules électriques modernes. Un trajet Paris-Marseille (780 km) nécessite deux arrêts. Le temps total est donc allongé de 50 à 70 minutes par rapport à un véhicule thermique, ce qui reste tout a fait acceptable pour la majorité des conducteurs.
           </p>
 
           <h2>Les projets de déploiement futurs</h2>
           <p>
-            Le déploiement des bornes de recharge va s&apos;intensifier dans les années a venir, porte par plusieurs dynamiques :
+            Le déploiement des bornes de recharge va s&apos;intensifier dans les années à venir, porte par plusieurs dynamiques :
           </p>
           <ul>
-            <li><strong>Obligation d&apos;équipement des parkings :</strong> La loi LOM impose que tous les parkings de plus de 20 places (centres commerciaux, immeubles de bureaux, ensembles résidentiels) soient pré-équipes pour la recharge. Les nouveaux parkings doivent intégrer des bornes opérationnelles des la livraison.</li>
+            <li><strong>Obligation d&apos;équipement des parkings :</strong> La loi LOM impose que tous les parkings de plus de 20 places (centres commerciaux, immeubles de bureaux, ensembles résidentiels) soient pré-équipes pour la recharge. Les nouveaux parkings doivent intégrer des bornes opérationnelles dès la livraison.</li>
             <li><strong>Déploiement autoroute accélère :</strong> Le plan gouvernemental prévoit une borne rapide tous les 50 km sur les autoroutes et nationales d&apos;ici 2028. Les sociétés d&apos;autoroute (VINCI, Sanef, APRR) investissent massivement pour équiper toutes leurs aires de service.</li>
             <li><strong>Recharge en voirie urbaine :</strong> Les villes déploient des bornes intégrées au mobilier urbain (lampadaires, bornes de trottoir) pour les résidents n&apos;ayant pas de garage. Paris vise 10 000 bornes en voirie d&apos;ici 2030, Lyon 5 000, Marseille 3 000.</li>
             <li><strong>Hubs de recharge :</strong> Un nouveau concept emerge : les stations de recharge dédiées, équivalents électriques des stations-service, avec 10 à 50 bornes rapides, un espace d&apos;attente confortable, un café, et parfois des services additionnels (lavage, coworking). Electra, Bump, Power Dot et les grands pétroliers investissent dans ce format.</li>
             <li><strong>Recharge bidirectionnelle (V2G) :</strong> La prochaine révolution. Les véhicules électriques pourront restituer de l&apos;électricité au réseau pendant les pointes de consommation, et se recharger à moindre coût pendant les périodes creuses. Les premiers pilotes V2G sont en cours en France avec EDF et Enedis.</li>
           </ul>
           <p>
-            L&apos;objectif national est d&apos;atteindre <strong>400 000 points de charge publics d&apos;ici 2030</strong>, soit un triplement du parc actuel. Combine à la généralisation de la recharge à domicile et au travail, ce déploiement devrait définitivement lever l&apos;obstacle de l&apos;autonomie et de l&apos;angoisse de la panne sèche électrique.
+            L&apos;objectif national est d&apos;atteindre <strong>400 000 points de charge publics d&apos;ici 2030</strong>, soit un triplement du parc actuel. Combiné à la généralisation de la recharge à domicile et au travail, ce déploiement devrait définitivement lever l&apos;obstacle de l&apos;autonomie et de l&apos;angoisse de la panne sèche électrique.
           </p>
           <p>
             Utilisez notre annuaire ci-dessus pour explorer le réseau de recharge de votre ville et découvrir les bornes disponibles près de chez vous. Chaque fiche ville détaille les emplacements, les réseaux, les puissances disponibles et les tarifs pratiques.

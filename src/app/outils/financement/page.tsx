@@ -115,15 +115,15 @@ export default function PageFinancement() {
             Avant de plonger dans les détails de chaque formule, posez-vous ces quatre questions fondamentales qui orienteront naturellement votre choix :
           </p>
           <ul>
-            <li><strong>Disposez-vous de la trésorerie nécessaire ?</strong> Si vous avez les fonds, l&apos;achat comptant est mathématiquement le moins coûteux. Mais immobiliser 25 000 à 40 000 euros à un coût d&apos;opportunité : cet argent pourrait être place et générer des rendements.</li>
+            <li><strong>Disposez-vous de la trésorerie nécessaire ?</strong> Si vous avez les fonds, l&apos;achat comptant est mathématiquement le moins coûteux. Mais immobiliser 25 000 à 40 000 euros à un coût d&apos;opportunité : cet argent pourrait être placé et générer des rendements.</li>
             <li><strong>Souhaitez-vous être propriétaire du véhicule ?</strong> Si oui, orientez-vous vers l&apos;achat comptant ou le crédit. Si non, la LOA ou la LLD vous permettent de changer régulièrement de véhicule sans vous soucier de la revente.</li>
-            <li><strong>Combien de kilomètres parcourez-vous par an ?</strong> Les contrats de location (LOA/LLD) fixent un forfait kilométrique. Au-delà, chaque kilomètre supplémentaire est facture entre 5 et 15 centimes. Les gros rouleurs (plus de 20 000 km/an) ont donc intérêt a devenir propriétaires.</li>
+            <li><strong>Combien de kilomètres parcourez-vous par an ?</strong> Les contrats de location (LOA/LLD) fixent un forfait kilométrique. Au-delà, chaque kilomètre supplémentaire est facture entre 5 et 15 centimes. Les gros rouleurs (plus de 20 000 km/an) ont donc intérêt à devenir propriétaires.</li>
             <li><strong>Quelle est votre sensibilité au risque de décote ?</strong> Les véhicules électriques décotent actuellement plus vite que les thermiques (environ 48 % sur 4 ans contre 40 % pour un thermique). En LOA ou LLD, ce risque est transféré au loueur.</li>
           </ul>
 
           <h2>Achat comptant : la formule la plus économique en valeur absolue</h2>
           <p>
-            L&apos;achat au comptant reste la solution la moins coûteuse sur le papier : vous payez le prix du véhicule en une seule fois, sans aucun intérêt ni frais de dossier. Vous êtes immédiatement propriétaire et libre de revendre le véhicule quand vous le souhaitez, sans pénalité. C&apos;est aussi la formule la plus simple administrativement : pas de mensualités a suivre, pas de contrat à gérer, pas de conditions sur le kilométrage ou l&apos;état du véhicule.
+            L&apos;achat au comptant reste la solution la moins coûteuse sur le papier : vous payez le prix du véhicule en une seule fois, sans aucun intérêt ni frais de dossier. Vous êtes immédiatement propriétaire et libre de revendre le véhicule quand vous le souhaitez, sans pénalité. C&apos;est aussi la formule la plus simple administrativement : pas de mensualités à suivre, pas de contrat à gérer, pas de conditions sur le kilométrage ou l&apos;état du véhicule.
           </p>
           <p data-resultat>
             <strong>Exemple avec les hypothèses par défaut du calculateur</strong>{" "}(4 ans, 12 000 km par an, aucune aide déduite : la prime coup de pouce CEE, qui a remplacé le bonus écologique, n&apos;a pas de montant fixe), pour le modèle choisi plus haut :{" "}
@@ -131,15 +131,15 @@ export default function PageFinancement() {
             Si vous modifiez les hypothèses, le détail affiché sous le calculateur suit vos chiffres ; cet exemple, lui, reste aux valeurs par défaut.
           </p>
           <p>
-            Cependant, l&apos;achat comptant à un coût d&apos;opportunité souvent négligé. {`Si vous placez ces ${eur(selected.prixBase)} à 2 % net, vous gagnerez environ ${eur(Math.round(selected.prixBase * 0.02))} par an, soit ${eur(Math.round(selected.prixBase * 0.08))} sur 4 ans.`} En intégrant ce manque à gagner, l&apos;écart avec un crédit a taux bas se réduit considérablement. C&apos;est pourquoi certains experts financiers recommandent le crédit même quand on dispose de la trésorerie, a condition de trouver un taux inférieur au rendement de son épargne.
+            Cependant, l&apos;achat comptant à un coût d&apos;opportunité souvent négligé. {`Si vous placez ces ${eur(selected.prixBase)} à 2 % net, vous gagnerez environ ${eur(Math.round(selected.prixBase * 0.02))} par an, soit ${eur(Math.round(selected.prixBase * 0.08))} sur 4 ans.`} En intégrant ce manque à gagner, l&apos;écart avec un crédit à taux bas se réduit considérablement. C&apos;est pourquoi certains experts financiers recommandent le crédit même quand on dispose de la trésorerie, à condition de trouver un taux inférieur au rendement de son épargne.
           </p>
 
-          <h2>Crédit auto : devenir propriétaire a crédit, une stratégie parfois gagnante</h2>
+          <h2>Crédit auto : devenir propriétaire à crédit, une stratégie parfois gagnante</h2>
           <p>
-            Le crédit auto, ou prêt affecté, est le mode de financement le plus répandu en France. Vous empruntez le montant nécessaire (prix du véhicule moins votre apport et les aides) et remboursez des mensualités fixés sur une durée de 24 à 72 mois. Vous êtes propriétaire du véhicule des la signature, même si celui-ci sert de garantie au prêt.
+            Le crédit auto, ou prêt affecté, est le mode de financement le plus répandu en France. Vous empruntez le montant nécessaire (prix du véhicule moins votre apport et les aides) et remboursez des mensualités fixés sur une durée de 24 à 72 mois. Vous êtes propriétaire du véhicule dès la signature, même si celui-ci sert de garantie au prêt.
           </p>
           <p>
-            En 2026, les taux moyens constatés pour un crédit auto classique se situent entre 4,5 % et 5,9 % TAEG selon la durée et l&apos;organisme prêteur. Mais les <strong>prêts verts</strong>, réservés aux véhicules a faibles émissions, offrent des taux nettement plus avantageux :
+            En 2026, les taux moyens constatés pour un crédit auto classique se situent entre 4,5 % et 5,9 % TAEG selon la durée et l&apos;organisme prêteur. Mais les <strong>prêts verts</strong>, réservés aux véhicules à faibles émissions, offrent des taux nettement plus avantageux :
           </p>
           <ul>
             <li><strong>Crédit Agricole - Prêt Vert Auto :</strong> à partir de 2,9 % TAEG sur 48 mois</li>
@@ -154,12 +154,12 @@ export default function PageFinancement() {
 
           <h3>Les pièges à éviter avec le crédit auto</h3>
           <p>
-            Méfiez-vous des crédits a <strong>mensualités majorées en fin de contrat</strong> (crédit ballon ou crédit avec valeur résiduelle garantie). Ces formules hybrides entre crédit et LOA proposent des mensualités réduites mais imposent un gros versement final si vous souhaitez conserver le véhicule. Vérifiez aussi les <strong>frais de remboursement anticipe</strong> : la loi les plafonné à 1 % du capital restant du (ou 0,5 % si le crédit restant est inférieur à 12 mois), mais certains contrats prévoient des indemnités supplémentaires.
+            Méfiez-vous des crédits a <strong>mensualités majorées en fin de contrat</strong> (crédit ballon ou crédit avec valeur résiduelle garantie). Ces formules hybrides entre crédit et LOA proposent des mensualités réduites mais imposent un gros versement final si vous souhaitez conserver le véhicule. Vérifiez aussi les <strong>frais de remboursement anticipé</strong> : la loi les plafonné à 1 % du capital restant du (ou 0,5 % si le crédit restant est inférieur à 12 mois), mais certains contrats prévoient des indemnités supplémentaires.
           </p>
 
           <h2>LOA (Location avec Option d&apos;Achat) : la flexibilité à un prix</h2>
           <p>
-            La LOA, parfois appelée leasing, est devenue le mode de financement préféré des Français pour les véhicules neufs. Le principe : vous versez un premier loyer majore (généralement entre 10 % et 30 % du prix du véhicule), puis des mensualités fixés pendant 24 à 60 mois. En fin de contrat, vous avez trois options :
+            La LOA, parfois appelée leasing, est devenue le mode de financement préféré des Français pour les véhicules neufs. Le principe : vous versez un premier loyer majoré (généralement entre 10 % et 30 % du prix du véhicule), puis des mensualités fixés pendant 24 à 60 mois. En fin de contrat, vous avez trois options :
           </p>
           <ul>
             <li><strong>Restituer le véhicule</strong> sans rien devoir (hors éventuels frais de remise en état ou kilomètres excédentaires)</li>
@@ -167,7 +167,7 @@ export default function PageFinancement() {
             <li><strong>Enchaîner sur un nouveau contrat</strong> avec un véhicule plus récent</li>
           </ul>
           <p>
-            L&apos;avantage principal de la LOA pour les véhicules électriques est la <strong>protection contre le risque de décote</strong>. La technologie des batteries évolué rapidement, et un véhicule acheté aujourd&apos;hui pourrait être nettement surpasse dans 3 ou 4 ans par de nouveaux modèles offrant plus d&apos;autonomie et une charge plus rapide. Avec la LOA, ce risque est porte par le loueur, pas par vous.
+            L&apos;avantage principal de la LOA pour les véhicules électriques est la <strong>protection contre le risque de décote</strong>. La technologie des batteries évolué rapidement, et un véhicule acheté aujourd&apos;hui pourrait être nettement surpassé dans 3 ou 4 ans par de nouveaux modèles offrant plus d&apos;autonomie et une charge plus rapide. Avec la LOA, ce risque est porte par le loueur, pas par vous.
           </p>
           <p>
             <strong>Scénario concret :</strong>{" "}Pour un Hyundai Ioniq 5 à 45 000 euros, une LOA typique sur 48 mois avec 15 000 km/an pourrait se présenter ainsi : premier loyer de 6 000 euros, puis 47 mensualités de 450 euros, option d&apos;achat finale de 18 000 euros. Coût total si vous restituez : 6 000 + (47 x 450) = 27 150 euros. Coût total si vous levez l&apos;option : 45 150 euros.
@@ -178,7 +178,7 @@ export default function PageFinancement() {
             Le contrat de LOA fixé un <strong>forfait kilométrique annuel</strong>{" "}(souvent 10 000, 15 000 ou 20 000 km/an). Chaque kilomètre excédentaire est facture à la restitution, généralement entre 8 et 15 centimes. Sur un contrat de 4 ans, une sous-estimation de 5 000 km/an peut engendrer un surcoût de 4 000 à 12 000 euros à la restitution. Estimez soigneusement votre kilométrage réel avant de signer.
           </p>
           <p>
-            Attention également aux <strong>frais de remise en état</strong>. Lors de la restitution, le véhicule est inspecte selon une grille d&apos;usure. Les rayures dépassant 5 cm, les impacts sur le pare-brise, les sièges taches ou déchirés, les jantes endommagées : tout écart par rapport à l&apos;usure normale est facture. Prévoyez un budget de remise en état de 500 à 1 500 euros en fin de contrat pour éviter les mauvaises surprises.
+            Attention également aux <strong>frais de remise en état</strong>. Lors de la restitution, le véhicule est inspecté selon une grille d&apos;usure. Les rayures dépassant 5 cm, les impacts sur le pare-brise, les sièges tachés ou déchirés, les jantes endommagées : tout écart par rapport à l&apos;usure normale est facture. Prévoyez un budget de remise en état de 500 à 1 500 euros en fin de contrat pour éviter les mauvaises surprises.
           </p>
 
           <h2>LLD (Location Longue Durée) : la tranquillité d&apos;esprit maximale</h2>
@@ -189,7 +189,7 @@ export default function PageFinancement() {
             La LLD est historiquement le mode de financement préféré des entreprises, car les loyers sont entièrement déductibles du résultat fiscal (dans la limite de plafonds qui ont été revus à la hausse pour les véhicules électriques : 30 000 euros d&apos;amortissement déductible pour un VE contre 18 300 euros pour un véhicule émettant moins de 20 g/km de CO2). Pour les particuliers, la LLD séduit ceux qui veulent une <strong>dépense mensuelle fixe et prévisible</strong>, sans aucune surprise.
           </p>
           <p>
-            <strong>Scénario concret pour une entreprise :</strong>{" "}Un Tesla Model 3 en LLD sur 36 mois / 20 000 km/an, tout compris (entretien, assistance, pneumatiques), coûte environ 650 euros HT par mois. Pour l&apos;entreprise, ce loyer est intégralement déductible. En ajoutant l&apos;exonération de TVS (taxe sur les véhicules de société) dont bénéficient les véhicules électriques et l&apos;amortissement fiscal majore, le coût réel après avantage fiscal est significativement réduit.
+            <strong>Scénario concret pour une entreprise :</strong>{" "}Un Tesla Model 3 en LLD sur 36 mois / 20 000 km/an, tout compris (entretien, assistance, pneumatiques), coûte environ 650 euros HT par mois. Pour l&apos;entreprise, ce loyer est intégralement déductible. En ajoutant l&apos;exonération de TVS (taxe sur les véhicules de société) dont bénéficient les véhicules électriques et l&apos;amortissement fiscal majoré, le coût réel après avantage fiscal est significativement réduit.
           </p>
 
           <h2>Tableau comparatif synthétique des 4 formules</h2>
@@ -198,14 +198,14 @@ export default function PageFinancement() {
           </p>
           <ul>
             <li><strong>Comptant :</strong> Coût total le plus bas. Aucune mensualité. Pas de contrainte de kilométrage. Mais trésorerie immobilisée et risque de décote porte par vous.</li>
-            <li><strong>Crédit auto :</strong> Vous êtes propriétaire. Possibilité de prêt vert a taux réduit. Revente libre. Mais coût des intérêts et risque de décote porte par vous.</li>
+            <li><strong>Crédit auto :</strong> Vous êtes propriétaire. Possibilité de prêt vert à taux réduit. Revente libre. Mais coût des intérêts et risque de décote porte par vous.</li>
             <li><strong>LOA :</strong> Mensualités maîtrisées. Possibilité de changer de véhicule régulièrement. Protection contre la décote. Mais coût total souvent supérieur et contraintes kilométriques.</li>
             <li><strong>LLD :</strong> Tout compris, budget prévisible. Idéal pour les entreprises (avantages fiscaux). Mais aucune possibilité de devenir propriétaire et contraintes kilométriques.</li>
           </ul>
 
           <h2>Implications fiscales spécifiques aux véhicules électriques</h2>
           <p>
-            Le choix du financement à des implications fiscales non négligeables, particulièrement pour les professionnels et les entreprises. Voici les principaux avantages fiscaux lies aux VE en France en 2026 :
+            Le choix du financement à des implications fiscales non négligeables, particulièrement pour les professionnels et les entreprises. Voici les principaux avantages fiscaux liés aux VE en France en 2026 :
           </p>
           <ul>
             <li><strong>Exonération de la taxe sur les véhicules de société (TVS)</strong> pour les véhicules électriques dont les émissions sont inférieures à 20 g/km de CO2. Cela représente une économie de 1 000 à 5 000 euros par an selon le véhicule.</li>
@@ -250,7 +250,7 @@ export default function PageFinancement() {
             comparaison équitable entre les 4 options sur une base identique.
           </p>
           <p>
-            <strong>Remarque importante :</strong>{" "}Ces calculs sont des estimations destinées à orienter votre réflexion. Les chiffres réels dépendront de nombreux facteurs : votre profil d&apos;assure, votre consommation électrique réelle, les conditions du marché de l&apos;occasion au moment de la revente, et les éventuelles évolutions réglementaires. Nous vous recommandons de solliciter des devis personnalises auprès de plusieurs établissements financiers avant de vous engager.
+            <strong>Remarque importante :</strong>{" "}Ces calculs sont des estimations destinées à orienter votre réflexion. Les chiffres réels dépendront de nombreux facteurs : votre profil d&apos;assure, votre consommation électrique réelle, les conditions du marché de l&apos;occasion au moment de la revente, et les éventuelles évolutions réglementaires. Nous vous recommandons de solliciter des devis personnalisés auprès de plusieurs établissements financiers avant de vous engager.
           </p>
         </div>
 

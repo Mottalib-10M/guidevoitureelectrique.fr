@@ -225,7 +225,7 @@ export default function ComparateurElecThermique() {
 
           <h2>Mythe n°1 : &quot;L&apos;électrique coûte beaucoup plus cher à l&apos;achat&quot;</h2>
           <p>
-            <strong>Verdict : De moins en moins vrai.</strong> En 2020, l&apos;écart de prix entre un VE et son équivalent thermique était en moyenne de 10 000 à 15 000 euros. En 2026, cet écart s&apos;est considérablement réduit grâce à la baisse du coût des batteries (qui est passé de 150 euros/kWh en 2020 a environ 100 euros/kWh en 2026), et à l&apos;arrivée de modèles d&apos;entrée de gamme abordables. Le bonus écologique a laissé place le {COUP_DE_POUCE.depuis}{" "}à la prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue : les écarts ci-dessous sont donc donnés au prix catalogue, avant toute prime.
+            <strong>Verdict : De moins en moins vrai.</strong> En 2020, l&apos;écart de prix entre un VE et son équivalent thermique était en moyenne de 10 000 à 15 000 euros. En 2026, cet écart s&apos;est considérablement réduit grâce à la baisse du coût des batteries (qui est passé de 150 euros/kWh en 2020 à environ 100 euros/kWh en 2026), et à l&apos;arrivée de modèles d&apos;entrée de gamme abordables. Le bonus écologique a laissé place le {COUP_DE_POUCE.depuis}{" "}à la prime coup de pouce CEE, dont le montant dépend de l&apos;offre retenue : les écarts ci-dessous sont donc donnés au prix catalogue, avant toute prime.
           </p>
           <p>
             Prenons des exemples concrets de paires comparables en 2026 :
@@ -287,7 +287,7 @@ export default function ComparateurElecThermique() {
             <li>Les coûts de réparation des batteries ont baissé avec la généralisation des <strong>batteries modulaires</strong> qui permettent de remplacer un module endommagé plutôt que la batterie entière.</li>
           </ul>
           <p>
-            En moyenne en 2026, l&apos;assurance tous risques d&apos;un VE de segment B (type Renault 5 E-Tech) revient a environ <strong>600 à 750 euros/an</strong>, contre 650 à 800 euros pour un équivalent thermique. L&apos;écart, quand il existe, est minime et tend a se résorber chaque année.
+            En moyenne en 2026, l&apos;assurance tous risques d&apos;un VE de segment B (type Renault 5 E-Tech) revient à environ <strong>600 à 750 euros/an</strong>, contre 650 à 800 euros pour un équivalent thermique. L&apos;écart, quand il existe, est minime et tend à se résorber chaque année.
           </p>
 
           <h2>Mythe n°5 : &quot;Les VE décotent trop vite, on perd tout à la revente&quot;</h2>
@@ -302,7 +302,7 @@ export default function ComparateurElecThermique() {
             <li>Un thermique acheté 25 000 euros vaudra environ 15 000 à 16 250 euros après 4 ans</li>
           </ul>
           <p>
-            Cependant, plusieurs facteurs pourraient ralentir la décote des VE dans les années a venir : la stabilisation des prix du neuf, l&apos;interdiction progressive des véhicules thermiques dans certaines ZFE (zones a faibles émissions), et l&apos;augmentation de la demande en VE d&apos;occasion portée par les acheteurs qui ne peuvent pas accéder au neuf.
+            Cependant, plusieurs facteurs pourraient ralentir la décote des VE dans les années à venir : la stabilisation des prix du neuf, l&apos;interdiction progressive des véhicules thermiques dans certaines ZFE (zones à faibles émissions), et l&apos;augmentation de la demande en VE d&apos;occasion portée par les acheteurs qui ne peuvent pas accéder au neuf.
           </p>
 
           <h2>Mythe n°6 : &quot;La batterie est à remplacer après quelques années&quot;</h2>
@@ -331,12 +331,12 @@ export default function ComparateurElecThermique() {
             <li><strong>Voiture électrique :</strong> environ 300 à 400 kg de CO2/an (usage seul, électricité française)</li>
           </ul>
           <p>
-            La fabrication de la batterie génère un &quot;surplus&quot; d&apos;émissions initial (environ 5 à 8 tonnes de CO2 pour une batterie de 60 kWh), mais ce surplus est &quot;rembourse&quot; en 2 à 3 ans d&apos;utilisation en France. Au-delà, chaque kilomètre parcouru en électrique génère un bénéfice climatique net par rapport au thermique.
+            La fabrication de la batterie génère un &quot;surplus&quot; d&apos;émissions initial (environ 5 à 8 tonnes de CO2 pour une batterie de 60 kWh), mais ce surplus est &quot;remboursé&quot; en 2 à 3 ans d&apos;utilisation en France. Au-delà, chaque kilomètre parcouru en électrique génère un bénéfice climatique net par rapport au thermique.
           </p>
 
           <h2>Synthèse du TCO sur 1 à 10 ans : quand l&apos;électrique devient rentable</h2>
           <p>
-            En combinant tous les postes de dépenses, voici le moment ou le TCO de l&apos;électrique passé en dessous de celui du thermique, pour un véhicule de segment B (type Renault 5 vs Renault Clio) avec 15 000 km/an :
+            En combinant tous les postes de dépenses, voici le moment où le TCO de l&apos;électrique passé en dessous de celui du thermique, pour un véhicule de segment B (type Renault 5 vs Renault Clio) avec 15 000 km/an :
           </p>
           <ul>
             <li><strong>Année 1 :</strong> Le thermique reste moins cher en TCO cumulé (écart d&apos;achat encore prépondérant).</li>
@@ -358,7 +358,7 @@ export default function ComparateurElecThermique() {
             <li><strong>Si vous parcourez moins de 5 000 km/an :</strong> les économies d&apos;usage ne compensent pas le surprix d&apos;achat avant 7-8 ans. Dans ce cas, un véhicule d&apos;occasion thermique reste le choix le plus économique.</li>
             <li><strong>Si vous n&apos;avez aucune solution de recharge à domicile ou au travail :</strong> la dépendance aux bornes publiques réduit significativement l&apos;avantage économique et ajoute des contraintes d&apos;organisation.</li>
             <li><strong>Si vous achetez en occasion a budget très serré (moins de 8 000 euros) :</strong> le marché de l&apos;occasion électrique dans cette gamme de prix reste limité (Renault Zoe ancienne génération, Nissan Leaf 24 kWh).</li>
-            <li><strong>Si vous tractez régulièrement des charges lourdes :</strong> bien que des VE comme le Tesla Model X ou le Mercedes EQE SUV puissent tracter jusqu&apos;a 2 500 kg, la perte d&apos;autonomie en tractant est considérable (40 à 50 %).</li>
+            <li><strong>Si vous tractez régulièrement des charges lourdes :</strong> bien que des VE comme le Tesla Model X ou le Mercedes EQE SUV puissent tracter jusqu&apos;à 2 500 kg, la perte d&apos;autonomie en tractant est considérable (40 à 50 %).</li>
           </ul>
           <p>
             Dans tous les autres cas, et particulièrement pour un achat neuf avec recharge à domicile et un kilométrage annuel de 10 000 km ou plus, le véhicule électrique est désormais <strong>le choix le plus rationnel économiquement</strong>{" "}en France en 2026.

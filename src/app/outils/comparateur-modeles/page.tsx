@@ -152,21 +152,21 @@ export default function ComparateurModeles() {
         <div className="prose" style={{ marginTop: 48 }}>
           <h2>Comment lire et comprendre les spécifications d&apos;une voiture électrique</h2>
           <p>
-            Les fiches techniques des véhicules électriques regorgent de données chiffrées qui peuvent sembler obscures pour les non-inities. Pourtant, comprendre chaque spécification est essentiel pour faire un choix eclaire. Ce guide decode pour vous chaque ligne de notre tableau comparatif et vous explique pourquoi certains chiffres comptent plus que d&apos;autres selon votre usage.
+            Les fiches techniques des véhicules électriques regorgent de données chiffrées qui peuvent sembler obscures pour les non-initiés. Pourtant, comprendre chaque spécification est essentiel pour faire un choix éclairé. Ce guide décode pour vous chaque ligne de notre tableau comparatif et vous explique pourquoi certains chiffres comptent plus que d&apos;autres selon votre usage.
           </p>
           <p>
             Contrairement aux voitures thermiques ou les critères de choix se résument souvent à la puissance, la consommation et le prix, les véhicules électriques introduisent de nouvelles métriques (capacité de batterie, vitesse de charge, autonomie WLTP vs réelle) qui nécessitent un apprentissage. Prenons le temps de les décrypter un par un.
           </p>
 
           <h2>La capacité de la batterie (kWh) : le &quot;réservoir&quot; électrique</h2>
-          <p>La capacité de la batterie, exprimée en <strong>kilowattheures (kWh)</strong>, est l&apos;équivalent du volume du réservoir d&apos;une voiture thermique. Plus la batterie est grande, plus le véhicule peut stocker d&apos;énergie et donc parcourir de kilomètres. Les batteries des VE vendus en France en 2026 varient de 27 kWh (Dacia Spring) a plus de 100 kWh (Mercedes EQS, BMW iX). Mais attention : une batterie plus grande ne signifie pas forcement une meilleure voiture. Elle implique un véhicule plus lourd (environ 6 à 7 kg par kWh supplémentaire), plus cher à l&apos;achat, et plus long à recharger complètement. L&apos;idéal est une batterie dimensionnée pour votre usage réel. Pour un usage urbain et périurbain (moins de 100 km/jour), une batterie de 40 à 52 kWh suffit amplement. Pour des longs trajets réguliers, visez plutôt 60 à 80 kWh.</p>
+          <p>La capacité de la batterie, exprimée en <strong>kilowattheures (kWh)</strong>, est l&apos;équivalent du volume du réservoir d&apos;une voiture thermique. Plus la batterie est grande, plus le véhicule peut stocker d&apos;énergie et donc parcourir de kilomètres. Les batteries des VE vendus en France en 2026 varient de 27 kWh (Dacia Spring) a plus de 100 kWh (Mercedes EQS, BMW iX). Mais attention : une batterie plus grande ne signifie pas forcément une meilleure voiture. Elle implique un véhicule plus lourd (environ 6 à 7 kg par kWh supplémentaire), plus cher à l&apos;achat, et plus long à recharger complètement. L&apos;idéal est une batterie dimensionnée pour votre usage réel. Pour un usage urbain et périurbain (moins de 100 km/jour), une batterie de 40 à 52 kWh suffit amplement. Pour des longs trajets réguliers, visez plutôt 60 à 80 kWh.</p>
           <p>
             Il faut aussi distinguer la <strong>capacité brute</strong> (totale de la batterie) de la <strong>capacité nette</strong>{" "}(effectivement utilisable). Les constructeurs réservent généralement 5 à 10 % de la capacité totale comme &quot;tampon&quot; pour protéger la batterie et prolonger sa durée de vie. C&apos;est la capacité nette qui détermine l&apos;autonomie réelle.
           </p>
 
           <h2>Autonomie WLTP vs autonomie réelle : pourquoi l&apos;écart ?</h2>
           <p>
-            Le <strong>cycle WLTP</strong>{" "}(Worldwide Harmonized Light Vehicle Test Procédure) est le protocole standardise utilise en Europe pour mesurer l&apos;autonomie des véhicules électriques. Il a remplace le cycle NEDC, juge trop optimiste, en 2018. Le cycle WLTP est plus représentatif de la conduite réelle, mais il reste un test de laboratoire effectue dans des conditions contrôlées : température de 23°C, sans climatisation ni chauffage, sur un banc a rouleaux.
+            Le <strong>cycle WLTP</strong>{" "}(Worldwide Harmonized Light Vehicle Test Procédure) est le protocole standardisé utilisé en Europe pour mesurer l&apos;autonomie des véhicules électriques. Il a remplacé le cycle NEDC, jugé trop optimiste, en 2018. Le cycle WLTP est plus représentatif de la conduite réelle, mais il reste un test de laboratoire effectué dans des conditions contrôlées : température de 23°C, sans climatisation ni chauffage, sur un banc a rouleaux.
           </p>
           <p>
             En pratique, l&apos;autonomie réelle est généralement <strong>inférieure de 15 à 25 %</strong>{" "}a l&apos;autonomie WLTP. Cet écart s&apos;explique par plusieurs facteurs :
@@ -175,7 +175,7 @@ export default function ComparateurModeles() {
             <li><strong>La température :</strong> en hiver (0 à 5°C), l&apos;autonomie chute de 20 à 35 % par rapport au test WLTP. En été très chaud, la climatisation réduit l&apos;autonomie de 10 à 15 %.</li>
             <li><strong>La vitesse :</strong> le cycle WLTP inclut une phase autoroutière à 131 km/h maximum, mais la vitesse moyenne du test est d&apos;environ 46 km/h. Sur autoroute à 130 km/h constants, la consommation peut doubler par rapport à la ville.</li>
             <li><strong>Le style de conduite :</strong> accélérations vives, freinage tardif, vitesse élevée augmentent la consommation de 15 à 30 %.</li>
-            <li><strong>Le chargement :</strong> le test WLTP est effectue avec une charge de 100 kg. Un véhicule charge de 4 passagers et de bagages consommera davantage.</li>
+            <li><strong>Le chargement :</strong> le test WLTP est effectué avec une charge de 100 kg. Un véhicule charge de 4 passagers et de bagages consommera davantage.</li>
             <li><strong>Le relief :</strong> les parcours montagneux augmentent significativement la consommation. La récupération en descente ne compense que partiellement l&apos;énergie dépensée en montée.</li>
           </ul>
           <p>
@@ -190,15 +190,15 @@ export default function ComparateurModeles() {
             Les véhicules les plus efficients du marché consomment entre 12 et 14 kWh/100 km (Tesla Model 3, Hyundai Ioniq 6, Fiat 500e). Les SUV et les véhicules lourds peuvent atteindre 20 à 25 kWh/100 km (Mercedes EQS SUV, BMW iX xDrive50). La moyenne du marché se situe autour de 16 kWh/100 km en 2026.
           </p>
           <p>
-            <strong>Pourquoi c&apos;est crucial :</strong> sur 15 000 km/an avec une recharge à domicile en heures creuses à {PRIX_RECHARGE.domicile.toString().replace(".", ",")} euro/kWh, la différence entre un véhicule consommant 13 kWh/100 km et un autre a 20 kWh/100 km représente un écart de <strong>{Math.round(7 * 150 * PRIX_RECHARGE.domicile)} euros par an</strong>. Sur 5 ans, c&apos;est plus de 800 euros d&apos;économie en faveur du véhicule le plus efficient.
+            <strong>Pourquoi c&apos;est crucial :</strong> sur 15 000 km/an avec une recharge à domicile en heures creuses à {PRIX_RECHARGE.domicile.toString().replace(".", ",")} euro/kWh, la différence entre un véhicule consommant 13 kWh/100 km et un autre à 20 kWh/100 km représente un écart de <strong>{Math.round(7 * 150 * PRIX_RECHARGE.domicile)} euros par an</strong>. Sur 5 ans, c&apos;est plus de 800 euros d&apos;économie en faveur du véhicule le plus efficient.
           </p>
 
           <h2>La charge rapide : puissance maximale et courbe de charge</h2>
           <p>
-            La <strong>puissance de charge rapide</strong>{" "}(exprimée en kW) est le critère déterminant pour les longs trajets. Elle indique la vitesse maximale a laquelle le véhicule peut se recharger sur une borne DC (courant continu). Les valeurs varient énormément : de 30 kW (Dacia Spring) a 350 kW (Porsche Taycan, Hyundai Ioniq 5 avec batterie 800V).
+            La <strong>puissance de charge rapide</strong>{" "}(exprimée en kW) est le critère déterminant pour les longs trajets. Elle indique la vitesse maximale à laquelle le véhicule peut se recharger sur une borne DC (courant continu). Les valeurs varient énormément : de 30 kW (Dacia Spring) à 350 kW (Porsche Taycan, Hyundai Ioniq 5 avec batterie 800V).
           </p>
           <p>
-            Mais la puissance maximale ne raconte pas toute l&apos;histoire. Ce qui compte vraiment, c&apos;est la <strong>courbe de charge</strong> : comment la puissance evolue au fil de la recharge. Un véhicule qui accepte 200 kW en pointe mais chute à 50 kW des que la batterie atteint 30 % sera moins rapide à recharger qu&apos;un véhicule qui maintient 150 kW constants jusqu&apos;a 80 %. C&apos;est pourquoi nous indiquons le <strong>temps de charge de 10 à 80 %</strong>, qui est le meilleur indicateur de la performance de charge en conditions réelles.
+            Mais la puissance maximale ne raconte pas toute l&apos;histoire. Ce qui compte vraiment, c&apos;est la <strong>courbe de charge</strong> : comment la puissance évolue au fil de la recharge. Un véhicule qui accepte 200 kW en pointe mais chute à 50 kW dès que la batterie atteint 30 % sera moins rapide à recharger qu&apos;un véhicule qui maintient 150 kW constants jusqu&apos;à 80 %. C&apos;est pourquoi nous indiquons le <strong>temps de charge de 10 à 80 %</strong>, qui est le meilleur indicateur de la performance de charge en conditions réelles.
           </p>
           <p>
             Les véhicules équipes d&apos;une <strong>architecture 800 V</strong>{" "}(Hyundai Ioniq 5/6, Kia EV6, Porsche Taycan, Audi e-tron GT) se distinguent par des temps de charge exceptionnels : 18 à 25 minutes pour passer de 10 à 80 %. Les véhicules en 400 V (la majorité du marché) mettent généralement 25 à 40 minutes. C&apos;est un critère à considérer si vous faites régulièrement des trajets dépassant l&apos;autonomie du véhicule.
@@ -206,15 +206,15 @@ export default function ComparateurModeles() {
 
           <h2>La charge AC : un critère pour le quotidien</h2>
           <p>
-            La <strong>charge en courant alternatif (AC)</strong>{" "}est celle que vous utilisez au quotidien : à domicile sur votre wallbox ou sur les bornes publiques AC. La puissance maximale du chargeur embarque varie de 7 kW (la plupart des véhicules d&apos;entrée de gamme) a 22 kW (Renault Mégane E-Tech, Tesla Model 3 Highland, MG4).
+            La <strong>charge en courant alternatif (AC)</strong>{" "}est celle que vous utilisez au quotidien : à domicile sur votre wallbox ou sur les bornes publiques AC. La puissance maximale du chargeur embarqué varie de 7 kW (la plupart des véhicules d&apos;entrée de gamme) à 22 kW (Renault Mégane E-Tech, Tesla Model 3 Highland, MG4).
           </p>
           <p>
-            Un chargeur embarque de 22 kW permet une recharge complète en 3 à 4 heures sur une wallbox triphasé 22 kW, contre 7 à 10 heures avec un chargeur de 7 kW. En pratique, si vous rechargez la nuit à domicile, 7 kW suffit largement (8 heures de nuit permettent de récupérer environ 50 kWh, soit 300+ km d&apos;autonomie). Le 22 kW est surtout avantageux pour les recharges d&apos;appoint en journée sur bornes publiques AC.
+            Un chargeur embarqué de 22 kW permet une recharge complète en 3 à 4 heures sur une wallbox triphasé 22 kW, contre 7 à 10 heures avec un chargeur de 7 kW. En pratique, si vous rechargez la nuit à domicile, 7 kW suffit largement (8 heures de nuit permettent de récupérer environ 50 kWh, soit 300+ km d&apos;autonomie). Le 22 kW est surtout avantageux pour les recharges d&apos;appoint en journée sur bornes publiques AC.
           </p>
 
           <h2>Puissance et couple : comprendre les performances électriques</h2>
           <p>
-            La puissance d&apos;un moteur électrique est exprimée en <strong>kW</strong> (kilowatts) et en <strong>ch</strong> (chevaux). 1 kW équivaut a environ 1,36 ch. Mais comparer la puissance d&apos;un moteur électrique a celle d&apos;un thermique n&apos;est pas tout a fait pertinent, car le moteur électrique a un avantage fondamental : il délivre son <strong>couple maximal instantanément</strong>, des 0 tour/minute.
+            La puissance d&apos;un moteur électrique est exprimée en <strong>kW</strong> (kilowatts) et en <strong>ch</strong> (chevaux). 1 kW équivaut à environ 1,36 ch. Mais comparer la puissance d&apos;un moteur électrique à celle d&apos;un thermique n&apos;est pas tout a fait pertinent, car le moteur électrique a un avantage fondamental : il délivre son <strong>couple maximal instantanément</strong>, des 0 tour/minute.
           </p>
           <p>
             C&apos;est pourquoi une voiture électrique de 150 ch semble aussi dynamique qu&apos;une thermique de 200 ch dans les accélérations a basse vitesse. Le 0 à 100 km/h d&apos;un VE est généralement très flatteur par rapport à sa puissance nominale. En revanche, les reprises a haute vitesse (80 à 130 km/h) sont moins impressionnantes car la puissance du moteur électrique décroît naturellement a haute vitesse.
@@ -228,9 +228,9 @@ export default function ComparateurModeles() {
             Le poids est aussi un critère réglementaire. En 2026, les véhicules de 1 500 kg et plus sont soumis à un <strong>malus au poids</strong>{" "}en France (de 10 à 30 euros par kilo selon la tranche). Les véhicules dont la source d&apos;énergie est exclusivement l&apos;électricité en sont exonérés, selon leur date de première immatriculation (service-public.gouv.fr, fiche F35950).
           </p>
 
-          <h2>Le coffre : un critère souvent sous-estime</h2>
+          <h2>Le coffre : un critère souvent sous-estimé</h2>
           <p>
-            Le volume de coffre des VE mérite une attention particulière. Certains véhicules électriques, conçus sur des plateformes dédiées, offrent un <strong>espace intérieur généreux</strong>{" "}grâce à l&apos;absence de tunnel de transmission et au plancher plat (la batterie est logée sous le plancher). D&apos;autres, derives de plateformes thermiques, peuvent souffrir d&apos;un coffre réduit car la batterie empiète sur l&apos;espace de chargement.
+            Le volume de coffre des VE mérite une attention particulière. Certains véhicules électriques, conçus sur des plateformes dédiées, offrent un <strong>espace intérieur généreux</strong>{" "}grâce à l&apos;absence de tunnel de transmission et au plancher plat (la batterie est logée sous le plancher). D&apos;autres, dérivés de plateformes thermiques, peuvent souffrir d&apos;un coffre réduit car la batterie empiète sur l&apos;espace de chargement.
           </p>
           <p>
             Un bonus pour les véhicules électriques : le <strong>frunk</strong>{" "}(front trunk), un coffre avant présent sur certains modèles (Tesla Model Y : 117 L, Hyundai Ioniq 5 : 57 L, Kia EV6 : 52 L). Cet espace supplémentaire est idéal pour les câbles de recharge, les petits bagages ou les courses.
@@ -238,7 +238,7 @@ export default function ComparateurModeles() {
 
           <h2>Le segment et les dimensions : trouver la bonne taille</h2>
           <p>
-            Le marche français des VE couvre désormais tous les segments, de la micro-citadine au grand SUV. Voici les grandes catégories et leurs usages typiques :
+            Le marché français des VE couvre désormais tous les segments, de la micro-citadine au grand SUV. Voici les grandes catégories et leurs usages typiques :
           </p>
           <ul>
             <li><strong>Citadines (moins de 4,00 m) :</strong> Renault 5, Fiat 500e, Peugeot e-208, Dacia Spring. Idéales pour la ville et le périurbain. Batterie 27-52 kWh, autonomie réelle 150-300 km.</li>
@@ -253,7 +253,7 @@ export default function ComparateurModeles() {
             Le <strong>bonus écologique</strong> n&apos;existe plus : depuis le {COUP_DE_POUCE.depuis}, il est remplacé par la <strong>prime « coup de pouce » CEE</strong>, financée par les certificats d&apos;économies d&apos;énergie. Elle concerne les voitures électriques neuves d&apos;au plus {eur(COUP_DE_POUCE.prixMaxTTC)} TTC et de moins de {COUP_DE_POUCE.masseMaxKg.toLocaleString("fr-FR")}{" "}kg. Son montant n&apos;est pas fixé par la réglementation : il dépend de l&apos;entreprise qui la verse et d&apos;une bonification selon les revenus du ménage. Le comparateur indique donc l&apos;éligibilité, pas un montant.
           </p>
           <p>
-            Comme l&apos;ancien bonus, la prime est conditionnée à un <strong>score environnemental</strong> d&apos;au moins {COUP_DE_POUCE.scoreEnvironnementalMin}{" "}points, qui prend en compte l&apos;empreinte carbone de fabrication du véhicule. Ce score pénalise les véhicules fabriques dans des pays au mix énergétique fortement carbone (comme la Chine). En conséquence, de nombreux modèles chinois importes (BYD Atto 3, MG4 version standard, Xpeng G6) ne sont pas éligibles à la prime, ce qui renchérit leur prix réel par rapport aux véhicules éligibles.
+            Comme l&apos;ancien bonus, la prime est conditionnée à un <strong>score environnemental</strong> d&apos;au moins {COUP_DE_POUCE.scoreEnvironnementalMin}{" "}points, qui prend en compte l&apos;empreinte carbone de fabrication du véhicule. Ce score pénalise les véhicules fabriqués dans des pays au mix énergétique fortement carboné (comme la Chine). En conséquence, de nombreux modèles chinois importés (BYD Atto 3, MG4 version standard, Xpeng G6) ne sont pas éligibles à la prime, ce qui renchérit leur prix réel par rapport aux véhicules éligibles.
           </p>
           <p>
             Certains constructeurs chinois ont réagi en assemblant leurs véhicules en Europe. Le Leapmotor T03, assemblé en Pologne par Stellantis, figure parmi les modèles éligibles. BYD a ouvert des usines en Hongrie et en Turquie. MG envisage une production en Europe. Cette stratégie devrait progressivement élargir le nombre de modèles chinois éligibles à la prime.
@@ -261,10 +261,10 @@ export default function ComparateurModeles() {
 
           <h2>Le coût de recharge annuel : la surprise du calcul</h2>
           <p>
-            Notre comparateur integre une estimation du coût de recharge annuel base sur 12 000 km/an et un tarif moyen de 0,20 euro/kWh (recharge mixte domicile + bornes publiques). Ce chiffre est révélateur de l&apos;écart d&apos;efficacité entre les modèles.
+            Notre comparateur intègre une estimation du coût de recharge annuel base sur 12 000 km/an et un tarif moyen de 0,20 euro/kWh (recharge mixte domicile + bornes publiques). Ce chiffre est révélateur de l&apos;écart d&apos;efficacité entre les modèles.
           </p>
           <p>
-            Prenons deux véhicules du même segment : la Tesla Model 3 (14 kWh/100 km) et le Volkswagen ID.4 (18 kWh/100 km). Sur 12 000 km/an, la différence de consommation représente (4 kWh x 120) = 480 kWh, soit <strong>96 euros de différence annuelle</strong>. Sur 5 ans, cela fait 480 euros. Ce n&apos;est pas énorme, mais combine aux différences de prix d&apos;achat et de décote, cela peut influencer le choix final.
+            Prenons deux véhicules du même segment : la Tesla Model 3 (14 kWh/100 km) et le Volkswagen ID.4 (18 kWh/100 km). Sur 12 000 km/an, la différence de consommation représente (4 kWh x 120) = 480 kWh, soit <strong>96 euros de différence annuelle</strong>. Sur 5 ans, cela fait 480 euros. Ce n&apos;est pas énorme, mais combiné aux différences de prix d&apos;achat et de décote, cela peut influencer le choix final.
           </p>
 
           <h2>La note globale : notre méthodologie</h2>
@@ -295,7 +295,7 @@ export default function ComparateurModeles() {
             <li><strong>Placez 3 véhicules cote a cote</strong> dans notre comparateur pour visualiser clairement les différences sur chaque critère.</li>
           </ul>
           <p>
-            En combinant ce comparateur avec nos outils de simulation de financement et de coût de recharge, vous disposerez de toutes les informations nécessaires pour faire un choix parfaitement eclaire.
+            En combinant ce comparateur avec nos outils de simulation de financement et de coût de recharge, vous disposerez de toutes les informations nécessaires pour faire un choix parfaitement éclairé.
           </p>
         </div>
 

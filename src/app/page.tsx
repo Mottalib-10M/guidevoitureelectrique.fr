@@ -209,12 +209,12 @@ export default function HomePage() {
           <h2>Guide complet de la voiture électrique en France en 2026</h2>
 
           <p>
-            La voiture électrique n&apos;est plus un pari technologique reserve aux passionnes d&apos;innovation. En 2026, elle représente près d&apos;un véhicule neuf sur trois vendu en France, confirmant une transformation profonde et irréversible du marché automobile. Ce guide complet vous offre une vision a 360 degrés de la mobilité électrique : état du marché, avantages concrets, critères de choix, coûts réels de possession, infrastructures de recharge et perspectives d&apos;avenir. Que vous soyez en phase de réflexion ou prêt a franchir le pas, vous trouverez ici toutes les informations nécessaires pour prendre une décision éclairée.
+            La voiture électrique n&apos;est plus un pari technologique réservé aux passionnés d&apos;innovation. En 2026, elle représente près d&apos;un véhicule neuf sur trois vendu en France, confirmant une transformation profonde et irréversible du marché automobile. Ce guide complet vous offre une vision à 360 degrés de la mobilité électrique : état du marché, avantages concrets, critères de choix, coûts réels de possession, infrastructures de recharge et perspectives d&apos;avenir. Que vous soyez en phase de réflexion ou prêt à franchir le pas, vous trouverez ici toutes les informations nécessaires pour prendre une décision éclairée.
           </p>
 
           <h2>Le marché de la voiture électrique en France : panorama 2026</h2>
 
-          <h3>Des chiffres qui parlent d&apos;eux-memes</h3>
+          <h3>Des chiffres qui parlent d&apos;eux-mêmes</h3>
           <p>Selon les données de la Plateforme automobile (PFA) et de l&apos;Avere-France, le marché français des voitures électriques a franchi des seuils historiques au cours des deux dernières années. En 2025, plus de 530 000 véhicules 100 % électriques ont été immatriculés, portant le parc roulant à plus de 1,8 million d&apos;unités. Les projections pour 2026 tablent sur 650 000 à 700 000 nouvelles immatriculations, soutenues par l&apos;arrivée de modèles plus abordables et le durcissement des normes CAFE imposées aux constructeurs européens. La part de marché du 100 % électrique dépasse désormais les 28 % des ventes de véhicules neufs, contre moins de 16 % en 2023. La France se positionne ainsi comme le deuxième marché électrique européen derrière l&apos;Allemagne, et devant la Norvège en volume absolu. Cette dynamique est portée par trois facteurs convergents : une offre de modèles considérablement enrichie, un réseau de recharge en pleine expansion, et des dispositifs d&apos;aide à l&apos;achat qui restent parmi les plus généreux d&apos;Europe.</p>
 
           <h3>L&apos;offre de modèles : une diversité sans précédent</h3>
@@ -229,12 +229,12 @@ export default function HomePage() {
 
           <h3>L&apos;avantage économique : un coût de possession réduit</h3>
           <p>
-            Le premier argument en faveur de la voiture électrique reste financier. Le coût total de possession (TCO) d&apos;un véhicule électrique est aujourd&apos;hui inférieur a celui d&apos;un véhicule thermique équivalent sur une durée de 5 ans ou plus. Plusieurs postes de dépenses expliquent cet écart :
+            Le premier argument en faveur de la voiture électrique reste financier. Le coût total de possession (TCO) d&apos;un véhicule électrique est aujourd&apos;hui inférieur à celui d&apos;un véhicule thermique équivalent sur une durée de 5 ans ou plus. Plusieurs postes de dépenses expliquent cet écart :
           </p>
           <ul>
-            <li><strong>Énergie :</strong> recharger une voiture électrique coûte entre 2 et 4 euros pour 100 km en recharge à domicile (tarif réglementé EDF), contre 8 à 12 euros pour 100 km en carburant fossile. Même en recharge rapide publique, le coût reste généralement inférieur a celui de l&apos;essence ou du gazole.</li>
+            <li><strong>Énergie :</strong> recharger une voiture électrique coûte entre 2 et 4 euros pour 100 km en recharge à domicile (tarif réglementé EDF), contre 8 à 12 euros pour 100 km en carburant fossile. Même en recharge rapide publique, le coût reste généralement inférieur à celui de l&apos;essence ou du gazole.</li>
             <li><strong>Entretien :</strong> un moteur électrique comporte environ 20 pièces mobiles contre plus de 1 000 pour un moteur thermique. Pas de vidange, pas de courroie de distribution, pas d&apos;embrayage, pas de pot d&apos;échappement. Le budget entretien est réduit de 30 à 50 % en moyenne.</li>
-            <li><strong>Fiscalité :</strong> les voitures électriques sont exonérées de malus écologique, de taxe sur les véhicules de société et bénéficient dans de nombreuses villes d&apos;avantages en matière de stationnement ou d&apos;accès aux zones a faibles émissions (ZFE).</li>
+            <li><strong>Fiscalité :</strong> les voitures électriques sont exonérées de malus écologique, de taxe sur les véhicules de société et bénéficient dans de nombreuses villes d&apos;avantages en matière de stationnement ou d&apos;accès aux zones à faibles émissions (ZFE).</li>
             <li><strong>Valeur résiduelle :</strong> avec la maturation du marché de l&apos;occasion électrique, les valeurs résiduelles se stabilisent et s&apos;améliorent, rendant les formules de LOA et LLD plus attractives.</li>
           </ul>
 
@@ -243,7 +243,7 @@ export default function HomePage() {
             Une voiture électrique roulant en France émet en moyenne 75 % de CO2 en moins qu&apos;un véhicule thermique équivalent sur l&apos;ensemble de son cycle de vie, production de la batterie incluse. Ce chiffre est particulièrement favorable dans l&apos;Hexagone grâce au mix électrique largement décarboné (nucléaire et énergies renouvelables représentent plus de 92 % de la production). Par comparaison, le gain environnemental serait moindre dans un pays dont l&apos;électricité repose majoritairement sur le charbon, mais il resterait néanmoins positif.
           </p>
           <p>
-            Au-delà des émissions de CO2, la voiture électrique supprime les émissions locales de NOx et de particules fines à l&apos;échappement, ce qui représente un bénéfice sanitaire considérable dans les zones urbaines denses. Avec le déploiement progressif des ZFE dans les 43 agglomérations françaises concernées, circuler en électrique devient aussi un gage de tranquillité réglementaire a long terme.
+            Au-delà des émissions de CO2, la voiture électrique supprime les émissions locales de NOx et de particules fines à l&apos;échappement, ce qui représente un bénéfice sanitaire considérable dans les zones urbaines denses. Avec le déploiement progressif des ZFE dans les 43 agglomérations françaises concernées, circuler en électrique devient aussi un gage de tranquillité réglementaire à long terme.
           </p>
 
           <h3>Le confort de conduite : silence et agrément</h3>
@@ -255,13 +255,13 @@ export default function HomePage() {
 
           <h3>L&apos;autonomie : dépasser les idées reçues</h3>
           <p>
-            L&apos;autonomie est souvent le premier critère cite par les acheteurs potentiels, et la source principale d&apos;hésitation. En 2026, l&apos;autonomie moyenne des voitures électriques vendues en France dépasse 400 km WLTP, et plusieurs modèles franchissent la barre des 600 km. Mais au-delà du chiffre annonce, ce qui compte vraiment, c&apos;est l&apos;autonomie réelle dans vos conditions d&apos;usage quotidiennes.
+            L&apos;autonomie est souvent le premier critère cité par les acheteurs potentiels, et la source principale d&apos;hésitation. En 2026, l&apos;autonomie moyenne des voitures électriques vendues en France dépasse 400 km WLTP, et plusieurs modèles franchissent la barre des 600 km. Mais au-delà du chiffre annoncé, ce qui compte vraiment, c&apos;est l&apos;autonomie réelle dans vos conditions d&apos;usage quotidiennes.
           </p>
           <p>
             Pour un usage principalement urbain et périurbain (trajet domicile-travail, courses, loisirs de proximité), une autonomie de 250 à 350 km est largement suffisante. Vous rechargerez principalement chez vous, la nuit, et ne verrez quasiment jamais la jauge descendre sous les 20 %. Pour un usage mixte incluant des trajets réguliers sur autoroute, visez 400 km et plus, ce qui permet de couvrir la plupart des déplacements interurbains avec un seul arrêt de recharge.
           </p>
           <p>
-            Conseil pratique : évaluez votre kilométrage quotidien moyen. Si celui-ci est inférieur à 80 km (ce qui est le cas de 85 % des automobilistes français), la quasi-totalite des voitures électriques du marché répondra à vos besoins sans aucune contrainte.
+            Conseil pratique : évaluez votre kilométrage quotidien moyen. Si celui-ci est inférieur à 80 km (ce qui est le cas de 85 % des automobilistes français), la quasi-totalité des voitures électriques du marché répondra à vos besoins sans aucune contrainte.
           </p>
 
           <h3>La recharge : votre situation personnelle d&apos;abord</h3>
@@ -282,10 +282,10 @@ export default function HomePage() {
 
           <h3>La batterie : garantie et durabilité</h3>
           <p>
-            La batterie est le composant le plus coûteux d&apos;une voiture électrique, mais aussi l&apos;un des plus fiables. La quasi-totalite des constructeurs garantissent leur batterie 8 ans ou 160 000 km, avec un seuil minimal de capacité de 70 %. Les retours d&apos;expérience accumules depuis plus de dix ans montrent que la dégradation est généralement très lente : la plupart des batteries conservent plus de 85 % de leur capacité après 200 000 km, a condition de respecter quelques bonnes pratiques (éviter les charges à 100 % systématiques, privilégier la recharge lente au quotidien, éviter les températures extrêmes).
+            La batterie est le composant le plus coûteux d&apos;une voiture électrique, mais aussi l&apos;un des plus fiables. La quasi-totalité des constructeurs garantissent leur batterie 8 ans ou 160 000 km, avec un seuil minimal de capacité de 70 %. Les retours d&apos;expérience accumulés depuis plus de dix ans montrent que la dégradation est généralement très lente : la plupart des batteries conservent plus de 85 % de leur capacité après 200 000 km, à condition de respecter quelques bonnes pratiques (éviter les charges à 100 % systématiques, privilégier la recharge lente au quotidien, éviter les températures extrêmes).
           </p>
           <p>
-            Les progrès technologiques sont constants. Les batteries LFP (lithium-fer-phosphate), de plus en plus répandues en 2026, offrent une durée de vie encore supérieure aux batteries NMC (nickel-manganese-cobalt) et supportent mieux les charges complètes. De plus, les premières batteries solides commencent a faire leur apparition dans des modèles de preserie, promettant des densités énergétiques supérieures de 30 à 50 % et des temps de charge considérablement réduits.
+            Les progrès technologiques sont constants. Les batteries LFP (lithium-fer-phosphate), de plus en plus répandues en 2026, offrent une durée de vie encore supérieure aux batteries NMC (nickel-manganèse-cobalt) et supportent mieux les charges complètes. De plus, les premières batteries solides commencent à faire leur apparition dans des modèles de preserie, promettant des densités énergétiques supérieures de 30 à 50 % et des temps de charge considérablement réduits.
           </p>
 
           <h2>Combien coûte réellement une voiture électrique en 2026 ?</h2>
@@ -299,12 +299,12 @@ export default function HomePage() {
             <li><strong>Renault Clio thermique :</strong> prix d&apos;achat 22 000 euros, carburant 7 500 euros (5 ans), entretien 3 000 euros, assurance 5 000 euros, total 37 500 euros, valeur résiduelle estimée 9 000 euros, coût net 28 500 euros.</li>
           </ul>
           <p>
-            L&apos;écart est significatif : plus de 9 000 euros d&apos;économie sur 5 ans en faveur de l&apos;électrique. Ce calcul ne tient même pas compte des avantages fiscaux pour les professionnels (amortissement non plafonne, exonération de TVS) ni des économies de stationnement dans les villes qui offrent la gratuite aux véhicules électriques.
+            L&apos;écart est significatif : plus de 9 000 euros d&apos;économie sur 5 ans en faveur de l&apos;électrique. Ce calcul ne tient même pas compte des avantages fiscaux pour les professionnels (amortissement non plafonné, exonération de TVS) ni des économies de stationnement dans les villes qui offrent la gratuite aux véhicules électriques.
           </p>
 
           <h3>Le coût de la recharge au quotidien</h3>
           <p>
-            Le prix de la recharge varie considérablement selon le mode de charge et l&apos;opérateur. En recharge à domicile sur une prise classique ou une wallbox, comptez entre 0,15 et 0,20 euro par kWh en heures creuses, soit environ 2 à 3 euros pour 100 km. Sur les bornes publiques de recharge normale (AC 7-22 kW), les tarifs oscillent entre 0,30 et 0,45 euro par kWh. En recharge rapide (DC 50-350 kW), les prix varient de 0,39 à 0,69 euro par kWh selon les réseaux. Même dans le scénario le plus défavorable, le coût énergétique reste inférieur a celui de l&apos;essence.
+            Le prix de la recharge varie considérablement selon le mode de charge et l&apos;opérateur. En recharge à domicile sur une prise classique ou une wallbox, comptez entre 0,15 et 0,20 euro par kWh en heures creuses, soit environ 2 à 3 euros pour 100 km. Sur les bornes publiques de recharge normale (AC 7-22 kW), les tarifs oscillent entre 0,30 et 0,45 euro par kWh. En recharge rapide (DC 50-350 kW), les prix varient de 0,39 à 0,69 euro par kWh selon les réseaux. Même dans le scénario le plus défavorable, le coût énergétique reste inférieur à celui de l&apos;essence.
           </p>
 
           <h2>L&apos;infrastructure de recharge en France : état des lieux 2026</h2>
@@ -314,7 +314,7 @@ export default function HomePage() {
             La France a dépasse l&apos;objectif des 100 000 bornes publiques fixe pour fin 2023 avec un an de retard, mais la dynamique s&apos;est considérablement accéléree depuis. En 2026, le pays compte plus de 180 000 points de charge accessibles au public, places sur les parkings de supermarchés, les aires d&apos;autoroute, les parkings relais et les centres-villes. L&apos;objectif gouvernemental de 400 000 bornes a horizon 2030 semble désormais atteignable.
           </p>
           <p>
-            La recharge rapide connaît une croissance particulièrement soutenue. Les stations de 150 à 350 kW se multiplient le long des grands axes : toutes les aires de services du réseau autoroutier dispose désormais de bornes ultra-rapides, et les distances entre stations de charge rapide dépassent rarement 80 km sur les grands itinéraires. Des opérateurs comme Ionity, Fastned, Electra, TotalEnergies et Tesla (dont le réseau Supercharger est désormais ouvert a toutes les marques) contribuent à cette densification.
+            La recharge rapide connaît une croissance particulièrement soutenue. Les stations de 150 à 350 kW se multiplient le long des grands axes : toutes les aires de services du réseau autoroutier dispose désormais de bornes ultra-rapides, et les distances entre stations de charge rapide dépassent rarement 80 km sur les grands itinéraires. Des opérateurs comme Ionity, Fastned, Electra, TotalEnergies et Tesla (dont le réseau Supercharger est désormais ouvert à toutes les marques) contribuent à cette densification.
           </p>
 
           <h3>La recharge à domicile : la solution la plus pratique</h3>
@@ -346,12 +346,12 @@ export default function HomePage() {
             <li><strong>Prix de l&apos;électricité :</strong> le tarif réglementé évolue au 1er février sur proposition de la Commission de régulation de l&apos;énergie (CRE), publiée en janvier ; le tarif 2027 sera connu à ce moment-là.</li>
           </ul>
 
-          <h2>Les zones a faibles émissions (ZFE) : un accélérateur de la transition</h2>
+          <h2>Les zones à faibles émissions (ZFE) : un accélérateur de la transition</h2>
           <p>
-            Les zones a faibles émissions (ZFE) constituent un levier réglementaire majeur dans la transition vers la mobilité électrique. En 2026, 43 agglomérations françaises de plus de 150 000 habitants appliquent des restrictions de circulation basées sur les vignettes Crit&apos;Air. Dans les métropoles les plus avancées comme Paris, Lyon, Grenoble ou Strasbourg, les véhicules Crit&apos;Air 3 et plus sont déjà interdits de circulation. Les véhicules Crit&apos;Air 2 seront progressivement exclus dans les années a venir.
+            Les zones à faibles émissions (ZFE) constituent un levier réglementaire majeur dans la transition vers la mobilité électrique. En 2026, 43 agglomérations françaises de plus de 150 000 habitants appliquent des restrictions de circulation basées sur les vignettes Crit&apos;Air. Dans les métropoles les plus avancées comme Paris, Lyon, Grenoble ou Strasbourg, les véhicules Crit&apos;Air 3 et plus sont déjà interdits de circulation. Les véhicules Crit&apos;Air 2 seront progressivement exclus dans les années à venir.
           </p>
           <p>
-            Cette évolution réglementaire rend la voiture électrique (classée Crit&apos;Air 0) non seulement un choix écologique mais aussi un investissement pragmatique. Les propriétaires de véhicules électriques bénéficient d&apos;un accès garanti et pérenne a toutes les zones de circulation, sans risque de restriction future. A cela s&apos;ajoutent des avantages concrets : stationnement gratuit ou a tarif réduit, accès aux voies de bus dans certaines agglomérations, et exemption des péages urbains la ou ils existent.
+            Cette évolution réglementaire rend la voiture électrique (classée Crit&apos;Air 0) non seulement un choix écologique mais aussi un investissement pragmatique. Les propriétaires de véhicules électriques bénéficient d&apos;un accès garanti et pérenne à toutes les zones de circulation, sans risque de restriction future. À cela s&apos;ajoutent des avantages concrets : stationnement gratuit ou a tarif réduit, accès aux voies de bus dans certaines agglomérations, et exemption des péages urbains la ou ils existent.
           </p>
 
           <h2>L&apos;avenir de la voiture électrique : perspectives 2026-2030</h2>
@@ -361,12 +361,12 @@ export default function HomePage() {
             L&apos;innovation dans le secteur des batteries ne montre aucun signe de ralentissement. Les batteries à l&apos;état solide, attendues en production de série entre 2027 et 2028, promettent une densité énergétique supérieure de 40 % aux technologies actuelles, une charge ultra-rapide (0 à 80 % en 10 minutes) et une durée de vie allongée. Les batteries sodium-ion, déjà utilisées dans des modèles d&apos;entrée de gamme, offrent une alternative moins coûteuse et plus respectueuse de l&apos;environnement que les batteries lithium-ion traditionnelles.
           </p>
           <p>
-            La recharge bidirectionnelle (V2H et V2G) se democratise également. Cette technologie permet d&apos;utiliser la batterie de votre voiture comme source d&apos;énergie pour votre domicile ou le réseau électrique, transformant le véhicule en véritable unité de stockage mobile. Plusieurs modèles commercialisés en 2026 proposent déjà cette fonctionnalité, et les tarifs de rachat d&apos;électricité par les fournisseurs s&apos;améliorent progressivement.
+            La recharge bidirectionnelle (V2H et V2G) se démocratise également. Cette technologie permet d&apos;utiliser la batterie de votre voiture comme source d&apos;énergie pour votre domicile ou le réseau électrique, transformant le véhicule en véritable unité de stockage mobile. Plusieurs modèles commercialisés en 2026 proposent déjà cette fonctionnalité, et les tarifs de rachat d&apos;électricité par les fournisseurs s&apos;améliorent progressivement.
           </p>
 
           <h3>L&apos;échéance 2035 : la fin du thermique neuf en Europe</h3>
           <p>
-            Le règlement européen prévoyant la fin de la vente de véhicules neufs a moteur thermique en 2035 constitue un signal clair pour l&apos;ensemble de la filière. Les constructeurs investissent massivement dans l&apos;électrification de leurs gammes et la construction de gigafactories de batteries en Europe. ACC (Stellantis-TotalEnergies-Mercedes) en France, Northvolt en Suède, CATL en Hongrie : les capacités de production de batteries européennes devraient atteindre plus de 500 GWh par an d&apos;ici 2030, réduisant la dépendance à l&apos;Asie et contribuant à la baisse continue des coûts.
+            Le règlement européen prévoyant la fin de la vente de véhicules neufs à moteur thermique en 2035 constitue un signal clair pour l&apos;ensemble de la filière. Les constructeurs investissent massivement dans l&apos;électrification de leurs gammes et la construction de gigafactories de batteries en Europe. ACC (Stellantis-TotalEnergies-Mercedes) en France, Northvolt en Suède, CATL en Hongrie : les capacités de production de batteries européennes devraient atteindre plus de 500 GWh par an d&apos;ici 2030, réduisant la dépendance à l&apos;Asie et contribuant à la baisse continue des coûts.
           </p>
           <p>
             Pour les acheteurs de 2026, cette perspective signifie qu&apos;investir dans un véhicule électrique aujourd&apos;hui, c&apos;est anticiper une évolution inévitable et bénéficier d&apos;une valeur résiduelle soutenue par la demande croissante de véhicules propres sur le marché de l&apos;occasion.
@@ -379,7 +379,7 @@ export default function HomePage() {
           <ul>
             <li>Évaluez vos besoins réels en autonomie en analysant vos trajets quotidiens et vos déplacements occasionnels.</li>
             <li>Déterminez votre budget global en intégrant les aides disponibles et le coût total de possession sur 5 ans.</li>
-            <li>Vérifiez vos possibilités de recharge à domicile ou au travail, et identifiez les bornes publiques a proximité.</li>
+            <li>Vérifiez vos possibilités de recharge à domicile ou au travail, et identifiez les bornes publiques à proximité.</li>
             <li>Essayez plusieurs modèles : la conduite électrique est une expérience a part entière, et les différences de confort, de réponse et d&apos;ergonomie sont significatives d&apos;un modèle a l&apos;autre.</li>
             <li>Comparez les formules de financement (comptant, crédit, LOA, LLD) a l&apos;aide de notre calculateur pour identifier la solution la plus économique dans votre situation.</li>
             <li>Consultez nos fiches modèles détaillées et nos comparatifs pour affiner votre sélection.</li>

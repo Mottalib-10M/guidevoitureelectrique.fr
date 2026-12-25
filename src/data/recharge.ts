@@ -357,7 +357,7 @@ export const pagesRecharge: PageRecharge[] = [
 <li>TotalEnergies : 93 x 0,50 = environ <strong>47 euros</strong></li>
 <li>Ionity sans abonnement : 93 x 0,69 = environ <strong>64 euros</strong></li>
 </ul>
-<p>A titre de comparaison, un véhicule diesel consommant 6 litres/100 km coûte environ 49 euros de carburant (6 x 4,65 x 1,75) pour le même trajet, auxquels il faut ajouter le péage autoroutier (identique pour les deux types de véhicules).</p>
+<p>À titre de comparaison, un véhicule diesel consommant 6 litres/100 km coûte environ 49 euros de carburant (6 x 4,65 x 1,75) pour le même trajet, auxquels il faut ajouter le péage autoroutier (identique pour les deux types de véhicules).</p>
 
 <h3>Paris-Marseille (775 km)</h3>
 <p>Pour ce trajet plus long, prévoyez deux à trois arrêts recharge. Un véhicule consommant 20 kWh/100 km nécessite environ 155 kWh :</p>
@@ -549,7 +549,7 @@ export const pagesRecharge: PageRecharge[] = [
 <li><strong>En heures creuses</strong> : 15 x 0,2068 = 3,10 euros aux 100 km</li>
 <li><strong>En tarif base</strong> : 15 x 0,2516 = 3,77 euros aux 100 km (pas de distinction horaire)</li>
 </ul>
-<p>Pour un automobiliste parcourant 15 000 km par an et rechargeant exclusivement à domicile en heures creuses, le budget annuel de recharge s'élève à environ 465 euros. A titre de comparaison, le même kilométrage en véhicule essence (consommation moyenne de 7 litres par 100 km à 1,75 euro le litre en 2026) coûte environ 1 837 euros de carburant par an. <strong>L'économie annuelle est de plus de 1 370 euros</strong>, soit plus de 114 euros par mois. Sur cinq ans de détention, cela représente une économie cumulée de près de 7 000 euros uniquement sur le poste carburant. Pour les SUV et berlines électriques plus grands (Tesla Model Y, Volkswagen ID.4, Skoda Enyaq), la consommation moyenne en usage mixte est plutôt de 18 à 20 kWh aux 100 km. Le coût remonte à environ 3,70 à 4,10 euros aux 100 km en heures creuses, ce qui reste très compétitif face à un SUV thermique équivalent consommant 8 litres aux 100 km (14 euros aux 100 km en essence).</p>
+<p>Pour un automobiliste parcourant 15 000 km par an et rechargeant exclusivement à domicile en heures creuses, le budget annuel de recharge s'élève à environ 465 euros. À titre de comparaison, le même kilométrage en véhicule essence (consommation moyenne de 7 litres par 100 km à 1,75 euro le litre en 2026) coûte environ 1 837 euros de carburant par an. <strong>L'économie annuelle est de plus de 1 370 euros</strong>, soit plus de 114 euros par mois. Sur cinq ans de détention, cela représente une économie cumulée de près de 7 000 euros uniquement sur le poste carburant. Pour les SUV et berlines électriques plus grands (Tesla Model Y, Volkswagen ID.4, Skoda Enyaq), la consommation moyenne en usage mixte est plutôt de 18 à 20 kWh aux 100 km. Le coût remonte à environ 3,70 à 4,10 euros aux 100 km en heures creuses, ce qui reste très compétitif face à un SUV thermique équivalent consommant 8 litres aux 100 km (14 euros aux 100 km en essence).</p>
 
 <h2>Les offres d'électricité spéciales véhicule électrique</h2>
 <p>Plusieurs fournisseurs d'électricité ont développé des offres tarifaires spécifiquement conçues pour les propriétaires de véhicules électriques. Ces contrats proposent des plages horaires à prix réduit, optimisées pour la recharge nocturne.</p>

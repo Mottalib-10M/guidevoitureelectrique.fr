@@ -87,12 +87,12 @@ export default function CategoriesIndexPage() {
 
           <h3>Pour qui ?</h3>
           <p>
-            Les véhicules électriques de constructeurs chinois s&apos;adressent aux acheteurs pragmatiques, prêts a sortir des sentiers battus des marques traditionnelles pour bénéficier d&apos;un équipement supérieur a prix équivalent ou d&apos;un prix inférieur a équipement équivalent. Ce segment séduit les early adopters technophiles, les conducteurs sensibles au rapport qualité-prix et ceux qui évaluent un véhicule sur ses mérites propres plutôt que sur la réputation de la marque.
+            Les véhicules électriques de constructeurs chinois s&apos;adressent aux acheteurs pragmatiques, prêts à sortir des sentiers battus des marques traditionnelles pour bénéficier d&apos;un équipement supérieur à prix équivalent ou d&apos;un prix inférieur a équipement équivalent. Ce segment séduit les early adopters technophiles, les conducteurs sensibles au rapport qualité-prix et ceux qui évaluent un véhicule sur ses mérites propres plutôt que sur la réputation de la marque.
           </p>
 
           <h3>Les avantages et les points de vigilance</h3>
           <p>
-            Les constructeurs chinois comme BYD, MG, Leapmotor ou Xpeng proposent souvent des véhicules généreusement équipes (écrans grands formats, systèmes d&apos;aide à la conduite avances, sellerie de qualité) a des prix 15 à 25 % inférieurs a ceux des constructeurs européens pour des spécifications comparables. La qualité de fabrication s&apos;est considérablement améliorée et rivalise désormais avec les standards européens sur les modèles récents.
+            Les constructeurs chinois comme BYD, MG, Leapmotor ou Xpeng proposent souvent des véhicules généreusement équipes (écrans grands formats, systèmes d&apos;aide à la conduite avancés, sellerie de qualité) a des prix 15 à 25 % inférieurs à ceux des constructeurs européens pour des spécifications comparables. La qualité de fabrication s&apos;est considérablement améliorée et rivalise désormais avec les standards européens sur les modèles récents.
           </p>
           <p>
             Les points de vigilance concernent principalement le réseau de service après-vente (encore en phase de déploiement pour certaines marques), l&apos;éligibilité à la prime coup de pouce CEE (variable selon les modèles et leur lieu de fabrication), et la valeur de revente (encore difficile à estimer pour des marques récemment arrivées sur le marché français). Nos fiches détaillées par marque chinoise abordent chacun de ces aspects pour vous permettre d&apos;acheter en toute connaissance de cause.
@@ -105,9 +105,9 @@ export default function CategoriesIndexPage() {
             Les voiturettes électriques sans permis (quadricycles légers L6e) s&apos;adressent a plusieurs publics : les adolescents des 14 ans (avec le permis AM), les personnes âgées souhaitant conserver leur mobilité sans les contraintes du permis B, les conducteurs ayant perdu leur permis, et les urbains cherchant une alternative compacte et économique pour les courts déplacements. Ce segment connaît une croissance soutenue, portée par l&apos;électrification naturelle de véhicules dont les faibles performances se prêtent parfaitement à la motorisation électrique.
           </p>
 
-          <h3>Les spécificités a connaître</h3>
+          <h3>Les spécificités à connaître</h3>
           <p>
-            Les voitures sans permis électriques sont limitées par la réglementation a 45 km/h et a une puissance de 6 kW. Leur autonomie, généralement comprise entre 50 et 150 km, est adaptée à un usage urbain et périurbain. Les modèles les plus populaires en 2026 sont la Citroën Ami (la plus abordable), la Mobilize Duo (design moderne), la Fiat Topolino (version découverte) et l&apos;Aixam e-City (confort et équipement). Les coûts de possession sont particulièrement bas : pas d&apos;assurance auto obligatoire (une simple assurance responsabilité civile suffit), pas de contrôle technique, et un coût de recharge quasi négligeable.
+            Les voitures sans permis électriques sont limitées par la réglementation à 45 km/h et à une puissance de 6 kW. Leur autonomie, généralement comprise entre 50 et 150 km, est adaptée à un usage urbain et périurbain. Les modèles les plus populaires en 2026 sont la Citroën Ami (la plus abordable), la Mobilize Duo (design moderne), la Fiat Topolino (version découverte) et l&apos;Aixam e-City (confort et équipement). Les coûts de possession sont particulièrement bas : pas d&apos;assurance auto obligatoire (une simple assurance responsabilité civile suffit), pas de contrôle technique, et un coût de recharge quasi négligeable.
           </p>
 
           <h2>Les voitures électriques grande autonomie : plus de 500 km sans recharger</h2>
@@ -119,10 +119,10 @@ export default function CategoriesIndexPage() {
 
           <h3>Les modèles et la technologie</h3>
           <p>
-            En 2026, une dizaine de modèles franchissent la barre des 500 km d&apos;autonomie WLTP. Les champions du segment incluent le Peugeot e-3008 (jusqu&apos;a 700 km), la Tesla Model S (680 km), la Mercedes EQS (770 km), le BMW iX (630 km) et la Hyundai Ioniq 6 (614 km). Ces chiffres impressionnants sont rendus possibles par des batteries de grande capacité (de 82 à 120 kWh) et une excellente efficience aérodynamique.
+            En 2026, une dizaine de modèles franchissent la barre des 500 km d&apos;autonomie WLTP. Les champions du segment incluent le Peugeot e-3008 (jusqu&apos;à 700 km), la Tesla Model S (680 km), la Mercedes EQS (770 km), le BMW iX (630 km) et la Hyundai Ioniq 6 (614 km). Ces chiffres impressionnants sont rendus possibles par des batteries de grande capacité (de 82 à 120 kWh) et une excellente efficience aérodynamique.
           </p>
           <p>
-            L&apos;autonomie réelle de ces modèles en conditions mixtes se situe généralement entre 400 et 600 km, ce qui reste très confortable pour la quasi-totalite des usages. Sur autoroute à 130 km/h, comptez une réduction de 25 à 35 % par rapport au chiffre WLTP. Même dans ces conditions, un trajet de 350 à 450 km est réalisable sans arrêt de recharge, rendant la grande majorité des liaisons interurbaines françaises possibles en un seul tenant.
+            L&apos;autonomie réelle de ces modèles en conditions mixtes se situe généralement entre 400 et 600 km, ce qui reste très confortable pour la quasi-totalité des usages. Sur autoroute à 130 km/h, comptez une réduction de 25 à 35 % par rapport au chiffre WLTP. Même dans ces conditions, un trajet de 350 à 450 km est réalisable sans arrêt de recharge, rendant la grande majorité des liaisons interurbaines françaises possibles en un seul tenant.
           </p>
 
           <h2>Les petites voitures électriques : citadines et compactes</h2>
@@ -134,7 +134,7 @@ export default function CategoriesIndexPage() {
 
           <h3>Le dynamisme du segment en 2026</h3>
           <p>
-            C&apos;est dans le segment des petites voitures électriques que la concurrence est la plus vive en 2026. La Renault 5 E-Tech a provoque une véritable révolution en combinant un design neo-retro séduisant, une plateforme performante et un prix compétitif. Elle affronte la Peugeot e-208, référence du segment depuis plusieurs années, ainsi que de nouveaux entrants comme la MG4 (plus spacieuse, plus accessible) ou la BYD Dolphin (équipement généreux). La Volkswagen ID.3, la Opel Corsa Electric et la Mini Cooper SE complètent une offre particulièrement riche.
+            C&apos;est dans le segment des petites voitures électriques que la concurrence est la plus vive en 2026. La Renault 5 E-Tech a provoqué une véritable révolution en combinant un design néo-rétro séduisant, une plateforme performante et un prix compétitif. Elle affronte la Peugeot e-208, référence du segment depuis plusieurs années, ainsi que de nouveaux entrants comme la MG4 (plus spacieuse, plus accessible) ou la BYD Dolphin (équipement généreux). La Volkswagen ID.3, la Opel Corsa Electric et la Mini Cooper SE complètent une offre particulièrement riche.
           </p>
           <p>
             Le choix dans ce segment est une question de priorités : design (Renault 5, Fiat 500e, Mini), rapport qualité-prix (MG4, BYD Dolphin), performances de recharge (Hyundai Ioniq 5 pour ceux qui considérent le segment des compactes hautes), ou habitabilité (Volkswagen ID.3, Citroën e-C4). Nos comparatifs détaillés vous aident à trancher entre ces modèles qui se valent souvent sur le papier mais offrent des expériences de conduite et de possession bien différentes.
@@ -144,15 +144,15 @@ export default function CategoriesIndexPage() {
 
           <h3>Pour qui ?</h3>
           <p>
-            Les véhicules électriques familiaux (principalement des SUV et crossover) s&apos;adressent aux familles ayant besoin d&apos;espace, de polyvalence et de confort. Le segment des SUV électriques est le plus dynamique du marché en termes de nouveaux modèles, car il combine la tendance forte du SUV avec la transition électrique. Les acheteurs recherchent un volume de coffre généreux (minimum 500 litres), un espace arrière confortable pour les enfants, des équipements de sécurité et de confort avances, et une autonomie suffisante pour les déplacements en vacances.
+            Les véhicules électriques familiaux (principalement des SUV et crossover) s&apos;adressent aux familles ayant besoin d&apos;espace, de polyvalence et de confort. Le segment des SUV électriques est le plus dynamique du marché en termes de nouveaux modèles, car il combine la tendance forte du SUV avec la transition électrique. Les acheteurs recherchent un volume de coffre généreux (minimum 500 litres), un espace arrière confortable pour les enfants, des équipements de sécurité et de confort avancés, et une autonomie suffisante pour les déplacements en vacances.
           </p>
 
           <h3>Les options en 2026</h3>
           <p>
-            Le Tesla Model Y reste la référence du segment en termes de ventes, grâce à son autonomie, son réseau de recharge et sa polyvalence. Le Peugeot e-3008, lance en 2024, s&apos;impose comme une alternative premium avec une autonomie record et un intérieur soigne. Le Kia EV6, le Hyundai Ioniq 5, le Volkswagen ID.4, le Skoda Enyaq et le BMW iX1 offrent des alternatives solides avec des profils differencies. Pour les familles nombreuses, le Mercedes EQB et le Kia EV9 proposent une configuration a 7 places.
+            Le Tesla Model Y reste la référence du segment en termes de ventes, grâce à son autonomie, son réseau de recharge et sa polyvalence. Le Peugeot e-3008, lancé en 2024, s&apos;impose comme une alternative premium avec une autonomie record et un intérieur soigné. Le Kia EV6, le Hyundai Ioniq 5, le Volkswagen ID.4, le Skoda Enyaq et le BMW iX1 offrent des alternatives solides avec des profils différenciés. Pour les familles nombreuses, le Mercedes EQB et le Kia EV9 proposent une configuration à 7 places.
           </p>
           <p>
-            Le choix d&apos;un SUV électrique familial doit intégrer la question de la capacité de remorquage, souvent inférieure a celle des équivalents thermiques en raison de l&apos;impact sur l&apos;autonomie. Certains modèles (Tesla Model X, Kia EV6) offrent néanmoins des capacités de remorquage honorables (jusqu&apos;a 2 500 kg).
+            Le choix d&apos;un SUV électrique familial doit intégrer la question de la capacité de remorquage, souvent inférieure à celle des équivalents thermiques en raison de l&apos;impact sur l&apos;autonomie. Certains modèles (Tesla Model X, Kia EV6) offrent néanmoins des capacités de remorquage honorables (jusqu&apos;à 2 500 kg).
           </p>
 
           <h2>Comment choisir la bonne catégorie : un arbre de décision</h2>
@@ -168,7 +168,7 @@ export default function CategoriesIndexPage() {
             <li><strong>Vous n&apos;avez pas le permis B ?</strong> Les voitures sans permis électriques sont faites pour vous.</li>
           </ul>
           <p>
-            Chaque catégorie sur notre site propose une sélection de modèles adaptes avec des fiches techniques détaillées, des comparatifs et des outils de financement pour vous accompagner jusqu&apos;a l&apos;achat. Explorez la catégorie qui vous correspond et découvrez les véhicules qui peuvent transformer votre quotidien.
+            Chaque catégorie sur notre site propose une sélection de modèles adaptés avec des fiches techniques détaillées, des comparatifs et des outils de financement pour vous accompagner jusqu&apos;a l&apos;achat. Explorez la catégorie qui vous correspond et découvrez les véhicules qui peuvent transformer votre quotidien.
           </p>
 
           <AuteurBio />
