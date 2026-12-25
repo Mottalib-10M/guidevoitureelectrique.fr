@@ -92,7 +92,7 @@ export default function CategoriesIndexPage() {
 
           <h3>Les avantages et les points de vigilance</h3>
           <p>
-            Les constructeurs chinois comme BYD, MG, Leapmotor ou Xpeng proposent souvent des véhicules généreusement équipes (écrans grands formats, systèmes d&apos;aide à la conduite avancés, sellerie de qualité) a des prix 15 à 25 % inférieurs à ceux des constructeurs européens pour des spécifications comparables. La qualité de fabrication s&apos;est considérablement améliorée et rivalise désormais avec les standards européens sur les modèles récents.
+            Les constructeurs chinois comme BYD, MG, Leapmotor ou Xpeng proposent souvent des véhicules généreusement équipés (écrans grands formats, systèmes d&apos;aide à la conduite avancés, sellerie de qualité) a des prix 15 à 25 % inférieurs à ceux des constructeurs européens pour des spécifications comparables. La qualité de fabrication s&apos;est considérablement améliorée et rivalise désormais avec les standards européens sur les modèles récents.
           </p>
           <p>
             Les points de vigilance concernent principalement le réseau de service après-vente (encore en phase de déploiement pour certaines marques), l&apos;éligibilité à la prime coup de pouce CEE (variable selon les modèles et leur lieu de fabrication), et la valeur de revente (encore difficile à estimer pour des marques récemment arrivées sur le marché français). Nos fiches détaillées par marque chinoise abordent chacun de ces aspects pour vous permettre d&apos;acheter en toute connaissance de cause.

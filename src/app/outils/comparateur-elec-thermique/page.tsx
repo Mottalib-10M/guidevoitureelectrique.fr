@@ -336,7 +336,7 @@ export default function ComparateurElecThermique() {
 
           <h2>Synthèse du TCO sur 1 à 10 ans : quand l&apos;électrique devient rentable</h2>
           <p>
-            En combinant tous les postes de dépenses, voici le moment où le TCO de l&apos;électrique passé en dessous de celui du thermique, pour un véhicule de segment B (type Renault 5 vs Renault Clio) avec 15 000 km/an :
+            En combinant tous les postes de dépenses, voici le moment où le TCO de l&apos;électrique passe en dessous de celui du thermique, pour un véhicule de segment B (type Renault 5 vs Renault Clio) avec 15 000 km/an :
           </p>
           <ul>
             <li><strong>Année 1 :</strong> Le thermique reste moins cher en TCO cumulé (écart d&apos;achat encore prépondérant).</li>

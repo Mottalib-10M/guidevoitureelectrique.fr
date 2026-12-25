@@ -194,7 +194,7 @@ export default function RechargeIndexPage() {
             Les longs trajets en voiture électrique nécessitént un minimum de planification, du moins lors de vos premières expériences. Les applications de navigation intégrees aux véhicules (comme celles de Tesla, BMW ou Mercedes) calculent automatiquement les arrêts de recharge nécessaires et vous dirigent vers les bornes les plus adaptées. Des applications tierces comme A Better Route Planner (ABRP), Chargemap ou Electromaps offrent des fonctionnalités similaires et permettent de simuler votre trajet a l&apos;avance.
           </p>
           <p>
-            La stratégie optimale pour un long trajet consiste à recharger fréquemment et brièvement plutôt que rarement et longuement. Arriver a une borne avec 10-15 % de batterie et repartir à 60-70 % est généralement plus efficace que d&apos;attendre la charge à 100 %, car la vitesse de recharge ralentit considérablement au-dessus de 80 %. Sur un trajet Paris-Lyon (460 km), par exemple, un seul arrêt de 20-25 minutes sur une borne rapide suffit avec la plupart des véhicules récents disposant de 400 km d&apos;autonomie ou plus.
+            La stratégie optimale pour un long trajet consiste à recharger fréquemment et brièvement plutôt que rarement et longuement. Arriver à une borne avec 10-15 % de batterie et repartir à 60-70 % est généralement plus efficace que d&apos;attendre la charge à 100 %, car la vitesse de recharge ralentit considérablement au-dessus de 80 %. Sur un trajet Paris-Lyon (460 km), par exemple, un seul arrêt de 20-25 minutes sur une borne rapide suffit avec la plupart des véhicules récents disposant de 400 km d&apos;autonomie ou plus.
           </p>
 
           <h3>Les temps de recharge : ce qui les influence</h3>
@@ -227,7 +227,7 @@ export default function RechargeIndexPage() {
 
           <h3>Le Plug &amp; Charge : brancher suffit</h3>
           <p>
-            La technologie Plug &amp; Charge (norme ISO 15118) simplifié radicalement l&apos;expérience de recharge publique. Plus besoin de badge, de carte bancaire ou d&apos;application : il suffit de brancher le câble et la borne identifié automatiquement le véhicule, authentifie le paiement et lancé la recharge. Cette technologie est déjà supportée par de nombreux véhicules (Tesla, BMW, Mercedes, Ford) et se généralise sur les réseaux de recharge les plus récents.
+            La technologie Plug &amp; Charge (norme ISO 15118) simplifié radicalement l&apos;expérience de recharge publique. Plus besoin de badge, de carte bancaire ou d&apos;application : il suffit de brancher le câble et la borne identifié automatiquement le véhicule, authentifie le paiement et lance la recharge. Cette technologie est déjà supportée par de nombreux véhicules (Tesla, BMW, Mercedes, Ford) et se généralise sur les réseaux de recharge les plus récents.
           </p>
 
           <h3>La recharge bidirectionnelle (V2H et V2G)</h3>

@@ -346,7 +346,7 @@ export default function SimulateurAides() {
           </p>
           <h3>Votre catégorie de ménage</h3>
           <p>
-            La bonification dépend du revenu fiscal de référence par part. Jusqu&apos;à {eur(COUP_DE_POUCE.plafondPrecarite)} par part (déciles 1 à 3), le ménage est considéré comme modeste en situation de précarité énergétique ; jusqu&apos;à {eur(COUP_DE_POUCE.plafondModeste)} (déciles 4 et 5), comme modeste ; au-delà, il relève des autres ménages. Pour un devis accepté en 2026, ce sont les revenus de 2024 qui comptent, ou ceux de 2025 s&apos;ils sont disponibles. Le simulateur indique votre décile et votre catégorie.
+            La bonification dépend du revenu fiscal de référence par part. Jusqu&apos;à {eur(COUP_DE_POUCE.plafondPrecarite)} par part (déciles 1 à 3), le ménage est considéré comme modeste en situation de précarité énergétique ; jusqu&apos;à {eur(COUP_DE_POUCE.plafondModeste)}{" "}(déciles 4 et 5), comme modeste ; au-delà, il relève des autres ménages. Pour un devis accepté en 2026, ce sont les revenus de 2024 qui comptent, ou ceux de 2025 s&apos;ils sont disponibles. Le simulateur indique votre décile et votre catégorie.
           </p>
           <h3>Comment l&apos;obtenir</h3>
           <p>

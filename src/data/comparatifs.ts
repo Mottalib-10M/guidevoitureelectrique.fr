@@ -3491,7 +3491,7 @@ Le Toyota bZ4X accepte la recharge rapide DC jusqu'à {kw:toyota-bz4x} kW. Cepen
 
 Le Nissan Ariya accepte jusqu'à {kw:nissan-ariya} kW en DC. La courbe de charge est plus régulière que celle du bZ4X et la charge rapide de la version du tableau demande {tcr:nissan-ariya}, un peu moins avec la petite batterie. En AC, le chargeur embarqué est de 7,4 kW de série avec une option 22 kW sur les versions supérieures. Cette option 22 kW est un avantage considérable par rapport au bZ4X.
 
-La recharge est un point faible relatif des deux modèles comparé aux meilleurs du segment. L'Ariya a un léger avantage grâce à l'option 22 kW en AC et une courbe de charge DC plus prévisible. Le bZ4X peut atteindre une puissance crête plus élevée mais la maintient moins longtemps.
+La recharge est un point faible relatif des deux modèles comparés aux meilleurs du segment. L'Ariya a un léger avantage grâce à l'option 22 kW en AC et une courbe de charge DC plus prévisible. Le bZ4X peut atteindre une puissance crête plus élevée mais la maintient moins longtemps.
 
 ## Habitabilité et coffre
 

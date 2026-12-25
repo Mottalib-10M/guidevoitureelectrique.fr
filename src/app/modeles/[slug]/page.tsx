@@ -696,7 +696,7 @@ export default async function PageModele({ params }: Props) {
           <p>
             {m.statut === "arrete" ? (
               <>
-                La {m.modele} n&apos;est plus vendue neuve : achetée d&apos;occasion, elle n&apos;ouvre droit à
+                La {m.modele}{" "}n&apos;est plus vendue neuve : achetée d&apos;occasion, elle n&apos;ouvre droit à
                 aucune prime à l&apos;achat, la <strong>prime coup de pouce CEE</strong> ne visant que les voitures neuves.
                 La prime à la conversion, elle, a été supprimée le {PRIME_CONVERSION.supprimeeLe}.
               </>

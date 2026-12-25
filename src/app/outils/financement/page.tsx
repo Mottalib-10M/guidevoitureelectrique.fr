@@ -167,7 +167,7 @@ export default function PageFinancement() {
             <li><strong>Enchaîner sur un nouveau contrat</strong> avec un véhicule plus récent</li>
           </ul>
           <p>
-            L&apos;avantage principal de la LOA pour les véhicules électriques est la <strong>protection contre le risque de décote</strong>. La technologie des batteries évolué rapidement, et un véhicule acheté aujourd&apos;hui pourrait être nettement surpassé dans 3 ou 4 ans par de nouveaux modèles offrant plus d&apos;autonomie et une charge plus rapide. Avec la LOA, ce risque est porte par le loueur, pas par vous.
+            L&apos;avantage principal de la LOA pour les véhicules électriques est la <strong>protection contre le risque de décote</strong>. La technologie des batteries évolue rapidement, et un véhicule acheté aujourd&apos;hui pourrait être nettement surpassé dans 3 ou 4 ans par de nouveaux modèles offrant plus d&apos;autonomie et une charge plus rapide. Avec la LOA, ce risque est porte par le loueur, pas par vous.
           </p>
           <p>
             <strong>Scénario concret :</strong>{" "}Pour un Hyundai Ioniq 5 à 45 000 euros, une LOA typique sur 48 mois avec 15 000 km/an pourrait se présenter ainsi : premier loyer de 6 000 euros, puis 47 mensualités de 450 euros, option d&apos;achat finale de 18 000 euros. Coût total si vous restituez : 6 000 + (47 x 450) = 27 150 euros. Coût total si vous levez l&apos;option : 45 150 euros.
@@ -175,7 +175,7 @@ export default function PageFinancement() {
 
           <h3>Les points de vigilance en LOA</h3>
           <p>
-            Le contrat de LOA fixé un <strong>forfait kilométrique annuel</strong>{" "}(souvent 10 000, 15 000 ou 20 000 km/an). Chaque kilomètre excédentaire est facture à la restitution, généralement entre 8 et 15 centimes. Sur un contrat de 4 ans, une sous-estimation de 5 000 km/an peut engendrer un surcoût de 4 000 à 12 000 euros à la restitution. Estimez soigneusement votre kilométrage réel avant de signer.
+            Le contrat de LOA fixe un <strong>forfait kilométrique annuel</strong>{" "}(souvent 10 000, 15 000 ou 20 000 km/an). Chaque kilomètre excédentaire est facture à la restitution, généralement entre 8 et 15 centimes. Sur un contrat de 4 ans, une sous-estimation de 5 000 km/an peut engendrer un surcoût de 4 000 à 12 000 euros à la restitution. Estimez soigneusement votre kilométrage réel avant de signer.
           </p>
           <p>
             Attention également aux <strong>frais de remise en état</strong>. Lors de la restitution, le véhicule est inspecté selon une grille d&apos;usure. Les rayures dépassant 5 cm, les impacts sur le pare-brise, les sièges tachés ou déchirés, les jantes endommagées : tout écart par rapport à l&apos;usure normale est facture. Prévoyez un budget de remise en état de 500 à 1 500 euros en fin de contrat pour éviter les mauvaises surprises.
@@ -243,7 +243,7 @@ export default function PageFinancement() {
             12 000 km/an (moyenne française) et une durée de 48 mois.
           </p>
           <p>
-            Le <strong>coût net réel</strong>{" "}intégré l&apos;ensemble des dépenses sur la période choisie : acquisition
+            Le <strong>coût net réel</strong>{" "}intègre l&apos;ensemble des dépenses sur la période choisie : acquisition
             (ou location), recharge (basée sur une consommation moyenne et un tarif électricité heures creuses),
             assurance (forfait annuel moyen pour un VE), entretien (réduit par rapport à un thermique), et déduit la valeur de revente pour
             les formules ou vous êtes propriétaire (comptant et crédit). Cela permet une

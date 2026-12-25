@@ -357,7 +357,7 @@ export default function PageMarquesChinoises() {
             <li><strong>En premium, comparez soigneusement :</strong> le Zeekr 001 et le Xpeng G6 offrent des prestations remarquables, mais face à un Tesla Model Y (assemblé à Berlin) ou un Hyundai Ioniq 5 (excellent réseau SAV), l&apos;avantage financier est moins évident une fois la prime CEE prise en compte.</li>
           </ul>
           <p>
-            Le marché évolué très rapidement. Les décisions d&apos;implantation industrielle en cours (usines BYD, potentielle usine MG, extension Leapmotor) pourraient transformer l&apos;équation d&apos;ici 2027-2028, en rendant les véhicules chinois éligibles à la prime coup de pouce CEE et en renforçant les réseaux de distribution et de service.
+            Le marché évolue très rapidement. Les décisions d&apos;implantation industrielle en cours (usines BYD, potentielle usine MG, extension Leapmotor) pourraient transformer l&apos;équation d&apos;ici 2027-2028, en rendant les véhicules chinois éligibles à la prime coup de pouce CEE et en renforçant les réseaux de distribution et de service.
           </p>
         </div>
 
