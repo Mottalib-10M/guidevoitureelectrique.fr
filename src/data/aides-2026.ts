@@ -45,7 +45,8 @@ export const LEASING_SOCIAL = {
 } as const;
 
 /** Prime à la conversion : supprimée pour les voitures à compter du 2 décembre 2024
- *  (décret n° 2024-1084 du 29 novembre 2024). Seule subsiste la prime au rétrofit.
+ *  (décret n° 2024-1084 du 29 novembre 2024). La prime au rétrofit est supprimée au 1er janvier 2027
+ *  (décret n° 2026-1309 du 28 décembre 2026), sauf véhicules facturés au plus tard le 31 décembre 2026.
  *  Sources : économie.gouv.fr « Qu'est ce que la prime à la conversion ? » ;
  *  service-public.gouv.fr F36875 (prime au rétrofit, vérifiée le 1er janvier 2026). */
 export const PRIME_CONVERSION = {

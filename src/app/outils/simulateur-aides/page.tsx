@@ -371,7 +371,7 @@ export default function SimulateurAides() {
           <h2>Étape 3 : les aides qui n&apos;existent plus</h2>
           <ul>
             <li><strong>Bonus écologique :</strong> remplacé par la prime coup de pouce depuis le {COUP_DE_POUCE.depuis}. Les montants fixes de 4 000 ou 7 000 € que l&apos;on lit encore ne s&apos;appliquent plus.</li>
-            <li><strong>Prime à la conversion :</strong> supprimée le {PRIME_CONVERSION.supprimeeLe} pour l&apos;achat d&apos;une voiture. Mettre au rebut un ancien véhicule n&apos;ouvre plus d&apos;aide nationale ; seule subsiste la prime au rétrofit (transformation d&apos;un véhicule thermique en électrique).</li>
+            <li><strong>Prime à la conversion :</strong> supprimée le {PRIME_CONVERSION.supprimeeLe} pour l&apos;achat d&apos;une voiture. Mettre au rebut un ancien véhicule n&apos;ouvre plus d&apos;aide nationale ; la prime au rétrofit (transformation d&apos;un véhicule thermique en électrique) est supprimée elle aussi au 1er janvier 2027, sauf si le véhicule est facturé au plus tard le 31 décembre 2026.</li>
             <li><strong>Crédit d&apos;impôt borne de recharge :</strong> {Math.round(CREDIT_IMPOT_BORNE.taux * 100)} % des dépenses, au plus {eur(CREDIT_IMPOT_BORNE.plafond)} par système, pour une borne pilotable payée au plus tard le {CREDIT_IMPOT_BORNE.finDepenses}. Il est supprimé pour les dépenses payées depuis le 1er janvier 2026.</li>
           </ul>
 
